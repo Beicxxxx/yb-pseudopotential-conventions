@@ -1,0 +1,272 @@
+INFO:root:local rank base: 0
+INFO:root:amp: true
+cmd:
+  checkpoint_dir: /root/mlip/checkpoints/2026-11-10-08-36-16
+  commit: core:None,experimental:NA
+  identifier: ''
+  logs_dir: /root/mlip/logs/wandb/2026-11-10-08-36-16
+  print_every: 100
+  results_dir: /root/mlip/results/2026-11-10-08-36-16
+  seed: null
+  timestamp_id: 2026-11-10-08-36-16
+  version: 1.10.0
+dataset:
+  a2g_args:
+    r_energy: true
+    r_forces: true
+    r_stress: true
+  format: ase_db
+  transforms:
+    decompose_tensor:
+      decomposition:
+        stress_anisotropic:
+          irrep_dim: 2
+        stress_isotropic:
+          irrep_dim: 0
+      rank: 2
+      tensor: stress
+    element_references:
+      file: /fsx-ocp-med/shared/alex-10M/alex-mp-norms-refs/element_references.pt
+    normalizer:
+      file: /fsx-ocp-med/shared/alex-10M/alex-mp-norms-refs/normalizers.pt
+evaluation_metrics:
+  metrics:
+    energy:
+    - mae
+    - mae_density
+    forces:
+    - mae
+    - forcesx_mae
+    - forcesy_mae
+    - forcesz_mae
+    - cosine_similarity
+    stress:
+    - mae
+    - mae_density
+    stress_anisotropic:
+    - mae
+    stress_isotropic:
+    - mae
+  primary_metric: energy_mae
+gp_gpus: null
+gpus: 1
+logger: wandb
+loss_functions:
+- energy:
+    coefficient: 20
+    fn: mae_density
+- forces:
+    coefficient: 10
+    fn: l2mae
+- stress_isotropic:
+    coefficient: 1
+    fn: mae
+- stress_anisotropic:
+    coefficient: 1
+    fn: mae
+    reduction: mean_all
+model:
+  backbone:
+    alpha_drop: 0.1
+    attn_activation: silu
+    attn_alpha_channels: 64
+    attn_hidden_channels: 64
+    attn_value_channels: 16
+    avg_degree: 61.94676351484548
+    avg_num_nodes: 31.16592360068011
+    distance_function: gaussian
+    drop_path_rate: 0.1
+    edge_channels: 128
+    enforce_max_neighbors_strictly: false
+    ffn_activation: silu
+    ffn_hidden_channels: 128
+    grid_resolution: 18
+    lmax_list:
+    - 4
+    max_neighbors: 20
+    max_num_elements: 96
+    max_radius: 12.0
+    mmax_list:
+    - 2
+    model: equiformer_v2_backbone
+    norm_type: layer_norm_sh
+    num_distance_basis: 512
+    num_heads: 8
+    num_layers: 8
+    num_sphere_samples: 128
+    otf_graph: true
+    proj_drop: 0.0
+    share_atom_edge_embedding: false
+    sphere_channels: 128
+    use_atom_edge_embedding: true
+    use_attn_renorm: true
+    use_gate_act: false
+    use_grid_mlp: true
+    use_m_share_rad: false
+    use_pbc: true
+    use_pbc_single: true
+    use_s2_act_attn: false
+    use_sep_s2_act: true
+    weight_init: uniform
+  heads:
+    energy:
+      module: fairchem.core.models.equiformer_v2.heads.EqV2ScalarHead
+    forces:
+      module: fairchem.core.models.equiformer_v2.heads.EqV2VectorHead
+    stress:
+      decompose: true
+      module: fairchem.core.models.equiformer_v2.heads.Rank2SymmetricTensorHead
+      output_name: stress
+      use_source_target_embedding: true
+  name: hydra
+  otf_graph: true
+  pass_through_head_outputs: true
+optim:
+  batch_size: 8
+  clip_grad_norm: 100
+  ema_decay: 0.999
+  eval_batch_size: 12
+  eval_every: 3000
+  load_balancing: atoms
+  lr_initial: 0.0002
+  max_epochs: 16
+  num_workers: 8
+  optimizer: AdamW
+  optimizer_params:
+    weight_decay: 0.001
+  scheduler: LambdaLR
+  scheduler_params:
+    epochs: 741904
+    lambda_type: cosine
+    lr: 0.0002
+    lr_min_factor: 0.01
+    warmup_epochs: 463
+    warmup_factor: 0.2
+outputs:
+  energy:
+    level: system
+    property: energy
+  forces:
+    eval_on_free_atoms: true
+    level: atom
+    property: forces
+    train_on_free_atoms: true
+  stress:
+    decomposition:
+      stress_anisotropic:
+        eval_on_free_atoms: true
+        irrep_dim: 2
+        level: system
+        parent: stress
+        train_on_free_atoms: true
+      stress_isotropic:
+        eval_on_free_atoms: true
+        irrep_dim: 0
+        level: system
+        parent: stress
+        train_on_free_atoms: true
+    level: system
+    property: stress
+relax_dataset: {}
+slurm:
+  account: ocp
+  cpus_per_task: 9
+  folder: /fsx-ocp-med/lbluque/logs/omat-alex-mp/S2EFS/train/4478177
+  gpus_per_node: 8
+  job_id: '4478177'
+  job_name: eqV2_31M_ft_alexmptraj_e20_f10_s1_cos16
+  mem: 480GB
+  nodes: 4
+  ntasks_per_node: 8
+  partition: learn
+  qos: ocp_high
+  time: 4320
+task: {}
+test_dataset: {}
+trainer: ocp
+val_dataset: {}
+
+INFO:root:Loading model: hydra
+INFO:root:Loaded HydraModel with 31207434 parameters.
+INFO:root:Loading checkpoint in inference-only mode, not loading keys associated with trainer state!
+eqv2_oms 1534245    YbBr2                  n=   6 conv=True steps=15 fmax=0.0084 t=2.7s
+eqv2_oms 9008772    YbO                    n=   8 conv=True steps=20 fmax=0.0095 t=2.8s
+eqv2_oms 1538573    YbS                    n=   8 conv=True steps=7 fmax=0.0093 t=0.9s
+eqv2_oms 1539487    YbSe                   n=   8 conv=True steps=8 fmax=0.0058 t=1.0s
+eqv2_oms 1539725    YbTe                   n=   8 conv=True steps=13 fmax=0.0088 t=1.5s
+eqv2_oms 2009444    Yb2S3                  n=  10 conv=True steps=21 fmax=0.0090 t=2.2s
+eqv2_oms 1538847    YbH2                   n=  12 conv=True steps=11 fmax=0.0070 t=1.5s
+eqv2_oms 2012800    CsK2Yb(PO4)2           n=  14 conv=True steps=66 fmax=0.0089 t=7.1s
+eqv2_oms 4331326    K3YbV2O8               n=  14 conv=True steps=39 fmax=0.0086 t=4.3s
+eqv2_oms 1532778    YbF3                   n=  16 conv=True steps=37 fmax=0.0046 t=4.2s
+eqv2_oms 2002289    LaYbO3                 n=  20 conv=True steps=59 fmax=0.0084 t=7.1s
+eqv2_oms 4003583    NaYbNiWO6              n=  20 conv=True steps=56 fmax=0.0090 t=6.8s
+eqv2_oms 7221405    YbCoO3                 n=  20 conv=True steps=29 fmax=0.0099 t=3.6s
+eqv2_oms 2107089    YbFeO3                 n=  20 conv=True steps=54 fmax=0.0094 t=6.8s
+eqv2_oms 7222342    YbVO3                  n=  20 conv=True steps=29 fmax=0.0096 t=3.7s
+eqv2_oms 1008933    TbPO4                  n=  24 conv=True steps=26 fmax=0.0029 t=3.7s
+eqv2_oms 9001656    DyPO4                  n=  24 conv=True steps=29 fmax=0.0038 t=4.0s
+eqv2_oms 9001657    HoPO4                  n=  24 conv=True steps=27 fmax=0.0044 t=3.7s
+eqv2_oms 9001658    ErPO4                  n=  24 conv=True steps=27 fmax=0.0063 t=3.7s
+eqv2_oms 9001659    TmPO4                  n=  24 conv=True steps=16 fmax=0.0084 t=2.2s
+eqv2_oms 1529049    YbPO4                  n=  24 conv=True steps=35 fmax=0.0048 t=4.8s
+eqv2_oms 9013507    LuPO4                  n=  24 conv=True steps=22 fmax=0.0088 t=3.1s
+eqv2_oms 9016426    CeVO4                  n=  24 conv=True steps=35 fmax=0.0070 t=5.1s
+eqv2_oms 1527828    PrVO4                  n=  24 conv=True steps=38 fmax=0.0095 t=5.5s
+eqv2_oms 1527827    NdVO4                  n=  24 conv=True steps=37 fmax=0.0080 t=5.4s
+eqv2_oms 1527826    SmVO4                  n=  24 conv=True steps=36 fmax=0.0088 t=5.3s
+eqv2_oms 1527825    EuVO4                  n=  24 conv=True steps=35 fmax=0.0016 t=5.1s
+eqv2_oms 4341676    GdVO4                  n=  24 conv=True steps=31 fmax=0.0084 t=4.6s
+eqv2_oms 1526059    TbVO4                  n=  24 conv=True steps=18 fmax=0.0011 t=2.9s
+eqv2_oms 1526060    DyVO4                  n=  24 conv=True steps=20 fmax=0.0011 t=3.1s
+eqv2_oms 1526061    HoVO4                  n=  24 conv=True steps=23 fmax=0.0085 t=3.3s
+eqv2_oms 1527109    ErVO4                  n=  24 conv=True steps=17 fmax=0.0069 t=2.4s
+eqv2_oms 1527819    TmVO4                  n=  24 conv=True steps=46 fmax=0.0033 t=6.3s
+eqv2_oms 1527818    YbVO4                  n=  24 conv=True steps=46 fmax=0.0095 t=6.3s
+eqv2_oms 9013518    LuVO4                  n=  24 conv=True steps=34 fmax=0.0049 t=4.8s
+eqv2_oms 1534244    YbCl2                  n=  24 conv=True steps=42 fmax=0.0091 t=5.3s
+eqv2_oms 1527650    LiYb(WO4)2             n=  24 conv=True steps=54 fmax=0.0096 t=6.8s
+eqv2_oms 4344179    LiYbF4                 n=  24 conv=True steps=42 fmax=0.0017 t=5.5s
+eqv2_oms 2002528    YbCu(WO4)2             n=  24 conv=True steps=50 fmax=0.0090 t=6.3s
+eqv2_oms 2002245    CaYb2O4                n=  28 conv=True steps=43 fmax=0.0091 t=5.9s
+eqv2_oms 2002244    SrYb2O4                n=  28 conv=True steps=48 fmax=0.0063 t=6.7s
+eqv2_oms 2300163    YbMnO3                 n=  30 conv=True steps=29 fmax=0.0091 t=4.3s
+eqv2_oms 1536578    Yb(ReO4)3              n=  32 conv=True steps=77 fmax=0.0087 t=11.7s
+eqv2_oms 1531549    YbMn2O5                n=  32 conv=True steps=59 fmax=0.0095 t=8.9s
+eqv2_oms 1006163    BaYb2CoO5              n=  36 conv=True steps=47 fmax=0.0095 t=7.6s
+eqv2_oms 1006056    BaYb2CuO5              n=  36 conv=True steps=32 fmax=0.0084 t=5.2s
+eqv2_oms 1006087    Yb2Cu2O5               n=  36 conv=True steps=64 fmax=0.0091 t=10.2s
+eqv2_oms 2002671    YbCu2(MoO4)3           n=  36 conv=True steps=97 fmax=0.0098 t=15.5s
+eqv2_oms 4336933    YbFe4(CuO4)3           n=  40 conv=True steps=24 fmax=0.0066 t=4.7s
+eqv2_oms 8104441    CsYbP2O7               n=  44 conv=True steps=61 fmax=0.0066 t=11.3s
+eqv2_oms 2212297    KYbP2O7                n=  44 conv=True steps=58 fmax=0.0081 t=10.8s
+eqv2_oms 8100233    NaYbP2O7               n=  44 conv=True steps=44 fmax=0.0077 t=8.1s
+eqv2_oms 2300099    KYb(WO4)2              n=  48 conv=True steps=81 fmax=0.0069 t=16.0s
+eqv2_oms 1008701    NaLiYb2F8              n=  48 conv=True steps=34 fmax=0.0083 t=6.9s
+eqv2_oms 1008349    CsYb3F10               n=  56 conv=True steps=41 fmax=0.0099 t=9.3s
+eqv2_oms 1541077    KYb(PO3)4              n=  72 conv=True steps=75 fmax=0.0100 t=19.9s
+eqv2_oms 2237250    RbYb(PO3)4             n=  72 conv=True steps=71 fmax=0.0099 t=18.7s
+eqv2_oms 1533440    Yb2MoO6                n=  72 conv=True steps=307 fmax=0.0072 t=81.1s
+eqv2_oms 1537842    La2O3                  n=  80 conv=True steps=18 fmax=0.0091 t=5.7s
+eqv2_oms 1537846    Nd2O3                  n=  80 conv=True steps=28 fmax=0.0044 t=8.8s
+eqv2_oms 1537836    Sm2O3                  n=  80 conv=True steps=29 fmax=0.0009 t=9.1s
+eqv2_oms 2300536    Eu2O3                  n=  80 conv=True steps=27 fmax=0.0072 t=8.5s
+eqv2_oms 4004084    Gd2O3                  n=  80 conv=True steps=40 fmax=0.0023 t=12.8s
+eqv2_oms 1537837    Tb2O3                  n=  80 conv=True steps=22 fmax=0.0095 t=6.9s
+eqv2_oms 1539592    Dy2O3                  n=  80 conv=True steps=37 fmax=0.0095 t=11.5s
+eqv2_oms 2101512    Ho2O3                  n=  80 conv=True steps=3 fmax=0.0049 t=1.2s
+eqv2_oms 2300531    Er2O3                  n=  80 conv=True steps=11 fmax=0.0035 t=3.6s
+eqv2_oms 1520870    Tm2O3                  n=  80 conv=True steps=32 fmax=0.0081 t=10.0s
+eqv2_oms 2300542    Yb2O3                  n=  80 conv=True steps=25 fmax=0.0067 t=8.0s
+eqv2_oms 1537844    Lu2O3                  n=  80 conv=True steps=40 fmax=0.0049 t=12.6s
+eqv2_oms 9007953    Yb2Se3                 n=  80 conv=True steps=184 fmax=0.0081 t=54.8s
+eqv2_oms 1549366    Yb2Ti2O7               n=  88 conv=True steps=31 fmax=0.0004 t=13.9s
+eqv2_oms 2002883    BaYb2(MoO4)4           n=  92 conv=True steps=556 fmax=0.0096 t=179.8s
+eqv2_oms 2002747    YbCu(MoO4)2            n=  96 conv=True steps=67 fmax=0.0094 t=22.4s
+eqv2_oms 1532946    K5Yb(MoO4)4            n= 104 conv=True steps=80 fmax=0.0080 t=28.4s
+eqv2_oms 7704458    Na5Yb(WO4)4            n= 104 conv=True steps=739 fmax=0.0099 t=268.9s
+eqv2_oms 7020658    KYbF4                  n= 108 conv=True steps=57 fmax=0.0097 t=21.5s
+eqv2_oms 1510409    YbAu2F9                n= 144 conv=True steps=44 fmax=0.0091 t=21.6s
+eqv2_oms 4312145    Yb3Al5O12              n= 160 conv=True steps=35 fmax=0.0040 t=21.5s
+eqv2_oms 2002745    Ba17Yb16Zn8Pt4O57      n= 204 conv=True steps=73 fmax=0.0093 t=49.3s
+eqv2_oms 1534594    Yb(PO3)3               n= 312 conv=True steps=166 fmax=0.0089 t=164.4s

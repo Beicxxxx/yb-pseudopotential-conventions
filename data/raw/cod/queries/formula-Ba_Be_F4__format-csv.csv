@@ -1,0 +1,13 @@
+# Search results of SQL query from the Crystallography Open Database
+# Date and time performed: 2026-11-11T19:35:24+02:00
+# Query:
+# SELECT data.*
+# FROM
+#  data 
+# WHERE
+#  (status is null or status != 'retracted') and
+#  (formula LIKE '- Ba Be F4 -' AND duplicateof IS NULL AND (status is NULL OR status != 'errors') AND (method is NULL OR method != 'theoretical'))
+# ORDER BY file asc
+file,a,siga,b,sigb,c,sigc,alpha,sigalpha,beta,sigbeta,gamma,siggamma,vol,sigvol,celltemp,sigcelltemp,diffrtemp,sigdiffrtemp,cellpressure,sigcellpressure,diffrpressure,sigdiffrpressure,thermalhist,pressurehist,compoundsource,nel,sg,sgHall,sgNumber,commonname,chemname,mineral,formula,calcformula,cellformula,Z,Zprime,acce_code,authors,title,journal,year,volume,issue,firstpage,lastpage,doi,method,radiation,wavelength,radType,radSymbol,Rall,Robs,Rref,wRall,wRobs,wRref,RFsqd,RI,gofall,gofobs,gofgt,gofref,duplicateof,optimal,status,flags,svnrevision,date,time,onhold
+"1536505","8.8594","","5.3265","","7.0493","","90","","90","","90","","332.654","","","","","","","","","","","","","3","P n m a","-P 2ac 2n","62","","","","- Ba Be F4 -","- Ba Be F4 -","- Ba4 Be4 F16 -","4","0.5","","Werner, F.; Kubel, F.","Barite-type Ba(BeF~4~)~x~(SO~4~)~1-x~ (x=1 and approx.0.5)","Journal of Chemical Crystallography","2005","35","6","457","462","10.1007/s10870-005-2220-x","","","","","","","","","","","","","","","","","","","","","has coordinates","301778","2025-08-18","15:17:10",""
+"5910312","8.73","","5.65","","6.613","","90","","90","","90","","326.183","","","","","","","","","","","","","3","P n m a","-P 2ac 2n","62","","","","- Ba Be F4 -","- Ba4 Be4 F16 -","- Ba4 Be4 F16 -","","","","Wyckoff, R. W. G.","Pages 46 & 47 from the Structure of Crystals, vol. 3 by Wyckoff R W G. published by Interscience Publishers, Inc. in 1951","The Structure of Crystals","1951","3","","46","47","","","","","","","","","","","","","","","","","","","","","","has coordinates","177123","2020-10-21","18:00:00",""

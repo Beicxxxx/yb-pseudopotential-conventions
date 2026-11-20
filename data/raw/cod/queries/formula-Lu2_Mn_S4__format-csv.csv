@@ -1,0 +1,12 @@
+# Search results of SQL query from the Crystallography Open Database
+# Date and time performed: 2026-11-11T19:31:32+02:00
+# Query:
+# SELECT data.*
+# FROM
+#  data 
+# WHERE
+#  (status is null or status != 'retracted') and
+#  (formula LIKE '- Lu2 Mn S4 -' AND duplicateof IS NULL AND (status is NULL OR status != 'errors') AND (method is NULL OR method != 'theoretical'))
+# ORDER BY file asc
+file,a,siga,b,sigb,c,sigc,alpha,sigalpha,beta,sigbeta,gamma,siggamma,vol,sigvol,celltemp,sigcelltemp,diffrtemp,sigdiffrtemp,cellpressure,sigcellpressure,diffrpressure,sigdiffrpressure,thermalhist,pressurehist,compoundsource,nel,sg,sgHall,sgNumber,commonname,chemname,mineral,formula,calcformula,cellformula,Z,Zprime,acce_code,authors,title,journal,year,volume,issue,firstpage,lastpage,doi,method,radiation,wavelength,radType,radSymbol,Rall,Robs,Rref,wRall,wRobs,wRref,RFsqd,RI,gofall,gofobs,gofgt,gofref,duplicateof,optimal,status,flags,svnrevision,date,time,onhold
+"1536485","10.921","","10.921","","10.921","","90","","90","","90","","1302.53","","","","","","","","","","","","","3","F d -3 m :1","F 4d 2 3 -1d","227","","Mn Lu2 S4","","- Lu2 Mn S4 -","- Lu2 Mn S4 -","- Lu16 Mn8 S32 -","8","0.0416667","","Patrie, M.; Domange, L.; Flahaut, J.","Sur une nouvelle serie de spinelles soufres, contenant des terres rares ou du scandium","Comptes Rendus Hebdomadaires des Seances de l'Academie des Sciences (1884 - 1965)","1964","258","","2585","2586","","","","","","","","","","","","","","","","","","","","","","has coordinates","176429","2020-10-21","18:00:00",""

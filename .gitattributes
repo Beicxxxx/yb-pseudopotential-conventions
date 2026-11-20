@@ -1,0 +1,3 @@
+# Store every file byte for byte: the SHA256SUMS files and the hashes printed in the Supplementary
+# Information refer to these exact bytes, so no line-ending conversion is applied on any platform.
+* -text

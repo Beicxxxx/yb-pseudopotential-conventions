@@ -1,0 +1,13 @@
+# Search results of SQL query from the Crystallography Open Database
+# Date and time performed: 2026-11-11T19:05:20+02:00
+# Query:
+# SELECT data.*
+# FROM
+#  data 
+# WHERE
+#  (status is null or status != 'retracted') and
+#  (formula LIKE '- La Na S2 -' AND duplicateof IS NULL AND (status is NULL OR status != 'errors') AND (method is NULL OR method != 'theoretical'))
+# ORDER BY file asc
+file,a,siga,b,sigb,c,sigc,alpha,sigalpha,beta,sigbeta,gamma,siggamma,vol,sigvol,celltemp,sigcelltemp,diffrtemp,sigdiffrtemp,cellpressure,sigcellpressure,diffrpressure,sigdiffrpressure,thermalhist,pressurehist,compoundsource,nel,sg,sgHall,sgNumber,commonname,chemname,mineral,formula,calcformula,cellformula,Z,Zprime,acce_code,authors,title,journal,year,volume,issue,firstpage,lastpage,doi,method,radiation,wavelength,radType,radSymbol,Rall,Robs,Rref,wRall,wRobs,wRref,RFsqd,RI,gofall,gofobs,gofgt,gofref,duplicateof,optimal,status,flags,svnrevision,date,time,onhold
+"1008968","5.881","","5.881","","5.881","","90","","90","","90","","203.4","","","","","","","","","","","","","3","F m -3 m","-F 4 2 3","225","","Sodium lanthanum sulfide","","- La Na S2 -","- La Na S2 -","- La2 Na2 S4 -","2","0.0104167","","Ballestracci, R; Bertaut, E F","Etude crystallographique de sulfures de terres rares et de sodium","Bulletin de la Societe Francaise de Mineralogie et de Cristallographie (72,1949-100,1977)","1964","87","","512","517","","","","","","","","","","","","","","","","","","","","","","has coordinates","130149","2020-10-21","18:00:00",""
+"2105805","5.8766","0.0007","5.8766","0.0007","5.8766","0.0007","90","","90","","90","","202.95","0.04","301","2","301","","","","","","","","","3","F m -3 m","-F 4 2 3","225","","Sodium lanthanum sulfide","","- La Na S2 -","- La Na S2 -","- La2 Na2 S4 -","2","0.0104167","BP5060","Fábry, Jan; Havlák, Lubomír; Dušek, Michal; Vaněk, Přemysl; Drahokoupil, Jan; Jurek, Karel","Structure determination of KLaS~2~, KPrS~2~, KEuS~2~, KGdS~2~, KLuS~2~, KYS~2~, RbYS~2~, NaLaS~2~ and crystal-chemical analysis of the group 1 and thallium(I) rare-earth sulfide series","Acta Crystallographica Section B","2014","70","2","360","371","10.1107/S2052520613034574","","","0.7107","MoKα","","0.012","0.012","","","0.0284","0.0284","","","","","","1.48","","","","has coordinates,has Fobs","176435","2020-10-21","18:00:00",""

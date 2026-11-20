@@ -1,0 +1,11 @@
+# Edit-stage prepared training inputs: large regenerable files stay untracked (weights are ignored by the root .gitignore).
+*.extxyz
+*.npz
+base_energies_train.json
+label_S_*.json
+# Intermediate files that the read-outs need are tracked (SHA-256 in SHA256SUMS of this folder or of edit_mpa/).
+!edit_mpa/S_val_aligned.extxyz
+!edit_mpa/parent_sp/**
+!edit_nequix/parent_sp/**
+!edit_nequix/parent_relax/nequix_mp_E0/**
+!ref_nequix_omat/nequix_omat/**

@@ -1,0 +1,16 @@
+{
+  "task_counts_by_potcar_and_run_type": {
+    "Yb_2 | GGA": 21374,
+    "Yb_2 | GGA+U": 999,
+    "Yb_2 | HSE06": 316,
+    "Yb_2 | PBE": 15,
+    "Yb_2 | PBEsol": 1108,
+    "Yb_2 | SCAN": 1909,
+    "Yb_2 | r2SCAN": 962,
+    "Yb_3 | r2SCAN": 6730,
+    "Yb_h | r2SCAN": 277
+  },
+  "live_materials": 1073,
+  "live_materials_with_gga_yb2_and_yb3_tasks": 0,
+  "pair_examples": []
+}

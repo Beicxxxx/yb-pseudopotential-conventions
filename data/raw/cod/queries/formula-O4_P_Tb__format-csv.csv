@@ -1,0 +1,14 @@
+# Search results of SQL query from the Crystallography Open Database
+# Date and time performed: 2026-11-06T18:17:17+02:00
+# Query:
+# SELECT data.*
+# FROM
+#  data 
+# WHERE
+#  (status is null or status != 'retracted') and
+#  (formula LIKE '- O4 P Tb -' AND duplicateof IS NULL AND (status is NULL OR status != 'errors') AND (method is NULL OR method != 'theoretical'))
+# ORDER BY file asc
+file,a,siga,b,sigb,c,sigc,alpha,sigalpha,beta,sigbeta,gamma,siggamma,vol,sigvol,celltemp,sigcelltemp,diffrtemp,sigdiffrtemp,cellpressure,sigcellpressure,diffrpressure,sigdiffrpressure,thermalhist,pressurehist,compoundsource,nel,sg,sgHall,sgNumber,commonname,chemname,mineral,formula,calcformula,cellformula,Z,Zprime,acce_code,authors,title,journal,year,volume,issue,firstpage,lastpage,doi,method,radiation,wavelength,radType,radSymbol,Rall,Robs,Rref,wRall,wRobs,wRref,RFsqd,RI,gofall,gofobs,gofgt,gofref,duplicateof,optimal,status,flags,svnrevision,date,time,onhold
+"1008932","6.9423","0.0001","6.9423","0.0001","6.064","0.0003","90","","90","","90","","292.3","","","","","","","","","","","","synthetic","3","I 41/a m d :1","I 4bw 2bw -1bw","141","","Terbium phosphate(V)","Xenotime (Tb)","- O4 P Tb -","- O4 P Tb -","- O16 P4 Tb4 -","4","0.125","","Coing-Boyat, J; Sayetat, F; Apostolov, A","Caracteristiques cristallographiques, proprietes et structure magnetiques de Tb P O4 dans la gamme 1.5 K - 300 K","Journal de Physique (Paris)","1975","36","","1165","1174","10.1051/jphys:0197500360110116500","","","","","","0.04","","","","","","","","","","","","","","","has coordinates","176729","2020-10-21","18:00:00",""
+"1008933","6.9414","0.0002","6.9414","0.0002","6.0704","0.0004","90","","90","","90","","292.5","","","","","","","","","","","","synthetic","3","I 41/a m d :1","I 4bw 2bw -1bw","141","","Terbium phosphate(V)","Xenotime (Tb)","- O4 P Tb -","- O4 P Tb -","- O16 P4 Tb4 -","4","0.125","","Coing-Boyat, J; Sayetat, F; Apostolov, A","Caracteristiques cristallographiques, proprietes et structure magnetiques de Tb P O4 dans la gamme 1.5 K - 300 K","Journal de Physique (Paris)","1975","36","","1165","1174","10.1051/jphys:0197500360110116500","","","","","","0.029","","","","","","","","","","","","","","","has coordinates","176729","2020-10-21","18:00:00",""
+"9001655","6.9309","","6.9309","","6.0606","","90","","90","","90","","291.135","","","","","","","","","","","","","3","I 41/a m d :2","-I 4bd 2","141","","","Xenotime","- O4 P Tb -","- O4 P Tb -","- O16 P4 Tb4 -","4","0.125","","Ni, Y.; Hughes, J. M.; Mariano, A. N.","Crystal chemistry of the monazite and xenotime structures Tb(PO4)","American Mineralogist","1995","80","","21","26","","","","","","","","","","","","","","","","","","","","","","has coordinates","291269","2024-04-18","16:14:42",""

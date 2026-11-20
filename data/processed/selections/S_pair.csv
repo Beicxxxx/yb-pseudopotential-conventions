@@ -1,0 +1,7 @@
+set,label,cod_id,formula,sg,sgNumber,R,T,year,doi,anion,valence
+S_pair,O:Yb(II),9008772,O Yb,F m -3 m,225,,,1963,,O,II
+S_pair,O:Yb(III),2300542,O3 Yb2,I a -3,206,,,2003,,O,III
+S_pair,S:Yb(II),1538573,S Yb,F m -3 m,225,,,1977,,S,II
+S_pair,S:Yb(III),2009444,S3 Yb2,R -3 c :R,167,0.029,293,1994,10.1107/S0108270193006705,S,III
+S_pair,Se:Yb(II),1539487,Se Yb,F m -3 m,225,,,1967,,Se,II
+S_pair,Se:Yb(III),9007953,Se3 Yb2,F d d d :2,70,,,2003,10.1107/S1600536803013242,Se,III

@@ -1,0 +1,27 @@
+{
+ "train_file": "edits_data/edits_initial/S_edit_train_aligned.extxyz",
+ "train_file_sha256": "e39a25e15c52992c5f683e2c70bc19319f2a183719f101a536425287ede5a702",
+ "val_file": "edits_data/edits_initial/S_edit_val_aligned.extxyz",
+ "val_file_sha256": "ee9dd7171ecf671239aaff7c24ee435149d34e259cd06f80f71e90e7af60c1c6",
+ "n_train_file": 4597,
+ "n_val_file": 532,
+ "n_train_parents_file": 467,
+ "control": {
+  "element": "Tm",
+  "frames_with_element": 95,
+  "parents_with_element": [
+   "agm003162556_ABC2_3_spg225",
+   "agm003162563_ABC2_3_spg225",
+   "agm003189015_ABC2_3_spg225",
+   "agm003944247_AB3_11_spg139",
+   "agm005406662_AB6_105_spg229"
+  ],
+  "validation_parents": [
+   "agm003162556_ABC2_3_spg225"
+  ]
+ },
+ "n_train": 77,
+ "n_val": 18,
+ "n_train_parents": 4,
+ "limit": null
+}

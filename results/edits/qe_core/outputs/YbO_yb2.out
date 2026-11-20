@@ -1,0 +1,1257 @@
+[qe-yb2-20261118-1122][[38620,1],3][btl_tcp_proc.c:266:mca_btl_tcp_proc_create_interface_graph] Unable to find reachable pairing between local and remote interfaces
+[qe-yb2-20261118-1122][[38620,1],2][btl_tcp_proc.c:266:mca_btl_tcp_proc_create_interface_graph] Unable to find reachable pairing between local and remote interfaces
+[qe-yb2-20261118-1122][[38620,1],3][btl_tcp_proc.c:266:mca_btl_tcp_proc_create_interface_graph] Unable to find reachable pairing between local and remote interfaces
+[qe-yb2-20261118-1122][[38620,1],3][btl_tcp_proc.c:266:mca_btl_tcp_proc_create_interface_graph] Unable to find reachable pairing between local and remote interfaces
+[qe-yb2-20261118-1122][[38620,1],2][btl_tcp_proc.c:266:mca_btl_tcp_proc_create_interface_graph] Unable to find reachable pairing between local and remote interfaces
+[qe-yb2-20261118-1122][[38620,1],2][btl_tcp_proc.c:266:mca_btl_tcp_proc_create_interface_graph] Unable to find reachable pairing between local and remote interfaces
+[qe-yb2-20261118-1122][[38620,1],1][btl_tcp_proc.c:266:mca_btl_tcp_proc_create_interface_graph] Unable to find reachable pairing between local and remote interfaces
+[qe-yb2-20261118-1122][[38620,1],1][btl_tcp_proc.c:266:mca_btl_tcp_proc_create_interface_graph] Unable to find reachable pairing between local and remote interfaces
+[qe-yb2-20261118-1122][[38620,1],1][btl_tcp_proc.c:266:mca_btl_tcp_proc_create_interface_graph] Unable to find reachable pairing between local and remote interfaces
+[qe-yb2-20261118-1122][[38620,1],0][btl_tcp_proc.c:266:mca_btl_tcp_proc_create_interface_graph] Unable to find reachable pairing between local and remote interfaces
+[qe-yb2-20261118-1122][[38620,1],0][btl_tcp_proc.c:266:mca_btl_tcp_proc_create_interface_graph] Unable to find reachable pairing between local and remote interfaces
+[qe-yb2-20261118-1122][[38620,1],0][btl_tcp_proc.c:266:mca_btl_tcp_proc_create_interface_graph] Unable to find reachable pairing between local and remote interfaces
+
+     Program PWSCF v.7.6 starts on 18Nov2026 at 11:27:18 
+
+     This program is part of the open-source Quantum ESPRESSO suite
+     for quantum simulation of materials; please cite
+         "P. Giannozzi et al., J. Phys.:Condens. Matter 21 395502 (2009);
+         "P. Giannozzi et al., J. Phys.:Condens. Matter 29 465901 (2017);
+         "P. Giannozzi et al., J. Chem. Phys. 152 154105 (2020);
+          URL http://www.quantum-espresso.org", 
+     in publications or presentations arising from this work. More details at
+     http://www.quantum-espresso.org/quote
+
+     Parallel version (MPI & OpenMP), running on       4 processor cores
+     Number of MPI processes:                 4
+     Threads/MPI process:                     1
+
+     MPI processes distributed on     1 nodes
+     24936 MiB available memory on the printing compute node when the environment starts
+
+     Reading input from YbO_yb2.in
+Warning: card &FCP ignored
+Warning: card &RISM ignored
+
+     Current dimensions of program PWSCF are:
+     Max number of different atomic species (ntypx) = 10
+     Max number of k-points (npk) =  40000
+     Max angular momentum in pseudopotentials (lmaxx) =  4
+     file Yb.pbe-spn-kjpaw_psl.0.3.1.UPF: wavefunction(s)  5S 5P renormalized
+     file O.pbe-n-kjpaw_psl.0.1.UPF: wavefunction(s)  2P renormalized
+     Message from routine setup:
+     using ibrav=0 with symmetry is DISCOURAGED, use correct ibrav instead
+
+     K-points division:     npool     =       4
+     Subspace diagonalization in iterative solution of the eigenvalue problem:
+     a serial algorithm will be used
+
+
+     G-vector sticks info
+     --------------------
+     sticks:   dense  smooth     PW     G-vecs:    dense   smooth      PW
+     Sum        1393     691    211                34333    12051    2085
+
+     Using Slab Decomposition
+
+
+
+     bravais-lattice index     =            0
+     lattice parameter (alat)  =       6.4941  a.u.
+     unit-cell volume          =     193.6624 (a.u.)^3
+     number of atoms/cell      =            2
+     number of atomic types    =            2
+     number of electrons       =        16.00
+     number of Kohn-Sham states=           12
+     kinetic-energy cutoff     =      60.0000  Ry
+     charge density cutoff     =     480.0000  Ry
+     scf convergence threshold =      1.0E-09
+     mixing beta               =       0.3000
+     number of iterations used =            8  plain     mixing
+     energy convergence thresh.=      1.0E-06
+     force convergence thresh. =      1.0E-04
+     press convergence thresh. =      2.0E-01
+     Exchange-correlation= SLA  PW   PBX  PBC
+                           (   1   4   3   4   0   0   0)
+     nstep                     =          200
+
+
+     celldm(1)=   6.494117  celldm(2)=   0.000000  celldm(3)=   0.000000
+     celldm(4)=   0.000000  celldm(5)=   0.000000  celldm(6)=   0.000000
+
+     crystal axes: (cart. coord. in units of alat)
+               a(1) = (   0.000000   0.707107   0.707107 )  
+               a(2) = (   0.707107   0.000000   0.707107 )  
+               a(3) = (   0.707107   0.707107   0.000000 )  
+
+     reciprocal axes: (cart. coord. in units 2 pi/alat)
+               b(1) = ( -0.707107  0.707107  0.707107 )  
+               b(2) = (  0.707107 -0.707107  0.707107 )  
+               b(3) = (  0.707107  0.707107 -0.707107 )  
+
+
+     PseudoPot. # 1 for Yb read from file:
+     /home/ubuntu/pp/Yb.pbe-spn-kjpaw_psl.0.3.1.UPF
+     MD5 check sum: bd828f94099010985f1d271c06af3faf
+     Pseudo is Projector augmented-wave + core cor, Zval = 10.0
+     Generated using 'atomic' code by A. Dal Corso  v.7.6
+     Shape of augmentation charge: PSQ
+     Using radial grid of 1269 points,  6 beta functions with: 
+                l(1) =   0
+                l(2) =   0
+                l(3) =   1
+                l(4) =   1
+                l(5) =   2
+                l(6) =   2
+     Q(r) pseudized with 0 coefficients 
+
+
+     PseudoPot. # 2 for O  read from file:
+     /home/ubuntu/pp/O.pbe-n-kjpaw_psl.0.1.UPF
+     MD5 check sum: bb00541fe22b45e72a4fdaa8d368d275
+     Pseudo is Projector augmented-wave + core cor, Zval =  6.0
+     Generated using 'atomic' code by A. Dal Corso  v.7.6
+     Shape of augmentation charge: BESSEL
+     Using radial grid of 1095 points,  4 beta functions with: 
+                l(1) =   0
+                l(2) =   0
+                l(3) =   1
+                l(4) =   1
+     Q(r) pseudized with 0 coefficients 
+
+
+     atomic species   valence    mass     pseudopotential
+     Yb               10.00   173.05400     Yb( 1.00)
+     O                 6.00    15.99900     O ( 1.00)
+
+     48 Sym. Ops., with inversion, found
+
+
+
+   Cartesian axes
+
+     site n.     atom                  positions (alat units)
+         1        Yb     tau(   1) = (   0.0000000   0.0000000   0.0000000  )
+         2        O      tau(   2) = (   0.7071068   0.7071068   0.7071068  )
+
+     number of k points=   120  Marzari-Vanderbilt smearing, width (Ry)=  0.0100
+
+     Number of k-points >= 100: set verbosity='high' to print them.
+
+     Dense  grid:    34333 G-vectors     FFT dimensions: (  45,  45,  45)
+
+     Smooth grid:    12051 G-vectors     FFT dimensions: (  36,  36,  36)
+
+     Estimated max dynamical RAM per process >      64.19 MB
+
+     Estimated total dynamical RAM >     231.63 MB
+
+     Initial potential from superposition of free atoms
+
+     starting charge      15.9733, renormalised to      16.0000
+     Starting wfcs are   17 randomized atomic wfcs
+     Checking if some PAW data can be deallocated... 
+
+     total cpu time spent up to now is        2.2 secs
+
+     per-process dynamical memory:    43.1 Mb
+
+     Self-consistent Calculation
+
+     iteration #  1     ecut=    60.00 Ry     beta= 0.30
+     Davidson diagonalization with overlap
+     ethr =  1.00E-02,  avg # of iterations =  2.0
+
+     total cpu time spent up to now is        2.8 secs
+
+     total energy              =    -682.72451829 Ry
+     estimated scf accuracy    <       0.49685097 Ry
+
+     iteration #  2     ecut=    60.00 Ry     beta= 0.30
+     Davidson diagonalization with overlap
+     ethr =  3.11E-03,  avg # of iterations =  2.0
+
+     total cpu time spent up to now is        3.4 secs
+
+     total energy              =    -682.81303230 Ry
+     estimated scf accuracy    <       0.01741599 Ry
+
+     iteration #  3     ecut=    60.00 Ry     beta= 0.30
+     Davidson diagonalization with overlap
+     ethr =  1.09E-04,  avg # of iterations =  4.0
+
+     total cpu time spent up to now is        4.1 secs
+
+     total energy              =    -682.81342989 Ry
+     estimated scf accuracy    <       0.00890430 Ry
+
+     iteration #  4     ecut=    60.00 Ry     beta= 0.30
+     Davidson diagonalization with overlap
+     ethr =  5.57E-05,  avg # of iterations =  2.1
+
+     total cpu time spent up to now is        4.8 secs
+
+     total energy              =    -682.81346360 Ry
+     estimated scf accuracy    <       0.00393105 Ry
+
+     iteration #  5     ecut=    60.00 Ry     beta= 0.30
+     Davidson diagonalization with overlap
+     ethr =  2.46E-05,  avg # of iterations =  2.6
+
+     total cpu time spent up to now is        5.4 secs
+
+     total energy              =    -682.81433130 Ry
+     estimated scf accuracy    <       0.00008622 Ry
+
+     iteration #  6     ecut=    60.00 Ry     beta= 0.30
+     Davidson diagonalization with overlap
+     ethr =  5.39E-07,  avg # of iterations =  3.9
+
+     total cpu time spent up to now is        6.2 secs
+
+     total energy              =    -682.81432825 Ry
+     estimated scf accuracy    <       0.00006301 Ry
+
+     iteration #  7     ecut=    60.00 Ry     beta= 0.30
+     Davidson diagonalization with overlap
+     ethr =  3.94E-07,  avg # of iterations =  2.0
+
+     total cpu time spent up to now is        6.8 secs
+
+     total energy              =    -682.81433684 Ry
+     estimated scf accuracy    <       0.00001103 Ry
+
+     iteration #  8     ecut=    60.00 Ry     beta= 0.30
+     Davidson diagonalization with overlap
+     ethr =  6.89E-08,  avg # of iterations =  2.0
+
+     total cpu time spent up to now is        7.4 secs
+
+     total energy              =    -682.81433793 Ry
+     estimated scf accuracy    <       0.00000153 Ry
+
+     iteration #  9     ecut=    60.00 Ry     beta= 0.30
+     Davidson diagonalization with overlap
+     ethr =  9.55E-09,  avg # of iterations =  1.7
+
+     total cpu time spent up to now is        7.9 secs
+
+     total energy              =    -682.81433805 Ry
+     estimated scf accuracy    <       0.00000007 Ry
+
+     iteration # 10     ecut=    60.00 Ry     beta= 0.30
+     Davidson diagonalization with overlap
+     ethr =  4.38E-10,  avg # of iterations =  2.5
+
+     total cpu time spent up to now is        8.5 secs
+
+     total energy              =    -682.81433801 Ry
+     estimated scf accuracy    <       0.00000012 Ry
+
+     iteration # 11     ecut=    60.00 Ry     beta= 0.30
+     Davidson diagonalization with overlap
+     ethr =  4.38E-10,  avg # of iterations =  2.0
+
+     total cpu time spent up to now is        9.1 secs
+
+     End of self-consistent calculation
+
+     Number of k-points >= 100: set verbosity='high' to print the bands.
+
+     the Fermi energy is    11.1126 ev
+
+!    total energy              =    -682.81433803 Ry
+     total all-electron energy =    -28270.569376 Ry
+     estimated scf accuracy    <          5.0E-11 Ry
+     smearing contrib. (-TS)   =      -0.00000000 Ry
+     internal energy E=F+TS    =    -682.81433803 Ry
+
+     The total energy is F=E-TS. E is the sum of the following terms:
+     one-electron contribution =     -14.80288502 Ry
+     hartree contribution      =      17.04119645 Ry
+     xc contribution           =     -64.57259491 Ry
+     ewald contribution        =     -82.13235235 Ry
+     one-center paw contrib.   =    -538.34770220 Ry
+
+     convergence has been achieved in  11 iterations
+
+     Forces acting on atoms (cartesian axes, Ry/au):
+
+     atom    1 type  1   force =     0.00000000    0.00000000   -0.00000000
+     atom    2 type  2   force =     0.00000000    0.00000000    0.00000000
+
+     Total force =     0.000000     Total SCF correction =     0.000000
+
+
+     Computing stress (Cartesian axis) and pressure
+
+          total   stress  (Ry/bohr**3)                   (kbar)     P=      -93.40
+  -0.00063489  -0.00000000   0.00000000          -93.40       -0.00        0.00
+  -0.00000000  -0.00063489  -0.00000000           -0.00      -93.40       -0.00
+  -0.00000000  -0.00000000  -0.00063489           -0.00       -0.00      -93.40
+
+
+     BFGS Geometry Optimization
+     Energy error            =      6.0E-03 Ry
+     Gradient error          =      7.0E-32 Ry/Bohr
+     Cell gradient error     =      9.3E+01 kbar
+
+     number of scf cycles    =   1
+     number of bfgs steps    =   0
+
+     enthalpy           new  =    -682.8143380291 Ry
+
+     new trust radius        =       0.0441764856 bohr
+     new conv_thr            =       0.0000000010 Ry
+
+     new unit-cell volume =    184.58647 a.u.^3 (    27.35289 Ang^3 )
+     density =     11.47703 g/cm^3
+
+CELL_PARAMETERS (angstrom)
+  -0.000000000   2.391430436   2.391430436
+   2.391430436  -0.000000000   2.391430436
+   2.391430436   2.391430436  -0.000000000
+
+ATOMIC_POSITIONS (angstrom)
+Yb               0.0000000000        0.0000000000       -0.0000000000
+O                2.3914304358        2.3914304358        2.3914304358
+
+
+
+     Writing config-only to output data dir ./tmp/YbO_yb2.save/ :
+     XML data file
+     NEW-OLD atomic charge density approx. for the potential
+     New effective cutoffs (rho, wfc):  494.86   61.95
+
+     total cpu time spent up to now is        9.9 secs
+
+     per-process dynamical memory:    72.9 Mb
+
+     Self-consistent Calculation
+
+     iteration #  1     ecut=    60.00 Ry     beta= 0.30
+     Davidson diagonalization with overlap
+     ethr =  1.00E-06,  avg # of iterations =  6.0
+
+     total cpu time spent up to now is       10.9 secs
+
+     total energy              =    -682.81920283 Ry
+     estimated scf accuracy    <       0.00034386 Ry
+
+     iteration #  2     ecut=    60.00 Ry     beta= 0.30
+     Davidson diagonalization with overlap
+     ethr =  2.15E-06,  avg # of iterations =  2.9
+
+     total cpu time spent up to now is       11.5 secs
+
+     total energy              =    -682.81910060 Ry
+     estimated scf accuracy    <       0.00003407 Ry
+
+     iteration #  3     ecut=    60.00 Ry     beta= 0.30
+     Davidson diagonalization with overlap
+     ethr =  2.13E-07,  avg # of iterations =  2.3
+
+     total cpu time spent up to now is       12.1 secs
+
+     total energy              =    -682.81891749 Ry
+     estimated scf accuracy    <       0.00002167 Ry
+
+     iteration #  4     ecut=    60.00 Ry     beta= 0.30
+     Davidson diagonalization with overlap
+     ethr =  1.35E-07,  avg # of iterations =  2.0
+
+     total cpu time spent up to now is       12.7 secs
+
+     total energy              =    -682.81879858 Ry
+     estimated scf accuracy    <       0.00000510 Ry
+
+     iteration #  5     ecut=    60.00 Ry     beta= 0.30
+     Davidson diagonalization with overlap
+     ethr =  3.19E-08,  avg # of iterations =  3.0
+
+     total cpu time spent up to now is       13.4 secs
+
+     total energy              =    -682.81879463 Ry
+     estimated scf accuracy    <       0.00000591 Ry
+
+     iteration #  6     ecut=    60.00 Ry     beta= 0.30
+     Davidson diagonalization with overlap
+     ethr =  3.19E-08,  avg # of iterations =  2.0
+
+     total cpu time spent up to now is       14.0 secs
+
+     total energy              =    -682.81879589 Ry
+     estimated scf accuracy    <       0.00000004 Ry
+
+     iteration #  7     ecut=    60.00 Ry     beta= 0.30
+     Davidson diagonalization with overlap
+     ethr =  2.19E-10,  avg # of iterations =  3.6
+
+     total cpu time spent up to now is       14.7 secs
+
+     total energy              =    -682.81879590 Ry
+     estimated scf accuracy    <       0.00000008 Ry
+
+     iteration #  8     ecut=    60.00 Ry     beta= 0.30
+     Davidson diagonalization with overlap
+     ethr =  2.19E-10,  avg # of iterations =  2.1
+
+     total cpu time spent up to now is       15.3 secs
+
+     total energy              =    -682.81879591 Ry
+     estimated scf accuracy    <          1.0E-08 Ry
+
+     iteration #  9     ecut=    60.00 Ry     beta= 0.30
+     Davidson diagonalization with overlap
+     ethr =  6.23E-11,  avg # of iterations =  2.1
+
+     total cpu time spent up to now is       15.9 secs
+
+     End of self-consistent calculation
+
+     Number of k-points >= 100: set verbosity='high' to print the bands.
+
+     the Fermi energy is    10.1738 ev
+
+!    total energy              =    -682.81879592 Ry
+     total all-electron energy =    -28270.573834 Ry
+     estimated scf accuracy    <          6.4E-10 Ry
+     smearing contrib. (-TS)   =       0.00000000 Ry
+     internal energy E=F+TS    =    -682.81879592 Ry
+
+     The total energy is F=E-TS. E is the sum of the following terms:
+     one-electron contribution =     -12.87290582 Ry
+     hartree contribution      =      16.49479859 Ry
+     xc contribution           =     -64.63446521 Ry
+     ewald contribution        =     -83.45700264 Ry
+     one-center paw contrib.   =    -538.34922083 Ry
+
+     convergence has been achieved in   9 iterations
+
+     Forces acting on atoms (cartesian axes, Ry/au):
+
+     atom    1 type  1   force =     0.00000000    0.00000000   -0.00000000
+     atom    2 type  2   force =    -0.00000000    0.00000000    0.00000000
+
+     Total force =     0.000000     Total SCF correction =     0.000000
+
+
+     Computing stress (Cartesian axis) and pressure
+
+          total   stress  (Ry/bohr**3)                   (kbar)     P=      -49.08
+  -0.00033361  -0.00000000  -0.00000000          -49.08       -0.00       -0.00
+  -0.00000000  -0.00033361  -0.00000000           -0.00      -49.08       -0.00
+  -0.00000000  -0.00000000  -0.00033361           -0.00       -0.00      -49.08
+
+     Energy error            =      4.5E-03 Ry
+     Gradient error          =      1.2E-32 Ry/Bohr
+     Cell gradient error     =      4.9E+01 kbar
+
+     number of scf cycles    =   2
+     number of bfgs steps    =   1
+
+     enthalpy           old  =    -682.8143380291 Ry
+     enthalpy           new  =    -682.8187959165 Ry
+
+     CASE: enthalpy          _new < enthalpy          _old
+
+     new trust radius        =       0.0454143487 bohr
+     new conv_thr            =            1.0E-11 Ry
+
+     new unit-cell volume =    175.48512 a.u.^3 (    26.00421 Ang^3 )
+     density =     12.07227 g/cm^3
+
+CELL_PARAMETERS (angstrom)
+  -0.000000000   2.351461653   2.351461653
+   2.351461653  -0.000000000   2.351461653
+   2.351461653   2.351461653  -0.000000000
+
+ATOMIC_POSITIONS (angstrom)
+Yb               0.0000000000        0.0000000000       -0.0000000000
+O                2.3514616532        2.3514616532        2.3514616532
+
+
+
+     Writing config-only to output data dir ./tmp/YbO_yb2.save/ :
+     XML data file
+     NEW-OLD atomic charge density approx. for the potential
+     New effective cutoffs (rho, wfc):  511.83   64.07
+
+     total cpu time spent up to now is       16.6 secs
+
+     per-process dynamical memory:    73.1 Mb
+
+     Self-consistent Calculation
+
+     iteration #  1     ecut=    60.00 Ry     beta= 0.30
+     Davidson diagonalization with overlap
+     ethr =  1.00E-06,  avg # of iterations =  5.9
+
+     total cpu time spent up to now is       17.6 secs
+
+     total energy              =    -682.82057100 Ry
+     estimated scf accuracy    <       0.00029542 Ry
+
+     iteration #  2     ecut=    60.00 Ry     beta= 0.30
+     Davidson diagonalization with overlap
+     ethr =  1.85E-06,  avg # of iterations =  3.0
+
+     total cpu time spent up to now is       18.2 secs
+
+     total energy              =    -682.82043172 Ry
+     estimated scf accuracy    <       0.00003263 Ry
+
+     iteration #  3     ecut=    60.00 Ry     beta= 0.30
+     Davidson diagonalization with overlap
+     ethr =  2.04E-07,  avg # of iterations =  2.2
+
+     total cpu time spent up to now is       18.8 secs
+
+     total energy              =    -682.82023338 Ry
+     estimated scf accuracy    <       0.00002148 Ry
+
+     iteration #  4     ecut=    60.00 Ry     beta= 0.30
+     Davidson diagonalization with overlap
+     ethr =  1.34E-07,  avg # of iterations =  2.0
+
+     total cpu time spent up to now is       19.4 secs
+
+     total energy              =    -682.82008582 Ry
+     estimated scf accuracy    <       0.00000657 Ry
+
+     iteration #  5     ecut=    60.00 Ry     beta= 0.30
+     Davidson diagonalization with overlap
+     ethr =  4.11E-08,  avg # of iterations =  2.1
+
+     total cpu time spent up to now is       20.1 secs
+
+     total energy              =    -682.82008487 Ry
+     estimated scf accuracy    <       0.00000373 Ry
+
+     iteration #  6     ecut=    60.00 Ry     beta= 0.30
+     Davidson diagonalization with overlap
+     ethr =  2.33E-08,  avg # of iterations =  2.0
+
+     total cpu time spent up to now is       20.7 secs
+
+     total energy              =    -682.82008588 Ry
+     estimated scf accuracy    <       0.00000006 Ry
+
+     iteration #  7     ecut=    60.00 Ry     beta= 0.30
+     Davidson diagonalization with overlap
+     ethr =  3.78E-10,  avg # of iterations =  2.6
+
+     total cpu time spent up to now is       21.3 secs
+
+     total energy              =    -682.82008583 Ry
+     estimated scf accuracy    <       0.00000001 Ry
+
+     iteration #  8     ecut=    60.00 Ry     beta= 0.30
+     Davidson diagonalization with overlap
+     ethr =  8.68E-11,  avg # of iterations =  2.2
+
+     total cpu time spent up to now is       22.0 secs
+
+     total energy              =    -682.82008585 Ry
+     estimated scf accuracy    <          2.6E-09 Ry
+
+     iteration #  9     ecut=    60.00 Ry     beta= 0.30
+     Davidson diagonalization with overlap
+     ethr =  1.63E-11,  avg # of iterations =  2.5
+
+     total cpu time spent up to now is       22.6 secs
+
+     total energy              =    -682.82008585 Ry
+     estimated scf accuracy    <          1.1E-10 Ry
+
+     iteration # 10     ecut=    60.00 Ry     beta= 0.30
+     Davidson diagonalization with overlap
+     ethr =  6.65E-13,  avg # of iterations =  2.7
+
+     total cpu time spent up to now is       23.2 secs
+
+     total energy              =    -682.82008585 Ry
+     estimated scf accuracy    <          3.0E-11 Ry
+
+     iteration # 11     ecut=    60.00 Ry     beta= 0.30
+     Davidson diagonalization with overlap
+     ethr =  1.90E-13,  avg # of iterations =  2.0
+
+     total cpu time spent up to now is       23.8 secs
+
+     End of self-consistent calculation
+
+     Number of k-points >= 100: set verbosity='high' to print the bands.
+
+     the Fermi energy is    11.3193 ev
+
+!    total energy              =    -682.82008585 Ry
+     total all-electron energy =    -28270.575124 Ry
+     estimated scf accuracy    <          1.9E-12 Ry
+     smearing contrib. (-TS)   =       0.00000000 Ry
+     internal energy E=F+TS    =    -682.82008585 Ry
+
+     The total energy is F=E-TS. E is the sum of the following terms:
+     one-electron contribution =     -10.81594194 Ry
+     hartree contribution      =      15.92652331 Ry
+     xc contribution           =     -64.70390270 Ry
+     ewald contribution        =     -84.87555641 Ry
+     one-center paw contrib.   =    -538.35120811 Ry
+
+     convergence has been achieved in  11 iterations
+
+     Forces acting on atoms (cartesian axes, Ry/au):
+
+     atom    1 type  1   force =     0.00000000    0.00000000    0.00000000
+     atom    2 type  2   force =     0.00000000    0.00000000    0.00000000
+
+     Total force =     0.000000     Total SCF correction =     0.000000
+
+
+     Computing stress (Cartesian axis) and pressure
+
+          total   stress  (Ry/bohr**3)                   (kbar)     P=       10.06
+   0.00006841   0.00000000  -0.00000000           10.06        0.00       -0.00
+  -0.00000000   0.00006841  -0.00000000           -0.00       10.06       -0.00
+  -0.00000000  -0.00000000   0.00006841           -0.00       -0.00       10.06
+
+     Energy error            =      1.3E-03 Ry
+     Gradient error          =      0.0E+00 Ry/Bohr
+     Cell gradient error     =      1.0E+01 kbar
+
+     number of scf cycles    =   3
+     number of bfgs steps    =   2
+
+     enthalpy           old  =    -682.8187959165 Ry
+     enthalpy           new  =    -682.8200858532 Ry
+
+     CASE: enthalpy          _new < enthalpy          _old
+
+     new trust radius        =       0.0074515508 bohr
+     new conv_thr            =            1.0E-11 Ry
+
+     new unit-cell volume =    176.96996 a.u.^3 (    26.22424 Ang^3 )
+     density =     11.97098 g/cm^3
+
+CELL_PARAMETERS (angstrom)
+  -0.000000000   2.358075200   2.358075200
+   2.358075200  -0.000000000   2.358075200
+   2.358075200   2.358075200  -0.000000000
+
+ATOMIC_POSITIONS (angstrom)
+Yb               0.0000000000        0.0000000000       -0.0000000000
+O                2.3580751999        2.3580751999        2.3580751999
+
+
+
+     Writing config-only to output data dir ./tmp/YbO_yb2.save/ :
+     XML data file
+     NEW-OLD atomic charge density approx. for the potential
+     New effective cutoffs (rho, wfc):  508.96   63.72
+
+     total cpu time spent up to now is       24.6 secs
+
+     per-process dynamical memory:    73.5 Mb
+
+     Self-consistent Calculation
+
+     iteration #  1     ecut=    60.00 Ry     beta= 0.30
+     Davidson diagonalization with overlap
+     ethr =  1.00E-06,  avg # of iterations =  3.0
+
+     Threshold (ethr) on eigenvalues was too large:
+     Diagonalizing with lowered threshold
+
+     Davidson diagonalization with overlap
+     ethr =  2.73E-08,  avg # of iterations =  3.5
+
+     total cpu time spent up to now is       25.8 secs
+
+     total energy              =    -682.82014512 Ry
+     estimated scf accuracy    <       0.00000689 Ry
+
+     iteration #  2     ecut=    60.00 Ry     beta= 0.30
+     Davidson diagonalization with overlap
+     ethr =  4.31E-08,  avg # of iterations =  3.0
+
+     total cpu time spent up to now is       26.5 secs
+
+     total energy              =    -682.82014143 Ry
+     estimated scf accuracy    <       0.00000088 Ry
+
+     iteration #  3     ecut=    60.00 Ry     beta= 0.30
+     Davidson diagonalization with overlap
+     ethr =  5.51E-09,  avg # of iterations =  2.1
+
+     total cpu time spent up to now is       27.1 secs
+
+     total energy              =    -682.82013629 Ry
+     estimated scf accuracy    <       0.00000054 Ry
+
+     iteration #  4     ecut=    60.00 Ry     beta= 0.30
+     Davidson diagonalization with overlap
+     ethr =  3.36E-09,  avg # of iterations =  2.0
+
+     total cpu time spent up to now is       27.7 secs
+
+     total energy              =    -682.82013240 Ry
+     estimated scf accuracy    <       0.00000018 Ry
+
+     iteration #  5     ecut=    60.00 Ry     beta= 0.30
+     Davidson diagonalization with overlap
+     ethr =  1.13E-09,  avg # of iterations =  2.0
+
+     total cpu time spent up to now is       28.3 secs
+
+     total energy              =    -682.82013247 Ry
+     estimated scf accuracy    <       0.00000007 Ry
+
+     iteration #  6     ecut=    60.00 Ry     beta= 0.30
+     Davidson diagonalization with overlap
+     ethr =  4.07E-10,  avg # of iterations =  2.0
+
+     total cpu time spent up to now is       29.0 secs
+
+     total energy              =    -682.82013249 Ry
+     estimated scf accuracy    <          9.4E-10 Ry
+
+     iteration #  7     ecut=    60.00 Ry     beta= 0.30
+     Davidson diagonalization with overlap
+     ethr =  5.84E-12,  avg # of iterations =  2.8
+
+     total cpu time spent up to now is       29.6 secs
+
+     total energy              =    -682.82013250 Ry
+     estimated scf accuracy    <          3.5E-10 Ry
+
+     iteration #  8     ecut=    60.00 Ry     beta= 0.30
+     Davidson diagonalization with overlap
+     ethr =  2.19E-12,  avg # of iterations =  2.3
+
+     total cpu time spent up to now is       30.3 secs
+
+     total energy              =    -682.82013250 Ry
+     estimated scf accuracy    <          2.7E-11 Ry
+
+     iteration #  9     ecut=    60.00 Ry     beta= 0.30
+     Davidson diagonalization with overlap
+     ethr =  1.68E-13,  avg # of iterations =  3.6
+
+     total cpu time spent up to now is       30.9 secs
+
+     End of self-consistent calculation
+
+     Number of k-points >= 100: set verbosity='high' to print the bands.
+
+     the Fermi energy is    11.1265 ev
+
+!    total energy              =    -682.82013250 Ry
+     total all-electron energy =    -28270.575171 Ry
+     estimated scf accuracy    <          1.2E-12 Ry
+     smearing contrib. (-TS)   =       0.00000000 Ry
+     internal energy E=F+TS    =    -682.82013250 Ry
+
+     The total energy is F=E-TS. E is the sum of the following terms:
+     one-electron contribution =     -11.16044966 Ry
+     hartree contribution      =      16.02069965 Ry
+     xc contribution           =     -64.69202414 Ry
+     ewald contribution        =     -84.63751122 Ry
+     one-center paw contrib.   =    -538.35084713 Ry
+
+     convergence has been achieved in   9 iterations
+
+     Forces acting on atoms (cartesian axes, Ry/au):
+
+     atom    1 type  1   force =    -0.00000000   -0.00000000   -0.00000000
+     atom    2 type  2   force =     0.00000000    0.00000000    0.00000000
+
+     Total force =     0.000000     Total SCF correction =     0.000000
+
+
+     Computing stress (Cartesian axis) and pressure
+
+          total   stress  (Ry/bohr**3)                   (kbar)     P=       -0.74
+  -0.00000505   0.00000000   0.00000000           -0.74        0.00        0.00
+   0.00000000  -0.00000505   0.00000000            0.00       -0.74        0.00
+   0.00000000  -0.00000000  -0.00000505            0.00       -0.00       -0.74
+
+     Energy error            =      4.7E-05 Ry
+     Gradient error          =      1.4E-31 Ry/Bohr
+     Cell gradient error     =      7.4E-01 kbar
+
+     number of scf cycles    =   4
+     number of bfgs steps    =   3
+
+     enthalpy           old  =    -682.8200858532 Ry
+     enthalpy           new  =    -682.8201324966 Ry
+
+     CASE: enthalpy          _new < enthalpy          _old
+
+     new trust radius        =       0.0005152915 bohr
+     new conv_thr            =            1.0E-11 Ry
+
+     new unit-cell volume =    176.86715 a.u.^3 (    26.20901 Ang^3 )
+     density =     11.97794 g/cm^3
+
+CELL_PARAMETERS (angstrom)
+  -0.000000000   2.357618500   2.357618500
+   2.357618500  -0.000000000   2.357618500
+   2.357618500   2.357618500  -0.000000000
+
+ATOMIC_POSITIONS (angstrom)
+Yb               0.0000000000       -0.0000000000       -0.0000000000
+O                2.3576185001        2.3576185001        2.3576185001
+
+
+
+     Writing config-only to output data dir ./tmp/YbO_yb2.save/ :
+     XML data file
+     NEW-OLD atomic charge density approx. for the potential
+     New effective cutoffs (rho, wfc):  509.16   63.74
+
+     total cpu time spent up to now is       31.7 secs
+
+     per-process dynamical memory:    73.5 Mb
+
+     Self-consistent Calculation
+
+     iteration #  1     ecut=    60.00 Ry     beta= 0.30
+     Davidson diagonalization with overlap
+     ethr =  1.00E-06,  avg # of iterations =  2.0
+
+     Threshold (ethr) on eigenvalues was too large:
+     Diagonalizing with lowered threshold
+
+     Davidson diagonalization with overlap
+     ethr =  6.11E-11,  avg # of iterations =  4.0
+
+     total cpu time spent up to now is       33.0 secs
+
+     total energy              =    -682.82013283 Ry
+     estimated scf accuracy    <       0.00000003 Ry
+
+     iteration #  2     ecut=    60.00 Ry     beta= 0.30
+     Davidson diagonalization with overlap
+     ethr =  2.08E-10,  avg # of iterations =  3.0
+
+     total cpu time spent up to now is       33.6 secs
+
+     total energy              =    -682.82013281 Ry
+     estimated scf accuracy    <          4.2E-09 Ry
+
+     iteration #  3     ecut=    60.00 Ry     beta= 0.30
+     Davidson diagonalization with overlap
+     ethr =  2.65E-11,  avg # of iterations =  2.1
+
+     total cpu time spent up to now is       34.2 secs
+
+     total energy              =    -682.82013278 Ry
+     estimated scf accuracy    <          2.7E-09 Ry
+
+     iteration #  4     ecut=    60.00 Ry     beta= 0.30
+     Davidson diagonalization with overlap
+     ethr =  1.69E-11,  avg # of iterations =  2.0
+
+     total cpu time spent up to now is       34.8 secs
+
+     total energy              =    -682.82013276 Ry
+     estimated scf accuracy    <          8.4E-10 Ry
+
+     iteration #  5     ecut=    60.00 Ry     beta= 0.30
+     Davidson diagonalization with overlap
+     ethr =  5.27E-12,  avg # of iterations =  2.0
+
+     total cpu time spent up to now is       35.5 secs
+
+     total energy              =    -682.82013276 Ry
+     estimated scf accuracy    <          4.8E-10 Ry
+
+     iteration #  6     ecut=    60.00 Ry     beta= 0.30
+     Davidson diagonalization with overlap
+     ethr =  2.99E-12,  avg # of iterations =  2.0
+
+     total cpu time spent up to now is       36.1 secs
+
+     End of self-consistent calculation
+
+     Number of k-points >= 100: set verbosity='high' to print the bands.
+
+     the Fermi energy is    11.1394 ev
+
+!    total energy              =    -682.82013276 Ry
+     total all-electron energy =    -28270.575171 Ry
+     estimated scf accuracy    <          5.8E-12 Ry
+     smearing contrib. (-TS)   =       0.00000000 Ry
+     internal energy E=F+TS    =    -682.82013276 Ry
+
+     The total energy is F=E-TS. E is the sum of the following terms:
+     one-electron contribution =     -11.13671424 Ry
+     hartree contribution      =      16.01419885 Ry
+     xc contribution           =     -64.69283951 Ry
+     ewald contribution        =     -84.65390656 Ry
+     one-center paw contrib.   =    -538.35087130 Ry
+
+     convergence has been achieved in   6 iterations
+
+     Forces acting on atoms (cartesian axes, Ry/au):
+
+     atom    1 type  1   force =     0.00000000    0.00000000    0.00000000
+     atom    2 type  2   force =    -0.00000000    0.00000000    0.00000000
+
+     Total force =     0.000000     Total SCF correction =     0.000000
+
+
+     Computing stress (Cartesian axis) and pressure
+
+          total   stress  (Ry/bohr**3)                   (kbar)     P=       -0.01
+  -0.00000005   0.00000000  -0.00000000           -0.01        0.00       -0.00
+  -0.00000000  -0.00000005   0.00000000           -0.00       -0.01        0.00
+   0.00000000   0.00000000  -0.00000005            0.00        0.00       -0.01
+
+     Energy error            =      2.6E-07 Ry
+     Gradient error          =      1.4E-31 Ry/Bohr
+     Cell gradient error     =      7.2E-03 kbar
+
+     bfgs converged in   5 scf cycles and   4 bfgs steps
+     (criteria: energy <  1.0E-06 Ry, force <  1.0E-04 Ry/Bohr, cell <  2.0E-01 kbar)
+
+     End of BFGS Geometry Optimization
+
+     Final enthalpy           =    -682.8201327577 Ry
+
+     File ./tmp/YbO_yb2.bfgs deleted, as requested
+Begin final coordinates
+     new unit-cell volume =    176.86715 a.u.^3 (    26.20901 Ang^3 )
+     density =     11.97794 g/cm^3
+
+CELL_PARAMETERS (angstrom)
+  -0.000000000   2.357618500   2.357618500
+   2.357618500  -0.000000000   2.357618500
+   2.357618500   2.357618500  -0.000000000
+
+ATOMIC_POSITIONS (angstrom)
+Yb               0.0000000000       -0.0000000000       -0.0000000000
+O                2.3576185001        2.3576185001        2.3576185001
+End final coordinates
+
+
+
+     Writing config-only to output data dir ./tmp/YbO_yb2.save/ :
+     XML data file
+
+     Final scf calculation at the relaxed structure.
+     The G-vectors are recalculated for the final unit cell
+     Results may differ from those at the preceding step.
+
+     G-vector sticks info
+     --------------------
+     sticks:   dense  smooth     PW     G-vecs:    dense   smooth      PW
+     Sum        1303     649    199                31283    11017    1917
+
+     Using Slab Decomposition
+
+
+
+     bravais-lattice index     =            0
+     lattice parameter (alat)  =       6.4941  a.u.
+     unit-cell volume          =     176.8672 (a.u.)^3
+     number of atoms/cell      =            2
+     number of atomic types    =            2
+     number of electrons       =        16.00
+     number of Kohn-Sham states=           12
+     kinetic-energy cutoff     =      60.0000  Ry
+     charge density cutoff     =     480.0000  Ry
+     scf convergence threshold =      1.0E-11
+     mixing beta               =       0.3000
+     number of iterations used =            8  plain     mixing
+     press convergence thresh. =      2.0E-01
+     Exchange-correlation= SLA  PW   PBX  PBC
+                           (   1   4   3   4   0   0   0)
+
+     celldm(1)=   6.494117  celldm(2)=   0.000000  celldm(3)=   0.000000
+     celldm(4)=   0.000000  celldm(5)=   0.000000  celldm(6)=   0.000000
+
+     crystal axes: (cart. coord. in units of alat)
+               a(1) = (  -0.000000   0.686044   0.686044 )  
+               a(2) = (   0.686044  -0.000000   0.686044 )  
+               a(3) = (   0.686044   0.686044  -0.000000 )  
+
+     reciprocal axes: (cart. coord. in units 2 pi/alat)
+               b(1) = ( -0.728816  0.728816  0.728816 )  
+               b(2) = (  0.728816 -0.728816  0.728816 )  
+               b(3) = (  0.728816  0.728816 -0.728816 )  
+
+
+     PseudoPot. # 1 for Yb read from file:
+     /home/ubuntu/pp/Yb.pbe-spn-kjpaw_psl.0.3.1.UPF
+     MD5 check sum: bd828f94099010985f1d271c06af3faf
+     Pseudo is Projector augmented-wave + core cor, Zval = 10.0
+     Generated using 'atomic' code by A. Dal Corso  v.7.6
+     Shape of augmentation charge: PSQ
+     Using radial grid of 1269 points,  6 beta functions with: 
+                l(1) =   0
+                l(2) =   0
+                l(3) =   1
+                l(4) =   1
+                l(5) =   2
+                l(6) =   2
+     Q(r) pseudized with 0 coefficients 
+
+
+     PseudoPot. # 2 for O  read from file:
+     /home/ubuntu/pp/O.pbe-n-kjpaw_psl.0.1.UPF
+     MD5 check sum: bb00541fe22b45e72a4fdaa8d368d275
+     Pseudo is Projector augmented-wave + core cor, Zval =  6.0
+     Generated using 'atomic' code by A. Dal Corso  v.7.6
+     Shape of augmentation charge: BESSEL
+     Using radial grid of 1095 points,  4 beta functions with: 
+                l(1) =   0
+                l(2) =   0
+                l(3) =   1
+                l(4) =   1
+     Q(r) pseudized with 0 coefficients 
+
+
+     atomic species   valence    mass     pseudopotential
+     Yb               10.00   173.05400     Yb( 1.00)
+     O                 6.00    15.99900     O ( 1.00)
+
+     48 Sym. Ops., with inversion, found
+
+
+
+   Cartesian axes
+
+     site n.     atom                  positions (alat units)
+         1        Yb     tau(   1) = (   0.0000000  -0.0000000  -0.0000000  )
+         2        O      tau(   2) = (   0.6860445   0.6860445   0.6860445  )
+
+     number of k points=   120  Marzari-Vanderbilt smearing, width (Ry)=  0.0100
+
+     Number of k-points >= 100: set verbosity='high' to print them.
+
+     Dense  grid:    31283 G-vectors     FFT dimensions: (  45,  45,  45)
+
+     Smooth grid:    11017 G-vectors     FFT dimensions: (  32,  32,  32)
+
+     Estimated max dynamical RAM per process >      60.21 MB
+
+     Estimated total dynamical RAM >     217.94 MB
+
+     Initial potential from superposition of free atoms
+
+     starting charge      15.9733, renormalised to      16.0000
+     Starting wfcs are   17 randomized atomic wfcs
+     Checking if some PAW data can be deallocated... 
+
+     total cpu time spent up to now is       37.3 secs
+
+     per-process dynamical memory:    71.3 Mb
+
+     Self-consistent Calculation
+
+     iteration #  1     ecut=    60.00 Ry     beta= 0.30
+     Davidson diagonalization with overlap
+     ethr =  1.00E-06,  avg # of iterations = 11.7
+
+     total cpu time spent up to now is       38.4 secs
+
+     total energy              =    -682.73762137 Ry
+     estimated scf accuracy    <       0.48768821 Ry
+
+     iteration #  2     ecut=    60.00 Ry     beta= 0.30
+     Davidson diagonalization with overlap
+     ethr =  3.05E-03,  avg # of iterations =  2.0
+
+     total cpu time spent up to now is       38.8 secs
+
+     total energy              =    -682.81753538 Ry
+     estimated scf accuracy    <       0.01760630 Ry
+
+     iteration #  3     ecut=    60.00 Ry     beta= 0.30
+     Davidson diagonalization with overlap
+     ethr =  1.10E-04,  avg # of iterations =  4.1
+
+     total cpu time spent up to now is       39.4 secs
+
+     total energy              =    -682.81868172 Ry
+     estimated scf accuracy    <       0.00873425 Ry
+
+     iteration #  4     ecut=    60.00 Ry     beta= 0.30
+     Davidson diagonalization with overlap
+     ethr =  5.46E-05,  avg # of iterations =  2.4
+
+     total cpu time spent up to now is       39.9 secs
+
+     total energy              =    -682.81819855 Ry
+     estimated scf accuracy    <       0.00706766 Ry
+
+     iteration #  5     ecut=    60.00 Ry     beta= 0.30
+     Davidson diagonalization with overlap
+     ethr =  4.42E-05,  avg # of iterations =  2.1
+
+     total cpu time spent up to now is       40.3 secs
+
+     total energy              =    -682.81977645 Ry
+     estimated scf accuracy    <       0.00011002 Ry
+
+     iteration #  6     ecut=    60.00 Ry     beta= 0.30
+     Davidson diagonalization with overlap
+     ethr =  6.88E-07,  avg # of iterations =  4.1
+
+     total cpu time spent up to now is       40.9 secs
+
+     total energy              =    -682.81980303 Ry
+     estimated scf accuracy    <       0.00005139 Ry
+
+     iteration #  7     ecut=    60.00 Ry     beta= 0.30
+     Davidson diagonalization with overlap
+     ethr =  3.21E-07,  avg # of iterations =  2.0
+
+     total cpu time spent up to now is       41.4 secs
+
+     total energy              =    -682.81980708 Ry
+     estimated scf accuracy    <       0.00000171 Ry
+
+     iteration #  8     ecut=    60.00 Ry     beta= 0.30
+     Davidson diagonalization with overlap
+     ethr =  1.07E-08,  avg # of iterations =  1.6
+
+     total cpu time spent up to now is       41.8 secs
+
+     total energy              =    -682.81980658 Ry
+     estimated scf accuracy    <       0.00000158 Ry
+
+     iteration #  9     ecut=    60.00 Ry     beta= 0.30
+     Davidson diagonalization with overlap
+     ethr =  9.87E-09,  avg # of iterations =  1.4
+
+     total cpu time spent up to now is       42.2 secs
+
+     total energy              =    -682.81980674 Ry
+     estimated scf accuracy    <          2.6E-09 Ry
+
+     iteration # 10     ecut=    60.00 Ry     beta= 0.30
+     Davidson diagonalization with overlap
+     ethr =  1.61E-11,  avg # of iterations =  4.5
+
+     total cpu time spent up to now is       42.8 secs
+
+     total energy              =    -682.81980674 Ry
+     estimated scf accuracy    <          1.8E-09 Ry
+
+     iteration # 11     ecut=    60.00 Ry     beta= 0.30
+     Davidson diagonalization with overlap
+     ethr =  1.13E-11,  avg # of iterations =  1.0
+
+     total cpu time spent up to now is       43.2 secs
+
+     total energy              =    -682.81980674 Ry
+     estimated scf accuracy    <          4.1E-10 Ry
+
+     iteration # 12     ecut=    60.00 Ry     beta= 0.30
+     Davidson diagonalization with overlap
+     ethr =  2.55E-12,  avg # of iterations =  2.2
+
+     total cpu time spent up to now is       43.7 secs
+
+     total energy              =    -682.81980674 Ry
+     estimated scf accuracy    <          5.8E-11 Ry
+
+     iteration # 13     ecut=    60.00 Ry     beta= 0.30
+     Davidson diagonalization with overlap
+     ethr =  3.64E-13,  avg # of iterations =  3.3
+
+     total cpu time spent up to now is       44.2 secs
+
+     End of self-consistent calculation
+
+     Number of k-points >= 100: set verbosity='high' to print the bands.
+
+     the Fermi energy is    11.1409 ev
+
+!    total energy              =    -682.81980674 Ry
+     total all-electron energy =    -28270.574845 Ry
+     estimated scf accuracy    <          6.7E-13 Ry
+     smearing contrib. (-TS)   =       0.00000000 Ry
+     internal energy E=F+TS    =    -682.81980674 Ry
+
+     The total energy is F=E-TS. E is the sum of the following terms:
+     one-electron contribution =     -11.13603475 Ry
+     hartree contribution      =      16.01382193 Ry
+     xc contribution           =     -64.69282206 Ry
+     ewald contribution        =     -84.65390656 Ry
+     one-center paw contrib.   =    -538.35086531 Ry
+
+     convergence has been achieved in  13 iterations
+
+     Forces acting on atoms (cartesian axes, Ry/au):
+
+     atom    1 type  1   force =     0.00000000    0.00000000    0.00000000
+     atom    2 type  2   force =     0.00000000    0.00000000    0.00000000
+
+     Total force =     0.000000     Total SCF correction =     0.000000
+
+
+     Computing stress (Cartesian axis) and pressure
+
+          total   stress  (Ry/bohr**3)                   (kbar)     P=       -0.19
+  -0.00000131   0.00000000   0.00000000           -0.19        0.00        0.00
+   0.00000000  -0.00000131   0.00000000            0.00       -0.19        0.00
+   0.00000000   0.00000000  -0.00000131            0.00        0.00       -0.19
+
+
+     Writing all to output data dir ./tmp/YbO_yb2.save/ :
+     XML data file, charge density, pseudopotentials, collected wavefunctions
+
+     init_run     :      2.61s CPU      2.67s WALL (       2 calls)
+     electrons    :     37.38s CPU     37.96s WALL (       6 calls)
+     update_pot   :      0.43s CPU      0.43s WALL (       4 calls)
+     forces       :      0.50s CPU      0.51s WALL (       6 calls)
+     stress       :      2.42s CPU      2.42s WALL (       6 calls)
+
+     Called by init_run:
+     wfcinit      :      0.66s CPU      0.66s WALL (       2 calls)
+     potinit      :      0.63s CPU      0.66s WALL (       2 calls)
+     hinit0       :      1.22s CPU      1.23s WALL (       2 calls)
+
+     Called by electrons:
+     c_bands      :     24.21s CPU     24.61s WALL (      61 calls)
+     sum_band     :      5.94s CPU      6.04s WALL (      61 calls)
+     v_of_rho     :      1.54s CPU      1.55s WALL (      65 calls)
+     newd         :      1.22s CPU      1.23s WALL (      65 calls)
+     PAW_pot      :      5.21s CPU      5.28s WALL (      69 calls)
+     mix_rho      :      0.12s CPU      0.12s WALL (      61 calls)
+
+     Called by c_bands:
+     init_us_2    :      1.21s CPU      1.23s WALL (    4200 calls)
+     cegterg      :     21.04s CPU     21.37s WALL (    1830 calls)
+
+     Called by *egterg:
+     cdiaghg      :      0.60s CPU      0.61s WALL (    6584 calls)
+     h_psi        :     18.32s CPU     18.59s WALL (    6824 calls)
+     s_psi        :      0.43s CPU      0.44s WALL (    6824 calls)
+     g_psi        :      0.26s CPU      0.27s WALL (    4934 calls)
+
+     Called by h_psi:
+     h_psi:calbec :      0.54s CPU      0.55s WALL (    6824 calls)
+     vloc_psi     :     17.22s CPU     17.47s WALL (    6824 calls)
+     add_vuspsi   :      0.44s CPU      0.44s WALL (    6824 calls)
+
+     General routines
+     calbec       :      0.95s CPU      0.97s WALL (   11834 calls)
+     fft          :      0.77s CPU      0.77s WALL (     989 calls)
+     ffts         :      0.31s CPU      0.31s WALL (     126 calls)
+     fftw         :     17.59s CPU     17.83s WALL (  136840 calls)
+     interpolate  :      0.36s CPU      0.36s WALL (      65 calls)
+
+     Parallel routines
+
+     PWSCF        :     44.02s CPU     44.71s WALL
+
+
+   This run was terminated on:  11:28: 2  18Nov2026            
+
+=------------------------------------------------------------------------------=
+   JOB DONE.
+=------------------------------------------------------------------------------=

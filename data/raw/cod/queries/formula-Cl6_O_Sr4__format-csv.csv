@@ -1,0 +1,12 @@
+# Search results of SQL query from the Crystallography Open Database
+# Date and time performed: 2026-11-11T19:35:41+02:00
+# Query:
+# SELECT data.*
+# FROM
+#  data 
+# WHERE
+#  (status is null or status != 'retracted') and
+#  (formula LIKE '- Cl6 O Sr4 -' AND duplicateof IS NULL AND (status is NULL OR status != 'errors') AND (method is NULL OR method != 'theoretical'))
+# ORDER BY file asc
+file,a,siga,b,sigb,c,sigc,alpha,sigalpha,beta,sigbeta,gamma,siggamma,vol,sigvol,celltemp,sigcelltemp,diffrtemp,sigdiffrtemp,cellpressure,sigcellpressure,diffrpressure,sigdiffrpressure,thermalhist,pressurehist,compoundsource,nel,sg,sgHall,sgNumber,commonname,chemname,mineral,formula,calcformula,cellformula,Z,Zprime,acce_code,authors,title,journal,year,volume,issue,firstpage,lastpage,doi,method,radiation,wavelength,radType,radSymbol,Rall,Robs,Rref,wRall,wRobs,wRref,RFsqd,RI,gofall,gofobs,gofgt,gofref,duplicateof,optimal,status,flags,svnrevision,date,time,onhold
+"4030845","9.4513","0.0004","9.4513","0.0004","7.2036","0.001","90","","90","","120","","557.27","0.08","","","293","","","","","","","","","3","P 63 m c","P 6c -2c","186","","","","- Cl6 O Sr4 -","- Cl6 O Sr4 -","- Cl12 O2 Sr8 -","2","0.166667","","Hagemann, H.; Kubel, F.; Bill, H.","Crystal structure of Sr4OCl6","European Journal of Solid State and Inorganic Chemistry","1996","33","","1101","1109","","","x-ray","0.71073","MoKα","","","0.034","","","0.024","","","","","","","","","","","has coordinates","301828","2025-08-20","10:28:59",""

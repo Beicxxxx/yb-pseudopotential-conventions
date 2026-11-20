@@ -1,0 +1,31 @@
+# model weights and edited weights (never committed; SHA-256 in envs/*/WEIGHTS.sha256 and results/si/)
+weights/
+*.model
+*.pt
+*.pth
+*.nqx
+*.ckpt
+# large external data (OMat24, MPtrj and derived sets)
+external_data/
+# environments and caches
+.venv/
+__pycache__/
+*.pyc
+.env
+# working files of training runs
+*.tmp
+# LaTeX build files
+paper/*.aux
+paper/*.bbl
+paper/*.blg
+paper/*.fdb_latexmk
+paper/*.fls
+paper/*.log
+paper/*.out
+paper/*.toc
+paper/*.xdv
+paper/*.synctex.gz
+paper/si/*.aux
+# PNG previews written by the figure scripts (the paper uses the PDFs)
+paper/figures/*.png
+.pubbuild_marker

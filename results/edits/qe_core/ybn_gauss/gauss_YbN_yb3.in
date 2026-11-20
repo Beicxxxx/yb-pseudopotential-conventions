@@ -1,0 +1,50 @@
+&CONTROL
+   calculation      = 'vc-relax'
+   nstep            = 200
+   outdir           = './tmp'
+   prefix = 'gauss_YbN_yb3'
+   etot_conv_thr    = 1e-06
+   forc_conv_thr    = 0.0001
+   pseudo_dir       = '/home/ubuntu/pp'
+/
+&SYSTEM
+   ecutwfc          = 60
+   ecutrho          = 480
+   occupations      = 'smearing'
+   degauss          = 0.01
+   smearing = 'gaussian'
+   ntyp             = 2
+   nat              = 2
+   ibrav            = 0
+/
+&ELECTRONS
+   conv_thr         = 1e-09
+   mixing_beta      = 0.3
+/
+&IONS
+   ion_dynamics     = 'bfgs'
+/
+&CELL
+   cell_dynamics    = 'bfgs'
+   press_conv_thr   = 0.2
+/
+&FCP
+/
+&RISM
+/
+ATOMIC_SPECIES
+Yb 173.054 Yb.pbe-spdn-kjpaw_psl.0.3.1.UPF
+N 14.007 N.pbe-n-kjpaw_psl.0.1.UPF
+
+K_POINTS automatic
+16 16 16  0 0 0
+
+CELL_PARAMETERS angstrom
+0.00000000000000 2.39260000000000 2.39260000000000
+2.39260000000000 0.00000000000000 2.39260000000000
+2.39260000000000 2.39260000000000 0.00000000000000
+
+ATOMIC_POSITIONS angstrom
+Yb 0.0000000000 0.0000000000 0.0000000000  
+N 2.3926000000 2.3926000000 2.3926000000  
+

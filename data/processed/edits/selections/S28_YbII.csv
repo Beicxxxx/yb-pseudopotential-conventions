@@ -1,0 +1,10 @@
+set,cod_id,formula,sg,sgNumber,R,T,year,doi,valence,class,evidence_source,charge_balance_yb_states,n_sites,analogues_same_sg_in_cod,cn_mean,d_exp,radius_sum_II,radius_sum_III,radius_test
+S28_YbII,1530721,Cl6 O Yb4,P 63 m c,186,,,1987,,II,oxychloride,COD title: 'An oxychloride of divalent ytterbium: Yb4OCl6',2,22,Sr:4030845 Eu:1539208 Ba:2106314,6.25,2.855,2.7644,2.6124,II
+S28_YbII,4347867,H4 N2 Yb,I 41/a m d :1,141,0.0453,293,2016,10.1021/acs.inorgchem.6b00736,II,amide,COD title: '... Ytterbium(II) and Ytterbium(III) Amides ...'; Yb(NH2)2 by charge balance N(-3) H(+1),2/3,28,Sr:1535852 Eu:1527580,6.0,2.5932,2.48,2.328,II
+S28_YbII,2311005,B6 Yb,P m -3 m,221,,,1954,,II,boride,CaB6 type; no statement of the valence in the COD metadata,,7,Ca:1010302 Sr:5910016 Eu:1008905 Ba:1009052,,,,,n/a
+S28_YbII,7222677,Mg2 Sb2 Yb,P -3 m 1,164,,,2002,,II,Zintl pnictide,"CaAl2Si2 type, charge balance Yb(+2) Mg(+2)2 Sb(-3)2; no statement in the COD metadata",2,5,Ca:7221200 Sr:7221201 Eu:7222675 Ba:7221202,,,,,n/a
+S28_YbII,8103564,P2 Yb Zn2,P -3 m 1,164,,,1979,,II,Zintl pnictide,"CaAl2Si2 type, charge balance Yb(+2) Zn(+2)2 P(-3)2; no statement in the COD metadata",2,5,Ca:7221217,,,,,n/a
+S28_YbII,1525186,As2 Mn2 Yb,P -3 m 1,164,,,1979,,II,Zintl pnictide,"CaAl2Si2 type, charge balance Yb(+2) Mn(+2)2 As(-3)2; no statement in the COD metadata",2,5,Eu:1525184,,,,,n/a
+S28_YbII,1525187,Mn2 Sb2 Yb,P -3 m 1,164,,,1979,,II,Zintl pnictide,"CaAl2Si2 type, charge balance Yb(+2) Mn(+2)2 Sb(-3)2; no statement in the COD metadata",2,5,Eu:1525185,,,,,n/a
+S28_YbII,8103017,Al2 Sb6 Yb5,P b a m,55,0.0291,294,2009,,II,Zintl pnictide,COD title of the same compound (entry 4302187): 'Yb5Al2Sb6: A Zintl phase'; Ca5Al2Sb6 type,2,26,,,,,,n/a
+S28_YbII,1530563,Mo6 S8 Yb,R -3 :R,148,,,1984,,II,cluster chalcogenide,Chevrel phase YbMo6S8; no statement of the valence in the COD metadata,2/3,15,Sr:1540303 Eu:1530564 Ba:9007736,8.0,2.9749,2.98,2.825,II

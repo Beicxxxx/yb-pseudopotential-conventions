@@ -1,0 +1,13 @@
+# Search results of SQL query from the Crystallography Open Database
+# Date and time performed: 2026-11-06T18:34:16+02:00
+# Query:
+# SELECT data.*
+# FROM
+#  data 
+# WHERE
+#  (status is null or status != 'retracted') and
+#  (formula LIKE '- Eu F2 -' AND duplicateof IS NULL AND (status is NULL OR status != 'errors') AND (method is NULL OR method != 'theoretical'))
+# ORDER BY file asc
+file,a,siga,b,sigb,c,sigc,alpha,sigalpha,beta,sigbeta,gamma,siggamma,vol,sigvol,celltemp,sigcelltemp,diffrtemp,sigdiffrtemp,cellpressure,sigcellpressure,diffrpressure,sigdiffrpressure,thermalhist,pressurehist,compoundsource,nel,sg,sgHall,sgNumber,commonname,chemname,mineral,formula,calcformula,cellformula,Z,Zprime,acce_code,authors,title,journal,year,volume,issue,firstpage,lastpage,doi,method,radiation,wavelength,radType,radSymbol,Rall,Robs,Rref,wRall,wRobs,wRref,RFsqd,RI,gofall,gofobs,gofgt,gofref,duplicateof,optimal,status,flags,svnrevision,date,time,onhold
+"1010395","5.796","0.006","5.796","0.006","5.796","0.006","90","","90","","90","","194.7","","","","","","","","","","","","","2","F m -3 m","-F 4 2 3","225","","Europium(II) fluoride","","- Eu F2 -","- Eu F2 -","- Eu4 F8 -","4","0.0208333","","Beck, G; Nowacki, W","Herstellung und Kristal-struktur von Eu S und Eu F~2~","Naturwissenschaften","1938","26","","495","496","","","","","","","","","","","","","","","","","","","","","","has coordinates","130149","2020-10-21","18:00:00",""
+"9009013","5.796","","5.796","","5.796","","90","","90","","90","","194.709","","","","","","","","","","","","","2","F m -3 m","-F 4 2 3","225","","","","- Eu F2 -","- Eu F2 -","- Eu4 F8 -","4","0.0208333","","Wyckoff, R. W. G.","Second edition. Interscience Publishers, New York, New York Fluorite structure","Crystal Structures","1963","1","","239","444","","","","","","","","","","","","","","","","","","","","","","has coordinates","291735","2024-05-06","08:06:29",""

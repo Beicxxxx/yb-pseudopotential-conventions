@@ -1,0 +1,32 @@
+[{"stream_name":"stdout","time":2.332050053,"data":"2026-11-09T05:39:36Z start\n"}
+,{"stream_name":"stdout","time":2.333798648,"data":"2026-11-09T05:39:36Z $ nvidia-smi --query-gpu=name,memory.total,driver_version --format=csv,noheader \u003e /kaggle/working/nvidia-smi.txt\n"}
+,{"stream_name":"stdout","time":2.528789225,"data":"2026-11-09T05:39:36Z $ tar -xzf '/kaggle/input/datasets/<user>/mlip-edits-initial-eval/eval12.tgz' -C /tmp/mlip\n"}
+,{"stream_name":"stdout","time":4.6673080670000004,"data":"2026-11-09T05:39:38Z $ cd /tmp/mlip \u0026\u0026 sha256sum -c SHA256SUMS_eval | grep -vc ': OK$'\n"}
+,{"stream_name":"stdout","time":5.182101876,"data":"2026-11-09T05:39:38Z exit 1: \n"}
+,{"stream_name":"stdout","time":5.182153623,"data":"2026-11-09T05:39:38Z sha256 lines not OK: 0\n"}
+,{"stream_name":"stdout","time":5.182191807,"data":"2026-11-09T05:39:38Z $ pip install -q uv\n"}
+,{"stream_name":"stdout","time":13.948597781,"data":"2026-11-09T05:39:47Z $ env -u UV_SYSTEM_PYTHON uv venv -q --python 3.12 /tmp/venv\n"}
+,{"stream_name":"stdout","time":14.357942916,"data":"2026-11-09T05:39:48Z $ env -u UV_SYSTEM_PYTHON uv pip install --python /tmp/venv/bin/python -r /tmp/mlip/envs/mace/requirements.lock.txt --extra-index-url https://download.pytorch.org/whl/cu128 --index-strategy unsafe-best-match\n"}
+,{"stream_name":"stdout","time":65.66069815,"data":"2026-11-09T05:40:39Z $ env | grep -E '^UV_' ; /tmp/venv/bin/python -V; /tmp/venv/bin/python -m pip --version; ls /tmp/venv/lib/python3.12/site-packages | head -5\n"}
+,{"stream_name":"stdout","time":65.709273298,"data":"2026-11-09T05:40:39Z $ /tmp/venv/bin/python -c \"import torch, mace; c=torch.cuda.get_device_capability(); print(torch.__version__, torch.cuda.device_count(), c, f'sm_{c[0]}{c[1]}' in torch.cuda.get_arch_list())\"\n"}
+,{"stream_name":"stdout","time":72.116101284,"data":"2026-11-09T05:40:45Z torch check: 2.11.0+cu128 2 (7, 5) True\n"}
+,{"stream_name":"stdout","time":72.116281233,"data":"2026-11-09T05:40:45Z chain on GPU 0: [('relax', 'E_emb'), ('relax', 'E_elem')] (cap 39530 s)\n"}
+,{"stream_name":"stdout","time":72.116868264,"data":"2026-11-09T05:40:45Z chain on GPU 0: [('relax', 'E_emb_F')] (cap 39530 s)\n"}
+,{"stream_name":"stdout","time":72.117427875,"data":"2026-11-09T05:40:45Z chain on GPU 1: [('relax', 'E_ref')] (cap 39530 s)\n"}
+,{"stream_name":"stdout","time":72.117942608,"data":"2026-11-09T05:40:45Z chain on GPU 1: [('forces', 'E_emb'), ('forces', 'E_elem'), ('forces', 'E_emb_F'), ('forces', 'E_ref')] (cap 39530 s)\n"}
+,{"stream_name":"stdout","time":1873.240986615,"data":"2026-11-09T06:10:46Z progress {'E_emb': 52, 'E_elem': 1, 'E_emb_F': 34, 'E_ref': 53}\n"}
+,{"stream_name":"stdout","time":3674.512012883,"data":"2026-11-09T06:40:48Z progress {'E_emb': 52, 'E_elem': 37, 'E_emb_F': 43, 'E_ref': 75}\n"}
+,{"stream_name":"stdout","time":5475.817187229,"data":"2026-11-09T07:10:49Z progress {'E_emb': 52, 'E_elem': 43, 'E_emb_F': 46, 'E_ref': 80}\n"}
+,{"stream_name":"stdout","time":7277.066804065,"data":"2026-11-09T07:40:50Z progress {'E_emb': 52, 'E_elem': 46, 'E_emb_F': 51, 'E_ref': 82}\n"}
+,{"stream_name":"stdout","time":9078.133908616,"data":"2026-11-09T08:10:51Z progress {'E_emb': 52, 'E_elem': 51, 'E_emb_F': 51, 'E_ref': 83}\n"}
+,{"stream_name":"stdout","time":10878.92001935,"data":"2026-11-09T08:40:52Z progress {'E_emb': 52, 'E_elem': 52, 'E_emb_F': 52, 'E_ref': 85}\n"}
+,{"stream_name":"stdout","time":12679.724837443,"data":"2026-11-09T09:10:53Z progress {'E_emb': 52, 'E_elem': 52, 'E_emb_F': 52, 'E_ref': 87}\n"}
+,{"stream_name":"stdout","time":14480.525204106,"data":"2026-11-09T09:40:54Z progress {'E_emb': 52, 'E_elem': 52, 'E_emb_F': 52, 'E_ref': 91}\n"}
+,{"stream_name":"stdout","time":15201.255067526,"data":"2026-11-09T09:52:54Z EVAL_DONE [0, 0, 0, 0]\n"}
+,{"stream_name":"stderr","time":15204.141428699,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":15204.1414685,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":15204.7454516,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":15204.745475051,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":15206.504587268,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":15208.017012208,"data":"[NbConvertApp] Writing 299207 bytes to __results__.html\n"}
+]

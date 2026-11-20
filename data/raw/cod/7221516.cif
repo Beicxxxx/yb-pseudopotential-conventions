@@ -1,0 +1,71 @@
+#------------------------------------------------------------------------------
+#$Date: 2018-09-27 07:13:35 +0300 (Thu, 27 Sep 2018) $
+#$Revision: 211196 $
+#$URL: file:///home/coder/svn-repositories/_RELOADED_COD/cod-reloaded/cif/7/22/15/7221516.cif $
+#------------------------------------------------------------------------------
+#
+# This file is available in the Crystallography Open Database (COD),
+# http://www.crystallography.net/
+#
+# All data on this site have been placed in the public domain by the
+# contributors.
+#
+data_7221516
+loop_
+_publ_author_name
+'Strobel, S.'
+'Schleid, T.'
+_publ_section_title
+;
+ Muenzmetall-Lanthanid-Chalkogenide: II. Kupfer(I)-Lanthanid(III)-Sulfide
+ der Zusammensetzung Cu M S2 (M = Dy - Lu) im orthorhombischen B-Typ
+;
+_journal_name_full
+;
+Zeitschrift fuer Naturforschung, Teil B. Anorganische Chemie, Organische 
+Chemie (42,1987-)
+;
+_journal_page_first              15
+_journal_page_last               22
+_journal_volume                  62
+_journal_year                    2007
+_chemical_formula_sum            'Cu Dy S2'
+_space_group_IT_number           62
+_symmetry_space_group_name_Hall  '-P 2ac 2n'
+_symmetry_space_group_name_H-M   'P n m a'
+_cell_angle_alpha                90
+_cell_angle_beta                 90
+_cell_angle_gamma                90
+_cell_formula_units_Z            4
+_cell_length_a                   13.4251
+_cell_length_b                   3.9796
+_cell_length_c                   6.2743
+_cell_volume                     335.214
+_citation_journal_id_ASTM        ZNBSEN
+_cod_data_source_file            Strobel_ZNBSEN_2007_1187.cif
+_cod_data_source_block           Cu1Dy1S2
+_cod_original_cell_volume        335.2141
+_cod_original_formula_sum        'Cu1 Dy1 S2'
+_cod_database_code               7221516
+loop_
+_symmetry_equiv_pos_as_xyz
+x,y,z
+-x+1/2,-y,z+1/2
+x+1/2,-y+1/2,-z+1/2
+-x,y+1/2,-z
+-x,-y,-z
+x-1/2,y,-z-1/2
+-x-1/2,y-1/2,z-1/2
+x,-y-1/2,z
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+_atom_site_U_iso_or_equiv
+S2 S-2 0.2935 0.25 0.2308 1 0.0
+S1 S-2 0.4622 0.25 0.759 1 0.0
+Dy1 Dy+3 0.13466 0.25 0.49264 1 0.0
+Cu1 Cu+1 0.4478 0.25 0.3885 1 0.0

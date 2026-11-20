@@ -1,0 +1,31 @@
+{
+ "edit": "E_elem",
+ "level": "elem",
+ "loss": "huber",
+ "huber_delta": 0.01,
+ "w_E": 1.0,
+ "w_F": 100.0,
+ "best_epoch": 59,
+ "best_val_loss": 0.37660165678681734,
+ "start_val_loss": 0.5301900651039821,
+ "stop_reason": "early_stopping",
+ "hours": 5.832711553176244,
+ "n_train": 4597,
+ "n_val": 532,
+ "update_norms": {
+  "node_embedding.linear.weight": 6.986461162567139,
+  "products.0.symmetric_contractions.contractions.0.weights_max": 8.429079055786133,
+  "products.0.symmetric_contractions.contractions.0.weights.0": 5.817534923553467,
+  "products.0.symmetric_contractions.contractions.0.weights.1": 5.675338268280029,
+  "products.0.symmetric_contractions.contractions.1.weights_max": 8.634838104248047,
+  "products.0.symmetric_contractions.contractions.1.weights.0": 4.081812858581543,
+  "products.0.symmetric_contractions.contractions.1.weights.1": 1.9545191526412964,
+  "products.1.symmetric_contractions.contractions.0.weights_max": 2.4848806858062744,
+  "products.1.symmetric_contractions.contractions.0.weights.0": 3.2563085556030273,
+  "products.1.symmetric_contractions.contractions.0.weights.1": 4.859500885009766,
+  "interactions.0.skip_tp.weight": 59.06254959106445,
+  "interactions.1.skip_tp.weight": 59.14606475830078,
+  "atomic_energies_fn.atomic_energies": 0.5996050834655762
+ },
+ "seed": 20261106
+}

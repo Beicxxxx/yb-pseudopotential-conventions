@@ -1,0 +1,14 @@
+# Search results of SQL query from the Crystallography Open Database
+# Date and time performed: 2026-11-06T18:19:46+02:00
+# Query:
+# SELECT data.*
+# FROM
+#  data 
+# WHERE
+#  (status is null or status != 'retracted') and
+#  (formula LIKE '- O4 P Yb -' AND duplicateof IS NULL AND (status is NULL OR status != 'errors') AND (method is NULL OR method != 'theoretical'))
+# ORDER BY file asc
+file,a,siga,b,sigb,c,sigc,alpha,sigalpha,beta,sigbeta,gamma,siggamma,vol,sigvol,celltemp,sigcelltemp,diffrtemp,sigdiffrtemp,cellpressure,sigcellpressure,diffrpressure,sigdiffrpressure,thermalhist,pressurehist,compoundsource,nel,sg,sgHall,sgNumber,commonname,chemname,mineral,formula,calcformula,cellformula,Z,Zprime,acce_code,authors,title,journal,year,volume,issue,firstpage,lastpage,doi,method,radiation,wavelength,radType,radSymbol,Rall,Robs,Rref,wRall,wRobs,wRref,RFsqd,RI,gofall,gofobs,gofgt,gofref,duplicateof,optimal,status,flags,svnrevision,date,time,onhold
+"1529049","6.801","","6.801","","5.965","","90","","90","","90","","275.903","","","","","","","","","","","","","3","I 41/a m d :2","-I 4bd 2","141","","Yb (P O4)","","- O4 P Yb -","- O4 P Yb -","- O16 P4 Yb4 -","4","0.125","","Zhang, F.X.; Lang, M.; Ewing, R.C.; Wang, Z.W.; Lian, J.; Boatner, L.A.; Hu, J.","Pressure-induced zircon-type to scheelite-type phase transitions on Yb P O4 and Lu P O4","Journal of Solid State Chemistry","2008","181","","2633","2638","","","","","","","","","","","","","","","","","","","","","","has coordinates","176429","2020-10-21","18:00:00",""
+"1529050","4.491","","4.491","","10.352","","90","","90","","90","","208.79","","","","","","","","","","","","","3","I 41/a :2","-I 4ad","88","","Yb (P O4)","","- O4 P Yb -","- O4 P Yb -","- O16 P4 Yb4 -","4","0.25","","Zhang, F.X.; Lian, J.; Lang, M.; Hu, J.; Ewing, R.C.; Wang, Z.W.; Boatner, L.A.","Pressure-induced zircon-type to scheelite-type phase transitions on Yb P O4 and Lu P O4","Journal of Solid State Chemistry","2008","181","","2633","2638","","","","","","","","","","","","","","","","","","","","","","has coordinates","176429","2020-10-21","18:00:00",""
+"9001660","6.8093","","6.8093","","5.9639","","90","","90","","90","","276.526","","","","","","","","","","","","","3","I 41/a m d :2","-I 4bd 2","141","","","Xenotime-(Yb)","- O4 P Yb -","- O4 P Yb -","- O16 P4 Yb4 -","4","0.125","","Ni, Y.; Hughes, J. M.; Mariano, A. N.","Crystal chemistry of the monazite and xenotime structures Yb(PO4)","American Mineralogist","1995","80","","21","26","","","","","","","","","","","","","","","","","","","","","","has coordinates","291269","2024-04-18","16:14:42",""

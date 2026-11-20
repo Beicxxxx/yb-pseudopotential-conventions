@@ -1,0 +1,1034 @@
+{
+  "7252020": {
+    "set": "S_coord_candidates",
+    "parses": true,
+    "ordered": false,
+    "n_sites": 86,
+    "formula": "Yb2H26C18Cl6O25"
+  },
+  "7719600": {
+    "set": "S_coord_candidates",
+    "parses": true,
+    "ordered": false,
+    "n_sites": 288,
+    "formula": "Yb4H100.484C86.828N28O45.52"
+  },
+  "7718502": {
+    "set": "S_coord_candidates",
+    "parses": true,
+    "ordered": false,
+    "n_sites": 220,
+    "formula": "YbH24C12(ClO)3"
+  },
+  "8107462": {
+    "set": "S_coord_candidates",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 196,
+    "formula": "YbH39C42(NO7)2"
+  },
+  "7713219": {
+    "set": "S_coord_candidates",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 100,
+    "formula": "YbH8(C3O5)2"
+  },
+  "7713173": {
+    "set": "S_coord_candidates",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 236,
+    "formula": "YbH22C12(N3O5)3"
+  },
+  "7062646": {
+    "set": "S_coord_candidates",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 220,
+    "formula": "YbH21(C7O4)3"
+  },
+  "7245907": {
+    "set": "S_coord_candidates",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 146,
+    "formula": "YbH30C31N3O8"
+  },
+  "7708221": {
+    "set": "S_coord_candidates",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 112,
+    "formula": "YbC18(NO2)3"
+  },
+  "7708217": {
+    "set": "S_coord_candidates",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 188,
+    "formula": "YbC33N6O7"
+  },
+  "7060875": {
+    "set": "S_coord_candidates",
+    "parses": true,
+    "ordered": false,
+    "n_sites": 324,
+    "formula": "YbH24C36NO7"
+  },
+  "7127166": {
+    "set": "S_coord_candidates",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 138,
+    "formula": "YbH27C21(N3O7)2"
+  },
+  "7059753": {
+    "set": "S_coord_candidates",
+    "parses": true,
+    "ordered": false,
+    "n_sites": 76,
+    "formula": "YbH2C12(O3F2)3"
+  },
+  "7234025": {
+    "set": "S_coord_candidates",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 280,
+    "formula": "Yb2H8C12O13"
+  },
+  "7233094": {
+    "set": "S_coord_candidates",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 128,
+    "formula": "YbH20C22N11O10"
+  },
+  "7124119": {
+    "set": "S_coord_candidates",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 144,
+    "formula": "Yb3H22C28O19"
+  },
+  "4515069": {
+    "set": "S_coord_candidates",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 88,
+    "formula": "YbH15C7N8O13"
+  },
+  "7230463": {
+    "set": "S_coord_candidates",
+    "parses": true,
+    "ordered": false,
+    "n_sites": 232,
+    "formula": "Yb2Fe3H42C40O17"
+  },
+  "7228054": {
+    "set": "S_coord_candidates",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 84,
+    "formula": "YbH5(C3O2)3"
+  },
+  "7044667": {
+    "set": "S_coord_candidates",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 120,
+    "formula": "YbH11C7SO10"
+  },
+  "7044657": {
+    "set": "S_coord_candidates",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 212,
+    "formula": "YbH23C7(SO10)2"
+  },
+  "7044210": {
+    "set": "S_coord_candidates",
+    "parses": true,
+    "ordered": false,
+    "n_sites": 180,
+    "formula": "YbH14C14(NO4)3"
+  },
+  "7042733": {
+    "set": "S_coord_candidates",
+    "parses": true,
+    "ordered": false,
+    "n_sites": 320,
+    "formula": "YbH74C64(NO)3"
+  },
+  "7042410": {
+    "set": "S_coord_candidates",
+    "parses": true,
+    "ordered": false,
+    "n_sites": 156,
+    "formula": "Yb4H16C47.56O32F24.024"
+  },
+  "7225096": {
+    "set": "S_coord_candidates",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 204,
+    "formula": "YbH40C52N2O7"
+  },
+  "7225054": {
+    "set": "S_coord_candidates",
+    "parses": true,
+    "ordered": false,
+    "n_sites": 258,
+    "formula": "Yb2H88C132N18O17"
+  },
+  "7224721": {
+    "set": "S_coord_candidates",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 272,
+    "formula": "YbH29C27N2O9"
+  },
+  "7055458": {
+    "set": "S_coord_candidates",
+    "parses": true,
+    "ordered": false,
+    "n_sites": 140,
+    "formula": "Yb4H54C28N8O43"
+  },
+  "7040487": {
+    "set": "S_coord_candidates",
+    "parses": true,
+    "ordered": false,
+    "n_sites": 78,
+    "formula": "YbH7C16SO13"
+  },
+  "4348093": {
+    "set": "S_coord_candidates",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 96,
+    "formula": "YbH9C4(NO4)2"
+  },
+  "7223448": {
+    "set": "S_coord_candidates",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 274,
+    "formula": "YbH57C60N8O11"
+  },
+  "7220267": {
+    "set": "S_coord_candidates",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 174,
+    "formula": "Yb2H26C42N4O13"
+  },
+  "1537842": {
+    "set": "S_exp",
+    "label": "Ln2O3_C-type:La",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 80,
+    "formula": "La2O3"
+  },
+  "1537846": {
+    "set": "S_exp",
+    "label": "Ln2O3_C-type:Nd",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 80,
+    "formula": "Nd2O3"
+  },
+  "1537836": {
+    "set": "S_exp",
+    "label": "Ln2O3_C-type:Sm",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 80,
+    "formula": "Sm2O3"
+  },
+  "2300536": {
+    "set": "S_exp",
+    "label": "Ln2O3_C-type:Eu",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 80,
+    "formula": "Eu2O3"
+  },
+  "4004084": {
+    "set": "S_exp",
+    "label": "Ln2O3_C-type:Gd",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 80,
+    "formula": "Gd2O3"
+  },
+  "1537837": {
+    "set": "S_exp",
+    "label": "Ln2O3_C-type:Tb",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 80,
+    "formula": "Tb2O3"
+  },
+  "1539592": {
+    "set": "S_exp",
+    "label": "Ln2O3_C-type:Dy",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 80,
+    "formula": "Dy2O3"
+  },
+  "2101512": {
+    "set": "S_exp",
+    "label": "Ln2O3_C-type:Ho",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 80,
+    "formula": "Ho2O3"
+  },
+  "2300531": {
+    "set": "S_exp",
+    "label": "Ln2O3_C-type:Er",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 80,
+    "formula": "Er2O3"
+  },
+  "1520870": {
+    "set": "S_exp",
+    "label": "Ln2O3_C-type:Tm",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 80,
+    "formula": "Tm2O3"
+  },
+  "2300542": {
+    "set": "S_pair",
+    "label": "O:Yb(III)",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 80,
+    "formula": "Yb2O3"
+  },
+  "1537844": {
+    "set": "S_exp",
+    "label": "Ln2O3_C-type:Lu",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 80,
+    "formula": "Lu2O3"
+  },
+  "1008933": {
+    "set": "S_exp",
+    "label": "LnPO4_xenotime:Tb",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 24,
+    "formula": "TbPO4"
+  },
+  "9001656": {
+    "set": "S_exp",
+    "label": "LnPO4_xenotime:Dy",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 24,
+    "formula": "DyPO4"
+  },
+  "9001657": {
+    "set": "S_exp",
+    "label": "LnPO4_xenotime:Ho",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 24,
+    "formula": "HoPO4"
+  },
+  "9001658": {
+    "set": "S_exp",
+    "label": "LnPO4_xenotime:Er",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 24,
+    "formula": "ErPO4"
+  },
+  "9001659": {
+    "set": "S_exp",
+    "label": "LnPO4_xenotime:Tm",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 24,
+    "formula": "TmPO4"
+  },
+  "1529049": {
+    "set": "S_exp",
+    "label": "LnPO4_xenotime:Yb",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 24,
+    "formula": "YbPO4"
+  },
+  "9013507": {
+    "set": "S_exp",
+    "label": "LnPO4_xenotime:Lu",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 24,
+    "formula": "LuPO4"
+  },
+  "9016426": {
+    "set": "S_exp",
+    "label": "LnVO4_zircon:Ce",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 24,
+    "formula": "CeVO4"
+  },
+  "1527828": {
+    "set": "S_exp",
+    "label": "LnVO4_zircon:Pr",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 24,
+    "formula": "PrVO4"
+  },
+  "1527827": {
+    "set": "S_exp",
+    "label": "LnVO4_zircon:Nd",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 24,
+    "formula": "NdVO4"
+  },
+  "1527826": {
+    "set": "S_exp",
+    "label": "LnVO4_zircon:Sm",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 24,
+    "formula": "SmVO4"
+  },
+  "1527825": {
+    "set": "S_exp",
+    "label": "LnVO4_zircon:Eu",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 24,
+    "formula": "EuVO4"
+  },
+  "4341676": {
+    "set": "S_exp",
+    "label": "LnVO4_zircon:Gd",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 24,
+    "formula": "GdVO4"
+  },
+  "1526059": {
+    "set": "S_exp",
+    "label": "LnVO4_zircon:Tb",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 24,
+    "formula": "TbVO4"
+  },
+  "1526060": {
+    "set": "S_exp",
+    "label": "LnVO4_zircon:Dy",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 24,
+    "formula": "DyVO4"
+  },
+  "1526061": {
+    "set": "S_exp",
+    "label": "LnVO4_zircon:Ho",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 24,
+    "formula": "HoVO4"
+  },
+  "1527109": {
+    "set": "S_exp",
+    "label": "LnVO4_zircon:Er",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 24,
+    "formula": "ErVO4"
+  },
+  "1527819": {
+    "set": "S_exp",
+    "label": "LnVO4_zircon:Tm",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 24,
+    "formula": "TmVO4"
+  },
+  "1527818": {
+    "set": "S_exp",
+    "label": "LnVO4_zircon:Yb",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 24,
+    "formula": "YbVO4"
+  },
+  "9013518": {
+    "set": "S_exp",
+    "label": "LnVO4_zircon:Lu",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 24,
+    "formula": "LuVO4"
+  },
+  "2002745": {
+    "set": "S_held",
+    "label": "Ba17Yb16Zn8Pt4O57",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 204,
+    "formula": "Ba17Yb16Zn8Pt4O57"
+  },
+  "2002601": {
+    "set": "S_held",
+    "label": "Ba3Yb2Y2O9",
+    "parses": true,
+    "ordered": false,
+    "n_sites": 48,
+    "formula": "Ba9Yb6.03Y5.97O27"
+  },
+  "2002730": {
+    "set": "S_held",
+    "label": "Ba3YbRu2O9",
+    "parses": true,
+    "ordered": false,
+    "n_sites": 48,
+    "formula": "Ba3YbRu2O9"
+  },
+  "1534931": {
+    "set": "S_held",
+    "label": "Ba4Yb3F17",
+    "parses": true,
+    "ordered": false,
+    "n_sites": 159,
+    "formula": "Ba24Yb18F101.9988"
+  },
+  "2002474": {
+    "set": "S_held",
+    "label": "BaCa2Yb5Sc5O18",
+    "parses": true,
+    "ordered": false,
+    "n_sites": 64,
+    "formula": "Ba2Ca4.0002Yb9.999Sc10.0008O36"
+  },
+  "1532776": {
+    "set": "S_held",
+    "label": "BaSrYb4O8",
+    "parses": true,
+    "ordered": false,
+    "n_sites": 28,
+    "formula": "BaSrYb4O8"
+  },
+  "2002883": {
+    "set": "S_held",
+    "label": "BaYb2(MoO4)4",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 92,
+    "formula": "BaYb2(MoO4)4"
+  },
+  "1006163": {
+    "set": "S_held",
+    "label": "BaYb2CoO5",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 36,
+    "formula": "BaYb2CoO5"
+  },
+  "1006056": {
+    "set": "S_held",
+    "label": "BaYb2CuO5",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 36,
+    "formula": "BaYb2CuO5"
+  },
+  "1534643": {
+    "set": "S_held",
+    "label": "Ca26Yb5F67",
+    "parses": true,
+    "ordered": false,
+    "n_sites": 297,
+    "formula": "Ca77.9988Yb15.0012F201"
+  },
+  "4030190": {
+    "set": "S_held",
+    "label": "Ca2YbF7",
+    "parses": true,
+    "ordered": false,
+    "n_sites": 110,
+    "formula": "Ca19.948Yb10.052F71.996"
+  },
+  "1525644": {
+    "set": "S_held",
+    "label": "Ca9YbV7O28",
+    "parses": true,
+    "ordered": false,
+    "n_sites": 270,
+    "formula": "Ca53.988Yb6.012V42O168"
+  },
+  "2002245": {
+    "set": "S_held",
+    "label": "CaYb2O4",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 28,
+    "formula": "CaYb2O4"
+  },
+  "2012800": {
+    "set": "S_held",
+    "label": "CsK2Yb(PO4)2",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 14,
+    "formula": "CsK2Yb(PO4)2"
+  },
+  "1008349": {
+    "set": "S_held",
+    "label": "CsYb3F10",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 56,
+    "formula": "CsYb3F10"
+  },
+  "1008347": {
+    "set": "S_held",
+    "label": "CsYb4F13",
+    "parses": true,
+    "ordered": false,
+    "n_sites": 56,
+    "formula": "CsYb4F13"
+  },
+  "8104441": {
+    "set": "S_held",
+    "label": "CsYbP2O7",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 44,
+    "formula": "CsYbP2O7"
+  },
+  "2103457": {
+    "set": "S_held",
+    "label": "K2YbTi(PO4)3",
+    "parses": true,
+    "ordered": false,
+    "n_sites": 76,
+    "formula": "K2YbTi(PO4)3"
+  },
+  "4331326": {
+    "set": "S_held",
+    "label": "K3YbV2O8",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 14,
+    "formula": "K3YbV2O8"
+  },
+  "1532946": {
+    "set": "S_held",
+    "label": "K5Yb(MoO4)4",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 104,
+    "formula": "K5Yb(MoO4)4"
+  },
+  "1541077": {
+    "set": "S_held",
+    "label": "KYb(PO3)4",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 72,
+    "formula": "KYb(PO3)4"
+  },
+  "2300099": {
+    "set": "S_held",
+    "label": "KYb(WO4)2",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 48,
+    "formula": "KYb(WO4)2"
+  },
+  "7020658": {
+    "set": "S_held",
+    "label": "KYbF4",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 108,
+    "formula": "KYbF4"
+  },
+  "2212297": {
+    "set": "S_held",
+    "label": "KYbP2O7",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 44,
+    "formula": "KYbP2O7"
+  },
+  "2002289": {
+    "set": "S_held",
+    "label": "LaYbO3",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 20,
+    "formula": "LaYbO3"
+  },
+  "1527650": {
+    "set": "S_held",
+    "label": "LiYb(WO4)2",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 24,
+    "formula": "LiYb(WO4)2"
+  },
+  "4344179": {
+    "set": "S_held",
+    "label": "LiYbF4",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 24,
+    "formula": "LiYbF4"
+  },
+  "1536795": {
+    "set": "S_held",
+    "label": "Na2YbCdF7",
+    "parses": true,
+    "ordered": false,
+    "n_sites": 12,
+    "formula": "Na2YbCdF7"
+  },
+  "7704458": {
+    "set": "S_held",
+    "label": "Na5Yb(WO4)4",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 104,
+    "formula": "Na5Yb(WO4)4"
+  },
+  "1008701": {
+    "set": "S_held",
+    "label": "NaLiYb2F8",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 48,
+    "formula": "NaLiYb2F8"
+  },
+  "1562384": {
+    "set": "S_held",
+    "label": "NaYbCoWO6",
+    "parses": true,
+    "ordered": false,
+    "n_sites": 20,
+    "formula": "NaYbCoWO6"
+  },
+  "4003583": {
+    "set": "S_held",
+    "label": "NaYbNiWO6",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 20,
+    "formula": "NaYbNiWO6"
+  },
+  "8100233": {
+    "set": "S_held",
+    "label": "NaYbP2O7",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 44,
+    "formula": "NaYbP2O7"
+  },
+  "2014608": {
+    "set": "S_held",
+    "label": "Rb2YbTi(PO4)3",
+    "parses": true,
+    "ordered": false,
+    "n_sites": 76,
+    "formula": "Rb8Yb4.0004Ti3.9996P12O48"
+  },
+  "4003833": {
+    "set": "S_held",
+    "label": "Rb3Yb(PO4)2",
+    "parses": true,
+    "ordered": false,
+    "n_sites": 18,
+    "formula": "Rb3Yb1P2O7.9998"
+  },
+  "2237250": {
+    "set": "S_held",
+    "label": "RbYb(PO3)4",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 72,
+    "formula": "RbYb(PO3)4"
+  },
+  "2002222": {
+    "set": "S_held",
+    "label": "SrCa2Yb10O18",
+    "parses": true,
+    "ordered": false,
+    "n_sites": 62,
+    "formula": "Sr2Ca4.0002Yb19.9998O36"
+  },
+  "2002244": {
+    "set": "S_held",
+    "label": "SrYb2O4",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 28,
+    "formula": "SrYb2O4"
+  },
+  "1534594": {
+    "set": "S_held",
+    "label": "Yb(PO3)3",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 312,
+    "formula": "Yb(PO3)3"
+  },
+  "1536578": {
+    "set": "S_held",
+    "label": "Yb(ReO4)3",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 32,
+    "formula": "Yb(ReO4)3"
+  },
+  "1006087": {
+    "set": "S_held",
+    "label": "Yb2Cu2O5",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 36,
+    "formula": "Yb2Cu2O5"
+  },
+  "1533440": {
+    "set": "S_held",
+    "label": "Yb2MoO6",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 72,
+    "formula": "Yb2MoO6"
+  },
+  "1549366": {
+    "set": "S_held",
+    "label": "Yb2Ti2O7",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 88,
+    "formula": "Yb2Ti2O7"
+  },
+  "4312145": {
+    "set": "S_held",
+    "label": "Yb3Al5O12",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 160,
+    "formula": "Yb3Al5O12"
+  },
+  "1550173": {
+    "set": "S_held",
+    "label": "Yb3ReO7",
+    "parses": true,
+    "ordered": false,
+    "n_sites": 12,
+    "formula": "Yb3ReO7"
+  },
+  "1510409": {
+    "set": "S_held",
+    "label": "YbAu2F9",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 144,
+    "formula": "YbAu2F9"
+  },
+  "7221405": {
+    "set": "S_held",
+    "label": "YbCoO3",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 20,
+    "formula": "YbCoO3"
+  },
+  "2002747": {
+    "set": "S_held",
+    "label": "YbCu(MoO4)2",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 96,
+    "formula": "YbCu(MoO4)2"
+  },
+  "2002528": {
+    "set": "S_held",
+    "label": "YbCu(WO4)2",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 24,
+    "formula": "YbCu(WO4)2"
+  },
+  "2002671": {
+    "set": "S_held",
+    "label": "YbCu2(MoO4)3",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 36,
+    "formula": "YbCu2(MoO4)3"
+  },
+  "4336933": {
+    "set": "S_held",
+    "label": "YbFe4(CuO4)3",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 40,
+    "formula": "YbFe4(CuO4)3"
+  },
+  "2107089": {
+    "set": "S_held",
+    "label": "YbFeO3",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 20,
+    "formula": "YbFeO3"
+  },
+  "1531549": {
+    "set": "S_held",
+    "label": "YbMn2O5",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 32,
+    "formula": "YbMn2O5"
+  },
+  "2300163": {
+    "set": "S_held",
+    "label": "YbMnO3",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 30,
+    "formula": "YbMnO3"
+  },
+  "7222342": {
+    "set": "S_held",
+    "label": "YbVO3",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 20,
+    "formula": "YbVO3"
+  },
+  "1539725": {
+    "set": "S_II",
+    "label": "Te Yb",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 8,
+    "formula": "YbTe"
+  },
+  "1534244": {
+    "set": "S_II",
+    "label": "Cl2 Yb",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 24,
+    "formula": "YbCl2"
+  },
+  "1534245": {
+    "set": "S_II",
+    "label": "Br2 Yb",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 6,
+    "formula": "YbBr2"
+  },
+  "1010545": {
+    "set": "S_II",
+    "label": "I2 Yb",
+    "parses": false,
+    "ordered": false,
+    "n_sites": 0,
+    "error": "ValueError: Invalid CIF file with no structures!"
+  },
+  "1538847": {
+    "set": "S_II",
+    "label": "H2 Yb",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 12,
+    "formula": "YbH2"
+  },
+  "9008633": {
+    "set": "S_II",
+    "label": "Eu O",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 8,
+    "formula": "EuO"
+  },
+  "1520921": {
+    "set": "S_II",
+    "label": "Eu S",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 24,
+    "formula": "EuS"
+  },
+  "9009013": {
+    "set": "S_II",
+    "label": "Eu F2",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 12,
+    "formula": "EuF2"
+  },
+  "1532778": {
+    "set": "S_II",
+    "label": "F3 Yb",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 16,
+    "formula": "YbF3"
+  },
+  "9008772": {
+    "set": "S_pair",
+    "label": "O:Yb(II)",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 8,
+    "formula": "YbO"
+  },
+  "1538573": {
+    "set": "S_pair",
+    "label": "S:Yb(II)",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 8,
+    "formula": "YbS"
+  },
+  "2009444": {
+    "set": "S_pair",
+    "label": "S:Yb(III)",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 10,
+    "formula": "Yb2S3"
+  },
+  "1539487": {
+    "set": "S_pair",
+    "label": "Se:Yb(II)",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 8,
+    "formula": "YbSe"
+  },
+  "9007953": {
+    "set": "S_pair",
+    "label": "Se:Yb(III)",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 80,
+    "formula": "Yb2Se3"
+  }
+}

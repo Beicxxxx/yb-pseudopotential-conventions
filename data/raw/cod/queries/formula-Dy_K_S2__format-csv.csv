@@ -1,0 +1,12 @@
+# Search results of SQL query from the Crystallography Open Database
+# Date and time performed: 2026-11-11T19:14:08+02:00
+# Query:
+# SELECT data.*
+# FROM
+#  data 
+# WHERE
+#  (status is null or status != 'retracted') and
+#  (formula LIKE '- Dy K S2 -' AND duplicateof IS NULL AND (status is NULL OR status != 'errors') AND (method is NULL OR method != 'theoretical'))
+# ORDER BY file asc
+file,a,siga,b,sigb,c,sigc,alpha,sigalpha,beta,sigbeta,gamma,siggamma,vol,sigvol,celltemp,sigcelltemp,diffrtemp,sigdiffrtemp,cellpressure,sigcellpressure,diffrpressure,sigdiffrpressure,thermalhist,pressurehist,compoundsource,nel,sg,sgHall,sgNumber,commonname,chemname,mineral,formula,calcformula,cellformula,Z,Zprime,acce_code,authors,title,journal,year,volume,issue,firstpage,lastpage,doi,method,radiation,wavelength,radType,radSymbol,Rall,Robs,Rref,wRall,wRobs,wRref,RFsqd,RI,gofall,gofobs,gofgt,gofref,duplicateof,optimal,status,flags,svnrevision,date,time,onhold
+"2020012","4.0315","0.0011","4.0315","0.0011","21.89","0.005","90","","90","","120","","308.11","0.14","293.5","0.6","293.5","","","","","","","","","3","R -3 m :H","-R 3 2""","166","","Potassium dysprosium sulfide","","- Dy K S2 -","- Dy K S2 -","- Dy3 K3 S6 -","3","0.0833333","FA3364","Havlák, Lubomír; Fábry, Jan; Henriques, Margarida; Dušek, Michal","Structure determination of KScS~2~, RbScS~2~ and KLnS~2~ (Ln = Nd, Sm, Tb, Dy, Ho, Er, Tm and Yb) and crystal‒chemical discussion","Acta Crystallographica Section C","2015","71","7","623","630","10.1107/S2053229615011833","","","0.71073","MoKα","","0.0519","0.0516","","","0.105","0.105","","","","","","2.32","","","","has coordinates,has Fobs","176429","2020-10-21","18:00:00",""

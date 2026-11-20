@@ -1,0 +1,79 @@
+\section{Discussion}\label{sec:discussion}
+
+Across the tested model pairs, the Yb bond lengths of the foundation potentials follow the pseudopotential
+convention of the training labels rather than the valence of the compound. In four model families, models trained on
+\Ybtwo{} labels make Yb(III) bonds about 0.08~\AA{} too long, an excess already present in the \Ybtwo{} DFT
+structures of three oxide series; in six of seven compounds, DFT relaxations that differ only in the Yb potential
+(divalent against trivalent 4f-in-core potential, Quantum ESPRESSO) shorten the Yb--anion distance by 0.79 to 1.14 times
+the \MMP{} minus \MOMAT{} difference. In MACE the lattice is also softer. The OMat24-trained models are closer to
+experiment for Yb(III) compounds and the MPtrj-trained models for Yb(II) compounds (\MMP{} for all 16), so each
+convention is closer to experiment for one valence class (Section~\ref{sec:valence}). Two further read-outs agree: in
+13 Yb coordination compounds the MPtrj-trained MACE model is 0.14~\AA{} too long and the OMat24-trained one
+0.01~\AA{}, and divalent Sm and Tm bonds are 0.11 to 0.17~\AA{} too short in every model, consistent with the
+trivalent frozen-core potentials of both databases, whereas for Yb only the OMat24 labels use one. \MMPA{}, trained on MPtrj (\Ybtwo) and sAlex
+(plain \Ybplain) labels, follows the \Ybtwo{} model on Yb(III) compounds, and models that saw \Ybthree{} in pretraining
+return to \Ybtwo{} behaviour after fine-tuning on MPtrj and sAlex labels, in line with the energy-level result of
+Chakma et al.\ \cite{chakma2026}. Whether a model can follow the valence when its labels are accurate for both
+classes remains untested, because none of the tested models was trained on such labels.
+
+Training only Yb-specific weights on \Ybthree{} labels repairs the Yb(III) bonds in three models and leaves the
+predictions for Yb-free structures exactly unchanged. A per-element energy constant, the usual repair for incompatible
+labels \cite{wang2021mp2020,rhodes2025orbv3}, changes no force and therefore no relaxed geometry. The repair has a
+cost. With labels of one convention, every edit that removed most of the Yb(III) excess also moved some Yb(II)
+compounds by more than 0.02~\AA{}, and how many, and how far, depended on the edited weights, the model and the edit
+data. The \MMP{} row left 8 of the 16 in place and the Yb(II) error near that of its parent; edits of more weights or
+of the other two models left at most three in place; the edits of more weights, the \MMPA{} row and the joint Nequix
+edit raised the Yb(II) error to 0.09 to 0.29~\AA{} on the original seven compounds, against 0.125~\AA{} for the
+\Ybthree{}-trained model. Trained on \Ybtwo{} labels in the other direction, the row of \MOMAT{} puts back 0.47 of the excess and
+lengthens held-out Yb(III) bonds. The row is one sufficient site among several, since three other Yb-indexed groups of
+\MMP{} remove 72 to 82~\% of the excess, and a trained row did not carry over between the two MACE models.
+
+Fine-tuning all weights on the same frames, the route that Caucci et al.\ \cite{caucci2026} take for f-electron
+physics, is better on some measures and worse on others. Its removed fraction of the excess (0.83 over three runs, and 0.95 and 1.04 in single runs of two other
+protocols) does not separate it from the row edit. It raises the force error on Yb-free
+structures: by 344 and 252~\mevA{} without replay and by 42~\mevA{} with replay, over the 2,573 Yb-free frames of
+\Sprobe{} (67~\mevA{} on the 257 held-out replay frames). It fits the forces on Yb atoms of the rattled test frames of
+\Sedit{} far better (314 to 478~\mevA{} against 1,219 to 1,275 for the row edit, five runs, and 1,092 for the parent) and, in the
+one run with replay, the energies (220 against 341~\mevatom{} for the row edit). These rattled-frame errors diagnose
+how well a model fits the labels; they do not measure relaxed bond lengths. The row edit keeps Yb-free predictions
+exactly and Yb(II) geometries closer to experiment (MAE 0.029 against 0.229~\AA{} on the original seven compounds,
+0.052 against 0.111~\AA{} on the nine further ones). Neither route is better on every measure. Multi-fidelity and
+multi-task models condition every atom on a dataset label \cite{kim2024sevennetmf,wood2025uma}, and layer-wise
+freezing restricts fine-tuning by depth \cite{radova2025}; the restriction here is by element.
+
+Dataset builders should record the pseudopotential of every element and expose it to users. OMat24 changed the
+pseudopotential of 28 elements relative to the Materials Project defaults \cite{barrosoluque2024omat24}. Elements
+with two common pseudopotential treatments, such as Yb, Eu, Ce and Sm, deserve the same check; Ce and Eu, whose
+pseudopotential version differs between the label sources, already deviate in some pairs of the LnVO$_4$ series
+(Fig.~\ref{fig:fingerprint}). Consistent labels are preferable to a repair after training, and any repair must be
+checked on both valence classes. Until labels are consistent, the valence class of the compound decides which
+published model to trust for relaxed Yb--X bond lengths of the tested compounds: an
+OMat24-trained potential for Yb(III) and an MPtrj-trained potential for Yb(II).
+
+Fine-tuning or retraining is the better route in some cases, and the edit is not needed in others. For Yb(II)-rich
+systems the unedited MPtrj-trained model already has a Yb(II) MAE of 0.032 and 0.040~\AA{} on the two sets, and
+fine-tuning on \Ybthree{} labels is not better there. Where the forces on Yb atoms far from equilibrium or the
+energies matter, fine-tuning lowers the errors more, at the price of changed predictions for Yb-free structures. With
+100 training parents or fewer, both routes vary strongly between runs (the row edit with 10 parents removes 0.36 to
+1.16 of the excess), and several runs reached their best validation loss within the first three epochs, so a repair
+from so few frames needs a check on compounds of both classes that are absent from the edit data.
+
+Only bond lengths and near-equilibrium properties are tested. The reaction energies have no DFT reference, and
+the row edit leaves an energy residual of 341~\mevatom{} against OMat24 labels on the test split of \Sedit.
+The same-structure DFT test uses one functional, one pseudopotential library whose two Yb potentials also
+differ in some projector settings, and seven compounds chosen after the model read-outs, five of them rock-salt
+binaries; the YbN pair uses Gaussian and the other calculations Marzari--Vanderbilt smearing. It shows that
+a frozen-core choice of this kind moves Yb--anion distances by about the amount that separates the two models, not
+that the VASP \Ybtwo{} and \Ybthree{} potentials behind the training labels do so by the same amount. The plain \Ybplain{} pseudopotential of the sAlex data, the second dataset of
+\MMPA{}, is documented for the current Alexandria release and assumed for the snapshot that sAlex uses.
+
+The edits were read on three oxide series with several runs each and on six strict and two minimal non-oxide
+Yb(III) series with one run per edit; 36 of the 38 held-out Yb(III) compounds of \MMP{} are oxides or fluorides. The 16 Yb(II) compounds are
+halides, chalcogenides, a hydride, an amide, a boride, pnictides and a Chevrel phase; four of the evaluation compounds
+have frames of the same composition in the edit data; the coordination compounds are read out for the three MACE
+models only (13 of 20 converged in two models), not for the edited models; the shortening by trivalent frozen-core
+potentials rests on four Sm and Tm compounds of one structure type (rock salt) and has no DFT calculation of our own for Sm and Tm; and
+the experimental structures are mostly older refinements. All edits were trained on labels of one convention; an edit
+trained on labels that are accurate for both valence classes was not tested. Three parent models were edited, two MACE models
+whose interaction blocks differ and one Nequix model, with one optimiser protocol, and the spread over seeds (0.947 to 0.966) is smaller than the spread over resampled training
+parents (0.946 to 1.050).

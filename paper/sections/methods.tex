@@ -1,0 +1,495 @@
+\section{Methods}\label{sec:methods}
+
+\subsection{Conventions and models}\label{sec:models}
+
+\begin{table}[!ht]
+\centering
+\caption{\textbf{The three MACE models and the Yb convention of their training labels.} All three are the
+``medium'' models. \MMPA{} and \MOMAT{} have the same architecture; \MMP{} differs from them in parts of the
+architecture (see below). For \MMPA, the plain \Ybplain{} pseudopotential is confirmed
+for the current Alexandria PBE release and assumed for the snapshot used by sAlex.}
+\label{tab:models}
+\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{llll}
+\toprule
+Name & Model & Training labels (PBE, PBE$+U$) & Yb pseudopotential \\
+\midrule
+\MMP & MACE-MP-0 & MPtrj 2022.9 & \Ybtwo: 4f$^{14}$ in the core \\
+\MMPA & MACE-MPA-0 & MPtrj + sAlex & \Ybtwo{} (MPtrj) and \Ybplain{} (sAlex; assumed) \\
+\MOMAT & MACE-OMAT-0 & OMat24 & \Ybthree: 4f$^{13}$ in the core \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The three MACE models listed in Table~\ref{tab:models} \cite{batatia2023macemp,mace_foundations} follow the MACE
+architecture \cite{batatia2022mace}. As confirmed by the downloaded weights, each has a cutoff of 6~\AA, two
+interaction layers, hidden features of 128x0e+128x1o in the first layer and 128x0e in the second, spherical
+harmonics up to degree 3, the same symmetric contractions in the product blocks and 89 elements. \MMPA{} and \MOMAT{}
+have an identical architecture (9,063,204 parameters each): their interaction blocks apply a learned density
+normalisation, a pair-repulsion term of the ZBL form is added to the energy, and the radial basis takes a transformed
+interatomic distance. \MMP{} (4,688,656 parameters) has none of these three, and the skip
+tensor product of its first layer has a quarter of the Yb-indexed weights (16,384 against 65,536). \MMPA{} against \MOMAT{} therefore compares labels in one
+architecture, whereas \MMP{} against \MOMAT{} compares labels together with these changes of the architecture. MACE performs
+inference in double precision.
+
+OMat24 changed the pseudopotential of 28 elements relative to the Materials Project settings
+\cite{barrosoluque2024omat24}. Among the lanthanides, La, Pr, Nd, Pm, Sm, Tb, Dy, Ho, Er, Tm and Lu share the
+same pseudopotential in both datasets. We call them the clean lanthanides. Yb changed its pseudopotential label
+(from \Ybtwo{} to \Ybthree), whereas Ce, Eu and Gd kept their label and changed to a newer version.
+
+Three further pairs of models replicate the comparison in other model families: eqV2-S
+\cite{barrosoluque2024omat24,liao2023equiformerv2}, Nequix (\texttt{nequix-mp-1} and \texttt{nequix-omat-1})
+\cite{koker2025nequix,koker2026pft} and SevenNet (\texttt{7net-l3i5} and \texttt{7net-omat}, distributed with
+the SevenNet code \cite{park2024sevennet}). With the MACE pairs \MMP--\MOMAT{} and \MMPA--\MOMAT{} they give
+five checkpoint pairs in four model families. In each further pair, one model is trained on MPtrj only
+and one on OMat24 only; in the SevenNet pair, the two models also differ in size, cutoff and hyperparameters, so
+that pair is a descriptive comparison. eqV2-S,
+Nequix and SevenNet run in their native single precision. The Supplementary Information names every checkpoint.
+
+\subsection{Structure sets}\label{sec:sets}
+
+The Crystallography Open Database (COD) \cite{cod_api,grazulis2012cod} provides all experimental structures; it
+dedicates its data to the public domain (CC0 1.0). To qualify, an entry must report no non-ambient temperature or
+pressure and no $R$ factor above 0.07.
+
+\begin{itemize}
+\item \Sexp: 32 structures organised into three isostructural lanthanide series, each requiring entries for
+Yb, Tm and Lu and at least five lanthanides in total. The series comprise C-type Ln$_2$O$_3$ (12 members),
+xenotime LnPO$_4$ (7) and zircon LnVO$_4$ (13).
+\item \Spair: three anion-matched pairs that each couple a Yb(II) compound with a Yb(III) compound. The pairs
+consist of YbO and Yb$_2$O$_3$, YbS and Yb$_2$S$_3$, and YbSe and Yb$_2$Se$_3$.
+\item \SII: YbTe, YbCl$_2$, YbBr$_2$, YbH$_2$, EuO, EuS, EuF$_2$ and the trivalent YbF$_3$.
+\item \Sheld: 39 fully ordered Yb(III) compounds (oxides, fluorides and phosphates) with compositions that do
+not appear among Materials Project materials.
+\item \Svalence: all 52 Yb compounds assembled from the preceding sets, partitioned into 7 Yb(II) and 45
+Yb(III) structures. This trivalent subset combines 3 structures from \Sexp, 2 additional compounds from
+\Spair, YbF$_3$ from \SII{} and 39 systems from \Sheld. The seven Yb(II) compounds are YbO, YbS, YbSe, YbTe,
+YbCl$_2$, YbBr$_2$ and YbH$_2$; we call them the original Yb(II) compounds.
+\item Non-oxide series: 103 structures in 11 isostructural lanthanide series whose compounds contain no O, C or
+H, so that the first shell of the lanthanide holds no oxygen. Six strict series have a Yb(III) member:
+NaLnS$_2$, KLnS$_2$ and RbLnS$_2$ ($R\bar{3}m$), CuLnS$_2$ ($Pnma$), CsCu$_3$Ln$_2$Se$_5$ ($Cmcm$) and rock-salt
+LnN. Two minimal series have a Yb(III) member: corundum-type Ln$_2$S$_3$ and LnF(AuF$_4$)$_2$ ($Pbcn$). In the
+rock-salt series LnSe and LnTe (strict) and LnS (relaxed), the Yb member is Yb(II). These three Yb members are
+the COD entries of YbSe, YbTe and YbS, which are also original Yb(II) compounds, so the series are not
+independent of them.
+\item The nine further Yb(II) compounds: an oxychloride, an amide, a boride, five Zintl pnictides and a Chevrel
+phase (Supplementary Table~\ref{S-si:tab:yb2}). Together with the original Yb(II) compounds they make 16.
+\item \Scoord: 20 Yb coordination compounds containing Yb, C and O (at most five elements and 300 atoms per
+cell, fully ordered, room temperature, $R \le 0.07$).
+\item \SMOF: eight Yb-free lanthanide metal--organic frameworks (La to Tb) \cite{guo2013}, forming the
+collateral set.
+\end{itemize}
+
+\emph{Series selection.} The entry filter and the rule of one entry per lanthanide (an entry that reports $R$,
+then the most recent year, then the highest COD ID) are those of \Sexp; a series is one formula type in one space
+group. Four rules are added: the CIF parses with fully occupied sites (otherwise the next-ranked entry is used);
+every member matches the Yb member under the structure matcher of pymatgen (length tolerance 0.2, site tolerance
+0.3, angle tolerance 5$^\circ$); the parsed composition equals the COD formula; and no two non-H atoms are
+closer than 1.2~\AA. A series enters in one of three tiers that are never pooled. The strict tier has Yb, Tm and
+Lu and at least five lanthanides. The minimal tier has Yb, Tm and Lu and fewer than five lanthanides; without it
+the COD yields no halide series. The relaxed tier has Yb, Lu, a clean lanthanide lighter than Yb and at least
+five lanthanides, but no Tm. The Yb valence of a series follows from charge balance with the fixed charges of
+the partners and from the COD title where it states the valence (Supplementary Table~\ref{S-si:tab:series}; COD IDs
+of all members in Supplementary Table~\ref{S-si:tab:codids}).
+
+\emph{Further Yb(II) compounds.} The candidates are the C-free COD entries with Yb and one of F, Cl, Br, I, S,
+Se, Te, N, P, As, Sb, Bi, H or B (288 entries with at most five elements and an integer formula) whose formula
+balances only with Yb(II), whose COD title names Yb(II), or whose structure type is that of a Ca, Sr, Eu or Ba
+compound. A candidate passes the entry filter, lies outside \Svalence{} and gives a usable, sound CIF (rules
+above); four of 13 candidates failed that check. Compounds with separate Yb(II) and Yb(III) sites are not used,
+because the first-shell definition averages over all Yb sites.
+
+\emph{Overlap with the edit data.} The composition filter of \Sedit{} (below) covers the first sets only. Frames
+of the same composition as two of the nine further compounds, Yb(ZnP)$_2$ (19 training frames) and
+Yb(Mo$_3$S$_4$)$_2$ (5), are in the edit data, as are frames of two non-oxide series members, CuYbS$_2$ (17
+training frames) and CsCu$_3$Yb$_2$Se$_5$ (15). The read-outs that exclude these compounds are given in
+Supplementary Tables~\ref{S-si:tab:yb2subsets} and~\ref{S-si:tab:editseries}.
+
+The DFT anchors (\Sanchor) provide relaxed DFT geometries for the Yb, Tm and Lu members of \Sexp{} and \Spair,
+matched directly to the COD structures. They combine \Ybtwo{} relaxations from the Materials Project with
+plain-\Ybplain{} entries from Alexandria. Because the relaxation subsets of OMat24 contain no frames for any
+of these 14 structures, no \Ybthree{} DFT anchor exists, and \MOMAT{} is the only reference built on \Ybthree{}
+labels; the same-structure test of Section~\ref{sec:qecore} uses a trivalent-core potential of another code.
+
+\subsection{Relaxation and read-outs}\label{sec:metrics}
+
+Structural relaxations start from the experimental geometries using the FIRE optimiser of ASE
+\cite{larsen2017ase,bitzek2006fire}. The protocol applies a variable cell under fixed symmetry (the \texttt{FrechetCellFilter} of ASE), stopping when the
+largest of the atomic forces and the cell-stress term of the filter is below 0.01~\evA{}, or after at most 2,000 steps. Any run that fails to converge is reported and
+excluded from dependent analyses. No relaxation of \Sexp, \Spair, the non-oxide series or the nine further
+compounds failed to converge in any of the nine published models. Of the 1,008 relaxations (the 103 structures of the 11 non-oxide series, 927 in nine models, and the nine
+further compounds, 81 in nine models), 17 ended after zero steps because the rock-salt
+structure of DyN, ErN, EuTe, HoN, LaN, LaTe, TbN, TmN, YbN or YbTe already met the force criterion at the start;
+their distance is the experimental one. A masked edit leaves a Yb-free structure
+bit-identical to its parent, so an edited model is relaxed on the Yb-containing structures only (the
+Tm-containing ones for the Tm control) and the parent's record is used for the rest. The other edits are relaxed
+on every read-out structure except the eight frameworks of \SMOF; \Eref{} was relaxed on these frameworks as well,
+and those relaxations enter no read-out.
+
+The Yb coordination compounds of \Scoord{} mostly did not converge in 2,000 steps. Each non-converged run was
+continued from its final structure for up to 10,000 further steps with the same optimiser, cell filter and
+threshold. After the continuation, 16 of the 20 compounds are converged in each MACE model and 13 in both \MMP{} and
+\MOMAT; these 13 enter the bond-length read-out of the coordination compounds. The edited models are not relaxed on
+them.
+
+The primary metric $d$ is the mean Ln--X distance over the first coordination shell. The shell is defined once
+on the experimental structure with CrystalNN \cite{pan2021crystalnn,ong2013pymatgen}, so the same atom pairs
+are measured on each relaxed structure. X is a CrystalNN neighbour whose element is N, O, F, S, Cl, Se, Br, Te or
+I; H counts only in a compound without any of these. Where the compound has no N, O, F, S, Cl, Se, Br, Te, I or H,
+X is the pnictogen if one is present, else boron. For lanthanide Ln in family $f$,
+\begin{equation}
+\delta(\mathrm{Ln}, f) = d_{\MMP} - d_{\MOMAT}
+\end{equation}
+gives the model difference. The excess $\Delta(\mathrm{Ln}, f)$ is obtained by subtracting an interpolated
+baseline from $\delta(\mathrm{Ln}, f)$. This baseline is interpolated linearly in atomic number between the
+nearest clean lanthanides flanking Ln in family $f$ (Tm and Lu where both are present). In this interpolation,
+Yb is never used as a neighbour. The experimental value cancels in $\delta$ and $\Delta$. Classes and tiers are
+never pooled in a mean over series.
+
+For \Spair{} and \Svalence, the error against experiment is evaluated as
+$a_M(c) = |d_M(c) - d_{\mathrm{exp}}(c)|$ for compound $c$ and model $M$. Within a class, the better model
+achieves the smaller $a_M$ on the majority of the compounds. On an individual compound, \MMPA{} follows the
+better model if $a_{\MMPA} \le \min(a_{\MMP}, a_{\MOMAT}) + 0.02$~\AA. The margin of a class averages the
+difference between the errors of the worse and better models across all member compounds. For each additional
+pair, the MPtrj-trained model assumes the role of \MMP{}, and the OMat24-trained model that of \MOMAT. The same
+comparison is made on the non-oxide series members and on the nine further compounds.
+
+A tolerance of 0.02~\AA{} applies wherever two bond lengths are called close. It is about 13~\% of the
+0.152~\AA{} difference between the six-coordinate Shannon radii of Yb$^{2+}$ and Yb$^{3+}$ \cite{shannon1976}.
+
+\emph{Divalent lanthanides other than Yb.} In the three rock-salt chalcogenide series (LnS, LnSe, LnTe) the error
+$d - d_{\mathrm{exp}}$ of every member is read out in the nine published models. The divalent members are
+SmS, SmSe, SmTe, EuS, EuSe, EuTe, TmTe, YbS, YbSe and YbTe (valence at ambient conditions from the literature); TmSe has
+intermediate valence and is left out, and the other members are the trivalent comparison. Sm and Tm use the trivalent
+frozen-core potentials \texttt{Sm\_3} and \texttt{Tm\_3} in the Materials Project input sets, and the OMat24 list of
+changed pseudopotentials names neither; Eu uses the plain \texttt{Eu} potential with 4f in the valence in both
+(Supplementary Section~\ref{S-si:data}).
+
+\subsection{Equation of state, force constants and reaction energies}\label{sec:props}
+
+For the two MACE pairs, the equation of state and the force constants are computed at the relaxed structure of
+each model. The equation of state uses 11 volumes from $-6$~\% to $+6$~\% of the relaxed volume (isotropic
+scaling, fractional coordinates kept). At each volume the atom positions and the cell shape are relaxed at fixed
+volume (FIRE, fixed symmetry, force threshold 0.01~\evA, at most 500 steps), and a third-order
+Birch--Murnaghan equation \cite{birch1947} fitted to the energy and volume per atom of the relaxed curve gives the volume $V_0$
+and the bulk modulus $B_0$. Force constants follow from central finite differences with a displacement of
+0.01~\AA. For the on-site force constant $k_{\mathrm{on}}$ of the lanthanide, the relaxed cell is repeated until
+every cell height is at least 12~\AA, the receptive field of a two-layer MACE model with a 6~\AA{} cutoff. One
+atom per symmetry-distinct lanthanide site is displaced along $x$, $y$ and $z$, and $k_{\mathrm{on}}$ is one
+third of the trace of the symmetrised $3 \times 3$ matrix (eV\,\AA$^{-2}$), averaged over the sites with their
+multiplicities. The Gamma modes use all force constants of the relaxed cell as stored (the conventional cell of
+the CIF), with the three translations projected out of the mass-weighted matrix; $\nu_{\min}$ is the lowest
+remaining frequency, negative for an imaginary mode. The excess of each property ($V_0$, $\ln B_0$,
+$\ln k_{\mathrm{on}}$, $\nu_{\min}$, the relaxed volume per atom) is defined as for $d$: the model difference at
+Yb minus the interpolation of the model difference between the clean neighbours.
+
+The reaction-energy read-out covers all five pairs. At the relaxed structure, the energy per lanthanide atom is
+$e_{\mathrm{Ln}} = E_{\mathrm{cell}} / n_{\mathrm{Ln}}$. For series $s$ and model $m$, $G_m(s)$ is
+$e_{\mathrm{Yb}}(s)$ minus the linear interpolation in atomic number of $e_{\mathrm{Ln}}(s)$ between Tm and Lu.
+$G_m(s)$ contains a constant of the model that depends on its pseudopotential and is the same for all series with
+the same two neighbours. Hence $\Gamma_{ab}(s) = [G_a(s) - G_b(s)] - \overline{[G_a - G_b]}$, with the mean over
+those series, is free of it. $\Gamma_{ab}(s)$ is the energy per Yb atom of a balanced exchange reaction between
+two series, in which every element and every anion group occurs on both sides, and its root mean square over the
+group (in eV per Yb) is the structure-dependent difference between the Yb energies of the two models. No DFT
+reference exists for it. A series without a second series of the same neighbours has no $\Gamma$.
+
+\subsection{Same-structure DFT test}\label{sec:qecore}
+
+Seven experimental structures (YbN, NaYbS$_2$, YbPO$_4$, YbS, YbSe, YbTe and YbO; the experimental cells of the
+project, reduced to the primitive cell) were relaxed twice with Quantum ESPRESSO 7.6 (conda-forge) \cite{giannozzi2009,giannozzi2017}, once with a
+divalent and once with a trivalent 4f-in-core Yb potential. Both are PAW \cite{blochl1994} potentials from pslibrary
+\cite{dalcorso2014} (commit 835dd6477c90), generated with \texttt{ld1.x} from the two Yb inputs that keep 4f$^{14}$ (reference configuration 4f$^{14}$5d$^{0}$)
+and 4f$^{13}$ (reference 4f$^{13}$5d$^{1}$, the 5d electron in the valence) in the core; these inputs also differ in the pseudization radius (\texttt{rcutus}) of the 5p and 6p states (1.60 bohr for the divalent and 1.70 bohr for
+the trivalent input), the reference energy of the second 5d projector and the
+reference configuration. The other elements use pslibrary PAW potentials. The settings are PBE \cite{perdew1996},
+\texttt{ecutwfc} 60~Ry, \texttt{ecutrho} 480~Ry, Marzari--Vanderbilt smearing \cite{marzari1999} of 0.01~Ry (Gaussian smearing of 0.01~Ry for the YbN pair, see below) and $k$ grids with a spacing of
+0.15~\AA$^{-1}$ (2$\pi$ convention); within a pair, the two inputs differ only in the Yb potential. The runs are not
+spin-polarised and use no Hubbard $U$. Cells and positions were relaxed with the Broyden--Fletcher--Goldfarb--Shanno (BFGS) algorithm
+(\texttt{vc-relax}) with a force
+threshold of $10^{-4}$~Ry\,bohr$^{-1}$ and a pressure threshold (\texttt{press\_conv\_thr}) of 0.2~kbar. The pressure
+of the final self-consistent calculation is within 0.6~kbar in 13 of the 14 relaxations; it is $-2.02$~kbar for YbTe
+with the trivalent core. The five
+relaxations whose final pressure exceeded 0.2~kbar in magnitude (YbN, NaYbS$_2$ and YbPO$_4$ with the divalent core;
+YbO and YbTe with the trivalent core) were restarted from their final geometry; the restarts end within 0.14~kbar and
+move $d$ by at most 0.0032~\AA{} (the YbN restart was run with Marzari--Vanderbilt smearing). The YbN pair uses
+Gaussian smearing because, with Marzari--Vanderbilt smearing, every trivalent-core YbN calculation reports an
+integrated charge above the electron count (by $2 \times 10^{-4}$ to $9 \times 10^{-4}$ electrons at the end of the
+self-consistency loop) and the cell relaxation cycled between two cells. With Gaussian smearing no output of
+either core carries this warning and the trivalent relaxation converges in three BFGS steps. A Birch--Murnaghan
+equation-of-state fit of seven single-point energies of the isotropically scaled starting cell gives 2.380~\AA{}
+(2.379~\AA{} at the scale where the pressure of the scaled cells crosses zero), as the relaxation does
+(2.379~\AA). The Marzari--Vanderbilt values (divalent 2.442~\AA;
+trivalent 2.383~\AA{} from the equation-of-state fit and 2.380~\AA{} at zero stress) are the reference of the checks
+below and do not enter Table~\ref{tab:qecore}. The distance
+$d$ is the mean distance of each Yb atom to the anions within 1.15 times its shortest Yb--anion distance, averaged
+over the Yb sites; the same function is applied to the relaxed structures of \MMP{} and \MOMAT{}. The experimental
+value $d_{\mathrm{exp}}$ is that of Section~\ref{sec:metrics}, and the Materials Project anchors are those of \Sanchor. The $k$ convergence was checked for
+YbSe and YbO (the distance changes by at most 0.001~\AA{} from 12 to 16 points per direction; the distance on the production
+grid of YbO with the trivalent core, 15 points, lies 0.0025~\AA{} below that on the 16-point grid; Supplementary
+Section~\ref{S-si:qecore}). The generated potentials reproduce the all-electron eigenvalues of their reference
+configuration within $4 \times 10^{-5}$~Ry. The test is post hoc: the seven compounds were chosen
+after the model read-outs. They are small cells of 2 to 12 atoms, with three Yb(III) and four Yb(II) compounds and
+the anions N, O, S, Se and Te; four of them (YbO, YbS, YbSe and YbPO$_4$) have a Materials Project \Ybtwo{} anchor and
+five (YbN, YbS, YbSe, YbTe and YbO) are rock-salt binaries.
+
+Three checks used the same inputs; for YbN they used Marzari--Vanderbilt smearing and are compared with the
+Marzari--Vanderbilt distances. In spin-polarised relaxations of all 14 runs (ferromagnetic start), a moment
+appears only with the divalent core in YbN (1.00~$\mu_{\mathrm{B}}$ per cell) and YbPO$_4$ (2.05~$\mu_{\mathrm{B}}$
+per cell of two formula units). These spin-polarised states are lower in energy than the unpolarised ones by 52 and
+117~meV per cell, and $d$ rises by 0.010 and 0.005~\AA. The other twelve runs have no moment and $d$ changes by less
+than 0.0002~\AA{} where the relaxation ended. The spin-polarised divalent YbN relaxation was repeated with Gaussian
+smearing (0.99~$\mu_{\mathrm{B}}$ per cell; 2.4525~\AA, 0.0100~\AA{} above the unpolarised Gaussian value; 51~meV per
+cell lower in energy). With the spin-polarised divalent distances, the core differences of YbN (Gaussian smearing)
+and YbPO$_4$ become 1.10 and 0.83 times the model difference. Relaxations of YbN, YbO and YbTe with both cores at \texttt{ecutwfc} 90~Ry and \texttt{ecutrho}
+720~Ry change $d$ by at most 0.004~\AA. Logarithmic derivatives of both Yb potentials at 2.8~bohr between $-5$ and
+2~Ry show no ghost state in the s, p and d channels. The excitation energies of two neutral valence
+configurations and of the singly charged ion lie within 1.02~mRy (divalent potential) and 0.65~mRy (trivalent
+potential) of the all-electron values; the 5d$^{0}$6s$^{0}$ ion, which is Yb$^{2+}$ or Yb$^{3+}$ with the 5s$^{2}$5p$^{6}$ shell kept,
+differs by 7.63 and 11.45~mRy (Supplementary Section~\ref{S-si:qecore}). The checks are post hoc.
+
+\subsection{Edit data and label alignment}\label{sec:editdata}
+
+The edit data \Sedit{} pool all 6,098 Yb-containing frames from five OMat24 training subsets (Supplementary
+Information) to supply PBE \Ybthree{} labels. Prior to splitting, any frame with a reduced composition matching
+a compound of \Sexp, \Spair, \SII{} or \Sheld{} is removed (315 frames of 19 formulas). A split by parent
+structure divides the remaining 5,783 frames (584 parent structures) into 4,597 training, 537 validation and 649
+test frames (467, 58 and 59 parents). Five of the validation frames contain an element outside the alignment fit
+below and are not used, which leaves 532. Because the frames are rattled structures, the largest
+Cartesian component of the DFT force in a frame reaches 923~\evA{} in the training split, with a median of 3.7~\evA{}
+over frames; in the test split its median is 2.7~\evA{} and its maximum 219.5~\evA{} (Supplementary
+Section~\ref{S-si:data}). The force caps below use the largest Euclidean norm of the force on one atom of a frame.
+
+As a second check set, \Sval{} gathers the 246 Yb-containing frames of the OMat24 validation split. Among
+these frames, 122 share a parent structure with \Sedit{} (101 with its training split). Consequently, only the
+other 124 frames, the parent-disjoint subset, are independent of the edit data. For the audit and for replay,
+\Sprobe{} samples MPtrj with up to 30 frames per element. This set contains 2,623 frames and 88 elements.
+
+\emph{Held-out sets.} Three sets that the edits did not see are named as follows. The held-out compounds are the
+Yb(III) compounds of \Svalence{} outside \Sexp{} (Yb$_2$S$_3$, Yb$_2$Se$_3$, YbF$_3$ and the 39 compounds of \Sheld{});
+frames with their compositions were removed from \Sedit{} before the split, and each parent is evaluated on the
+compounds with converged relaxations in all runs of that parent (38 for \MMP{}, 41 for \MMPA{}, 40 for the Nequix
+parent). Composition overlap is the opposite case: four evaluation compounds (two of the nine further Yb(II)
+compounds and two non-oxide series members, above) have frames of the same composition in the edit data. The
+parent-disjoint frames of \Sval{} are the 124 of 246 whose parent structure is in no split of \Sedit. The held-out
+replay frames are the 257 frames of \Sprobe{} that the replay head of \Eref{} holds out for validation (a 90/10 split
+of the replay set; the other 2,316 frames train it). Each later use of ``held out'' refers to one of these sets.
+
+\emph{Label alignment.} Before training, a joint least-squares fit on the training split determines per-element constants from the
+difference between the OMat24 and the \MMP{} energy (81 elements, all free). The constants of the other
+elements are subtracted from the labels, whereas that of Yb ($-2.594$~eV) is applied to the model. This
+alignment changes no force. For an edit of another base model, the same fit uses the energies of that model
+(\MMPA, or \texttt{nequix-mp-1} in single precision).
+
+The reverse set $S_{\mathrm{rev}}$ is built from MPtrj as \Sedit{} is built from OMat24: of the 21,528 MPtrj
+frames that contain Yb, those with a reduced composition matching a compound of \Sexp, \Spair, \SII{} or \Sheld{}
+are removed, and at most three frames per parent structure (Materials Project ID) are kept, spread evenly along
+the relaxation trajectory with the first and last frame retained. This leaves 5,524 frames of 2,002 parents,
+which a split by parent in the proportions 80, 10 and 10~\% divides into 4,422 training, 556 validation and 546
+test frames (1,602, 200 and 200 parents). The labels are the MPtrj energies and forces, and the energy constants
+are fitted against \MOMAT. For the distillation labels, the same structures carry the double-precision energies
+and forces predicted by \MOMAT, aligned against \MMP; no OMat24 frame enters.
+
+\subsection{Edits}\label{sec:ladder}
+
+Certain parameters in MACE are indexed by element because each element is embedded with a bias-free linear map
+of a one-hot vector. For Yb in \MMP, these parameters include the Yb row of the node-embedding map (128
+parameters) and the atomic reference energy of Yb. They also include the Yb slices of the
+symmetric-contraction weights in each product block and of the skip tensor-product weights in each interaction
+block (47,360 parameters in four groups: 16,384 and 16,384 in the skip weights of interaction blocks 0 and 1,
+11,008 and 3,584 in the contractions of product blocks 0 and 1). Every other parameter is independent of the
+species. \MMPA{} and \MOMAT{} have the same four groups, but the skip weights of interaction block 0 hold 65,536
+Yb-indexed entries instead of 16,384, so that \MOMAT{} has 96,640 Yb-indexed parameters including the embedding row
+(128 + 65,536 + 16,384 + 11,008 + 3,584). In \texttt{nequix-mp-1}, the element enters only the first layer, through two maps whose Yb rows
+hold all Yb-indexed weights: the neighbour map \texttt{layers.0.linear\_1} (89 entries, row of the sending atom)
+and the self-connection map \texttt{layers.0.skip} (256 entries, row of the central atom). All edits start from
+\MMP{} unless stated.
+
+\begin{description}
+\item[\EEzero.] The per-element refit adds the fitted Yb constant to the reference energy of Yb, which changes
+no force and no geometry.
+\item[\Eemb.] Following \EEzero, only the Yb embedding row is trained (128 parameters).
+\item[\Eelem.] Following \EEzero, all Yb-indexed parameters are trained (47,488 parameters and the reference
+energy of Yb).
+\item[Site groups.] \texttt{site\_int0}, \texttt{site\_int1}, \texttt{site\_prod0} and \texttt{site\_prod1}
+each train the Yb slice of one of the four groups alone (\texttt{interactions.0.skip\_tp},
+\texttt{interactions.1.skip\_tp}, \texttt{products.0}, \texttt{products.1}); \MMP{} has no other Yb-indexed
+parameter.
+\item[Negative controls.] \texttt{ctrl\_Tm\_emb} trains the Tm embedding row (128 parameters) on the 95
+\Sedit{} training frames that contain Tm (five parents); one parent, drawn with the seed, is held out as the
+validation set because the validation split has no Tm frame. \texttt{ctrl\_rand128} trains 128 entries drawn at
+random from all entries that are not Yb-indexed, those of other elements included. \texttt{ctrl\_rand128\_shared}
+trains 128 entries drawn at random from the species-independent parameters, each of which acts on Yb frames.
+\item[Dose path.] No training. For a fraction $t$, every entry of the Yb row is set to its start value plus $t$
+times the update of the frozen \Eemb{} model of seed 20261106, with $t = 0.25$, 0.50, 0.75 and 1.25 ($t = 1$ is
+that \Eemb{} model). Every other entry is unchanged.
+\item[Fine-tuning of all weights.] \texttt{FT\_naive} trains every parameter (4,688,656) and the reference
+energy of Yb on the same frames, with the same optimiser, loss and schedule as the masked edits and without
+replay. \texttt{FT\_naive\_lr1e-04} is the same at learning rate $10^{-4}$ (one run).
+\texttt{FT\_readout} trains only the readout weights (2,192 entries, shared by all elements).
+\item[\Eref.] The unrestricted reference applies the native multihead fine-tuning of MACE to all weights,
+using a replay head as the guard against forgetting \cite{tompa2026}. The replay set comprises the 2,573
+Yb-free frames of \Sprobe, labelled with the predictions of \MMP{} itself and split 90/10 into 2,316 replay training
+and 257 held-out replay frames.
+\item[\EembF.] The variant of \Eemb{} trained on forces only.
+\item[Data variants.] A subset of $N = 1$, 10 or 100 parents (\texttt{E\_emb\_n$N$} and
+\texttt{FT\_naive\_n$N$}) takes the first $N$ parents of a seeded permutation of the sorted parent IDs (5 to 10,
+56 to 167 and 884 to 1,111 frames; the subset seed is the run seed). An epoch repeats the frames until 64
+updates are done. For \Eemb{}, the parent bootstrap (\texttt{E\_emb\_boot}) resamples the 467 training parents
+with replacement (294 to 296 distinct parents in three draws), and the force caps keep the training frames whose
+largest force norm on an atom is at most 10~\evA{} (3,269 frames of 363 parents) or 20~\evA{} (3,951 frames of
+421 parents; \texttt{E\_emb\_cap10}, \texttt{E\_emb\_cap20}). The validation set is unchanged in these variants.
+The distillation variant (\texttt{E\_emb\_distill}) trains the \MMP{} Yb row on the 4,422 training and 556
+validation frames of $S_{\mathrm{rev}}$ with the distillation labels.
+\item[Reverse edits.] \texttt{R\_emb} trains the Yb embedding row of \MOMAT{} and \texttt{R\_elem} all its
+Yb-indexed parameters (96,640) and the reference energy of Yb, on $S_{\mathrm{rev}}$ with MPtrj (\Ybtwo)
+labels.
+\item[Second parents.] \texttt{E\_emb\_mpa} trains the Yb embedding row of \MMPA{} on \Sedit{} aligned against
+\MMPA. \texttt{N\_emb} trains the two Yb rows of \texttt{nequix-mp-1} (89 + 256 = 345 entries) on \Sedit{} aligned
+against it; \texttt{N\_emb\_skip} and \texttt{N\_emb\_nbr} train the self-connection row or the neighbour row alone.
+One run of \texttt{E\_emb\_mpa} (seed 20261106) was continued from its checkpoint with the limit of 200 epochs raised
+to 600.
+\item[Row transplant.] No training. The Yb embedding row of a donor edit (\Eemb{} of \MMP{}, seed 20261112, or
+\texttt{E\_emb\_mpa}, seed 20261106) is written into the other MACE parent in two ways: the edited row (``row'')
+or the recipient's own row plus the donor's update (``update''). Every other entry of the written model is
+bit-identical to the recipient. Each direction uses one donor run.
+\item[Nequix row split.] No training. One row of the trained \texttt{N\_emb} model of the same seed (the
+self-connection row or the neighbour row) is written into the \texttt{nequix-mp-1} start checkpoint
+(\texttt{N\_emb\_part\_skip}, \texttt{N\_emb\_part\_nbr}); the written row equals the donor's and nothing else
+differs from the start checkpoint. This splits one joint fit; it does not train two edits.
+\end{description}
+
+The masked edits are trained on forces and aligned energies. The optimiser is Adam with a learning rate of
+$10^{-3}$ and no weight decay, reduced on plateau (factor 0.5, patience 5), with micro-batches of two frames
+accumulated to eight frames per update, a Huber loss ($\delta = 0.01$) with weights 1 on the energy per atom and
+100 on the force components, at most 200 epochs, and early stopping on the validation split (patience 20), and
+the checkpoint with the lowest validation loss is kept. Because gradients outside the mask are set to zero and
+unmasked entries are reset after each step, predictions for Yb-free structures remain unchanged by construction;
+every run checks this on its saved model. Part of the runs use fused optimiser updates: one forward and backward
+pass over the eight frames of an update replaces the four micro-batch passes, with the same frames, order and
+loss; the gradients agree with those of the default loop to a relative $3.4 \times 10^{-5}$ in single precision,
+and the summary of every run records which loop was used. \Eref{} follows the default multihead protocol of
+MACE~0.3.17 for 200 epochs. Its evaluated checkpoint (epoch 146) has the lowest validation loss on the
+fine-tuning head only. \texttt{N\_emb} and its variants use the same optimiser, loss weights and schedule on the
+Nequix weights, in single precision, without Nequix's own loss, optimiser and averaging of weights; the saved
+model is the start checkpoint with only the trained entries written in.
+
+The seed sets only the order of the training data, so every run starts from the same weights. Every variant was
+trained with the seeds 20261106, 20261110 and 20261111; \Eemb{} and \Eelem{} also with 20261112 and 20261113.
+\Eref, \texttt{FT\_naive\_lr1e-04} and the continued \texttt{E\_emb\_mpa} run are single runs. MACE edits are
+trained in single precision and evaluated in double precision: the updated entries are copied into the
+double-precision parent. Nequix edits stay in single precision.
+
+\subsection{Read-outs of the edits}\label{sec:readouts}
+
+The removed fraction of the Yb(III) shift is
+\begin{equation}
+\rho[\mathrm{edit}] = 1 - \frac{\overline{\Delta(\mathrm{Yb})}_{\mathrm{edited}}}
+                               {\overline{\Delta(\mathrm{Yb})}_{\MMP}} ,
+\end{equation}
+where the bar denotes the mean over the three \Sexp{} families, and the edited model replaces \MMP{} in
+$\delta$. A value of $\rho = 1$ means that the edited model agrees with \MOMAT{} on the Yb excess, whereas
+$\rho > 1$ represents an overshoot. Because $\rho$ is a ratio of means over the three families, a family with
+a larger shift has more weight than in the mean of the three per-family fractions. The per-family values are the
+same ratio within one family. Where the text states that an edit removes a fraction ``on average'', it refers to
+this $\rho$. For an edit of \MMPA{} or of \texttt{nequix-mp-1}, the parent and the reference are models of the
+same architecture (\MOMAT{} and \texttt{nequix-omat-1} as references); for an edit of \MMP, the reference \MOMAT{}
+differs in parts of the architecture (Section~\ref{sec:models}). For the Tm control no Yb structure
+changes, and a $\rho$ that differs from zero comes only from the Tm member of the interpolation baseline. For a
+reverse edit, the injected fraction is $\overline{\Delta(\mathrm{Yb})}$ of the edited model against \MOMAT{}
+divided by $\overline{\Delta(\mathrm{Yb})}$ of \MMP{} against \MOMAT.
+
+On the Yb members of \Sexp, an edit with $\rho > 0$ moves \MMP{} towards \MOMAT{} by definition. Every other
+Yb compound of \Svalence{} is outside $\rho$, and its composition is excluded from \Sedit. To separate the
+entailed shift from transfer, we use the relative shift $s(c) = (d_{\mathrm{edit}}(c) - d_{\MMP}(c)) /
+d_{\MMP}(c)$. Here $S$ is the mean of $s$ over the three Yb members of \Sexp{} and is the fixed denominator.
+The ratios $r_{\mathrm{III}}$ and $r_{\mathrm{II}}$ are the means of $s$ over the held-out Yb(III) compounds
+(Yb$_2$S$_3$, Yb$_2$Se$_3$, YbF$_3$ and \Sheld) and over the Yb(II) compounds, divided by $S$. They are
+descriptive class means: opposite shifts of single compounds cancel in them, so they do not show whether a
+class stays in place.
+
+For single compounds $c$, the displacement is $d_{\mathrm{edit}}(c) - d_{\mathrm{parent}}(c)$ and the gap is $d_{\mathrm{ref}}(c) - d_{\mathrm{parent}}(c)$, where the reference is the published model trained on
+the other convention (\MOMAT{} for parents trained on MPtrj, \MMP{} for the reverse edits; the reference has the
+architecture of the parent except for \MMP{} and \MOMAT, which differ in parts of the architecture; Section~\ref{sec:models}). The transfer $T(c)$ is their ratio, the fraction of the gap that the edit crosses. $T = 1$ is agreement
+with the reference model, not with experiment or DFT, and $T$ is used where $|\mathrm{gap}| \ge 0.02$~\AA. A
+compound is ``in place'' if $|\mathrm{displacement}| < 0.02$~\AA, and ``transferred'' if $T \ge 0.75$ among the
+compounds with a stable $T$. A transfer with $T > 1.5$ counts as an overshoot, shown beside the transferred
+count. Counts are also given for displacement thresholds of 0.01 and 0.03~\AA{} and for $T \ge 0.5$ and 0.9.
+The error against experiment is $|d - d_{\mathrm{exp}}|$, and an edit brings a compound closer to experiment if
+its error is smaller than that of the parent. Because a shell can reorganise during relaxation, the same
+quantities are computed for the mean of the same number of shortest Yb--X distances per Yb atom, and the
+relative change of the relaxed volume per atom is recorded. YbCl$_2$ and YbH$_2$ are shown by themselves
+beside every class summary. A compound enters a run only if the parent and the edited model both converged. For
+each parent, the common set of a class is the set of compounds usable in every run of that parent, and counts,
+errors and comparisons between variants use it. Every count is stated with its denominator. A count or error over
+runs is given as the range of the per-run values or, in tables of many edits, as their mean with the ranges in the
+Supplementary Information; an error is never computed from a geometry averaged over runs. These
+criteria were fixed, and recorded in the read-out script of the repository, before any edited model was relaxed on
+the nine further compounds (Code availability).
+
+The collateral change of an edit is the change of the force RMSE against the DFT labels, pooled over all force
+components of a set. This change is evaluated on the non-Yb atoms of Yb-containing frames (the 649 test frames of
+\Sedit{} and the 246 frames of \Sval, both against OMat24 labels; 124 of the 246 are parent-disjoint from \Sedit),
+on the Yb atoms of the same frames, and on Yb-free structures. These Yb-free benchmarks comprise \Sprobe{} against
+MPtrj labels and \SMOF{} without labels, evaluated as the RMS force difference to \MMP. They are evaluated for the
+edits that are not masked to Yb; the masked edits leave Yb-free structures unchanged.
+
+\subsection{Statistics}\label{sec:stats}
+
+The selection rules and analysis criteria for \Sexp, \Spair, \SII, \Sheld, \Scoord{} and \SMOF{} were fixed before
+inspecting model outputs on any of their structures. No model output was used to choose the structures of the
+non-oxide series or the nine further compounds, and the per-compound criteria were fixed before any edited model was
+relaxed on the nine further Yb(II) compounds. Supplementary Section~\ref{S-si:rules} gives these selection rules and
+analysis choices. Analyses chosen afterwards are marked ``post hoc''.
+
+\emph{Runs and ranges.} A range is the minimum and maximum over the runs of a variant, and a mean is the mean of
+the per-run values. A seed range reflects the order of the training data and non-deterministic GPU kernels at
+fixed training data, and the three draws of the parent bootstrap reflect the data sample. The repeat of one
+\Eemb{} seed on a second GPU model is not counted as a run. We give no interval for a class of 7 or 9 compounds.
+
+\emph{Convergence.} Training stops when the validation loss has not improved for 20 epochs or after 200 epochs.
+Of the 81 training runs of the new variants, 67 stopped early and 14 reached the limit: one run of \Eemb, one of
+\texttt{E\_emb\_boot}, one of \texttt{E\_emb\_distill}, all three of \texttt{E\_emb\_mpa} and of
+\texttt{site\_int1}, one run of \texttt{E\_emb\_n10}, two of \texttt{E\_emb\_n100} and two of \texttt{R\_emb}. At the
+limit, the validation loss fell by at most 0.127~\% between the last two windows of 20 epochs. The
+\texttt{E\_emb\_mpa} run with this gain, continued to 600 epochs, stopped early at epoch 234, and $\rho$ changed from
+1.070 to 1.065. This continuation of one run is a limited check of the training budget, not a proof of convergence of
+the other runs. Several runs on 1 to 10 parents reached their lowest validation loss within the first three
+epochs (Supplementary Table~\ref{S-si:tab:trainaudit}).
+
+\emph{Rank test.} In each family $f$, the ranked set holds Yb and the clean lanthanides that have a clean
+neighbour on both sides (8, 5 and 8 members). The rank of $\Delta(\mathrm{Yb}, f)$ in this set is $r_f$. Rank
+1 corresponds to the largest $\Delta$, and any tie takes the worse rank. Under the null hypothesis that Yb is
+exchangeable with clean members, each rank of Yb is equally probable in each family, and the families are
+independent. The test statistic is the product of the three ranks. The exact $p$-value is the fraction of all
+320 rank combinations whose product is at most the observed one. This test is one-sided, because only a large
+positive $\Delta(\mathrm{Yb})$ counts. Rank 1 in every family yields $p = 1/320$, the smallest possible value.
+The independence of the families is an assumption, because the same two models generate all three curves.
+Without it, the probability of rank 1 in every family is at most 1/8 (Supplementary Section~\ref{S-si:fingerprint}). The test is
+applied once, to \Sexp{} and the pair \MMP--\MOMAT. In the non-oxide series and the other pairs the rank of Yb in
+the same kind of ranked set is reported where the set has at least three members, and no test is multiplied
+across series or pairs, whose results are correlated through shared models and structure types.
+
+\emph{Intervals.} Every bootstrap interval is a percentile interval spanning the 2.5th to the 97.5th
+percentile of 10,000 resamples with replacement (seed 20261106). For the energy residual, the resampled unit
+is the parent structure (59 parents). All frames of a parent and their Lu copies stay together, and the
+per-element constants are fitted again in each resample. For the transfer statistics, the resampled unit is
+the compound (the held-out Yb(III) compounds, $S$ fixed). These intervals describe the spread between parents
+or between compounds for one training run. Bootstraps for the collateral read-out resample either frames or
+parents (Supplementary Section~\ref{S-si:collateral}). Intervals of proportions are 95~\% Wilson intervals. The statistics scripts
+use NumPy (generator \texttt{default\_rng}), and the locked environment of the repository has NumPy 2.5.4.
+
+\subsection{Reproducibility}\label{sec:repro}
+
+All scripts, structure selections and result files are provided in the repository alongside their SHA-256
+hashes (Data availability and Code availability). In MACE, relaxations and single-point calculations run in
+double precision, whereas training runs in single precision. Runs on different GPUs are therefore not
+bit-identical. The training summary of a run in the repository records its GPU (82 of the 85 summaries), and the
+Supplementary Information lists the machines of the seed replicates and of the same-seed pair. The same \Eemb{} seed
+trained on two GPU models gave different model files, with $\rho$ agreeing to better than $10^{-5}$ and every
+per-compound displacement to better than $10^{-5}$~\AA.
+
+\subsection{Use of large language models}\label{sec:llm}
+
+AI tools (Claude, Anthropic; Gemini, Google; Kimi, Moonshot AI) were used under the author's direction to write
+code, run analyses, draft and edit the text, and review the analyses and the text. The author checked the work and is responsible for the content.

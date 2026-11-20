@@ -1,0 +1,14 @@
+cond1 True mean Delta(Yb) M_MP 0.08552548870039052
+rho[E_emb] = 0.9646917492731635  CI [0.7994890601797038, 1.1937711206046993]  per family {'Ln2O3_C-type': 1.184, 'LnPO4_xenotime': 0.799, 'LnVO4_zircon': 1.028}
+rho[E_elem] = 0.9441446137508291  CI [0.7552154412293796, 1.4307313089276532]  per family {'Ln2O3_C-type': 1.418, 'LnPO4_xenotime': 0.755, 'LnVO4_zircon': 0.876}
+rho[E_emb_F] = 0.9628917784582414  CI [0.8150170750706085, 1.1563041817495374]  per family {'Ln2O3_C-type': 1.146, 'LnPO4_xenotime': 0.815, 'LnVO4_zircon': 1.027}
+rho[E_ref] = 1.0356189086722063  CI [0.8670435783432615, 1.4726990597837237]  per family {'Ln2O3_C-type': 1.473, 'LnPO4_xenotime': 0.949, 'LnVO4_zircon': 0.867}
+HYPOTHESIS-9 {"rho_E_emb": 0.9646917492731635, "rho_E_elem": 0.9441446137508291, "ratio": 1.021762699509248, "families": ["Ln2O3_C-type", "LnPO4_xenotime", "LnVO4_zircon"], "ratio_ci95": [0.8343782743521857, 1.1735437992275726], "verdict": "supported"}
+HYPOTHESIS-4 {"rho_E_emb": 0.9646917492731635, "rise_S_edit_test": 10.713641544321945, "rise_S_val": -182.6178000834352, "verdict": "inconclusive"}
+identity check (max |dF| on Yb-free S_probe atoms vs M_MP) {'E_emb': 4.263256414560601e-14, 'E_elem': 2.842170943040401e-14, 'E_emb_F': 2.842170943040401e-14, 'E_E0': 2.1316282072803006e-14}
+E_ref collateral {'S_probe_Ybfree_rise_meV_A': 41.75009730691124, 'S_MOF_rms_diff_meV_A': 332.8488468238529, 'S_probe_Ybfree_rise_meV_A_band': '> 30', 'S_MOF_rms_diff_meV_A_band': '> 30'}
+step4[E_emb] S=-0.0345028426363518 guard=True r_III=1.091929116844123 r_II=0.12629509577291595 flag_two_block=True
+step4[E_elem] S=-0.03388155073939476 guard=True r_III=0.9375353986600639 r_II=1.038389276172061 flag_two_block=False
+step4[E_emb_F] S=-0.034424724973622416 guard=True r_III=1.1561442180121775 r_II=0.1314137598124322 flag_two_block=True
+step4[E_ref] S=-0.033142969127936454 guard=True r_III=0.9744336744789658 r_II=-0.5167240450414418 flag_two_block=True
+E_emb_F cosine 0.993708298617956

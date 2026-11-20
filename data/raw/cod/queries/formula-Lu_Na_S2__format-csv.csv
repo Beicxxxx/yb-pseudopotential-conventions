@@ -1,0 +1,13 @@
+# Search results of SQL query from the Crystallography Open Database
+# Date and time performed: 2026-11-11T19:05:55+02:00
+# Query:
+# SELECT data.*
+# FROM
+#  data 
+# WHERE
+#  (status is null or status != 'retracted') and
+#  (formula LIKE '- Lu Na S2 -' AND duplicateof IS NULL AND (status is NULL OR status != 'errors') AND (method is NULL OR method != 'theoretical'))
+# ORDER BY file asc
+file,a,siga,b,sigb,c,sigc,alpha,sigalpha,beta,sigbeta,gamma,siggamma,vol,sigvol,celltemp,sigcelltemp,diffrtemp,sigdiffrtemp,cellpressure,sigcellpressure,diffrpressure,sigdiffrpressure,thermalhist,pressurehist,compoundsource,nel,sg,sgHall,sgNumber,commonname,chemname,mineral,formula,calcformula,cellformula,Z,Zprime,acce_code,authors,title,journal,year,volume,issue,firstpage,lastpage,doi,method,radiation,wavelength,radType,radSymbol,Rall,Robs,Rref,wRall,wRobs,wRref,RFsqd,RI,gofall,gofobs,gofgt,gofref,duplicateof,optimal,status,flags,svnrevision,date,time,onhold
+"2019541","3.8909","0.0004","3.8909","0.0004","19.85","0.003","90","","90","","120","","260.25","0.05","299.9","0.2","299.9","","","","","","","","","3","R -3 m :H","-R 3 2""","166","","Sodium lutetium sulfide","","- Lu Na S2 -","- Lu Na S2 -","- Lu3 Na3 S6 -","3","0.0833333","FA3334","Fábry, Jan; Havlák, Lubomír; Kučeráková, Monika; Dušek, Michal","Redetermination of NaGdS~2~, NaLuS~2~ and NaYS~2~","Acta Crystallographica Section C","2014","70","6","533","535","10.1107/S2053229614009607","","","0.7107","MoKα","","0.0306","0.0306","","","0.0662","0.0662","","","","","","1.83","","","","has coordinates,has Fobs","176760","2020-10-21","18:00:00",""
+"4030533","3.8873","0.0002","3.8873","0.0002","19.7058","0.0009","90","","90","","120","","257.88","0.02","","","293","","","","","","","","","3","R -3 m :H","-R 3 2""","166","","","","- Lu Na S2 -","- Lu Na S2 -","- Lu3 Na3 S6 -","3","0.0833333","","Schleid, T.; Lissner, F.","Single crystals of NaMS2 (M = Ho-Lu) from reactions of the lanthanides with sulfur in the presence of NaCl","European Journal of Solid State and Inorganic Chemistry","1993","30","","829","836","","","x-ray","0.5609","AgKα","","","0.014","","","0.013","","","","","","","","","","","has coordinates","178484","2020-10-21","18:00:00",""

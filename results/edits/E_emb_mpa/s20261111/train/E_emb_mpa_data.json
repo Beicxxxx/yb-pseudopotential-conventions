@@ -1,0 +1,13 @@
+{
+ "train_file": "results/edits/prep/edit_mpa/S_edit_train_aligned.extxyz",
+ "train_file_sha256": "e6aa9a2665b662ed83885e1b2500e4d6c33429ac37e8407ba0bdb70a4fb86947",
+ "val_file": "results/edits/prep/edit_mpa/S_edit_val_aligned.extxyz",
+ "val_file_sha256": "1d99f3184110f36898149360462adbd56bd1b9a138dca4b6fd8caaf5c75a1d90",
+ "n_train_file": 4597,
+ "n_val_file": 532,
+ "n_train_parents_file": 467,
+ "n_train": 4597,
+ "n_val": 532,
+ "n_train_parents": 467,
+ "limit": null
+}

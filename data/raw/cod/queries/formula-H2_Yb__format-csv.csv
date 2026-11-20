@@ -1,0 +1,13 @@
+# Search results of SQL query from the Crystallography Open Database
+# Date and time performed: 2026-11-06T18:33:27+02:00
+# Query:
+# SELECT data.*
+# FROM
+#  data 
+# WHERE
+#  (status is null or status != 'retracted') and
+#  (formula LIKE '- H2 Yb -' AND duplicateof IS NULL AND (status is NULL OR status != 'errors') AND (method is NULL OR method != 'theoretical'))
+# ORDER BY file asc
+file,a,siga,b,sigb,c,sigc,alpha,sigalpha,beta,sigbeta,gamma,siggamma,vol,sigvol,celltemp,sigcelltemp,diffrtemp,sigdiffrtemp,cellpressure,sigcellpressure,diffrpressure,sigdiffrpressure,thermalhist,pressurehist,compoundsource,nel,sg,sgHall,sgNumber,commonname,chemname,mineral,formula,calcformula,cellformula,Z,Zprime,acce_code,authors,title,journal,year,volume,issue,firstpage,lastpage,doi,method,radiation,wavelength,radType,radSymbol,Rall,Robs,Rref,wRall,wRobs,wRref,RFsqd,RI,gofall,gofobs,gofgt,gofref,duplicateof,optimal,status,flags,svnrevision,date,time,onhold
+"1538847","5.253","","5.253","","5.253","","90","","90","","90","","144.951","","","","","","","","","","","","","2","F m -3 m","-F 4 2 3","225","","Yb H2","","- H2 Yb -","- H2 Yb -","- H8 Yb4 -","4","0.0208333","","Messer, C.E.; Gianoukos, P.C.","A crystallographic study of the orthorhombic to cubic phase transition in ytterbium dihydride","Journal of the Less-Common Metals","1968","15","","377","383","","","","","","","","","","","","","","","","","","","","","","has coordinates","176429","2020-10-21","18:00:00",""
+"4124684","5.26","","5.26","","5.26","","90","","90","","90","","145.532","","","","","","","","","","","","","2","F m -3 m","-F 4 2 3","225","","Yb H2","","- H2 Yb -","- H2 Yb -","- H8 Yb4 -","4","0.0208333","","Warf, J.C.; Hardcastle, K.","A higher hydride of ytterbium","Journal of the American Chemical Society","1961","83","","2206","2207","","","","","","","","","","","","","","","","","","","","","","has coordinates","176429","2020-10-21","18:00:00",""

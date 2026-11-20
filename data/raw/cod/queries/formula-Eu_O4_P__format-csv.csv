@@ -1,0 +1,13 @@
+# Search results of SQL query from the Crystallography Open Database
+# Date and time performed: 2026-11-06T18:16:57+02:00
+# Query:
+# SELECT data.*
+# FROM
+#  data 
+# WHERE
+#  (status is null or status != 'retracted') and
+#  (formula LIKE '- Eu O4 P -' AND duplicateof IS NULL AND (status is NULL OR status != 'errors') AND (method is NULL OR method != 'theoretical'))
+# ORDER BY file asc
+file,a,siga,b,sigb,c,sigc,alpha,sigalpha,beta,sigbeta,gamma,siggamma,vol,sigvol,celltemp,sigcelltemp,diffrtemp,sigdiffrtemp,cellpressure,sigcellpressure,diffrpressure,sigdiffrpressure,thermalhist,pressurehist,compoundsource,nel,sg,sgHall,sgNumber,commonname,chemname,mineral,formula,calcformula,cellformula,Z,Zprime,acce_code,authors,title,journal,year,volume,issue,firstpage,lastpage,doi,method,radiation,wavelength,radType,radSymbol,Rall,Robs,Rref,wRall,wRobs,wRref,RFsqd,RI,gofall,gofobs,gofgt,gofref,duplicateof,optimal,status,flags,svnrevision,date,time,onhold
+"1530458","6.639","","6.823","","6.318","","90","","104","","90","","277.691","","","","","","","","","","","","","3","P 1 21/n 1","-P 2yn","14","","Eu P O4","","- Eu O4 P -","- Eu O4 P -","- Eu4 O16 P4 -","4","1","","Mullica, D.F.; Grossie, D.A.; Boatner, L.A.","Coordination Geometry and Structural Determinations of Sm P O4, Eu P O4 and Gd P O4","Inorganica Chimica Acta","1985","109","","105","110","","","","","","","","","","","","","","","","","","","","","","has coordinates","176429","2020-10-21","18:00:00",""
+"9001652","6.6613","","6.8618","","6.3491","","90","","103.96","","90","","281.636","","","","","","","","","","","","","3","P 1 21/n 1","-P 2yn","14","","","Monazite","- Eu O4 P -","- Eu O4 P -","- Eu4 O16 P4 -","4","1","","Ni, Y.; Hughes, J. M.; Mariano, A. N.","Crystal chemistry of the monazite and xenotime structures Eu(PO4)","American Mineralogist","1995","80","","21","26","","","","","","","","","","","","","","","","","","","","","","has coordinates","291269","2024-04-18","16:14:41",""

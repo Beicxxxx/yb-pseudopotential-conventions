@@ -1,0 +1,3219 @@
+{
+ "a": "eqv2_mp",
+ "b": "eqv2_omat",
+ "edits": [],
+ "eos_curve": "relaxed",
+ "task10_series": true,
+ "n_records": {
+  "eqv2_mp": 144,
+  "eqv2_omat": 144
+ },
+ "not_converged": {
+  "eqv2_mp": [],
+  "eqv2_omat": []
+ },
+ "properties": {
+  "d": {
+   "a_vs_b": {
+    "series": {
+     "NaLnS2_R-3m": {
+      "class": "III",
+      "tier": "strict",
+      "anion": "S",
+      "not_usable": [],
+      "delta": {
+       "Gd": 0.0021364953265212705,
+       "Ho": 0.002878760630351529,
+       "Er": 0.002619243007990768,
+       "Tm": 4.49128214725647e-05,
+       "Yb": 0.08912828401192918,
+       "Lu": 0.0020371441018682823
+      },
+      "Delta": {
+       "Gd": null,
+       "Ho": null,
+       "Er": 0.0011574062820787212,
+       "Tm": -0.0023802972178107082,
+       "Yb": 0.08808725555025876,
+       "Lu": null
+      },
+      "Delta_Yb": 0.08808725555025876,
+      "left": "Tm",
+      "right": "Lu",
+      "neighbours_are_Tm_Lu": true,
+      "rank_Yb": 1,
+      "ranked_size": 3
+     },
+     "KLnS2_R-3m": {
+      "class": "III",
+      "tier": "strict",
+      "anion": "S",
+      "not_usable": [],
+      "delta": {
+       "La": 0.0008040722976954129,
+       "Pr": 0.0019055529508471558,
+       "Nd": 0.0027655849405658905,
+       "Sm": 0.0036823161582697495,
+       "Eu": 0.013555436409246724,
+       "Gd": 0.0009122363165068315,
+       "Tb": 0.0016201841093410607,
+       "Dy": 0.002054862232427901,
+       "Er": 0.002858700489635435,
+       "Tm": 0.000988324030383847,
+       "Yb": 0.09045962543158081,
+       "Lu": 0.003052363089623089
+      },
+      "Delta": {
+       "La": null,
+       "Pr": -0.00020619444209524218,
+       "Nd": 0.00026777758724453714,
+       "Sm": 0.0013748915501937907,
+       "Eu": 0.01056049760061987,
+       "Gd": -0.0013953251424771258,
+       "Tb": -0.0008415416045473023,
+       "Dy": 2.1839329655382045e-05,
+       "Er": 0.0015148637252369035,
+       "Tm": -0.0019349306592474727,
+       "Yb": 0.08843928187157735,
+       "Lu": null
+      },
+      "Delta_Yb": 0.08843928187157735,
+      "left": "Tm",
+      "right": "Lu",
+      "neighbours_are_Tm_Lu": true,
+      "rank_Yb": 1,
+      "ranked_size": 8
+     },
+     "RbLnS2_R-3m": {
+      "class": "III",
+      "tier": "strict",
+      "anion": "S",
+      "not_usable": [],
+      "delta": {
+       "La": -0.0012356223211029693,
+       "Ce": -0.0059032282592053065,
+       "Pr": 0.0027332015401082543,
+       "Nd": 0.002582200690294467,
+       "Sm": 0.0037072579518024895,
+       "Eu": 0.012850776554754528,
+       "Gd": -0.0001955590229756332,
+       "Tb": 0.0008581220755119467,
+       "Dy": 0.0003286174496657246,
+       "Ho": 0.0005386495703132432,
+       "Er": 0.0028232243907964083,
+       "Tm": -0.0008057357975950197,
+       "Yb": 0.09203638987873175,
+       "Lu": 0.0018548115514689378
+      },
+      "Delta": {
+       "La": null,
+       "Ce": -0.006652017868707949,
+       "Pr": 0.0014236085202795996,
+       "Nd": -0.0004756863203785322,
+       "Sm": 0.0018146887074210307,
+       "Eu": 0.010093230561715552,
+       "Gd": -0.0020033930572510945,
+       "Tb": -0.0003151554996879691,
+       "Dy": -0.0003697683732468704,
+       "Ho": -0.0010372713499178232,
+       "Er": 0.0029567675044372965,
+       "Tm": -0.0033061559086156045,
+       "Yb": 0.09151185200179479,
+       "Lu": null
+      },
+      "Delta_Yb": 0.09151185200179479,
+      "left": "Tm",
+      "right": "Lu",
+      "neighbours_are_Tm_Lu": true,
+      "rank_Yb": 1,
+      "ranked_size": 9
+     },
+     "CuLnS2_Pnma": {
+      "class": "III",
+      "tier": "strict",
+      "anion": "S",
+      "not_usable": [],
+      "delta": {
+       "Dy": 0.0005621071195305305,
+       "Ho": 0.00028805722823221913,
+       "Er": 0.0012046769754596731,
+       "Tm": -9.972413799097524e-05,
+       "Yb": 0.11148467947173168,
+       "Lu": 0.0019377911589293362
+      },
+      "Delta": {
+       "Dy": null,
+       "Ho": -0.0005953348192628827,
+       "Er": 0.0011105104303390512,
+       "Tm": -0.001548772507940536,
+       "Yb": 0.1105656459612625,
+       "Lu": null
+      },
+      "Delta_Yb": 0.1105656459612625,
+      "left": "Tm",
+      "right": "Lu",
+      "neighbours_are_Tm_Lu": true,
+      "rank_Yb": 1,
+      "ranked_size": 4
+     },
+     "CsCu3Ln2Se5_Cmcm": {
+      "class": "III",
+      "tier": "strict",
+      "anion": "Se",
+      "not_usable": [],
+      "delta": {
+       "Sm": -0.004307788735830709,
+       "Gd": 0.0021914748269220574,
+       "Tb": -0.002726372828556922,
+       "Dy": -0.0026450110529956383,
+       "Ho": -0.0015589370303628058,
+       "Er": -0.0012595948471778584,
+       "Tm": -0.0027215442213202046,
+       "Yb": 0.06543403176654072,
+       "Lu": -0.0003299481449845487
+      },
+      "Delta": {
+       "Sm": null,
+       "Gd": 0.0054449862912369085,
+       "Tb": 0.00033433264514748373,
+       "Dy": -0.0005023561235357743,
+       "Ho": 0.0003933659197239425,
+       "Er": 0.0008806457786636468,
+       "Tm": -0.0017718316082067827,
+       "Yb": 0.0669597779496931,
+       "Lu": null
+      },
+      "Delta_Yb": 0.0669597779496931,
+      "left": "Tm",
+      "right": "Lu",
+      "neighbours_are_Tm_Lu": true,
+      "rank_Yb": 1,
+      "ranked_size": 6
+     },
+     "Ln2S3_corundum": {
+      "class": "III",
+      "tier": "minimal",
+      "anion": "S",
+      "not_usable": [],
+      "delta": {
+       "Tm": -0.00030156888992483033,
+       "Yb": 0.08682755276896836,
+       "Lu": 0.002367529625638909
+      },
+      "Delta": {
+       "Tm": null,
+       "Yb": 0.08579457240111132,
+       "Lu": null
+      },
+      "Delta_Yb": 0.08579457240111132,
+      "left": "Tm",
+      "right": "Lu",
+      "neighbours_are_Tm_Lu": true,
+      "rank_Yb": 1,
+      "ranked_size": 1
+     },
+     "LnN_rocksalt": {
+      "class": "III",
+      "tier": "strict",
+      "anion": "N",
+      "not_usable": [],
+      "delta": {
+       "La": 0.00071504167841141,
+       "Ce": -0.0018832406813649172,
+       "Pr": 0.00273498305063935,
+       "Nd": 0.0015309076914764574,
+       "Sm": 0.004612990510565407,
+       "Eu": 0.010102996607684211,
+       "Gd": 0.0012895504449605966,
+       "Tb": 0.0017274503863675683,
+       "Dy": 0.0013749583754165684,
+       "Ho": 0.0007282270817388081,
+       "Er": 0.003529008553003088,
+       "Tm": 0.0,
+       "Yb": 0.07528001978525323,
+       "Lu": 0.005551184023457001
+      },
+      "Delta": {
+       "La": null,
+       "Ce": -0.0036082530458902973,
+       "Pr": 0.001476030696851242,
+       "Nd": -0.0018300778458049116,
+       "Sm": 0.003003465741132505,
+       "Eu": 0.006451852805184751,
+       "Gd": -0.001399746649472918,
+       "Tb": -0.0004570160228362097,
+       "Dy": 0.00014711964136338018,
+       "Ho": -0.00172375638247102,
+       "Er": 0.003164895012133684,
+       "Tm": -0.004203067043154392,
+       "Yb": 0.07250442777352473,
+       "Lu": null
+      },
+      "Delta_Yb": 0.07250442777352473,
+      "left": "Tm",
+      "right": "Lu",
+      "neighbours_are_Tm_Lu": true,
+      "rank_Yb": 1,
+      "ranked_size": 9
+     },
+     "LnF(AuF4)2_Pbcn": {
+      "class": "III",
+      "tier": "minimal",
+      "anion": "F",
+      "not_usable": [],
+      "delta": {
+       "Tm": -0.0046836020503771,
+       "Yb": 0.06269228537498783,
+       "Lu": -0.0018174877410226387
+      },
+      "Delta": {
+       "Tm": null,
+       "Yb": 0.0659428302706877,
+       "Lu": null
+      },
+      "Delta_Yb": 0.0659428302706877,
+      "left": "Tm",
+      "right": "Lu",
+      "neighbours_are_Tm_Lu": true,
+      "rank_Yb": 1,
+      "ranked_size": 1
+     },
+     "LnS_rocksalt": {
+      "class": "II",
+      "tier": "relaxed",
+      "anion": "S",
+      "not_usable": [],
+      "delta": {
+       "La": 0.0017909249516110393,
+       "Ce": -0.006688545188849648,
+       "Pr": -5.454134828175583e-05,
+       "Nd": 0.0038816556395087076,
+       "Sm": -0.003272914218603429,
+       "Eu": 0.0035266496999581953,
+       "Tb": 0.0005111184099821919,
+       "Ho": 0.0023598753922549065,
+       "Er": 0.002718459141089813,
+       "Yb": 0.1321012731706812,
+       "Lu": 0.0029694960109867274
+      },
+      "Delta": {
+       "La": null,
+       "Ce": -0.00755673699051429,
+       "Pr": -0.0032392867584912404,
+       "Nd": 0.005008987944564354,
+       "Sm": -0.00580635496630153,
+       "Eu": 0.0055382197090330845,
+       "Tb": 0.0004043588620706198,
+       "Ho": 0.00037719649486763407,
+       "Er": 0.00020617859415195117,
+       "Yb": 0.1292154561163268,
+       "Lu": null
+      },
+      "Delta_Yb": 0.1292154561163268,
+      "left": "Er",
+      "right": "Lu",
+      "neighbours_are_Tm_Lu": false,
+      "rank_Yb": 1,
+      "ranked_size": 7
+     },
+     "LnSe_rocksalt": {
+      "class": "II",
+      "tier": "strict",
+      "anion": "Se",
+      "not_usable": [],
+      "delta": {
+       "La": 0.0064708885049165055,
+       "Ce": -0.01281700292583654,
+       "Pr": -0.0012481218692292906,
+       "Nd": 0.0007283618696929395,
+       "Sm": 0.0017618154866241298,
+       "Eu": 0.0053284070429779895,
+       "Gd": -0.0019117480720822755,
+       "Tb": 0.006987125508669756,
+       "Ho": 0.0060878737903165,
+       "Tm": 0.0019973222289486614,
+       "Yb": 0.13537192525992836,
+       "Lu": 0.005615037843381909
+      },
+      "Delta": {
+       "La": null,
+       "Ce": -0.015428386243680148,
+       "Pr": -0.003890659283996752,
+       "Nd": 0.00097317128697109,
+       "Sm": -0.0014700518386595363,
+       "Eu": 0.0018248215490053177,
+       "Gd": -0.007157103573403489,
+       "Tb": 0.002629675039830204,
+       "Ho": 0.0015956499215072917,
+       "Tm": -0.0038541335879005434,
+       "Yb": 0.13156574522376308,
+       "Lu": null
+      },
+      "Delta_Yb": 0.13156574522376308,
+      "left": "Tm",
+      "right": "Lu",
+      "neighbours_are_Tm_Lu": true,
+      "rank_Yb": 1,
+      "ranked_size": 7
+     },
+     "LnTe_rocksalt": {
+      "class": "II",
+      "tier": "strict",
+      "anion": "Te",
+      "not_usable": [],
+      "delta": {
+       "La": 0.004221906494959349,
+       "Ce": -0.052803060591178674,
+       "Pr": 0.004004967906581225,
+       "Nd": 0.004827490982002747,
+       "Sm": 0.004267842206807426,
+       "Eu": 0.011689288610774895,
+       "Tb": 0.00376203992365598,
+       "Dy": 0.005989393784489927,
+       "Ho": 0.0035312002372971385,
+       "Er": 0.00756293058834423,
+       "Tm": 0.002979609530922911,
+       "Yb": 0.14840002504145122,
+       "Lu": 0.0023490990020023084
+      },
+      "Delta": {
+       "La": null,
+       "Ce": -0.05691649779194896,
+       "Pr": -0.0006206615797403892,
+       "Nd": 0.0007348983086794547,
+       "Sm": -0.0001334683518566136,
+       "Eu": 0.007590047165017951,
+       "Tb": -0.001796965966413322,
+       "Dy": 0.002342773704013368,
+       "Ho": -0.00324496194911994,
+       "Er": 0.004307525704234205,
+       "Tm": -0.0028453771953073454,
+       "Yb": 0.1457356707749886,
+       "Lu": null
+      },
+      "Delta_Yb": 0.1457356707749886,
+      "left": "Tm",
+      "right": "Lu",
+      "neighbours_are_Tm_Lu": true,
+      "rank_Yb": 1,
+      "ranked_size": 9
+     },
+     "S_exp:Ln2O3_C-type": {
+      "class": "III",
+      "tier": "S_exp",
+      "anion": "O",
+      "not_usable": [],
+      "delta": {
+       "La": 0.0028611061411636385,
+       "Nd": 0.003157790928501658,
+       "Sm": 0.0038761295421299025,
+       "Eu": 0.0001986445356365607,
+       "Gd": 0.002621823769498377,
+       "Tb": 0.0029080137146118012,
+       "Dy": 0.0008456828421201656,
+       "Ho": 0.0013601034170793724,
+       "Er": 0.001984732645885945,
+       "Tm": 0.0029022421526274655,
+       "Yb": 0.052784597533292565,
+       "Lu": 0.003086701941999337
+      },
+      "Delta": {
+       "La": null,
+       "Nd": -0.00031232925324173886,
+       "Sm": 0.0008182494991841871,
+       "Eu": -0.003354779730653975,
+       "Gd": -0.0006088952209527916,
+       "Tb": 0.0013047191974892014,
+       "Dy": -0.0012883757237254212,
+       "Ho": -5.5104326923682834e-05,
+       "Er": -0.0001464401389674741,
+       "Tm": 0.0005501864080370567,
+       "Yb": 0.049790125485979164,
+       "Lu": null
+      },
+      "Delta_Yb": 0.049790125485979164,
+      "left": "Tm",
+      "right": "Lu",
+      "neighbours_are_Tm_Lu": true,
+      "rank_Yb": 1,
+      "ranked_size": 8
+     },
+     "S_exp:LnPO4_xenotime": {
+      "class": "III",
+      "tier": "S_exp",
+      "anion": "O",
+      "not_usable": [],
+      "delta": {
+       "Tb": 0.0019613757098091433,
+       "Dy": 0.0012968916110316364,
+       "Ho": 0.0014286712801534485,
+       "Er": 0.0021489782854939854,
+       "Tm": -0.00032207763501101994,
+       "Yb": 0.09337346672665392,
+       "Lu": 0.0015241363563944788
+      },
+      "Delta": {
+       "Tb": null,
+       "Dy": -0.0003981318839496595,
+       "Ho": -0.00029426366810936244,
+       "Er": 0.0015956814629227711,
+       "Tm": -0.002262775277471836,
+       "Yb": 0.09277243736596219,
+       "Lu": null
+      },
+      "Delta_Yb": 0.09277243736596219,
+      "left": "Tm",
+      "right": "Lu",
+      "neighbours_are_Tm_Lu": true,
+      "rank_Yb": 1,
+      "ranked_size": 5
+     },
+     "S_exp:LnVO4_zircon": {
+      "class": "III",
+      "tier": "S_exp",
+      "anion": "O",
+      "not_usable": [],
+      "delta": {
+       "Ce": -0.04582939496289473,
+       "Pr": 0.0025990171385532612,
+       "Nd": 0.004470258155375717,
+       "Sm": 0.004792016787818376,
+       "Eu": 0.05891171876570089,
+       "Gd": 0.001332636579591373,
+       "Tb": 0.0022907099725335556,
+       "Dy": 0.001916797869942588,
+       "Ho": 0.002347218712605681,
+       "Er": 0.004350099130860485,
+       "Tm": 0.0013499844582818277,
+       "Yb": 0.09041260765611536,
+       "Lu": 0.006318495683412362
+      },
+      "Delta": {
+       "Ce": null,
+       "Pr": null,
+       "Nd": 0.0011402411337340843,
+       "Sm": 0.0011935779055795236,
+       "Eu": 0.05495347091631079,
+       "Gd": -0.0017918423313704563,
+       "Tb": -0.0003448926268779795,
+       "Dy": -0.0004021664726270302,
+       "Ho": -0.0007862297877958557,
+       "Er": 0.002501497545416731,
+       "Tm": -0.0036562468567626167,
+       "Yb": 0.08657836758526827,
+       "Lu": null
+      },
+      "Delta_Yb": 0.08657836758526827,
+      "left": "Tm",
+      "right": "Lu",
+      "neighbours_are_Tm_Lu": true,
+      "rank_Yb": 1,
+      "ranked_size": 8
+     }
+    },
+    "by_class": {
+     "III|minimal": {
+      "n_series": 2,
+      "mean_Delta_Yb": 0.07586870133589951,
+      "series": {
+       "Ln2S3_corundum": 0.08579457240111132,
+       "LnF(AuF4)2_Pbcn": 0.0659428302706877
+      }
+     },
+     "III|strict": {
+      "n_series": 9,
+      "mean_Delta_Yb": 0.08302324128281342,
+      "series": {
+       "NaLnS2_R-3m": 0.08808725555025876,
+       "KLnS2_R-3m": 0.08843928187157735,
+       "RbLnS2_R-3m": 0.09151185200179479,
+       "CuLnS2_Pnma": 0.1105656459612625,
+       "CsCu3Ln2Se5_Cmcm": 0.0669597779496931,
+       "LnN_rocksalt": 0.07250442777352473,
+       "S_exp:Ln2O3_C-type": 0.049790125485979164,
+       "S_exp:LnPO4_xenotime": 0.09277243736596219,
+       "S_exp:LnVO4_zircon": 0.08657836758526827
+      }
+     },
+     "II|relaxed": {
+      "n_series": 1,
+      "mean_Delta_Yb": 0.1292154561163268,
+      "series": {
+       "LnS_rocksalt": 0.1292154561163268
+      }
+     },
+     "II|strict": {
+      "n_series": 2,
+      "mean_Delta_Yb": 0.13865070799937584,
+      "series": {
+       "LnSe_rocksalt": 0.13156574522376308,
+       "LnTe_rocksalt": 0.1457356707749886
+      }
+     }
+    }
+   },
+   "edits": {}
+  },
+  "vol": {
+   "a_vs_b": {
+    "series": {
+     "NaLnS2_R-3m": {
+      "class": "III",
+      "tier": "strict",
+      "anion": "S",
+      "not_usable": [],
+      "delta": {
+       "Gd": -0.003138883471876852,
+       "Ho": 0.21536512495084992,
+       "Er": 0.4385076055919086,
+       "Tm": 0.06422434163285118,
+       "Yb": 4.899512360145579,
+       "Lu": 0.2696612769596811
+      },
+      "Delta": {
+       "Gd": null,
+       "Ho": null,
+       "Er": 0.29871287230005805,
+       "Tm": -0.3180011544149816,
+       "Yb": 4.732569550849313,
+       "Lu": null
+      },
+      "Delta_Yb": 4.732569550849313,
+      "left": "Tm",
+      "right": "Lu",
+      "neighbours_are_Tm_Lu": true,
+      "rank_Yb": 1.0,
+      "ranked_size": 3
+     },
+     "KLnS2_R-3m": {
+      "class": "III",
+      "tier": "strict",
+      "anion": "S",
+      "not_usable": [],
+      "delta": {
+       "La": 0.38942089376581634,
+       "Pr": 0.37873865775397064,
+       "Nd": 0.4766713309264077,
+       "Sm": 0.4877044944238662,
+       "Eu": 0.9125588886091123,
+       "Gd": 0.07504791641420638,
+       "Tb": 0.35173902467545304,
+       "Dy": 0.44226326054079834,
+       "Er": 0.4523034806082791,
+       "Tm": 0.2536955597659727,
+       "Yb": 8.325632985776352,
+       "Lu": 0.41632723124250504
+      },
+      "Delta": {
+       "La": null,
+       "Pr": -0.06884919411890661,
+       "Nd": 0.06161072761580516,
+       "Sm": 0.06100608599784041,
+       "Eu": 0.4701762174347171,
+       "Gd": -0.32201293151071775,
+       "Tb": -0.10188454433611227,
+       "Dy": 0.05700275055440329,
+       "Er": 0.13575202058403113,
+       "Tm": -0.1866158377203817,
+       "Yb": 7.990621590272113,
+       "Lu": null
+      },
+      "Delta_Yb": 7.990621590272113,
+      "left": "Tm",
+      "right": "Lu",
+      "neighbours_are_Tm_Lu": true,
+      "rank_Yb": 1.0,
+      "ranked_size": 8
+     },
+     "RbLnS2_R-3m": {
+      "class": "III",
+      "tier": "strict",
+      "anion": "S",
+      "not_usable": [],
+      "delta": {
+       "La": 0.29046075375840985,
+       "Ce": -0.909992409119269,
+       "Pr": 0.40715528734511963,
+       "Nd": 0.5020187588442582,
+       "Sm": 0.5596509766173909,
+       "Eu": 1.187882272469949,
+       "Gd": 0.06741802150996534,
+       "Tb": -0.04356426158283,
+       "Dy": 0.21724878497104783,
+       "Ho": 0.01108907386652902,
+       "Er": 0.3531092772888371,
+       "Tm": 0.09096964820578535,
+       "Yb": 8.785686872720177,
+       "Lu": 0.3251194119497569
+      },
+      "Delta": {
+       "La": null,
+       "Ce": -1.2588004296710338,
+       "Pr": -0.024344136470522415,
+       "Nd": 0.044031575075048124,
+       "Sm": 0.275865425943968,
+       "Eu": 0.8293030419192983,
+       "Gd": -0.09008946297394499,
+       "Tb": -0.3464135944654636,
+       "Dy": 0.23348637882919832,
+       "Ho": -0.27408995726341345,
+       "Er": 0.30207991625267994,
+       "Tm": -0.252809673970025,
+       "Yb": 8.577642342642406,
+       "Lu": null
+      },
+      "Delta_Yb": 8.577642342642406,
+      "left": "Tm",
+      "right": "Lu",
+      "neighbours_are_Tm_Lu": true,
+      "rank_Yb": 1.0,
+      "ranked_size": 9
+     },
+     "CuLnS2_Pnma": {
+      "class": "III",
+      "tier": "strict",
+      "anion": "S",
+      "not_usable": [],
+      "delta": {
+       "Dy": 0.06542957974913577,
+       "Ho": 0.08478893123009357,
+       "Er": 0.20390492588641962,
+       "Tm": -0.0664659182036047,
+       "Yb": 7.0255637104033895,
+       "Lu": 0.13955163540781257
+      },
+      "Delta": {
+       "Dy": null,
+       "Ho": -0.04987832158768413,
+       "Er": 0.1947434193731752,
+       "Tm": -0.24891974726382196,
+       "Yb": 6.9890208518012855,
+       "Lu": null
+      },
+      "Delta_Yb": 6.9890208518012855,
+      "left": "Tm",
+      "right": "Lu",
+      "neighbours_are_Tm_Lu": true,
+      "rank_Yb": 1.0,
+      "ranked_size": 4
+     },
+     "CsCu3Ln2Se5_Cmcm": {
+      "class": "III",
+      "tier": "strict",
+      "anion": "Se",
+      "not_usable": [],
+      "delta": {
+       "Sm": -0.34578231972635365,
+       "Gd": -0.11378145752416913,
+       "Tb": -0.2226494756435784,
+       "Dy": -0.19102599852003266,
+       "Ho": -0.1610240939189822,
+       "Er": -0.4357158383478179,
+       "Tm": -0.3123059329649891,
+       "Yb": 3.7657577790751873,
+       "Lu": -0.14093987709981093
+      },
+      "Delta": {
+       "Sm": null,
+       "Gd": 0.14991229948033435,
+       "Tb": 0.0070656031780345074,
+       "Dy": 0.0008107862612476424,
+       "Ho": 0.15234682451494308,
+       "Er": -0.19905082490583226,
+       "Tm": 0.025151251633493188,
+       "Yb": 3.9923806841075873,
+       "Lu": null
+      },
+      "Delta_Yb": 3.9923806841075873,
+      "left": "Tm",
+      "right": "Lu",
+      "neighbours_are_Tm_Lu": true,
+      "rank_Yb": 1.0,
+      "ranked_size": 6
+     },
+     "Ln2S3_corundum": {
+      "class": "III",
+      "tier": "minimal",
+      "anion": "S",
+      "not_usable": [],
+      "delta": {
+       "Tm": -0.03251004236118149,
+       "Yb": 3.911262038341306,
+       "Lu": 0.23930788070316567
+      },
+      "Delta": {
+       "Tm": null,
+       "Yb": 3.807863119170314,
+       "Lu": null
+      },
+      "Delta_Yb": 3.807863119170314,
+      "left": "Tm",
+      "right": "Lu",
+      "neighbours_are_Tm_Lu": true,
+      "rank_Yb": 1,
+      "ranked_size": 1
+     },
+     "LnN_rocksalt": {
+      "class": "III",
+      "tier": "strict",
+      "anion": "N",
+      "not_usable": [],
+      "delta": {
+       "La": 0.08135431490055112,
+       "Ce": -0.22901918418158118,
+       "Pr": 0.3269662049358999,
+       "Nd": 0.17799059383034432,
+       "Sm": 0.559920614538882,
+       "Eu": 1.2318261754543443,
+       "Gd": 0.15422120827453512,
+       "Tb": 0.21075917800521893,
+       "Dy": 0.16828493820692358,
+       "Ho": 0.08961955196288329,
+       "Er": 0.43611395029840594,
+       "Tm": 0.0,
+       "Yb": 9.739210273068196,
+       "Lu": 0.6963899850723152
+      },
+      "Delta": {
+       "La": null,
+       "Ce": -0.4331794440998067,
+       "Pr": 0.18118770408215332,
+       "Nd": -0.22662708097321627,
+       "Sm": 0.36882258703858783,
+       "Eu": 0.7882927064266833,
+       "Gd": -0.17292511524190485,
+       "Tb": -0.055434679284694255,
+       "Dy": 0.018095573222872474,
+       "Ho": -0.21257989228978147,
+       "Er": 0.3913041743169643,
+       "Tm": -0.5228726285563757,
+       "Yb": 9.391015280532038,
+       "Lu": null
+      },
+      "Delta_Yb": 9.391015280532038,
+      "left": "Tm",
+      "right": "Lu",
+      "neighbours_are_Tm_Lu": true,
+      "rank_Yb": 1.0,
+      "ranked_size": 9
+     },
+     "LnF(AuF4)2_Pbcn": {
+      "class": "III",
+      "tier": "minimal",
+      "anion": "F",
+      "not_usable": [],
+      "delta": {
+       "Tm": 0.20533153913548574,
+       "Yb": 4.968709717988176,
+       "Lu": 0.5430747785410261
+      },
+      "Delta": {
+       "Tm": null,
+       "Yb": 4.59450655914992,
+       "Lu": null
+      },
+      "Delta_Yb": 4.59450655914992,
+      "left": "Tm",
+      "right": "Lu",
+      "neighbours_are_Tm_Lu": true,
+      "rank_Yb": 1,
+      "ranked_size": 1
+     },
+     "LnS_rocksalt": {
+      "class": "II",
+      "tier": "relaxed",
+      "anion": "S",
+      "not_usable": [],
+      "delta": {
+       "La": 0.1848429131852356,
+       "Ce": -0.6777827162424899,
+       "Pr": -0.005843307779514362,
+       "Nd": 0.470283604051275,
+       "Sm": -0.29630221236686793,
+       "Eu": 0.3464626606622119,
+       "Tb": 0.05626565041548304,
+       "Ho": 0.2618702027775015,
+       "Er": 0.3016528568683299,
+       "Yb": 13.277845350719332,
+       "Lu": 0.3372715651436806
+      },
+      "Delta": {
+       "La": null,
+       "Ce": -0.7672825189453505,
+       "Pr": -0.38098001487544286,
+       "Nd": 0.5729465466932405,
+       "Sm": -0.6009786349638262,
+       "Eu": 0.5252422521016296,
+       "Tb": 0.017664413695729297,
+       "Ho": 0.042013081393453916,
+       "Er": 0.020932313499283595,
+       "Yb": 12.952446688334101,
+       "Lu": null
+      },
+      "Delta_Yb": 12.952446688334101,
+      "left": "Er",
+      "right": "Lu",
+      "neighbours_are_Tm_Lu": false,
+      "rank_Yb": 1.0,
+      "ranked_size": 7
+     },
+     "LnSe_rocksalt": {
+      "class": "II",
+      "tier": "strict",
+      "anion": "Se",
+      "not_usable": [],
+      "delta": {
+       "La": 0.6561199440900651,
+       "Ce": -1.267403625857355,
+       "Pr": -0.12949406059286162,
+       "Nd": 0.07563529722466455,
+       "Sm": 0.1539929337976247,
+       "Eu": 0.5074843290058197,
+       "Gd": -0.2040288252634781,
+       "Tb": 0.7434955617429466,
+       "Ho": 0.6603953840784698,
+       "Tm": 0.20787293965408082,
+       "Yb": 13.03783526138055,
+       "Lu": 0.6176078420636202
+      },
+      "Delta": {
+       "La": null,
+       "Ce": -1.5307165676059569,
+       "Pr": -0.39862424010599307,
+       "Nd": 0.11063369302069741,
+       "Sm": -0.18878646923435272,
+       "Eu": 0.1569905192264211,
+       "Gd": -0.7510235110246507,
+       "Tb": 0.2856611577768149,
+       "Ho": 0.18471113337995604,
+       "Tm": -0.43112867341696415,
+       "Yb": 12.6250948705217,
+       "Lu": null
+      },
+      "Delta_Yb": 12.6250948705217,
+      "left": "Tm",
+      "right": "Lu",
+      "neighbours_are_Tm_Lu": true,
+      "rank_Yb": 1.0,
+      "ranked_size": 7
+     },
+     "LnTe_rocksalt": {
+      "class": "II",
+      "tier": "strict",
+      "anion": "Te",
+      "not_usable": [],
+      "delta": {
+       "La": 0.40115359126872363,
+       "Ce": -5.069103856418195,
+       "Pr": 0.3920607308961479,
+       "Nd": 0.4779151351533528,
+       "Sm": 0.3527384599529313,
+       "Eu": 1.061467000315261,
+       "Tb": 0.3780599015160817,
+       "Dy": 0.6024539106209232,
+       "Ho": 0.35276380133478824,
+       "Er": 0.7591384104865853,
+       "Tm": 0.2597000317608007,
+       "Yb": 13.35483147451906,
+       "Lu": 0.24318751868170807
+      },
+      "Delta": {
+       "La": null,
+       "Ce": -5.465711017500631,
+       "Pr": -0.060267222962328504,
+       "Nd": 0.09896182790494379,
+       "Sm": -0.08523458174551307,
+       "Eu": 0.7002880598412797,
+       "Tb": -0.16196514643784354,
+       "Dy": 0.23704205919548826,
+       "Ho": -0.328032359218966,
+       "Er": 0.4529064939387908,
+       "Tm": -0.32745474812415887,
+       "Yb": 13.103387699297805,
+       "Lu": null
+      },
+      "Delta_Yb": 13.103387699297805,
+      "left": "Tm",
+      "right": "Lu",
+      "neighbours_are_Tm_Lu": true,
+      "rank_Yb": 1.0,
+      "ranked_size": 9
+     },
+     "S_exp:Ln2O3_C-type": {
+      "class": "III",
+      "tier": "S_exp",
+      "anion": "O",
+      "not_usable": [],
+      "delta": {
+       "La": 0.45201490463841765,
+       "Nd": 0.4296671604176652,
+       "Sm": 0.49947507543781455,
+       "Eu": -0.0011347344926946334,
+       "Gd": 0.3141701594412183,
+       "Tb": 0.3865056685870627,
+       "Dy": 0.07417220084920473,
+       "Ho": 0.19543946608591511,
+       "Er": 0.23484047150729737,
+       "Tm": 0.3886731466256066,
+       "Yb": 8.088991338171112,
+       "Lu": 0.44242832375054775
+      },
+      "Delta": {
+       "La": null,
+       "Nd": -0.05082384670039064,
+       "Sm": 0.08707251175239039,
+       "Eu": -0.4629533409802586,
+       "Gd": -0.10999197809609507,
+       "Tb": 0.20600774909070552,
+       "Dy": -0.21680036648728418,
+       "Ho": 0.04093312990766407,
+       "Er": -0.05721583484846349,
+       "Tm": 0.08463672437055914,
+       "Yb": 7.673440602983035,
+       "Lu": null
+      },
+      "Delta_Yb": 7.673440602983035,
+      "left": "Tm",
+      "right": "Lu",
+      "neighbours_are_Tm_Lu": true,
+      "rank_Yb": 1.0,
+      "ranked_size": 8
+     },
+     "S_exp:LnPO4_xenotime": {
+      "class": "III",
+      "tier": "S_exp",
+      "anion": "O",
+      "not_usable": [],
+      "delta": {
+       "Tb": 0.19728366694471333,
+       "Dy": 0.12242496882936393,
+       "Ho": 0.09312265074619575,
+       "Er": 0.19548173135648028,
+       "Tm": -0.045912717813806125,
+       "Yb": 7.519831349520047,
+       "Lu": 0.12561055884424377
+      },
+      "Delta": {
+       "Tb": null,
+       "Dy": -0.022778190016090605,
+       "Ho": -0.06583069934672636,
+       "Er": 0.17187676489028547,
+       "Tm": -0.21810405833287425,
+       "Yb": 7.479982429004828,
+       "Lu": null
+      },
+      "Delta_Yb": 7.479982429004828,
+      "left": "Tm",
+      "right": "Lu",
+      "neighbours_are_Tm_Lu": true,
+      "rank_Yb": 1.0,
+      "ranked_size": 5
+     },
+     "S_exp:LnVO4_zircon": {
+      "class": "III",
+      "tier": "S_exp",
+      "anion": "O",
+      "not_usable": [],
+      "delta": {
+       "Ce": -2.528564271417906,
+       "Pr": 0.12952674717973878,
+       "Nd": 0.39177947929944423,
+       "Sm": 0.465308367035675,
+       "Eu": 5.75691238423255,
+       "Gd": 0.2075936145522519,
+       "Tb": 0.31874911528508676,
+       "Dy": 0.2772336550414707,
+       "Ho": 0.20947291088091902,
+       "Er": 0.5000541706433808,
+       "Tm": 0.1415197404247408,
+       "Yb": 7.42106128801403,
+       "Lu": 0.5511477927705926
+      },
+      "Delta": {
+       "Ce": null,
+       "Pr": null,
+       "Nd": 0.15032552550106004,
+       "Sm": 0.10274103334197376,
+       "Eu": 5.340457101113738,
+       "Gd": -0.16000858464969764,
+       "Tb": -0.005503217754935008,
+       "Dy": 0.013122641958467796,
+       "Ho": -0.1791710019615067,
+       "Er": 0.32455784499055085,
+       "Tm": -0.3755656375943772,
+       "Yb": 7.074727521416364,
+       "Lu": null
+      },
+      "Delta_Yb": 7.074727521416364,
+      "left": "Tm",
+      "right": "Lu",
+      "neighbours_are_Tm_Lu": true,
+      "rank_Yb": 1.0,
+      "ranked_size": 8
+     }
+    },
+    "by_class": {
+     "III|minimal": {
+      "n_series": 2,
+      "mean_Delta_Yb": 4.201184839160117,
+      "series": {
+       "Ln2S3_corundum": 3.807863119170314,
+       "LnF(AuF4)2_Pbcn": 4.59450655914992
+      }
+     },
+     "III|strict": {
+      "n_series": 9,
+      "mean_Delta_Yb": 7.100155650400996,
+      "series": {
+       "NaLnS2_R-3m": 4.732569550849313,
+       "KLnS2_R-3m": 7.990621590272113,
+       "RbLnS2_R-3m": 8.577642342642406,
+       "CuLnS2_Pnma": 6.9890208518012855,
+       "CsCu3Ln2Se5_Cmcm": 3.9923806841075873,
+       "LnN_rocksalt": 9.391015280532038,
+       "S_exp:Ln2O3_C-type": 7.673440602983035,
+       "S_exp:LnPO4_xenotime": 7.479982429004828,
+       "S_exp:LnVO4_zircon": 7.074727521416364
+      }
+     },
+     "II|relaxed": {
+      "n_series": 1,
+      "mean_Delta_Yb": 12.952446688334101,
+      "series": {
+       "LnS_rocksalt": 12.952446688334101
+      }
+     },
+     "II|strict": {
+      "n_series": 2,
+      "mean_Delta_Yb": 12.864241284909752,
+      "series": {
+       "LnSe_rocksalt": 12.6250948705217,
+       "LnTe_rocksalt": 13.103387699297805
+      }
+     }
+    }
+   },
+   "edits": {}
+  },
+  "V0": {
+   "a_vs_b": {
+    "series": {
+     "NaLnS2_R-3m": {
+      "class": "III",
+      "tier": "strict",
+      "anion": "S",
+      "not_usable": [
+       "Gd",
+       "Ho",
+       "Er",
+       "Tm",
+       "Yb",
+       "Lu"
+      ],
+      "dropped": "Yb member missing, not converged or without this property"
+     },
+     "KLnS2_R-3m": {
+      "class": "III",
+      "tier": "strict",
+      "anion": "S",
+      "not_usable": [
+       "La",
+       "Pr",
+       "Nd",
+       "Sm",
+       "Eu",
+       "Gd",
+       "Tb",
+       "Dy",
+       "Er",
+       "Tm",
+       "Yb",
+       "Lu"
+      ],
+      "dropped": "Yb member missing, not converged or without this property"
+     },
+     "RbLnS2_R-3m": {
+      "class": "III",
+      "tier": "strict",
+      "anion": "S",
+      "not_usable": [
+       "La",
+       "Ce",
+       "Pr",
+       "Nd",
+       "Sm",
+       "Eu",
+       "Gd",
+       "Tb",
+       "Dy",
+       "Ho",
+       "Er",
+       "Tm",
+       "Yb",
+       "Lu"
+      ],
+      "dropped": "Yb member missing, not converged or without this property"
+     },
+     "CuLnS2_Pnma": {
+      "class": "III",
+      "tier": "strict",
+      "anion": "S",
+      "not_usable": [
+       "Dy",
+       "Ho",
+       "Er",
+       "Tm",
+       "Yb",
+       "Lu"
+      ],
+      "dropped": "Yb member missing, not converged or without this property"
+     },
+     "CsCu3Ln2Se5_Cmcm": {
+      "class": "III",
+      "tier": "strict",
+      "anion": "Se",
+      "not_usable": [
+       "Sm",
+       "Gd",
+       "Tb",
+       "Dy",
+       "Ho",
+       "Er",
+       "Tm",
+       "Yb",
+       "Lu"
+      ],
+      "dropped": "Yb member missing, not converged or without this property"
+     },
+     "Ln2S3_corundum": {
+      "class": "III",
+      "tier": "minimal",
+      "anion": "S",
+      "not_usable": [
+       "Tm",
+       "Yb",
+       "Lu"
+      ],
+      "dropped": "Yb member missing, not converged or without this property"
+     },
+     "LnN_rocksalt": {
+      "class": "III",
+      "tier": "strict",
+      "anion": "N",
+      "not_usable": [
+       "La",
+       "Ce",
+       "Pr",
+       "Nd",
+       "Sm",
+       "Eu",
+       "Gd",
+       "Tb",
+       "Dy",
+       "Ho",
+       "Er",
+       "Tm",
+       "Yb",
+       "Lu"
+      ],
+      "dropped": "Yb member missing, not converged or without this property"
+     },
+     "LnF(AuF4)2_Pbcn": {
+      "class": "III",
+      "tier": "minimal",
+      "anion": "F",
+      "not_usable": [
+       "Tm",
+       "Yb",
+       "Lu"
+      ],
+      "dropped": "Yb member missing, not converged or without this property"
+     },
+     "LnS_rocksalt": {
+      "class": "II",
+      "tier": "relaxed",
+      "anion": "S",
+      "not_usable": [
+       "La",
+       "Ce",
+       "Pr",
+       "Nd",
+       "Sm",
+       "Eu",
+       "Tb",
+       "Ho",
+       "Er",
+       "Yb",
+       "Lu"
+      ],
+      "dropped": "Yb member missing, not converged or without this property"
+     },
+     "LnSe_rocksalt": {
+      "class": "II",
+      "tier": "strict",
+      "anion": "Se",
+      "not_usable": [
+       "La",
+       "Ce",
+       "Pr",
+       "Nd",
+       "Sm",
+       "Eu",
+       "Gd",
+       "Tb",
+       "Ho",
+       "Tm",
+       "Yb",
+       "Lu"
+      ],
+      "dropped": "Yb member missing, not converged or without this property"
+     },
+     "LnTe_rocksalt": {
+      "class": "II",
+      "tier": "strict",
+      "anion": "Te",
+      "not_usable": [
+       "La",
+       "Ce",
+       "Pr",
+       "Nd",
+       "Sm",
+       "Eu",
+       "Tb",
+       "Dy",
+       "Ho",
+       "Er",
+       "Tm",
+       "Yb",
+       "Lu"
+      ],
+      "dropped": "Yb member missing, not converged or without this property"
+     },
+     "S_exp:Ln2O3_C-type": {
+      "class": "III",
+      "tier": "S_exp",
+      "anion": "O",
+      "not_usable": [
+       "La",
+       "Nd",
+       "Sm",
+       "Eu",
+       "Gd",
+       "Tb",
+       "Dy",
+       "Ho",
+       "Er",
+       "Tm",
+       "Yb",
+       "Lu"
+      ],
+      "dropped": "Yb member missing, not converged or without this property"
+     },
+     "S_exp:LnPO4_xenotime": {
+      "class": "III",
+      "tier": "S_exp",
+      "anion": "O",
+      "not_usable": [
+       "Tb",
+       "Dy",
+       "Ho",
+       "Er",
+       "Tm",
+       "Yb",
+       "Lu"
+      ],
+      "dropped": "Yb member missing, not converged or without this property"
+     },
+     "S_exp:LnVO4_zircon": {
+      "class": "III",
+      "tier": "S_exp",
+      "anion": "O",
+      "not_usable": [
+       "Ce",
+       "Pr",
+       "Nd",
+       "Sm",
+       "Eu",
+       "Gd",
+       "Tb",
+       "Dy",
+       "Ho",
+       "Er",
+       "Tm",
+       "Yb",
+       "Lu"
+      ],
+      "dropped": "Yb member missing, not converged or without this property"
+     }
+    },
+    "by_class": {
+     "III|minimal": {
+      "n_series": 0,
+      "mean_Delta_Yb": null,
+      "series": {}
+     },
+     "III|strict": {
+      "n_series": 0,
+      "mean_Delta_Yb": null,
+      "series": {}
+     },
+     "II|relaxed": {
+      "n_series": 0,
+      "mean_Delta_Yb": null,
+      "series": {}
+     },
+     "II|strict": {
+      "n_series": 0,
+      "mean_Delta_Yb": null,
+      "series": {}
+     }
+    }
+   },
+   "edits": {}
+  },
+  "B0": {
+   "a_vs_b": {
+    "series": {
+     "NaLnS2_R-3m": {
+      "class": "III",
+      "tier": "strict",
+      "anion": "S",
+      "not_usable": [
+       "Gd",
+       "Ho",
+       "Er",
+       "Tm",
+       "Yb",
+       "Lu"
+      ],
+      "dropped": "Yb member missing, not converged or without this property"
+     },
+     "KLnS2_R-3m": {
+      "class": "III",
+      "tier": "strict",
+      "anion": "S",
+      "not_usable": [
+       "La",
+       "Pr",
+       "Nd",
+       "Sm",
+       "Eu",
+       "Gd",
+       "Tb",
+       "Dy",
+       "Er",
+       "Tm",
+       "Yb",
+       "Lu"
+      ],
+      "dropped": "Yb member missing, not converged or without this property"
+     },
+     "RbLnS2_R-3m": {
+      "class": "III",
+      "tier": "strict",
+      "anion": "S",
+      "not_usable": [
+       "La",
+       "Ce",
+       "Pr",
+       "Nd",
+       "Sm",
+       "Eu",
+       "Gd",
+       "Tb",
+       "Dy",
+       "Ho",
+       "Er",
+       "Tm",
+       "Yb",
+       "Lu"
+      ],
+      "dropped": "Yb member missing, not converged or without this property"
+     },
+     "CuLnS2_Pnma": {
+      "class": "III",
+      "tier": "strict",
+      "anion": "S",
+      "not_usable": [
+       "Dy",
+       "Ho",
+       "Er",
+       "Tm",
+       "Yb",
+       "Lu"
+      ],
+      "dropped": "Yb member missing, not converged or without this property"
+     },
+     "CsCu3Ln2Se5_Cmcm": {
+      "class": "III",
+      "tier": "strict",
+      "anion": "Se",
+      "not_usable": [
+       "Sm",
+       "Gd",
+       "Tb",
+       "Dy",
+       "Ho",
+       "Er",
+       "Tm",
+       "Yb",
+       "Lu"
+      ],
+      "dropped": "Yb member missing, not converged or without this property"
+     },
+     "Ln2S3_corundum": {
+      "class": "III",
+      "tier": "minimal",
+      "anion": "S",
+      "not_usable": [
+       "Tm",
+       "Yb",
+       "Lu"
+      ],
+      "dropped": "Yb member missing, not converged or without this property"
+     },
+     "LnN_rocksalt": {
+      "class": "III",
+      "tier": "strict",
+      "anion": "N",
+      "not_usable": [
+       "La",
+       "Ce",
+       "Pr",
+       "Nd",
+       "Sm",
+       "Eu",
+       "Gd",
+       "Tb",
+       "Dy",
+       "Ho",
+       "Er",
+       "Tm",
+       "Yb",
+       "Lu"
+      ],
+      "dropped": "Yb member missing, not converged or without this property"
+     },
+     "LnF(AuF4)2_Pbcn": {
+      "class": "III",
+      "tier": "minimal",
+      "anion": "F",
+      "not_usable": [
+       "Tm",
+       "Yb",
+       "Lu"
+      ],
+      "dropped": "Yb member missing, not converged or without this property"
+     },
+     "LnS_rocksalt": {
+      "class": "II",
+      "tier": "relaxed",
+      "anion": "S",
+      "not_usable": [
+       "La",
+       "Ce",
+       "Pr",
+       "Nd",
+       "Sm",
+       "Eu",
+       "Tb",
+       "Ho",
+       "Er",
+       "Yb",
+       "Lu"
+      ],
+      "dropped": "Yb member missing, not converged or without this property"
+     },
+     "LnSe_rocksalt": {
+      "class": "II",
+      "tier": "strict",
+      "anion": "Se",
+      "not_usable": [
+       "La",
+       "Ce",
+       "Pr",
+       "Nd",
+       "Sm",
+       "Eu",
+       "Gd",
+       "Tb",
+       "Ho",
+       "Tm",
+       "Yb",
+       "Lu"
+      ],
+      "dropped": "Yb member missing, not converged or without this property"
+     },
+     "LnTe_rocksalt": {
+      "class": "II",
+      "tier": "strict",
+      "anion": "Te",
+      "not_usable": [
+       "La",
+       "Ce",
+       "Pr",
+       "Nd",
+       "Sm",
+       "Eu",
+       "Tb",
+       "Dy",
+       "Ho",
+       "Er",
+       "Tm",
+       "Yb",
+       "Lu"
+      ],
+      "dropped": "Yb member missing, not converged or without this property"
+     },
+     "S_exp:Ln2O3_C-type": {
+      "class": "III",
+      "tier": "S_exp",
+      "anion": "O",
+      "not_usable": [
+       "La",
+       "Nd",
+       "Sm",
+       "Eu",
+       "Gd",
+       "Tb",
+       "Dy",
+       "Ho",
+       "Er",
+       "Tm",
+       "Yb",
+       "Lu"
+      ],
+      "dropped": "Yb member missing, not converged or without this property"
+     },
+     "S_exp:LnPO4_xenotime": {
+      "class": "III",
+      "tier": "S_exp",
+      "anion": "O",
+      "not_usable": [
+       "Tb",
+       "Dy",
+       "Ho",
+       "Er",
+       "Tm",
+       "Yb",
+       "Lu"
+      ],
+      "dropped": "Yb member missing, not converged or without this property"
+     },
+     "S_exp:LnVO4_zircon": {
+      "class": "III",
+      "tier": "S_exp",
+      "anion": "O",
+      "not_usable": [
+       "Ce",
+       "Pr",
+       "Nd",
+       "Sm",
+       "Eu",
+       "Gd",
+       "Tb",
+       "Dy",
+       "Ho",
+       "Er",
+       "Tm",
+       "Yb",
+       "Lu"
+      ],
+      "dropped": "Yb member missing, not converged or without this property"
+     }
+    },
+    "by_class": {
+     "III|minimal": {
+      "n_series": 0,
+      "mean_Delta_Yb": null,
+      "series": {}
+     },
+     "III|strict": {
+      "n_series": 0,
+      "mean_Delta_Yb": null,
+      "series": {}
+     },
+     "II|relaxed": {
+      "n_series": 0,
+      "mean_Delta_Yb": null,
+      "series": {}
+     },
+     "II|strict": {
+      "n_series": 0,
+      "mean_Delta_Yb": null,
+      "series": {}
+     }
+    }
+   },
+   "edits": {}
+  },
+  "lnB0": {
+   "a_vs_b": {
+    "series": {
+     "NaLnS2_R-3m": {
+      "class": "III",
+      "tier": "strict",
+      "anion": "S",
+      "not_usable": [
+       "Gd",
+       "Ho",
+       "Er",
+       "Tm",
+       "Yb",
+       "Lu"
+      ],
+      "dropped": "Yb member missing, not converged or without this property"
+     },
+     "KLnS2_R-3m": {
+      "class": "III",
+      "tier": "strict",
+      "anion": "S",
+      "not_usable": [
+       "La",
+       "Pr",
+       "Nd",
+       "Sm",
+       "Eu",
+       "Gd",
+       "Tb",
+       "Dy",
+       "Er",
+       "Tm",
+       "Yb",
+       "Lu"
+      ],
+      "dropped": "Yb member missing, not converged or without this property"
+     },
+     "RbLnS2_R-3m": {
+      "class": "III",
+      "tier": "strict",
+      "anion": "S",
+      "not_usable": [
+       "La",
+       "Ce",
+       "Pr",
+       "Nd",
+       "Sm",
+       "Eu",
+       "Gd",
+       "Tb",
+       "Dy",
+       "Ho",
+       "Er",
+       "Tm",
+       "Yb",
+       "Lu"
+      ],
+      "dropped": "Yb member missing, not converged or without this property"
+     },
+     "CuLnS2_Pnma": {
+      "class": "III",
+      "tier": "strict",
+      "anion": "S",
+      "not_usable": [
+       "Dy",
+       "Ho",
+       "Er",
+       "Tm",
+       "Yb",
+       "Lu"
+      ],
+      "dropped": "Yb member missing, not converged or without this property"
+     },
+     "CsCu3Ln2Se5_Cmcm": {
+      "class": "III",
+      "tier": "strict",
+      "anion": "Se",
+      "not_usable": [
+       "Sm",
+       "Gd",
+       "Tb",
+       "Dy",
+       "Ho",
+       "Er",
+       "Tm",
+       "Yb",
+       "Lu"
+      ],
+      "dropped": "Yb member missing, not converged or without this property"
+     },
+     "Ln2S3_corundum": {
+      "class": "III",
+      "tier": "minimal",
+      "anion": "S",
+      "not_usable": [
+       "Tm",
+       "Yb",
+       "Lu"
+      ],
+      "dropped": "Yb member missing, not converged or without this property"
+     },
+     "LnN_rocksalt": {
+      "class": "III",
+      "tier": "strict",
+      "anion": "N",
+      "not_usable": [
+       "La",
+       "Ce",
+       "Pr",
+       "Nd",
+       "Sm",
+       "Eu",
+       "Gd",
+       "Tb",
+       "Dy",
+       "Ho",
+       "Er",
+       "Tm",
+       "Yb",
+       "Lu"
+      ],
+      "dropped": "Yb member missing, not converged or without this property"
+     },
+     "LnF(AuF4)2_Pbcn": {
+      "class": "III",
+      "tier": "minimal",
+      "anion": "F",
+      "not_usable": [
+       "Tm",
+       "Yb",
+       "Lu"
+      ],
+      "dropped": "Yb member missing, not converged or without this property"
+     },
+     "LnS_rocksalt": {
+      "class": "II",
+      "tier": "relaxed",
+      "anion": "S",
+      "not_usable": [
+       "La",
+       "Ce",
+       "Pr",
+       "Nd",
+       "Sm",
+       "Eu",
+       "Tb",
+       "Ho",
+       "Er",
+       "Yb",
+       "Lu"
+      ],
+      "dropped": "Yb member missing, not converged or without this property"
+     },
+     "LnSe_rocksalt": {
+      "class": "II",
+      "tier": "strict",
+      "anion": "Se",
+      "not_usable": [
+       "La",
+       "Ce",
+       "Pr",
+       "Nd",
+       "Sm",
+       "Eu",
+       "Gd",
+       "Tb",
+       "Ho",
+       "Tm",
+       "Yb",
+       "Lu"
+      ],
+      "dropped": "Yb member missing, not converged or without this property"
+     },
+     "LnTe_rocksalt": {
+      "class": "II",
+      "tier": "strict",
+      "anion": "Te",
+      "not_usable": [
+       "La",
+       "Ce",
+       "Pr",
+       "Nd",
+       "Sm",
+       "Eu",
+       "Tb",
+       "Dy",
+       "Ho",
+       "Er",
+       "Tm",
+       "Yb",
+       "Lu"
+      ],
+      "dropped": "Yb member missing, not converged or without this property"
+     },
+     "S_exp:Ln2O3_C-type": {
+      "class": "III",
+      "tier": "S_exp",
+      "anion": "O",
+      "not_usable": [
+       "La",
+       "Nd",
+       "Sm",
+       "Eu",
+       "Gd",
+       "Tb",
+       "Dy",
+       "Ho",
+       "Er",
+       "Tm",
+       "Yb",
+       "Lu"
+      ],
+      "dropped": "Yb member missing, not converged or without this property"
+     },
+     "S_exp:LnPO4_xenotime": {
+      "class": "III",
+      "tier": "S_exp",
+      "anion": "O",
+      "not_usable": [
+       "Tb",
+       "Dy",
+       "Ho",
+       "Er",
+       "Tm",
+       "Yb",
+       "Lu"
+      ],
+      "dropped": "Yb member missing, not converged or without this property"
+     },
+     "S_exp:LnVO4_zircon": {
+      "class": "III",
+      "tier": "S_exp",
+      "anion": "O",
+      "not_usable": [
+       "Ce",
+       "Pr",
+       "Nd",
+       "Sm",
+       "Eu",
+       "Gd",
+       "Tb",
+       "Dy",
+       "Ho",
+       "Er",
+       "Tm",
+       "Yb",
+       "Lu"
+      ],
+      "dropped": "Yb member missing, not converged or without this property"
+     }
+    },
+    "by_class": {
+     "III|minimal": {
+      "n_series": 0,
+      "mean_Delta_Yb": null,
+      "series": {}
+     },
+     "III|strict": {
+      "n_series": 0,
+      "mean_Delta_Yb": null,
+      "series": {}
+     },
+     "II|relaxed": {
+      "n_series": 0,
+      "mean_Delta_Yb": null,
+      "series": {}
+     },
+     "II|strict": {
+      "n_series": 0,
+      "mean_Delta_Yb": null,
+      "series": {}
+     }
+    }
+   },
+   "edits": {}
+  },
+  "k_on": {
+   "a_vs_b": {
+    "series": {
+     "NaLnS2_R-3m": {
+      "class": "III",
+      "tier": "strict",
+      "anion": "S",
+      "not_usable": [
+       "Gd",
+       "Ho",
+       "Er",
+       "Tm",
+       "Yb",
+       "Lu"
+      ],
+      "dropped": "Yb member missing, not converged or without this property"
+     },
+     "KLnS2_R-3m": {
+      "class": "III",
+      "tier": "strict",
+      "anion": "S",
+      "not_usable": [
+       "La",
+       "Pr",
+       "Nd",
+       "Sm",
+       "Eu",
+       "Gd",
+       "Tb",
+       "Dy",
+       "Er",
+       "Tm",
+       "Yb",
+       "Lu"
+      ],
+      "dropped": "Yb member missing, not converged or without this property"
+     },
+     "RbLnS2_R-3m": {
+      "class": "III",
+      "tier": "strict",
+      "anion": "S",
+      "not_usable": [
+       "La",
+       "Ce",
+       "Pr",
+       "Nd",
+       "Sm",
+       "Eu",
+       "Gd",
+       "Tb",
+       "Dy",
+       "Ho",
+       "Er",
+       "Tm",
+       "Yb",
+       "Lu"
+      ],
+      "dropped": "Yb member missing, not converged or without this property"
+     },
+     "CuLnS2_Pnma": {
+      "class": "III",
+      "tier": "strict",
+      "anion": "S",
+      "not_usable": [
+       "Dy",
+       "Ho",
+       "Er",
+       "Tm",
+       "Yb",
+       "Lu"
+      ],
+      "dropped": "Yb member missing, not converged or without this property"
+     },
+     "CsCu3Ln2Se5_Cmcm": {
+      "class": "III",
+      "tier": "strict",
+      "anion": "Se",
+      "not_usable": [
+       "Sm",
+       "Gd",
+       "Tb",
+       "Dy",
+       "Ho",
+       "Er",
+       "Tm",
+       "Yb",
+       "Lu"
+      ],
+      "dropped": "Yb member missing, not converged or without this property"
+     },
+     "Ln2S3_corundum": {
+      "class": "III",
+      "tier": "minimal",
+      "anion": "S",
+      "not_usable": [
+       "Tm",
+       "Yb",
+       "Lu"
+      ],
+      "dropped": "Yb member missing, not converged or without this property"
+     },
+     "LnN_rocksalt": {
+      "class": "III",
+      "tier": "strict",
+      "anion": "N",
+      "not_usable": [
+       "La",
+       "Ce",
+       "Pr",
+       "Nd",
+       "Sm",
+       "Eu",
+       "Gd",
+       "Tb",
+       "Dy",
+       "Ho",
+       "Er",
+       "Tm",
+       "Yb",
+       "Lu"
+      ],
+      "dropped": "Yb member missing, not converged or without this property"
+     },
+     "LnF(AuF4)2_Pbcn": {
+      "class": "III",
+      "tier": "minimal",
+      "anion": "F",
+      "not_usable": [
+       "Tm",
+       "Yb",
+       "Lu"
+      ],
+      "dropped": "Yb member missing, not converged or without this property"
+     },
+     "LnS_rocksalt": {
+      "class": "II",
+      "tier": "relaxed",
+      "anion": "S",
+      "not_usable": [
+       "La",
+       "Ce",
+       "Pr",
+       "Nd",
+       "Sm",
+       "Eu",
+       "Tb",
+       "Ho",
+       "Er",
+       "Yb",
+       "Lu"
+      ],
+      "dropped": "Yb member missing, not converged or without this property"
+     },
+     "LnSe_rocksalt": {
+      "class": "II",
+      "tier": "strict",
+      "anion": "Se",
+      "not_usable": [
+       "La",
+       "Ce",
+       "Pr",
+       "Nd",
+       "Sm",
+       "Eu",
+       "Gd",
+       "Tb",
+       "Ho",
+       "Tm",
+       "Yb",
+       "Lu"
+      ],
+      "dropped": "Yb member missing, not converged or without this property"
+     },
+     "LnTe_rocksalt": {
+      "class": "II",
+      "tier": "strict",
+      "anion": "Te",
+      "not_usable": [
+       "La",
+       "Ce",
+       "Pr",
+       "Nd",
+       "Sm",
+       "Eu",
+       "Tb",
+       "Dy",
+       "Ho",
+       "Er",
+       "Tm",
+       "Yb",
+       "Lu"
+      ],
+      "dropped": "Yb member missing, not converged or without this property"
+     },
+     "S_exp:Ln2O3_C-type": {
+      "class": "III",
+      "tier": "S_exp",
+      "anion": "O",
+      "not_usable": [
+       "La",
+       "Nd",
+       "Sm",
+       "Eu",
+       "Gd",
+       "Tb",
+       "Dy",
+       "Ho",
+       "Er",
+       "Tm",
+       "Yb",
+       "Lu"
+      ],
+      "dropped": "Yb member missing, not converged or without this property"
+     },
+     "S_exp:LnPO4_xenotime": {
+      "class": "III",
+      "tier": "S_exp",
+      "anion": "O",
+      "not_usable": [
+       "Tb",
+       "Dy",
+       "Ho",
+       "Er",
+       "Tm",
+       "Yb",
+       "Lu"
+      ],
+      "dropped": "Yb member missing, not converged or without this property"
+     },
+     "S_exp:LnVO4_zircon": {
+      "class": "III",
+      "tier": "S_exp",
+      "anion": "O",
+      "not_usable": [
+       "Ce",
+       "Pr",
+       "Nd",
+       "Sm",
+       "Eu",
+       "Gd",
+       "Tb",
+       "Dy",
+       "Ho",
+       "Er",
+       "Tm",
+       "Yb",
+       "Lu"
+      ],
+      "dropped": "Yb member missing, not converged or without this property"
+     }
+    },
+    "by_class": {
+     "III|minimal": {
+      "n_series": 0,
+      "mean_Delta_Yb": null,
+      "series": {}
+     },
+     "III|strict": {
+      "n_series": 0,
+      "mean_Delta_Yb": null,
+      "series": {}
+     },
+     "II|relaxed": {
+      "n_series": 0,
+      "mean_Delta_Yb": null,
+      "series": {}
+     },
+     "II|strict": {
+      "n_series": 0,
+      "mean_Delta_Yb": null,
+      "series": {}
+     }
+    }
+   },
+   "edits": {}
+  },
+  "lnk_on": {
+   "a_vs_b": {
+    "series": {
+     "NaLnS2_R-3m": {
+      "class": "III",
+      "tier": "strict",
+      "anion": "S",
+      "not_usable": [
+       "Gd",
+       "Ho",
+       "Er",
+       "Tm",
+       "Yb",
+       "Lu"
+      ],
+      "dropped": "Yb member missing, not converged or without this property"
+     },
+     "KLnS2_R-3m": {
+      "class": "III",
+      "tier": "strict",
+      "anion": "S",
+      "not_usable": [
+       "La",
+       "Pr",
+       "Nd",
+       "Sm",
+       "Eu",
+       "Gd",
+       "Tb",
+       "Dy",
+       "Er",
+       "Tm",
+       "Yb",
+       "Lu"
+      ],
+      "dropped": "Yb member missing, not converged or without this property"
+     },
+     "RbLnS2_R-3m": {
+      "class": "III",
+      "tier": "strict",
+      "anion": "S",
+      "not_usable": [
+       "La",
+       "Ce",
+       "Pr",
+       "Nd",
+       "Sm",
+       "Eu",
+       "Gd",
+       "Tb",
+       "Dy",
+       "Ho",
+       "Er",
+       "Tm",
+       "Yb",
+       "Lu"
+      ],
+      "dropped": "Yb member missing, not converged or without this property"
+     },
+     "CuLnS2_Pnma": {
+      "class": "III",
+      "tier": "strict",
+      "anion": "S",
+      "not_usable": [
+       "Dy",
+       "Ho",
+       "Er",
+       "Tm",
+       "Yb",
+       "Lu"
+      ],
+      "dropped": "Yb member missing, not converged or without this property"
+     },
+     "CsCu3Ln2Se5_Cmcm": {
+      "class": "III",
+      "tier": "strict",
+      "anion": "Se",
+      "not_usable": [
+       "Sm",
+       "Gd",
+       "Tb",
+       "Dy",
+       "Ho",
+       "Er",
+       "Tm",
+       "Yb",
+       "Lu"
+      ],
+      "dropped": "Yb member missing, not converged or without this property"
+     },
+     "Ln2S3_corundum": {
+      "class": "III",
+      "tier": "minimal",
+      "anion": "S",
+      "not_usable": [
+       "Tm",
+       "Yb",
+       "Lu"
+      ],
+      "dropped": "Yb member missing, not converged or without this property"
+     },
+     "LnN_rocksalt": {
+      "class": "III",
+      "tier": "strict",
+      "anion": "N",
+      "not_usable": [
+       "La",
+       "Ce",
+       "Pr",
+       "Nd",
+       "Sm",
+       "Eu",
+       "Gd",
+       "Tb",
+       "Dy",
+       "Ho",
+       "Er",
+       "Tm",
+       "Yb",
+       "Lu"
+      ],
+      "dropped": "Yb member missing, not converged or without this property"
+     },
+     "LnF(AuF4)2_Pbcn": {
+      "class": "III",
+      "tier": "minimal",
+      "anion": "F",
+      "not_usable": [
+       "Tm",
+       "Yb",
+       "Lu"
+      ],
+      "dropped": "Yb member missing, not converged or without this property"
+     },
+     "LnS_rocksalt": {
+      "class": "II",
+      "tier": "relaxed",
+      "anion": "S",
+      "not_usable": [
+       "La",
+       "Ce",
+       "Pr",
+       "Nd",
+       "Sm",
+       "Eu",
+       "Tb",
+       "Ho",
+       "Er",
+       "Yb",
+       "Lu"
+      ],
+      "dropped": "Yb member missing, not converged or without this property"
+     },
+     "LnSe_rocksalt": {
+      "class": "II",
+      "tier": "strict",
+      "anion": "Se",
+      "not_usable": [
+       "La",
+       "Ce",
+       "Pr",
+       "Nd",
+       "Sm",
+       "Eu",
+       "Gd",
+       "Tb",
+       "Ho",
+       "Tm",
+       "Yb",
+       "Lu"
+      ],
+      "dropped": "Yb member missing, not converged or without this property"
+     },
+     "LnTe_rocksalt": {
+      "class": "II",
+      "tier": "strict",
+      "anion": "Te",
+      "not_usable": [
+       "La",
+       "Ce",
+       "Pr",
+       "Nd",
+       "Sm",
+       "Eu",
+       "Tb",
+       "Dy",
+       "Ho",
+       "Er",
+       "Tm",
+       "Yb",
+       "Lu"
+      ],
+      "dropped": "Yb member missing, not converged or without this property"
+     },
+     "S_exp:Ln2O3_C-type": {
+      "class": "III",
+      "tier": "S_exp",
+      "anion": "O",
+      "not_usable": [
+       "La",
+       "Nd",
+       "Sm",
+       "Eu",
+       "Gd",
+       "Tb",
+       "Dy",
+       "Ho",
+       "Er",
+       "Tm",
+       "Yb",
+       "Lu"
+      ],
+      "dropped": "Yb member missing, not converged or without this property"
+     },
+     "S_exp:LnPO4_xenotime": {
+      "class": "III",
+      "tier": "S_exp",
+      "anion": "O",
+      "not_usable": [
+       "Tb",
+       "Dy",
+       "Ho",
+       "Er",
+       "Tm",
+       "Yb",
+       "Lu"
+      ],
+      "dropped": "Yb member missing, not converged or without this property"
+     },
+     "S_exp:LnVO4_zircon": {
+      "class": "III",
+      "tier": "S_exp",
+      "anion": "O",
+      "not_usable": [
+       "Ce",
+       "Pr",
+       "Nd",
+       "Sm",
+       "Eu",
+       "Gd",
+       "Tb",
+       "Dy",
+       "Ho",
+       "Er",
+       "Tm",
+       "Yb",
+       "Lu"
+      ],
+      "dropped": "Yb member missing, not converged or without this property"
+     }
+    },
+    "by_class": {
+     "III|minimal": {
+      "n_series": 0,
+      "mean_Delta_Yb": null,
+      "series": {}
+     },
+     "III|strict": {
+      "n_series": 0,
+      "mean_Delta_Yb": null,
+      "series": {}
+     },
+     "II|relaxed": {
+      "n_series": 0,
+      "mean_Delta_Yb": null,
+      "series": {}
+     },
+     "II|strict": {
+      "n_series": 0,
+      "mean_Delta_Yb": null,
+      "series": {}
+     }
+    }
+   },
+   "edits": {}
+  },
+  "nu_min": {
+   "a_vs_b": {
+    "series": {
+     "NaLnS2_R-3m": {
+      "class": "III",
+      "tier": "strict",
+      "anion": "S",
+      "not_usable": [
+       "Gd",
+       "Ho",
+       "Er",
+       "Tm",
+       "Yb",
+       "Lu"
+      ],
+      "dropped": "Yb member missing, not converged or without this property"
+     },
+     "KLnS2_R-3m": {
+      "class": "III",
+      "tier": "strict",
+      "anion": "S",
+      "not_usable": [
+       "La",
+       "Pr",
+       "Nd",
+       "Sm",
+       "Eu",
+       "Gd",
+       "Tb",
+       "Dy",
+       "Er",
+       "Tm",
+       "Yb",
+       "Lu"
+      ],
+      "dropped": "Yb member missing, not converged or without this property"
+     },
+     "RbLnS2_R-3m": {
+      "class": "III",
+      "tier": "strict",
+      "anion": "S",
+      "not_usable": [
+       "La",
+       "Ce",
+       "Pr",
+       "Nd",
+       "Sm",
+       "Eu",
+       "Gd",
+       "Tb",
+       "Dy",
+       "Ho",
+       "Er",
+       "Tm",
+       "Yb",
+       "Lu"
+      ],
+      "dropped": "Yb member missing, not converged or without this property"
+     },
+     "CuLnS2_Pnma": {
+      "class": "III",
+      "tier": "strict",
+      "anion": "S",
+      "not_usable": [
+       "Dy",
+       "Ho",
+       "Er",
+       "Tm",
+       "Yb",
+       "Lu"
+      ],
+      "dropped": "Yb member missing, not converged or without this property"
+     },
+     "CsCu3Ln2Se5_Cmcm": {
+      "class": "III",
+      "tier": "strict",
+      "anion": "Se",
+      "not_usable": [
+       "Sm",
+       "Gd",
+       "Tb",
+       "Dy",
+       "Ho",
+       "Er",
+       "Tm",
+       "Yb",
+       "Lu"
+      ],
+      "dropped": "Yb member missing, not converged or without this property"
+     },
+     "Ln2S3_corundum": {
+      "class": "III",
+      "tier": "minimal",
+      "anion": "S",
+      "not_usable": [
+       "Tm",
+       "Yb",
+       "Lu"
+      ],
+      "dropped": "Yb member missing, not converged or without this property"
+     },
+     "LnN_rocksalt": {
+      "class": "III",
+      "tier": "strict",
+      "anion": "N",
+      "not_usable": [
+       "La",
+       "Ce",
+       "Pr",
+       "Nd",
+       "Sm",
+       "Eu",
+       "Gd",
+       "Tb",
+       "Dy",
+       "Ho",
+       "Er",
+       "Tm",
+       "Yb",
+       "Lu"
+      ],
+      "dropped": "Yb member missing, not converged or without this property"
+     },
+     "LnF(AuF4)2_Pbcn": {
+      "class": "III",
+      "tier": "minimal",
+      "anion": "F",
+      "not_usable": [
+       "Tm",
+       "Yb",
+       "Lu"
+      ],
+      "dropped": "Yb member missing, not converged or without this property"
+     },
+     "LnS_rocksalt": {
+      "class": "II",
+      "tier": "relaxed",
+      "anion": "S",
+      "not_usable": [
+       "La",
+       "Ce",
+       "Pr",
+       "Nd",
+       "Sm",
+       "Eu",
+       "Tb",
+       "Ho",
+       "Er",
+       "Yb",
+       "Lu"
+      ],
+      "dropped": "Yb member missing, not converged or without this property"
+     },
+     "LnSe_rocksalt": {
+      "class": "II",
+      "tier": "strict",
+      "anion": "Se",
+      "not_usable": [
+       "La",
+       "Ce",
+       "Pr",
+       "Nd",
+       "Sm",
+       "Eu",
+       "Gd",
+       "Tb",
+       "Ho",
+       "Tm",
+       "Yb",
+       "Lu"
+      ],
+      "dropped": "Yb member missing, not converged or without this property"
+     },
+     "LnTe_rocksalt": {
+      "class": "II",
+      "tier": "strict",
+      "anion": "Te",
+      "not_usable": [
+       "La",
+       "Ce",
+       "Pr",
+       "Nd",
+       "Sm",
+       "Eu",
+       "Tb",
+       "Dy",
+       "Ho",
+       "Er",
+       "Tm",
+       "Yb",
+       "Lu"
+      ],
+      "dropped": "Yb member missing, not converged or without this property"
+     },
+     "S_exp:Ln2O3_C-type": {
+      "class": "III",
+      "tier": "S_exp",
+      "anion": "O",
+      "not_usable": [
+       "La",
+       "Nd",
+       "Sm",
+       "Eu",
+       "Gd",
+       "Tb",
+       "Dy",
+       "Ho",
+       "Er",
+       "Tm",
+       "Yb",
+       "Lu"
+      ],
+      "dropped": "Yb member missing, not converged or without this property"
+     },
+     "S_exp:LnPO4_xenotime": {
+      "class": "III",
+      "tier": "S_exp",
+      "anion": "O",
+      "not_usable": [
+       "Tb",
+       "Dy",
+       "Ho",
+       "Er",
+       "Tm",
+       "Yb",
+       "Lu"
+      ],
+      "dropped": "Yb member missing, not converged or without this property"
+     },
+     "S_exp:LnVO4_zircon": {
+      "class": "III",
+      "tier": "S_exp",
+      "anion": "O",
+      "not_usable": [
+       "Ce",
+       "Pr",
+       "Nd",
+       "Sm",
+       "Eu",
+       "Gd",
+       "Tb",
+       "Dy",
+       "Ho",
+       "Er",
+       "Tm",
+       "Yb",
+       "Lu"
+      ],
+      "dropped": "Yb member missing, not converged or without this property"
+     }
+    },
+    "by_class": {
+     "III|minimal": {
+      "n_series": 0,
+      "mean_Delta_Yb": null,
+      "series": {}
+     },
+     "III|strict": {
+      "n_series": 0,
+      "mean_Delta_Yb": null,
+      "series": {}
+     },
+     "II|relaxed": {
+      "n_series": 0,
+      "mean_Delta_Yb": null,
+      "series": {}
+     },
+     "II|strict": {
+      "n_series": 0,
+      "mean_Delta_Yb": null,
+      "series": {}
+     }
+    }
+   },
+   "edits": {}
+  }
+ },
+ "energy": {
+  "a_vs_b": {
+   "series": {
+    "NaLnS2_R-3m": {
+     "class": "III",
+     "left": "Tm",
+     "right": "Lu",
+     "G_a": 5.1986541748046875,
+     "G_b": 0.004332224527995976,
+     "G_a_minus_G_b": 5.1943219502766915
+    },
+    "KLnS2_R-3m": {
+     "class": "III",
+     "left": "Tm",
+     "right": "Lu",
+     "G_a": 5.192660013834633,
+     "G_b": 0.006714502970378788,
+     "G_a_minus_G_b": 5.185945510864254
+    },
+    "RbLnS2_R-3m": {
+     "class": "III",
+     "left": "Tm",
+     "right": "Lu",
+     "G_a": 5.175609588623049,
+     "G_b": 0.007132212320961173,
+     "G_a_minus_G_b": 5.1684773763020875
+    },
+    "CuLnS2_Pnma": {
+     "class": "III",
+     "left": "Tm",
+     "right": "Lu",
+     "G_a": 4.23483943939209,
+     "G_b": -0.023180007934570312,
+     "G_a_minus_G_b": 4.25801944732666
+    },
+    "CsCu3Ln2Se5_Cmcm": {
+     "class": "III",
+     "left": "Tm",
+     "right": "Lu",
+     "G_a": 3.7952117919921875,
+     "G_b": -0.04134559631347656,
+     "G_a_minus_G_b": 3.836557388305664
+    },
+    "Ln2S3_corundum": {
+     "class": "III",
+     "left": "Tm",
+     "right": "Lu",
+     "G_a": 5.013893127441406,
+     "G_b": 0.0033399264017752728,
+     "G_a_minus_G_b": 5.010553201039631
+    },
+    "LnN_rocksalt": {
+     "class": "III",
+     "left": "Tm",
+     "right": "Lu",
+     "G_a": 5.650094985961914,
+     "G_b": 0.0465850830078125,
+     "G_a_minus_G_b": 5.603509902954102
+    },
+    "LnF(AuF4)2_Pbcn": {
+     "class": "III",
+     "left": "Tm",
+     "right": "Lu",
+     "G_a": 6.519332885742195,
+     "G_b": -0.10184987386067945,
+     "G_a_minus_G_b": 6.621182759602874
+    },
+    "LnS_rocksalt": {
+     "class": "II",
+     "left": "Er",
+     "right": "Lu",
+     "G_a": 2.280963897705078,
+     "G_b": -0.025069554646810488,
+     "G_a_minus_G_b": 2.3060334523518886
+    },
+    "LnSe_rocksalt": {
+     "class": "II",
+     "left": "Tm",
+     "right": "Lu",
+     "G_a": 2.058563232421875,
+     "G_b": -0.051825523376464844,
+     "G_a_minus_G_b": 2.11038875579834
+    },
+    "LnTe_rocksalt": {
+     "class": "II",
+     "left": "Tm",
+     "right": "Lu",
+     "G_a": 1.8618597984313965,
+     "G_b": -0.018516063690185547,
+     "G_a_minus_G_b": 1.880375862121582
+    },
+    "S_exp:Ln2O3_C-type": {
+     "class": "III",
+     "left": "Tm",
+     "right": "Lu",
+     "G_a": 6.480684280395508,
+     "G_b": -0.014286994934082031,
+     "G_a_minus_G_b": 6.49497127532959
+    },
+    "S_exp:LnPO4_xenotime": {
+     "class": "III",
+     "left": "Tm",
+     "right": "Lu",
+     "G_a": 6.211200714111328,
+     "G_b": -0.049152374267578125,
+     "G_a_minus_G_b": 6.260353088378906
+    },
+    "S_exp:LnVO4_zircon": {
+     "class": "III",
+     "left": "Tm",
+     "right": "Lu",
+     "G_a": 6.401325225830078,
+     "G_b": -0.03209686279296875,
+     "G_a_minus_G_b": 6.433422088623047
+    }
+   },
+   "groups": {
+    "III|Tm-Lu": {
+     "series": [
+      "NaLnS2_R-3m",
+      "KLnS2_R-3m",
+      "RbLnS2_R-3m",
+      "CuLnS2_Pnma",
+      "CsCu3Ln2Se5_Cmcm",
+      "Ln2S3_corundum",
+      "LnN_rocksalt",
+      "LnF(AuF4)2_Pbcn",
+      "S_exp:Ln2O3_C-type",
+      "S_exp:LnPO4_xenotime",
+      "S_exp:LnVO4_zircon"
+     ],
+     "Gamma": {
+      "NaLnS2_R-3m": -0.2663429578145369,
+      "KLnS2_R-3m": -0.27471939722697414,
+      "RbLnS2_R-3m": -0.2921875317891409,
+      "CuLnS2_Pnma": -1.2026454607645682,
+      "CsCu3Ln2Se5_Cmcm": -1.6241075197855643,
+      "Ln2S3_corundum": -0.4501117070515974,
+      "LnN_rocksalt": 0.14284499486287316,
+      "LnF(AuF4)2_Pbcn": 1.1605178515116457,
+      "S_exp:Ln2O3_C-type": 1.0343063672383614,
+      "S_exp:LnPO4_xenotime": 0.7996881802876779,
+      "S_exp:LnVO4_zircon": 0.9727571805318185
+     },
+     "rms_Gamma": 0.8811778541238863,
+     "range_Gamma": 2.78462537129721
+    },
+    "II|Er-Lu": {
+     "series": [
+      "LnS_rocksalt"
+     ],
+     "note": "one series only: the constant cannot be removed"
+    },
+    "II|Tm-Lu": {
+     "series": [
+      "LnSe_rocksalt",
+      "LnTe_rocksalt"
+     ],
+     "Gamma": {
+      "LnSe_rocksalt": 0.1150064468383789,
+      "LnTe_rocksalt": -0.1150064468383789
+     },
+     "rms_Gamma": 0.1150064468383789,
+     "range_Gamma": 0.2300128936767578
+    }
+   }
+  }
+ },
+ "compounds": {
+  "rows": [
+   {
+    "key": "4030532",
+    "formula": "NaYbS2",
+    "sets": [
+     "S28_series"
+    ],
+    "valence": "III",
+    "d_exp": 2.7072219233288726,
+    "d_eqv2_mp": 2.795800117520239,
+    "d_eqv2_omat": 2.70667183350831,
+    "d_a_minus_d_b": 0.08912828401192918
+   },
+   {
+    "key": "2020016",
+    "formula": "KYbS2",
+    "sets": [
+     "S28_series"
+    ],
+    "valence": "III",
+    "d_exp": 2.7117002088719833,
+    "d_eqv2_mp": 2.8154908822811078,
+    "d_eqv2_omat": 2.725031256849527,
+    "d_a_minus_d_b": 0.09045962543158081
+   },
+   {
+    "key": "4030789",
+    "formula": "RbYbS2",
+    "sets": [
+     "S28_series"
+    ],
+    "valence": "III",
+    "d_exp": 2.7261634734488576,
+    "d_eqv2_mp": 2.824306088015434,
+    "d_eqv2_omat": 2.7322696981367023,
+    "d_a_minus_d_b": 0.09203638987873175
+   },
+   {
+    "key": "7221520",
+    "formula": "YbCuS2",
+    "sets": [
+     "S28_series"
+    ],
+    "valence": "III",
+    "d_exp": 2.6924932214888138,
+    "d_eqv2_mp": 2.8079591014766003,
+    "d_eqv2_omat": 2.6964744220048686,
+    "d_a_minus_d_b": 0.11148467947173168
+   },
+   {
+    "key": "1535239",
+    "formula": "CsYb2Cu3Se5",
+    "sets": [
+     "S28_series"
+    ],
+    "valence": "III",
+    "d_exp": 2.82232976344068,
+    "d_eqv2_mp": 2.9057917507061592,
+    "d_eqv2_omat": 2.8403577189396185,
+    "d_a_minus_d_b": 0.06543403176654072
+   },
+   {
+    "key": "2009444",
+    "formula": "Yb2S3",
+    "sets": [
+     "S28_series"
+    ],
+    "valence": "III",
+    "d_exp": 2.6891034562024445,
+    "d_eqv2_mp": 2.789143785770605,
+    "d_eqv2_omat": 2.702316233001637,
+    "d_a_minus_d_b": 0.08682755276896836
+   },
+   {
+    "key": "9008771",
+    "formula": "YbN",
+    "sets": [
+     "S28_series"
+    ],
+    "valence": "III",
+    "d_exp": 2.3926,
+    "d_eqv2_mp": 2.467880019785253,
+    "d_eqv2_omat": 2.3926,
+    "d_a_minus_d_b": 0.07528001978525323
+   },
+   {
+    "key": "1510409",
+    "formula": "YbAu2F9",
+    "sets": [
+     "S28_series"
+    ],
+    "valence": "III",
+    "d_exp": 2.245873085492717,
+    "d_eqv2_mp": 2.310411687298712,
+    "d_eqv2_omat": 2.247719401923724,
+    "d_a_minus_d_b": 0.06269228537498783
+   },
+   {
+    "key": "1538573",
+    "formula": "YbS",
+    "sets": [
+     "S28_series"
+    ],
+    "valence": "II",
+    "d_exp": 2.8385,
+    "d_eqv2_mp": 2.8338958936044825,
+    "d_eqv2_omat": 2.7017946204338013,
+    "d_a_minus_d_b": 0.1321012731706812
+   },
+   {
+    "key": "1539487",
+    "formula": "YbSe",
+    "sets": [
+     "S28_series"
+    ],
+    "valence": "II",
+    "d_exp": 2.9659999999999997,
+    "d_eqv2_mp": 2.9616620825931848,
+    "d_eqv2_omat": 2.8262901573332564,
+    "d_a_minus_d_b": 0.13537192525992836
+   },
+   {
+    "key": "1539725",
+    "formula": "YbTe",
+    "sets": [
+     "S28_series"
+    ],
+    "valence": "II",
+    "d_exp": 3.1805,
+    "d_eqv2_mp": 3.1805,
+    "d_eqv2_omat": 3.0320999749585487,
+    "d_a_minus_d_b": 0.14840002504145122
+   },
+   {
+    "key": "1530721",
+    "formula": "Yb4Cl6O",
+    "sets": [
+     "S28_YbII"
+    ],
+    "valence": "II",
+    "d_exp": 2.8549889683990535,
+    "d_eqv2_mp": 2.810773499682227,
+    "d_eqv2_omat": 2.94294579041718,
+    "d_a_minus_d_b": -0.13217229073495318
+   },
+   {
+    "key": "4347867",
+    "formula": "Yb(H2N)2",
+    "sets": [
+     "S28_YbII"
+    ],
+    "valence": "II",
+    "d_exp": 2.5931903843581896,
+    "d_eqv2_mp": 2.5162735202197233,
+    "d_eqv2_omat": 2.4522233809490257,
+    "d_a_minus_d_b": 0.06405013927069758
+   },
+   {
+    "key": "2311005",
+    "formula": "YbB6",
+    "sets": [
+     "S28_YbII"
+    ],
+    "valence": "II",
+    "d_exp": 3.0535229333877028,
+    "d_eqv2_mp": 3.035575797751607,
+    "d_eqv2_omat": 2.9908602825017834,
+    "d_a_minus_d_b": 0.044715515249823756
+   },
+   {
+    "key": "7222677",
+    "formula": "Yb(MgSb)2",
+    "sets": [
+     "S28_YbII"
+    ],
+    "valence": "II",
+    "d_exp": 3.260076791055628,
+    "d_eqv2_mp": 3.2616272518820764,
+    "d_eqv2_omat": 3.1715010379887403,
+    "d_a_minus_d_b": 0.09012621389333608
+   },
+   {
+    "key": "8103564",
+    "formula": "Yb(ZnP)2",
+    "sets": [
+     "S28_YbII"
+    ],
+    "valence": "II",
+    "d_exp": 2.911299783201064,
+    "d_eqv2_mp": 2.9174758442239117,
+    "d_eqv2_omat": 2.8595329313216946,
+    "d_a_minus_d_b": 0.05794291290221709
+   },
+   {
+    "key": "1525186",
+    "formula": "Yb(MnAs)2",
+    "sets": [
+     "S28_YbII"
+    ],
+    "valence": "II",
+    "d_exp": 3.038328906312372,
+    "d_eqv2_mp": 2.9507719394516863,
+    "d_eqv2_omat": 2.8625358383007034,
+    "d_a_minus_d_b": 0.0882361011509829
+   },
+   {
+    "key": "1525187",
+    "formula": "Yb(MnSb)2",
+    "sets": [
+     "S28_YbII"
+    ],
+    "valence": "II",
+    "d_exp": 3.249162795695737,
+    "d_eqv2_mp": 3.199841122927369,
+    "d_eqv2_omat": 3.1252715930103867,
+    "d_a_minus_d_b": 0.07456952991698218
+   },
+   {
+    "key": "8103017",
+    "formula": "Yb5(AlSb3)2",
+    "sets": [
+     "S28_YbII"
+    ],
+    "valence": "II",
+    "d_exp": 3.2258843693430594,
+    "d_eqv2_mp": 3.262414804338074,
+    "d_eqv2_omat": 3.1261606486371925,
+    "d_a_minus_d_b": 0.13625415570088162
+   },
+   {
+    "key": "1530563",
+    "formula": "Yb(Mo3S4)2",
+    "sets": [
+     "S28_YbII"
+    ],
+    "valence": "II",
+    "d_exp": 2.9749434480664783,
+    "d_eqv2_mp": 2.985543586740441,
+    "d_eqv2_omat": 2.897134749261337,
+    "d_a_minus_d_b": 0.08840883747910411
+   },
+   {
+    "key": "2300542",
+    "formula": "Yb2O3",
+    "sets": [
+     "S_exp",
+     "S_pair",
+     "S_valence"
+    ],
+    "valence": "III",
+    "d_exp": 2.2474058118749833,
+    "d_eqv2_mp": 2.2958413511841504,
+    "d_eqv2_omat": 2.243056753650858,
+    "d_a_minus_d_b": 0.052784597533292565
+   },
+   {
+    "key": "1529049",
+    "formula": "YbPO4",
+    "sets": [
+     "S_exp",
+     "S_valence"
+    ],
+    "valence": "III",
+    "d_exp": 2.2959212776767126,
+    "d_eqv2_mp": 2.4058439675911862,
+    "d_eqv2_omat": 2.3124705008645323,
+    "d_a_minus_d_b": 0.09337346672665392
+   },
+   {
+    "key": "1527818",
+    "formula": "YbVO4",
+    "sets": [
+     "S_exp",
+     "S_valence"
+    ],
+    "valence": "III",
+    "d_exp": 2.413828709141825,
+    "d_eqv2_mp": 2.4315628478874247,
+    "d_eqv2_omat": 2.3411502402313094,
+    "d_a_minus_d_b": 0.09041260765611536
+   }
+  ],
+  "summary": {
+   "II": {
+    "n": 12,
+    "n_used": 12,
+    "mean_d_a_minus_d_b": 0.07733369485842774
+   },
+   "III": {
+    "n": 11,
+    "n_used": 11,
+    "mean_d_a_minus_d_b": 0.08271941276416231
+   }
+  }
+ }
+}

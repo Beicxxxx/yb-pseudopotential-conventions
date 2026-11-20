@@ -1,0 +1,1336 @@
+{
+  "4030532": {
+    "set": "S28_series",
+    "label": "NaLnS2_R-3m:Yb",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 12,
+    "formula": "NaYbS2",
+    "formula_matches_cod": true,
+    "min_contact": 2.707
+  },
+  "2019541": {
+    "set": "S28_series",
+    "label": "NaLnS2_R-3m:Lu",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 12,
+    "formula": "NaLuS2",
+    "formula_matches_cod": true,
+    "min_contact": 2.693
+  },
+  "4004089": {
+    "set": "S28_series",
+    "label": "NaLnS2_R-3m:Gd",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 12,
+    "formula": "NaGdS2",
+    "formula_matches_cod": true,
+    "min_contact": 2.79
+  },
+  "4030529": {
+    "set": "S28_series",
+    "label": "NaLnS2_R-3m:Ho",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 12,
+    "formula": "NaHoS2",
+    "formula_matches_cod": true,
+    "min_contact": 2.734
+  },
+  "4030530": {
+    "set": "S28_series",
+    "label": "NaLnS2_R-3m:Er",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 12,
+    "formula": "NaErS2",
+    "formula_matches_cod": true,
+    "min_contact": 2.723
+  },
+  "4030531": {
+    "set": "S28_series",
+    "label": "NaLnS2_R-3m:Tm",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 12,
+    "formula": "NaTmS2",
+    "formula_matches_cod": true,
+    "min_contact": 2.715
+  },
+  "2020016": {
+    "set": "S28_series",
+    "label": "KLnS2_R-3m:Yb",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 12,
+    "formula": "KYbS2",
+    "formula_matches_cod": true,
+    "min_contact": 2.712
+  },
+  "2105802": {
+    "set": "S28_series",
+    "label": "KLnS2_R-3m:Lu",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 12,
+    "formula": "KLuS2",
+    "formula_matches_cod": true,
+    "min_contact": 2.711
+  },
+  "2105798": {
+    "set": "S28_series",
+    "label": "KLnS2_R-3m:La",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 12,
+    "formula": "KLaS2",
+    "formula_matches_cod": true,
+    "min_contact": 2.908
+  },
+  "2105799": {
+    "set": "S28_series",
+    "label": "KLnS2_R-3m:Pr",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 12,
+    "formula": "KPrS2",
+    "formula_matches_cod": true,
+    "min_contact": 2.859
+  },
+  "2020009": {
+    "set": "S28_series",
+    "label": "KLnS2_R-3m:Nd",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 12,
+    "formula": "KNdS2",
+    "formula_matches_cod": true,
+    "min_contact": 2.842
+  },
+  "2020010": {
+    "set": "S28_series",
+    "label": "KLnS2_R-3m:Sm",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 12,
+    "formula": "KSmS2",
+    "formula_matches_cod": true,
+    "min_contact": 2.811
+  },
+  "2105800": {
+    "set": "S28_series",
+    "label": "KLnS2_R-3m:Eu",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 12,
+    "formula": "KEuS2",
+    "formula_matches_cod": true,
+    "min_contact": 2.801
+  },
+  "2105801": {
+    "set": "S28_series",
+    "label": "KLnS2_R-3m:Gd",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 12,
+    "formula": "KGdS2",
+    "formula_matches_cod": true,
+    "min_contact": 2.787
+  },
+  "2020011": {
+    "set": "S28_series",
+    "label": "KLnS2_R-3m:Tb",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 12,
+    "formula": "KTbS2",
+    "formula_matches_cod": true,
+    "min_contact": 2.772
+  },
+  "2020012": {
+    "set": "S28_series",
+    "label": "KLnS2_R-3m:Dy",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 12,
+    "formula": "KDyS2",
+    "formula_matches_cod": true,
+    "min_contact": 2.761
+  },
+  "2020014": {
+    "set": "S28_series",
+    "label": "KLnS2_R-3m:Er",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 12,
+    "formula": "KErS2",
+    "formula_matches_cod": true,
+    "min_contact": 2.736
+  },
+  "2020015": {
+    "set": "S28_series",
+    "label": "KLnS2_R-3m:Tm",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 12,
+    "formula": "KTmS2",
+    "formula_matches_cod": true,
+    "min_contact": 2.723
+  },
+  "4030789": {
+    "set": "S28_series",
+    "label": "RbLnS2_R-3m:Yb",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 12,
+    "formula": "RbYbS2",
+    "formula_matches_cod": true,
+    "min_contact": 2.726
+  },
+  "4030790": {
+    "set": "S28_series",
+    "label": "RbLnS2_R-3m:Lu",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 12,
+    "formula": "RbLuS2",
+    "formula_matches_cod": true,
+    "min_contact": 2.724
+  },
+  "4030785": {
+    "set": "S28_series",
+    "label": "RbLnS2_R-3m:La",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 12,
+    "formula": "RbLaS2",
+    "formula_matches_cod": true,
+    "min_contact": 2.918
+  },
+  "4030791": {
+    "set": "S28_series",
+    "label": "RbLnS2_R-3m:Ce",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 12,
+    "formula": "RbCeS2",
+    "formula_matches_cod": true,
+    "min_contact": 2.888
+  },
+  "4030792": {
+    "set": "S28_series",
+    "label": "RbLnS2_R-3m:Pr",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 12,
+    "formula": "RbPrS2",
+    "formula_matches_cod": true,
+    "min_contact": 2.87
+  },
+  "4030793": {
+    "set": "S28_series",
+    "label": "RbLnS2_R-3m:Nd",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 12,
+    "formula": "RbNdS2",
+    "formula_matches_cod": true,
+    "min_contact": 2.855
+  },
+  "4030794": {
+    "set": "S28_series",
+    "label": "RbLnS2_R-3m:Sm",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 12,
+    "formula": "RbSmS2",
+    "formula_matches_cod": true,
+    "min_contact": 2.822
+  },
+  "4030795": {
+    "set": "S28_series",
+    "label": "RbLnS2_R-3m:Eu",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 12,
+    "formula": "RbEuS2",
+    "formula_matches_cod": true,
+    "min_contact": 2.811
+  },
+  "4030796": {
+    "set": "S28_series",
+    "label": "RbLnS2_R-3m:Gd",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 12,
+    "formula": "RbGdS2",
+    "formula_matches_cod": true,
+    "min_contact": 2.805
+  },
+  "4030797": {
+    "set": "S28_series",
+    "label": "RbLnS2_R-3m:Tb",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 12,
+    "formula": "RbTbS2",
+    "formula_matches_cod": true,
+    "min_contact": 2.784
+  },
+  "4030798": {
+    "set": "S28_series",
+    "label": "RbLnS2_R-3m:Dy",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 12,
+    "formula": "RbDyS2",
+    "formula_matches_cod": true,
+    "min_contact": 2.77
+  },
+  "4030786": {
+    "set": "S28_series",
+    "label": "RbLnS2_R-3m:Ho",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 12,
+    "formula": "RbHoS2",
+    "formula_matches_cod": true,
+    "min_contact": 2.754
+  },
+  "4030787": {
+    "set": "S28_series",
+    "label": "RbLnS2_R-3m:Er",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 12,
+    "formula": "RbErS2",
+    "formula_matches_cod": true,
+    "min_contact": 2.75
+  },
+  "4030788": {
+    "set": "S28_series",
+    "label": "RbLnS2_R-3m:Tm",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 12,
+    "formula": "RbTmS2",
+    "formula_matches_cod": true,
+    "min_contact": 2.741
+  },
+  "7221520": {
+    "set": "S28_series",
+    "label": "CuLnS2_Pnma:Yb",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 16,
+    "formula": "YbCuS2",
+    "formula_matches_cod": true,
+    "min_contact": 2.292
+  },
+  "7221521": {
+    "set": "S28_series",
+    "label": "CuLnS2_Pnma:Lu",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 16,
+    "formula": "LuCuS2",
+    "formula_matches_cod": true,
+    "min_contact": 2.274
+  },
+  "7221516": {
+    "set": "S28_series",
+    "label": "CuLnS2_Pnma:Dy",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 16,
+    "formula": "DyCuS2",
+    "formula_matches_cod": true,
+    "min_contact": 2.296
+  },
+  "7221517": {
+    "set": "S28_series",
+    "label": "CuLnS2_Pnma:Ho",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 16,
+    "formula": "HoCuS2",
+    "formula_matches_cod": true,
+    "min_contact": 2.281
+  },
+  "7221518": {
+    "set": "S28_series",
+    "label": "CuLnS2_Pnma:Er",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 16,
+    "formula": "ErCuS2",
+    "formula_matches_cod": true,
+    "min_contact": 2.292
+  },
+  "7221519": {
+    "set": "S28_series",
+    "label": "CuLnS2_Pnma:Tm",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 16,
+    "formula": "TmCuS2",
+    "formula_matches_cod": true,
+    "min_contact": 2.282
+  },
+  "1528433": {
+    "set": "S28_series",
+    "label": "CuLnSe2_P-3m1:Yb",
+    "parses": true,
+    "ordered": false,
+    "n_sites": 5,
+    "formula": "YbCuSe2",
+    "why": "disordered"
+  },
+  "1535239": {
+    "set": "S28_series",
+    "label": "CsCu3Ln2Se5_Cmcm:Yb",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 44,
+    "formula": "CsYb2Cu3Se5",
+    "formula_matches_cod": true,
+    "min_contact": 2.386
+  },
+  "1535228": {
+    "set": "S28_series",
+    "label": "CsCu3Ln2Se5_Cmcm:Lu",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 44,
+    "formula": "CsLu2Cu3Se5",
+    "formula_matches_cod": true,
+    "min_contact": 2.387
+  },
+  "1535232": {
+    "set": "S28_series",
+    "label": "CsCu3Ln2Se5_Cmcm:Sm",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 44,
+    "formula": "CsSm2Cu3Se5",
+    "formula_matches_cod": true,
+    "min_contact": 2.379
+  },
+  "1535225": {
+    "set": "S28_series",
+    "label": "CsCu3Ln2Se5_Cmcm:Gd",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 44,
+    "formula": "CsGd2Cu3Se5",
+    "formula_matches_cod": true,
+    "min_contact": 2.383
+  },
+  "1535236": {
+    "set": "S28_series",
+    "label": "CsCu3Ln2Se5_Cmcm:Tb",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 44,
+    "formula": "CsTb2Cu3Se5",
+    "formula_matches_cod": true,
+    "min_contact": 2.382
+  },
+  "1535220": {
+    "set": "S28_series",
+    "label": "CsCu3Ln2Se5_Cmcm:Dy",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 44,
+    "formula": "CsDy2Cu3Se5",
+    "formula_matches_cod": true,
+    "min_contact": 2.385
+  },
+  "1535226": {
+    "set": "S28_series",
+    "label": "CsCu3Ln2Se5_Cmcm:Ho",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 44,
+    "formula": "CsHo2Cu3Se5",
+    "formula_matches_cod": true,
+    "min_contact": 2.381
+  },
+  "1535223": {
+    "set": "S28_series",
+    "label": "CsCu3Ln2Se5_Cmcm:Er",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 44,
+    "formula": "CsEr2Cu3Se5",
+    "formula_matches_cod": true,
+    "min_contact": 2.385
+  },
+  "1535238": {
+    "set": "S28_series",
+    "label": "CsCu3Ln2Se5_Cmcm:Tm",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 44,
+    "formula": "CsTm2Cu3Se5",
+    "formula_matches_cod": true,
+    "min_contact": 2.387
+  },
+  "2009444": {
+    "set": "S28_series",
+    "label": "Ln2S3_corundum:Yb",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 10,
+    "formula": "Yb2S3",
+    "formula_matches_cod": true,
+    "min_contact": 2.653
+  },
+  "1537314": {
+    "set": "S28_series",
+    "label": "Ln2S3_corundum:Lu",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 10,
+    "formula": "Lu2S3",
+    "formula_matches_cod": true,
+    "min_contact": 2.657
+  },
+  "9007753": {
+    "set": "S28_series",
+    "label": "Ln2S3_corundum:Tm",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 30,
+    "formula": "Tm2S3",
+    "formula_matches_cod": true,
+    "min_contact": 2.66
+  },
+  "1509526": {
+    "set": "S28_series",
+    "label": "AgLnS2_Fm-3m:Yb",
+    "parses": true,
+    "ordered": false,
+    "n_sites": 8,
+    "formula": "YbAgS2",
+    "why": "disordered"
+  },
+  "1509525": {
+    "set": "S28_series",
+    "label": "AgLnS2_Fm-3m:Yb",
+    "parses": true,
+    "ordered": false,
+    "n_sites": 8,
+    "formula": "YbAgS2",
+    "why": "disordered"
+  },
+  "9008771": {
+    "set": "S28_series",
+    "label": "LnN_rocksalt:Yb",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 8,
+    "formula": "YbN",
+    "formula_matches_cod": true,
+    "min_contact": 2.393
+  },
+  "9008670": {
+    "set": "S28_series",
+    "label": "LnN_rocksalt:Lu",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 8,
+    "formula": "LuN",
+    "formula_matches_cod": true,
+    "min_contact": 2.383
+  },
+  "1537959": {
+    "set": "S28_series",
+    "label": "LnN_rocksalt:La",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 8,
+    "formula": "LaN",
+    "formula_matches_cod": true,
+    "min_contact": 2.645
+  },
+  "9008612": {
+    "set": "S28_series",
+    "label": "LnN_rocksalt:Ce",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 8,
+    "formula": "CeN",
+    "formula_matches_cod": true,
+    "min_contact": 2.506
+  },
+  "1538278": {
+    "set": "S28_series",
+    "label": "LnN_rocksalt:Pr",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 8,
+    "formula": "PrN",
+    "formula_matches_cod": true,
+    "min_contact": 2.575
+  },
+  "1538276": {
+    "set": "S28_series",
+    "label": "LnN_rocksalt:Nd",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 8,
+    "formula": "NdN",
+    "formula_matches_cod": true,
+    "min_contact": 2.58
+  },
+  "1537955": {
+    "set": "S28_series",
+    "label": "LnN_rocksalt:Sm",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 8,
+    "formula": "SmN",
+    "formula_matches_cod": true,
+    "min_contact": 2.514
+  },
+  "9008631": {
+    "set": "S28_series",
+    "label": "LnN_rocksalt:Eu",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 8,
+    "formula": "EuN",
+    "formula_matches_cod": true,
+    "min_contact": 2.507
+  },
+  "9008638": {
+    "set": "S28_series",
+    "label": "LnN_rocksalt:Gd",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 8,
+    "formula": "GdN",
+    "formula_matches_cod": true,
+    "min_contact": 2.499
+  },
+  "9008735": {
+    "set": "S28_series",
+    "label": "LnN_rocksalt:Tb",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 8,
+    "formula": "TbN",
+    "formula_matches_cod": true,
+    "min_contact": 2.466
+  },
+  "9008624": {
+    "set": "S28_series",
+    "label": "LnN_rocksalt:Dy",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 8,
+    "formula": "DyN",
+    "formula_matches_cod": true,
+    "min_contact": 2.453
+  },
+  "9008644": {
+    "set": "S28_series",
+    "label": "LnN_rocksalt:Ho",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 8,
+    "formula": "HoN",
+    "formula_matches_cod": true,
+    "min_contact": 2.437
+  },
+  "1527646": {
+    "set": "S28_series",
+    "label": "LnN_rocksalt:Er",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 8,
+    "formula": "ErN",
+    "formula_matches_cod": true,
+    "min_contact": 2.424
+  },
+  "9008751": {
+    "set": "S28_series",
+    "label": "LnN_rocksalt:Tm",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 8,
+    "formula": "TmN",
+    "formula_matches_cod": true,
+    "min_contact": 2.405
+  },
+  "1510409": {
+    "set": "S28_series",
+    "label": "LnF(AuF4)2_Pbcn:Yb",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 144,
+    "formula": "YbAu2F9",
+    "formula_matches_cod": true,
+    "min_contact": 1.878
+  },
+  "1510407": {
+    "set": "S28_series",
+    "label": "LnF(AuF4)2_Pbcn:Lu",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 144,
+    "formula": "LuAu2F9",
+    "formula_matches_cod": true,
+    "min_contact": 1.84
+  },
+  "1510408": {
+    "set": "S28_series",
+    "label": "LnF(AuF4)2_Pbcn:Tm",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 144,
+    "formula": "TmAu2F9",
+    "formula_matches_cod": true,
+    "min_contact": 1.885
+  },
+  "1008043": {
+    "set": "S28_series",
+    "label": "KLn3F10_P63mc:Yb",
+    "parses": false,
+    "ordered": false,
+    "n_sites": 0,
+    "why": "no usable coordinates",
+    "error": "ValueError: Invalid CIF file with no structures!"
+  },
+  "2107060": {
+    "set": "S28_series",
+    "label": "KLn3F10_P63mc:Yb",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 56,
+    "formula": "KYb3F10",
+    "formula_matches_cod": true,
+    "min_contact": 2.106
+  },
+  "2107300": {
+    "set": "S28_series",
+    "label": "KLn3F10_P63mc:Lu",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 56,
+    "formula": "KLu3F10",
+    "formula_matches_cod": true,
+    "min_contact": 2.13
+  },
+  "1537162": {
+    "set": "S28_series",
+    "label": "CdLn2S4_spinel:Yb",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 56,
+    "formula": "Yb2CdS4",
+    "formula_matches_cod": true,
+    "min_contact": 2.436
+  },
+  "1537166": {
+    "set": "S28_series",
+    "label": "CdLn2S4_spinel:Lu",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 56,
+    "formula": "Lu2CdS4",
+    "formula_matches_cod": true,
+    "min_contact": 2.427
+  },
+  "1537147": {
+    "set": "S28_series",
+    "label": "CdLn2S4_spinel:Ho",
+    "parses": true,
+    "ordered": false,
+    "n_sites": 56,
+    "formula": "Ho2CdS4",
+    "why": "disordered"
+  },
+  "1525393": {
+    "set": "S28_series",
+    "label": "CdLn2S4_spinel:Er",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 56,
+    "formula": "Er2CdS4",
+    "formula_matches_cod": true,
+    "min_contact": 2.578
+  },
+  "1536470": {
+    "set": "S28_series",
+    "label": "MgLn2S4_spinel:Yb",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 56,
+    "formula": "Yb2MgS4",
+    "formula_matches_cod": true,
+    "min_contact": 2.41
+  },
+  "1536482": {
+    "set": "S28_series",
+    "label": "MgLn2S4_spinel:Lu",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 56,
+    "formula": "Lu2MgS4",
+    "formula_matches_cod": true,
+    "min_contact": 2.352
+  },
+  "1536474": {
+    "set": "S28_series",
+    "label": "MnLn2S4_spinel:Yb",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 56,
+    "formula": "Yb2MnS4",
+    "formula_matches_cod": true,
+    "min_contact": 2.371
+  },
+  "1536485": {
+    "set": "S28_series",
+    "label": "MnLn2S4_spinel:Lu",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 56,
+    "formula": "Lu2MnS4",
+    "formula_matches_cod": true,
+    "min_contact": 2.327
+  },
+  "1536478": {
+    "set": "S28_series",
+    "label": "FeLn2S4_spinel:Yb",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 56,
+    "formula": "Yb2FeS4",
+    "formula_matches_cod": true,
+    "min_contact": 2.384
+  },
+  "1536488": {
+    "set": "S28_series",
+    "label": "FeLn2S4_spinel:Lu",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 56,
+    "formula": "Lu2FeS4",
+    "formula_matches_cod": true,
+    "min_contact": 2.359
+  },
+  "9007953": {
+    "set": "S28_series",
+    "label": "Ln2Se3_Fddd:Yb",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 80,
+    "formula": "Yb2Se3",
+    "formula_matches_cod": true,
+    "min_contact": 2.794
+  },
+  "1529123": {
+    "set": "S28_series",
+    "label": "Ln2Se3_Fddd:Lu",
+    "parses": true,
+    "ordered": false,
+    "n_sites": 96,
+    "formula": "Lu31.936Se48",
+    "why": "disordered"
+  },
+  "1538573": {
+    "set": "S28_series",
+    "label": "LnS_rocksalt:Yb",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 8,
+    "formula": "YbS",
+    "formula_matches_cod": true,
+    "min_contact": 2.838
+  },
+  "1537658": {
+    "set": "S28_series",
+    "label": "LnS_rocksalt:Lu",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 8,
+    "formula": "LuS",
+    "formula_matches_cod": true,
+    "min_contact": 2.674
+  },
+  "1539531": {
+    "set": "S28_series",
+    "label": "LnS_rocksalt:La",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 8,
+    "formula": "LaS",
+    "formula_matches_cod": true,
+    "min_contact": 2.927
+  },
+  "1525425": {
+    "set": "S28_series",
+    "label": "LnS_rocksalt:Ce",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 8,
+    "formula": "CeS",
+    "formula_matches_cod": true,
+    "min_contact": 2.883
+  },
+  "1538167": {
+    "set": "S28_series",
+    "label": "LnS_rocksalt:Pr",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 8,
+    "formula": "PrS",
+    "formula_matches_cod": true,
+    "min_contact": 2.867
+  },
+  "1538687": {
+    "set": "S28_series",
+    "label": "LnS_rocksalt:Nd",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 8,
+    "formula": "NdS",
+    "formula_matches_cod": true,
+    "min_contact": 2.735
+  },
+  "1538008": {
+    "set": "S28_series",
+    "label": "LnS_rocksalt:Sm",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 8,
+    "formula": "SmS",
+    "formula_matches_cod": true,
+    "min_contact": 2.982
+  },
+  "9008632": {
+    "set": "S28_series",
+    "label": "LnS_rocksalt:Eu",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 8,
+    "formula": "EuS",
+    "formula_matches_cod": true,
+    "min_contact": 2.978
+  },
+  "9008737": {
+    "set": "S28_series",
+    "label": "LnS_rocksalt:Tb",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 8,
+    "formula": "TbS",
+    "formula_matches_cod": true,
+    "min_contact": 2.758
+  },
+  "1538010": {
+    "set": "S28_series",
+    "label": "LnS_rocksalt:Ho",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 8,
+    "formula": "HoS",
+    "formula_matches_cod": true,
+    "min_contact": 2.731
+  },
+  "1527342": {
+    "set": "S28_series",
+    "label": "LnS_rocksalt:Er",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 8,
+    "formula": "ErS",
+    "formula_matches_cod": true,
+    "min_contact": 2.721
+  },
+  "1539487": {
+    "set": "S28_series",
+    "label": "LnSe_rocksalt:Yb",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 8,
+    "formula": "YbSe",
+    "formula_matches_cod": true,
+    "min_contact": 2.966
+  },
+  "1538176": {
+    "set": "S28_series",
+    "label": "LnSe_rocksalt:Lu",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 8,
+    "formula": "LuSe",
+    "formula_matches_cod": true,
+    "min_contact": 2.788
+  },
+  "1539378": {
+    "set": "S28_series",
+    "label": "LnSe_rocksalt:La",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 8,
+    "formula": "LaSe",
+    "formula_matches_cod": true,
+    "min_contact": 3.022
+  },
+  "9008616": {
+    "set": "S28_series",
+    "label": "LnSe_rocksalt:Ce",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 8,
+    "formula": "CeSe",
+    "formula_matches_cod": true,
+    "min_contact": 2.991
+  },
+  "1538158": {
+    "set": "S28_series",
+    "label": "LnSe_rocksalt:Pr",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 8,
+    "formula": "PrSe",
+    "formula_matches_cod": true,
+    "min_contact": 2.972
+  },
+  "1539309": {
+    "set": "S28_series",
+    "label": "LnSe_rocksalt:Nd",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 8,
+    "formula": "NdSe",
+    "formula_matches_cod": true,
+    "min_contact": 2.955
+  },
+  "9008721": {
+    "set": "S28_series",
+    "label": "LnSe_rocksalt:Sm",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 8,
+    "formula": "SmSe",
+    "formula_matches_cod": true,
+    "min_contact": 3.1
+  },
+  "9008634": {
+    "set": "S28_series",
+    "label": "LnSe_rocksalt:Eu",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 8,
+    "formula": "EuSe",
+    "formula_matches_cod": true,
+    "min_contact": 3.095
+  },
+  "9008640": {
+    "set": "S28_series",
+    "label": "LnSe_rocksalt:Gd",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 8,
+    "formula": "GdSe",
+    "formula_matches_cod": true,
+    "min_contact": 2.885
+  },
+  "9008739": {
+    "set": "S28_series",
+    "label": "LnSe_rocksalt:Tb",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 8,
+    "formula": "TbSe",
+    "formula_matches_cod": true,
+    "min_contact": 2.87
+  },
+  "1538304": {
+    "set": "S28_series",
+    "label": "LnSe_rocksalt:Ho",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 8,
+    "formula": "HoSe",
+    "formula_matches_cod": true,
+    "min_contact": 2.833
+  },
+  "1538049": {
+    "set": "S28_series",
+    "label": "LnSe_rocksalt:Tm",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 8,
+    "formula": "TmSe",
+    "formula_matches_cod": true,
+    "min_contact": 2.853
+  },
+  "1539725": {
+    "set": "S28_series",
+    "label": "LnTe_rocksalt:Yb",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 8,
+    "formula": "YbTe",
+    "formula_matches_cod": true,
+    "min_contact": 3.18
+  },
+  "1538178": {
+    "set": "S28_series",
+    "label": "LnTe_rocksalt:Lu",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 8,
+    "formula": "LuTe",
+    "formula_matches_cod": true,
+    "min_contact": 2.981
+  },
+  "1538161": {
+    "set": "S28_series",
+    "label": "LnTe_rocksalt:La",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 8,
+    "formula": "LaTe",
+    "formula_matches_cod": true,
+    "min_contact": 3.215
+  },
+  "9008617": {
+    "set": "S28_series",
+    "label": "LnTe_rocksalt:Ce",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 8,
+    "formula": "CeTe",
+    "formula_matches_cod": true,
+    "min_contact": 3.173
+  },
+  "1538170": {
+    "set": "S28_series",
+    "label": "LnTe_rocksalt:Pr",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 8,
+    "formula": "PrTe",
+    "formula_matches_cod": true,
+    "min_contact": 3.159
+  },
+  "1539503": {
+    "set": "S28_series",
+    "label": "LnTe_rocksalt:Nd",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 8,
+    "formula": "NdTe",
+    "formula_matches_cod": true,
+    "min_contact": 3.131
+  },
+  "1541182": {
+    "set": "S28_series",
+    "label": "LnTe_rocksalt:Sm",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 8,
+    "formula": "SmTe",
+    "formula_matches_cod": true,
+    "min_contact": 3.295
+  },
+  "9008635": {
+    "set": "S28_series",
+    "label": "LnTe_rocksalt:Eu",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 8,
+    "formula": "EuTe",
+    "formula_matches_cod": true,
+    "min_contact": 3.292
+  },
+  "1539731": {
+    "set": "S28_series",
+    "label": "LnTe_rocksalt:Tb",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 8,
+    "formula": "TbTe",
+    "formula_matches_cod": true,
+    "min_contact": 3.055
+  },
+  "9008626": {
+    "set": "S28_series",
+    "label": "LnTe_rocksalt:Dy",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 8,
+    "formula": "DyTe",
+    "formula_matches_cod": true,
+    "min_contact": 3.046
+  },
+  "1539383": {
+    "set": "S28_series",
+    "label": "LnTe_rocksalt:Ho",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 8,
+    "formula": "HoTe",
+    "formula_matches_cod": true,
+    "min_contact": 3.045
+  },
+  "9008630": {
+    "set": "S28_series",
+    "label": "LnTe_rocksalt:Er",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 8,
+    "formula": "ErTe",
+    "formula_matches_cod": true,
+    "min_contact": 3.031
+  },
+  "1539394": {
+    "set": "S28_series",
+    "label": "LnTe_rocksalt:Tm",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 8,
+    "formula": "TmTe",
+    "formula_matches_cod": true,
+    "min_contact": 3.169
+  },
+  "1519032": {
+    "set": "S28_YbII",
+    "label": "Be F4 Yb",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 24,
+    "formula": "YbBeF4",
+    "formula_matches_cod": true,
+    "min_contact": 1.041,
+    "why": "shortest contact 1.041 A (broken coordinates)"
+  },
+  "1519033": {
+    "set": "S28_YbII",
+    "label": "Al F5 Yb",
+    "parses": true,
+    "ordered": false,
+    "n_sites": 132,
+    "formula": "Yb8Al8F41",
+    "why": "disordered"
+  },
+  "1519034": {
+    "set": "S28_YbII",
+    "label": "Al F6 Li Yb",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 17,
+    "formula": "Li2YbAl2F12",
+    "formula_matches_cod": false,
+    "min_contact": 1.352,
+    "why": "parsed composition Li2YbAl2F12 differs from the COD formula"
+  },
+  "1530721": {
+    "set": "S28_YbII",
+    "label": "Cl6 O Yb4",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 22,
+    "formula": "Yb4Cl6O",
+    "formula_matches_cod": true,
+    "min_contact": 2.245
+  },
+  "4347867": {
+    "set": "S28_YbII",
+    "label": "H4 N2 Yb",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 28,
+    "formula": "Yb(H2N)2",
+    "formula_matches_cod": true,
+    "min_contact": 2.583
+  },
+  "4343592": {
+    "set": "S28_YbII",
+    "label": "H6 Ru Yb2",
+    "parses": true,
+    "ordered": false,
+    "n_sites": 16,
+    "formula": "Yb2Ru",
+    "why": "disordered"
+  },
+  "2311005": {
+    "set": "S28_YbII",
+    "label": "B6 Yb",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 7,
+    "formula": "YbB6",
+    "formula_matches_cod": true,
+    "min_contact": 1.716
+  },
+  "7222677": {
+    "set": "S28_YbII",
+    "label": "Mg2 Sb2 Yb",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 5,
+    "formula": "Yb(MgSb)2",
+    "formula_matches_cod": true,
+    "min_contact": 2.84
+  },
+  "8103564": {
+    "set": "S28_YbII",
+    "label": "P2 Yb Zn2",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 5,
+    "formula": "Yb(ZnP)2",
+    "formula_matches_cod": true,
+    "min_contact": 2.439
+  },
+  "1525186": {
+    "set": "S28_YbII",
+    "label": "As2 Mn2 Yb",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 5,
+    "formula": "Yb(MnAs)2",
+    "formula_matches_cod": true,
+    "min_contact": 2.507
+  },
+  "1525187": {
+    "set": "S28_YbII",
+    "label": "Mn2 Sb2 Yb",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 5,
+    "formula": "Yb(MnSb)2",
+    "formula_matches_cod": true,
+    "min_contact": 2.678
+  },
+  "8103017": {
+    "set": "S28_YbII",
+    "label": "Al2 Sb6 Yb5",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 26,
+    "formula": "Yb5(AlSb3)2",
+    "formula_matches_cod": true,
+    "min_contact": 2.688
+  },
+  "1530563": {
+    "set": "S28_YbII",
+    "label": "Mo6 S8 Yb",
+    "parses": true,
+    "ordered": true,
+    "n_sites": 15,
+    "formula": "Yb(Mo3S4)2",
+    "formula_matches_cod": true,
+    "min_contact": 2.4
+  }
+}

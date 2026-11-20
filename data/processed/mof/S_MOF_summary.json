@@ -1,0 +1,984 @@
+{
+  "La": {
+    "block": "7211160",
+    "parts_chosen": {
+      "framework": 1,
+      "half_ligand": 2,
+      "dmf_coordinated": 1
+    },
+    "part_occupancy": {
+      "framework": {
+        "1": 0.53,
+        "2": 0.47
+      },
+      "half_ligand": {
+        "1": 0.379,
+        "2": 0.621
+      },
+      "dmf_coordinated": {
+        "1": 0.639,
+        "2": 0.361
+      }
+    },
+    "half_ligand_parts": {
+      "nitro_half_xyz": 1,
+      "image_half_-x-y-z": 2
+    },
+    "nitro_carbon": "C20",
+    "dropped_rows": {
+      "framework": 30,
+      "half_ligand": 3,
+      "dmf_coordinated": 12,
+      "dmf_lattice": 12
+    },
+    "atoms": 116,
+    "formula": "La2 H39 C48 N5 O22",
+    "water_H": [
+      {
+        "mode": "two acceptors",
+        "acceptors": [
+          [
+            "O",
+            2.876
+          ],
+          [
+            "O",
+            3.051
+          ]
+        ]
+      },
+      {
+        "mode": "two acceptors",
+        "acceptors": [
+          [
+            "O",
+            2.876
+          ],
+          [
+            "O",
+            3.051
+          ]
+        ]
+      }
+    ],
+    "checks": {
+      "composition": true,
+      "min_distance": 0.85,
+      "min_heavy_distance": 1.149,
+      "H_problems": [],
+      "Ln_O_CN_3A": [
+        8,
+        8
+      ],
+      "reported_short_contacts": [
+        [
+          "O9",
+          "H4A_i",
+          1.881
+        ],
+        [
+          "H17A",
+          "H24C",
+          1.989
+        ],
+        [
+          "O9",
+          "C4_i",
+          2.431
+        ],
+        [
+          "O2",
+          "O7",
+          2.448
+        ]
+      ],
+      "reported_Ln_O_distances": [
+        2.367,
+        2.367,
+        2.401,
+        2.475,
+        2.494,
+        2.494,
+        2.518,
+        2.541,
+        2.541,
+        2.546,
+        2.608,
+        2.608,
+        2.615,
+        2.615,
+        2.639,
+        2.639
+      ]
+    },
+    "passed": true
+  },
+  "Ce": {
+    "block": "7211161",
+    "parts_chosen": {
+      "framework": 1,
+      "half_ligand": 2,
+      "dmf_coordinated": 1
+    },
+    "part_occupancy": {
+      "framework": {
+        "1": 0.544,
+        "2": 0.456
+      },
+      "half_ligand": {
+        "1": 0.409,
+        "2": 0.591
+      },
+      "dmf_coordinated": {
+        "1": 0.589,
+        "2": 0.411
+      }
+    },
+    "half_ligand_parts": {
+      "nitro_half_xyz": 1,
+      "image_half_-x-y-z": 2
+    },
+    "nitro_carbon": "C20",
+    "dropped_rows": {
+      "framework": 30,
+      "half_ligand": 3,
+      "dmf_coordinated": 12,
+      "dmf_lattice": 12
+    },
+    "atoms": 116,
+    "formula": "Ce2 H39 C48 N5 O22",
+    "water_H": [
+      {
+        "mode": "two acceptors",
+        "acceptors": [
+          [
+            "O",
+            2.879
+          ],
+          [
+            "O",
+            3.006
+          ]
+        ]
+      },
+      {
+        "mode": "two acceptors",
+        "acceptors": [
+          [
+            "O",
+            2.879
+          ],
+          [
+            "O",
+            3.006
+          ]
+        ]
+      }
+    ],
+    "checks": {
+      "composition": true,
+      "min_distance": 0.85,
+      "min_heavy_distance": 1.161,
+      "H_problems": [],
+      "Ln_O_CN_3A": [
+        8,
+        8
+      ],
+      "reported_short_contacts": [
+        [
+          "O9",
+          "H4A_i",
+          1.72
+        ],
+        [
+          "H17A",
+          "H24C",
+          1.731
+        ],
+        [
+          "H18A",
+          "H24C",
+          1.88
+        ],
+        [
+          "O9",
+          "C4_i",
+          2.265
+        ],
+        [
+          "O2",
+          "O7",
+          2.36
+        ],
+        [
+          "O4",
+          "O11_i",
+          2.574
+        ],
+        [
+          "O11",
+          "O4_i",
+          2.574
+        ]
+      ],
+      "reported_Ln_O_distances": [
+        2.182,
+        2.182,
+        2.384,
+        2.419,
+        2.455,
+        2.518,
+        2.518,
+        2.549,
+        2.549,
+        2.562,
+        2.563,
+        2.563,
+        2.685,
+        2.685,
+        2.743,
+        2.743
+      ]
+    },
+    "passed": true
+  },
+  "Pr": {
+    "block": "7211162",
+    "parts_chosen": {
+      "framework": 1,
+      "half_ligand": 2,
+      "dmf_coordinated": 1
+    },
+    "part_occupancy": {
+      "framework": {
+        "1": 0.54,
+        "2": 0.46
+      },
+      "half_ligand": {
+        "1": 0.355,
+        "2": 0.645
+      },
+      "dmf_coordinated": {
+        "1": 0.645,
+        "2": 0.355
+      }
+    },
+    "half_ligand_parts": {
+      "nitro_half_xyz": 1,
+      "image_half_-x-y-z": 2
+    },
+    "nitro_carbon": "C20",
+    "dropped_rows": {
+      "framework": 30,
+      "half_ligand": 3,
+      "dmf_coordinated": 12,
+      "dmf_lattice": 12
+    },
+    "atoms": 116,
+    "formula": "Pr2 H39 C48 N5 O22",
+    "water_H": [
+      {
+        "mode": "two acceptors",
+        "acceptors": [
+          [
+            "O",
+            2.886
+          ],
+          [
+            "O",
+            3.002
+          ]
+        ]
+      },
+      {
+        "mode": "two acceptors",
+        "acceptors": [
+          [
+            "O",
+            2.886
+          ],
+          [
+            "O",
+            3.002
+          ]
+        ]
+      }
+    ],
+    "checks": {
+      "composition": true,
+      "min_distance": 0.85,
+      "min_heavy_distance": 1.125,
+      "H_problems": [],
+      "Ln_O_CN_3A": [
+        8,
+        8
+      ],
+      "reported_short_contacts": [
+        [
+          "O9",
+          "H4A_i",
+          1.809
+        ],
+        [
+          "H17A",
+          "H24C",
+          1.848
+        ],
+        [
+          "H18A",
+          "H24C",
+          1.977
+        ],
+        [
+          "O2",
+          "O7",
+          2.304
+        ],
+        [
+          "O9",
+          "C4_i",
+          2.36
+        ],
+        [
+          "O4",
+          "O11_i",
+          2.563
+        ],
+        [
+          "O11",
+          "O4_i",
+          2.563
+        ]
+      ],
+      "reported_Ln_O_distances": [
+        2.179,
+        2.179,
+        2.37,
+        2.407,
+        2.425,
+        2.504,
+        2.504,
+        2.505,
+        2.505,
+        2.522,
+        2.528,
+        2.528,
+        2.657,
+        2.657,
+        2.709,
+        2.709
+      ]
+    },
+    "passed": true
+  },
+  "Nd": {
+    "block": "7211163",
+    "parts_chosen": {
+      "framework": 1,
+      "half_ligand": 2,
+      "dmf_coordinated": 1
+    },
+    "part_occupancy": {
+      "framework": {
+        "1": 0.505,
+        "2": 0.495
+      },
+      "half_ligand": {
+        "1": 0.404,
+        "2": 0.596
+      },
+      "dmf_coordinated": {
+        "1": 0.677,
+        "2": 0.323
+      }
+    },
+    "half_ligand_parts": {
+      "nitro_half_xyz": 1,
+      "image_half_-x-y-z": 2
+    },
+    "nitro_carbon": "C20",
+    "dropped_rows": {
+      "framework": 30,
+      "half_ligand": 3,
+      "dmf_coordinated": 12,
+      "dmf_lattice": 12
+    },
+    "atoms": 116,
+    "formula": "Nd2 H39 C48 N5 O22",
+    "water_H": [
+      {
+        "mode": "two acceptors",
+        "acceptors": [
+          [
+            "O",
+            2.924
+          ],
+          [
+            "O",
+            3.071
+          ]
+        ]
+      },
+      {
+        "mode": "two acceptors",
+        "acceptors": [
+          [
+            "O",
+            2.924
+          ],
+          [
+            "O",
+            3.071
+          ]
+        ]
+      }
+    ],
+    "checks": {
+      "composition": true,
+      "min_distance": 0.85,
+      "min_heavy_distance": 1.145,
+      "H_problems": [],
+      "Ln_O_CN_3A": [
+        8,
+        8
+      ],
+      "reported_short_contacts": [
+        [
+          "O9",
+          "H4A_i",
+          1.78
+        ],
+        [
+          "H17A",
+          "H24C",
+          1.916
+        ],
+        [
+          "O2",
+          "O7",
+          2.34
+        ],
+        [
+          "O9",
+          "C4_i",
+          2.35
+        ],
+        [
+          "O4",
+          "O11_i",
+          2.556
+        ],
+        [
+          "O11",
+          "O4_i",
+          2.556
+        ]
+      ],
+      "reported_Ln_O_distances": [
+        2.249,
+        2.249,
+        2.404,
+        2.412,
+        2.419,
+        2.419,
+        2.422,
+        2.422,
+        2.433,
+        2.433,
+        2.464,
+        2.564,
+        2.605,
+        2.605,
+        2.719,
+        2.719
+      ]
+    },
+    "passed": true
+  },
+  "Sm": {
+    "block": "7211164",
+    "parts_chosen": {
+      "framework": 1,
+      "half_ligand": 2,
+      "dmf_coordinated": 1
+    },
+    "part_occupancy": {
+      "framework": {
+        "1": 0.516,
+        "2": 0.484
+      },
+      "half_ligand": {
+        "1": 0.354,
+        "2": 0.646
+      },
+      "dmf_coordinated": {
+        "1": 0.706,
+        "2": 0.294
+      }
+    },
+    "half_ligand_parts": {
+      "nitro_half_xyz": 1,
+      "image_half_-x-y-z": 2
+    },
+    "nitro_carbon": "C20",
+    "dropped_rows": {
+      "framework": 30,
+      "half_ligand": 3,
+      "dmf_coordinated": 12,
+      "dmf_lattice": 12
+    },
+    "atoms": 116,
+    "formula": "Sm2 H39 C48 N5 O22",
+    "water_H": [
+      {
+        "mode": "two acceptors",
+        "acceptors": [
+          [
+            "O",
+            2.855
+          ],
+          [
+            "O",
+            2.959
+          ]
+        ]
+      },
+      {
+        "mode": "two acceptors",
+        "acceptors": [
+          [
+            "O",
+            2.855
+          ],
+          [
+            "O",
+            2.959
+          ]
+        ]
+      }
+    ],
+    "checks": {
+      "composition": true,
+      "min_distance": 0.85,
+      "min_heavy_distance": 1.149,
+      "H_problems": [],
+      "Ln_O_CN_3A": [
+        8,
+        8
+      ],
+      "reported_short_contacts": [
+        [
+          "H17A",
+          "H24C",
+          1.823
+        ],
+        [
+          "O2",
+          "O7",
+          2.22
+        ],
+        [
+          "O4",
+          "O11_i",
+          2.503
+        ],
+        [
+          "O11",
+          "O4_i",
+          2.503
+        ],
+        [
+          "O9",
+          "C4_i",
+          2.595
+        ]
+      ],
+      "reported_Ln_O_distances": [
+        2.072,
+        2.072,
+        2.313,
+        2.351,
+        2.372,
+        2.465,
+        2.465,
+        2.473,
+        2.473,
+        2.481,
+        2.481,
+        2.487,
+        2.647,
+        2.647,
+        2.695,
+        2.695
+      ]
+    },
+    "passed": true
+  },
+  "Eu": {
+    "block": "7211165",
+    "parts_chosen": {
+      "framework": 1,
+      "half_ligand": 2,
+      "dmf_coordinated": 1
+    },
+    "part_occupancy": {
+      "framework": {
+        "1": 0.542,
+        "2": 0.458
+      },
+      "half_ligand": {
+        "1": 0.366,
+        "2": 0.634
+      },
+      "dmf_coordinated": {
+        "1": 0.697,
+        "2": 0.303
+      }
+    },
+    "half_ligand_parts": {
+      "nitro_half_xyz": 1,
+      "image_half_-x-y-z": 2
+    },
+    "nitro_carbon": "C20",
+    "dropped_rows": {
+      "framework": 30,
+      "half_ligand": 3,
+      "dmf_coordinated": 12,
+      "dmf_lattice": 12
+    },
+    "atoms": 116,
+    "formula": "Eu2 H39 C48 N5 O22",
+    "water_H": [
+      {
+        "mode": "two acceptors",
+        "acceptors": [
+          [
+            "O",
+            2.812
+          ],
+          [
+            "O",
+            2.898
+          ]
+        ]
+      },
+      {
+        "mode": "two acceptors",
+        "acceptors": [
+          [
+            "O",
+            2.812
+          ],
+          [
+            "O",
+            2.898
+          ]
+        ]
+      }
+    ],
+    "checks": {
+      "composition": true,
+      "min_distance": 0.85,
+      "min_heavy_distance": 1.215,
+      "H_problems": [],
+      "Ln_O_CN_3A": [
+        8,
+        8
+      ],
+      "reported_short_contacts": [
+        [
+          "O9",
+          "H4A_i",
+          1.972
+        ],
+        [
+          "O2",
+          "O7",
+          2.294
+        ],
+        [
+          "O4",
+          "O11_i",
+          2.448
+        ],
+        [
+          "O11",
+          "O4_i",
+          2.448
+        ],
+        [
+          "O9",
+          "C4_i",
+          2.519
+        ]
+      ],
+      "reported_Ln_O_distances": [
+        2.172,
+        2.172,
+        2.288,
+        2.376,
+        2.401,
+        2.401,
+        2.401,
+        2.432,
+        2.432,
+        2.463,
+        2.475,
+        2.475,
+        2.54,
+        2.54,
+        2.556,
+        2.556
+      ]
+    },
+    "passed": true
+  },
+  "Gd": {
+    "block": "7211166",
+    "parts_chosen": {
+      "framework": 2,
+      "half_ligand": 2,
+      "dmf_coordinated": 1
+    },
+    "part_occupancy": {
+      "framework": {
+        "1": 0.493,
+        "2": 0.507
+      },
+      "half_ligand": {
+        "1": 0.388,
+        "2": 0.612
+      },
+      "dmf_coordinated": {
+        "1": 0.713,
+        "2": 0.287
+      }
+    },
+    "half_ligand_parts": {
+      "nitro_half_xyz": 1,
+      "image_half_-x-y-z": 2
+    },
+    "nitro_carbon": "C20",
+    "dropped_rows": {
+      "framework": 30,
+      "half_ligand": 3,
+      "dmf_coordinated": 12,
+      "dmf_lattice": 12
+    },
+    "atoms": 116,
+    "formula": "Gd2 H39 C48 N5 O22",
+    "water_H": [
+      {
+        "mode": "two acceptors",
+        "acceptors": [
+          [
+            "O",
+            2.803
+          ],
+          [
+            "O",
+            2.988
+          ]
+        ]
+      },
+      {
+        "mode": "two acceptors",
+        "acceptors": [
+          [
+            "O",
+            2.803
+          ],
+          [
+            "O",
+            2.988
+          ]
+        ]
+      }
+    ],
+    "checks": {
+      "composition": true,
+      "min_distance": 0.85,
+      "min_heavy_distance": 1.215,
+      "H_problems": [],
+      "Ln_O_CN_3A": [
+        8,
+        8
+      ],
+      "reported_short_contacts": [
+        [
+          "O6'",
+          "H18B_i",
+          1.998
+        ],
+        [
+          "O1W'",
+          "O3'",
+          2.452
+        ],
+        [
+          "O1W'_i",
+          "O3'_i",
+          2.452
+        ],
+        [
+          "O9",
+          "O5'_i",
+          2.481
+        ],
+        [
+          "O1'_i",
+          "O8'_i",
+          2.57
+        ],
+        [
+          "O10",
+          "O5'_i",
+          2.585
+        ]
+      ],
+      "reported_Ln_O_distances": [
+        2.164,
+        2.164,
+        2.253,
+        2.253,
+        2.294,
+        2.362,
+        2.362,
+        2.376,
+        2.379,
+        2.466,
+        2.466,
+        2.482,
+        2.573,
+        2.573,
+        2.589,
+        2.589
+      ]
+    },
+    "passed": true
+  },
+  "Tb": {
+    "block": "7211167",
+    "parts_chosen": {
+      "framework": 1,
+      "half_ligand": 2,
+      "dmf_coordinated": 1
+    },
+    "part_occupancy": {
+      "framework": {
+        "1": 0.538,
+        "2": 0.462
+      },
+      "half_ligand": {
+        "1": 0.411,
+        "2": 0.589
+      },
+      "dmf_coordinated": {
+        "1": 0.709,
+        "2": 0.291
+      }
+    },
+    "half_ligand_parts": {
+      "nitro_half_xyz": 1,
+      "image_half_-x-y-z": 2
+    },
+    "nitro_carbon": "C20",
+    "dropped_rows": {
+      "framework": 30,
+      "half_ligand": 3,
+      "dmf_coordinated": 12,
+      "dmf_lattice": 12
+    },
+    "atoms": 116,
+    "formula": "Tb2 H39 C48 N5 O22",
+    "water_H": [
+      {
+        "mode": "two acceptors",
+        "acceptors": [
+          [
+            "O",
+            2.833
+          ],
+          [
+            "O",
+            2.892
+          ]
+        ]
+      },
+      {
+        "mode": "two acceptors",
+        "acceptors": [
+          [
+            "O",
+            2.833
+          ],
+          [
+            "O",
+            2.892
+          ]
+        ]
+      }
+    ],
+    "checks": {
+      "composition": true,
+      "min_distance": 0.85,
+      "min_heavy_distance": 1.182,
+      "H_problems": [],
+      "Ln_O_CN_3A": [
+        8,
+        8
+      ],
+      "reported_short_contacts": [
+        [
+          "H17A",
+          "H24C",
+          1.77
+        ],
+        [
+          "H18A",
+          "H24C",
+          1.919
+        ],
+        [
+          "O2",
+          "O7",
+          2.184
+        ],
+        [
+          "O4",
+          "O11_i",
+          2.333
+        ],
+        [
+          "O11",
+          "O4_i",
+          2.333
+        ],
+        [
+          "O7'_i",
+          "C22_i",
+          2.55
+        ]
+      ],
+      "reported_Ln_O_distances": [
+        1.932,
+        1.932,
+        2.254,
+        2.272,
+        2.344,
+        2.371,
+        2.371,
+        2.479,
+        2.479,
+        2.5,
+        2.511,
+        2.511,
+        2.613,
+        2.613,
+        2.725,
+        2.725
+      ]
+    },
+    "passed": true
+  }
+}

@@ -1,0 +1,5 @@
+set,cod_id,formula,sg,sgNumber,R,T,year,doi,valence,class,evidence_source,charge_balance_yb_states,reason
+S28_YbII,1519032,Be F4 Yb,P 1 21/c 1,14,0.0332,293,1999,,II,fluoride,"COD title: 'Syntheses and structures of novel complex Yb(II) fluorides: YbBeF4, YbAlF5 and LiYbAlF6'",2,CIF not usable: shortest contact 1.041 A (broken coordinates)
+S28_YbII,1519033,Al F5 Yb,I 4/m,87,0.0236,293,1999,,II,fluoride,"COD title: 'Syntheses and structures of novel complex Yb(II) fluorides: YbBeF4, YbAlF5 and LiYbAlF6'",2,CIF not usable: disordered
+S28_YbII,1519034,Al F6 Li Yb,P -3 m 1,164,0.022,293,1999,,II,fluoride,"COD title: 'Syntheses and structures of novel complex Yb(II) fluorides: YbBeF4, YbAlF5 and LiYbAlF6'",2,CIF not usable: parsed composition Li2YbAl2F12 differs from the COD formula
+S28_YbII,4343592,H6 Ru Yb2,F m -3 m,225,,,1976,,II,hydride,charge balance Yb(+2)2 [Ru(+2)H(-1)6]; no statement of the valence in the COD metadata,2,CIF not usable: disordered

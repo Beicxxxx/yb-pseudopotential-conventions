@@ -1,0 +1,14 @@
+# Search results of SQL query from the Crystallography Open Database
+# Date and time performed: 2026-11-11T19:24:20+02:00
+# Query:
+# SELECT data.*
+# FROM
+#  data 
+# WHERE
+#  (status is null or status != 'retracted') and
+#  (formula LIKE '- S3 Tm2 -' AND duplicateof IS NULL AND (status is NULL OR status != 'errors') AND (method is NULL OR method != 'theoretical'))
+# ORDER BY file asc
+file,a,siga,b,sigb,c,sigc,alpha,sigalpha,beta,sigbeta,gamma,siggamma,vol,sigvol,celltemp,sigcelltemp,diffrtemp,sigdiffrtemp,cellpressure,sigcellpressure,diffrpressure,sigdiffrpressure,thermalhist,pressurehist,compoundsource,nel,sg,sgHall,sgNumber,commonname,chemname,mineral,formula,calcformula,cellformula,Z,Zprime,acce_code,authors,title,journal,year,volume,issue,firstpage,lastpage,doi,method,radiation,wavelength,radType,radSymbol,Rall,Robs,Rref,wRall,wRobs,wRref,RFsqd,RI,gofall,gofobs,gofgt,gofref,duplicateof,optimal,status,flags,svnrevision,date,time,onhold
+"1537163","12.489","","12.489","","12.489","","90","","90","","90","","1947.97","","","","","","","","","","","","","2","I a -3","-I 2b 2c 3","206","","Tm2 S3","","- S3 Tm2 -","- S3 Tm2 -","- S48 Tm32 -","16","0.333333","","Kuz'micheva, G.M.; Smarina, E.I.; Khlyustova, S.Yu.; Chernyshev, V.V.","Crystal structure of theta - Tm2S3","Zhurnal Neorganicheskoi Khimii","1990","35","","869","873","","","","","","","","","","","","","","","","","","","","","","has coordinates","165186","2020-10-21","18:00:00",""
+"1540907","11.162","","3.9024","","10.897","","90","","108.87","","90","","449.147","","","","","","","","","","","","","2","P 1 21/m 1","-P 2yb","11","","Tm2 S3","","- S3 Tm2 -","- S3 Tm2 -","- S12 Tm8 -","4","1","","Schleid, T.; Lissner, F.","Single crystals of F - Tm2 S3 and T - Yb2 S3","Journal of Alloys Compd.","1992","189","","69","74","","","","","","","","","","","","","","","","","","","","","","has coordinates","172086","2020-10-21","18:00:00",""
+"9007753","6.768","","6.768","","18.236","","90","","90","","120","","723.404","","","","","","","","","","","","","2","R -3 c :H","-R 3 2""c","167","","","","- S3 Tm2 -","- S3 Tm2 -","- S18 Tm12 -","6","0.166667","","Range, K. J.; Drexler, H.; Gietl, A.; Klement, U.; Lange, K. G.","Tm2S3-V, a corundum-type modification of thulium sesquisulfide","Acta Crystallographica, Section C","1990","46","","487","488","10.1107/S0108270189012035","","","","","","","","","","","","","","","","","","","","","has coordinates","291455","2024-05-02","11:21:04",""

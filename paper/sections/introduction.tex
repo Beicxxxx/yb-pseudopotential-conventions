@@ -1,0 +1,69 @@
+\section{Introduction}\label{sec:intro}
+
+Foundation interatomic potentials are trained once on large sets of density-functional theory (DFT)
+calculations and then applied across the periodic table
+\cite{batatia2023macemp,barrosoluque2024omat24,rhodes2025orbv3,wood2025uma}. These training sets pool data from
+several databases. Each database fixes its own exchange--correlation functional, Hubbard~$U$ policy and
+pseudopotential per element, so a model trained on more than one database inherits conventions that its user
+cannot see. Materials databases repair such incompatibilities in energies, for example the mixing of GGA and
+GGA+$U$, with a constant per element or per species \cite{wang2021mp2020}. A potential, however, also learns
+forces and equilibrium geometries from its labels, and an energy constant changes neither.
+
+Ytterbium is a valence-flexible lanthanide, divalent in YbO, YbS and YbSe and trivalent in Yb$_2$O$_3$,
+Yb$_2$S$_3$ and YbPO$_4$. In projector-augmented-wave DFT its valence is often set by the choice of
+pseudopotential. The \Ybtwo{} pseudopotential keeps a full 4f$^{14}$ shell in the core. \Ybthree{} keeps
+4f$^{13}$ in the core and leaves three electrons for bonding on every site, also on a Yb(II) site. On a Yb(III)
+site \Ybtwo{} gives an electron-deficient system with holes in the anion p band, and the expected geometric
+signature is a longer Yb--X bond. The plain \Ybplain{} pseudopotential keeps 4f in the valence, where PBE
+without $U$ treats the open shell with a strong self-interaction error.
+
+The databases behind foundation potentials differ in their ytterbium pseudopotential. Until 2~May~2023 the
+Materials Project \cite{jain2013materialsproject} used \Ybtwo{} in all its input sets \cite{mpdocs_pseudopotentials}. It then changed to \Ybthree, because \Ybtwo{} ``gives
+incorrect thermodynamics for most systems with Yb$^{3+}$'' \cite{mpdocs_pseudopotentials}. MPtrj
+\cite{deng2023chgnet,mpdocs_mptrj} was built from the 2022.9 release, before any \Ybthree{} calculation
+existed, so every Yb label in it is a \Ybtwo{} label. OMat24 uses \Ybthree{} \cite{barrosoluque2024omat24}. The
+Alexandria PBE data \cite{schmidt2024alexandria}, from which sAlex is drawn, use the plain \Ybplain{}
+pseudopotential \cite{alexandria_potcar,lematbulk2025}.
+
+Chakma et al.\ reported the ytterbium artefact for energies \cite{chakma2026}. The formation energies of eight
+Yb compounds from five universal potentials follow DFT with \Ybtwo{} and not with \Ybthree. This includes two
+potentials (GRACE-3L-OAM-L and PET-OAM-XL) whose training data contain OMat24. That study has no experimental
+reference, no pair of models with the same architecture and no remedy, and it did not examine relaxed
+geometries, forces or phonons.
+
+For other conventions, Warford et al.\ showed that the selective~$+U$ policy of the training data becomes
+model behaviour and proposed an energy shift of the labels \cite{warford2026}. Korostelev et al.\ showed that
+whether a universal potential localises a small polaron depends on the Hubbard-$U$ treatment of its training
+data \cite{korostelev2026}. Across the pseudopotential-version gap between OMat24 and MPtrj, Orb-v3
+re-initialises the per-element reference energies of an OMat24-trained model from a least-squares fit to MPtrj
+energies. It reports a marginal change of the structural RMSD \cite{rhodes2025orbv3}. Caucci et al.\ fine-tune
+CHGNet on r$^2$SCAN data with the 4f electrons of Pr, Nd and Sm in the valence. This restores the magnetic
+moments that f-in-core training labels remove \cite{caucci2026}. Deng et al.\ showed that universal potentials
+soften the potential-energy surface systematically and that fine-tuning on little data corrects it
+\cite{deng2025softening}. In language models, model editing changes a stored association by updating a small
+set of weights \cite{meng2022rome}. The layer where an edit succeeds need not be the layer where the
+information is represented \cite{hase2023}. The nearest precedent for manipulating the element representation
+of a potential is alchemical interpolation \cite{nam2024}, which changes composition and not a convention.
+
+MACE-MP-0 \cite{batatia2023macemp}, MACE-MPA-0 and MACE-OMAT-0 \cite{mace_foundations} differ in their training
+labels (Methods): \Ybtwo{} from MPtrj, a mixture of MPtrj and sAlex, and \Ybthree{} from OMat24. MACE-MPA-0 and
+MACE-OMAT-0 have an identical architecture, whereas MACE-MP-0 differs from them in the interaction blocks, the pair
+repulsion and the radial distance transform (Methods). The change
+of the Yb pseudopotential in the Materials Project is therefore a natural experiment with two comparisons:
+MACE-MPA-0 against MACE-OMAT-0 changes the labels (MPtrj and sAlex against OMat24) in one architecture, and
+MACE-MP-0 against MACE-OMAT-0 changes them together with these parts of the architecture. We read the Yb-specific excess
+against the neighbouring lanthanides within each model, and a change of architecture would act on those
+lanthanides as well. Three further model pairs (eqV2, Nequix, SevenNet) repeat the experiment in other model
+families; the two SevenNet models also differ in size, cutoff and hyperparameters, so that pair is a descriptive comparison. With the two MACE pairs (MACE-MP-0 and MACE-MPA-0, each
+against MACE-OMAT-0) this gives five checkpoint pairs in four model families. We ask three questions. Does the convention of the labels leave a fingerprint in the geometry and
+stiffness of the predicted structures? Does a model follow the convention or the valence of the compound? Can a
+model be repaired locally, and at what cost to the other valence class? We answer them by comparing relaxed
+Yb--X bond lengths in 14 lanthanide series (3 oxide, 11 non-oxide) and in 52 Yb compounds, plus 9 further
+Yb(II) compounds and 13 Yb coordination compounds, with experiment and, for the oxide series, with DFT, by reading
+the divalent Sm, Eu and Tm members of three rock-salt series against experiment, by relaxing seven experimental
+structures with DFT under a divalent and a trivalent Yb potential with all other settings equal, and by editing the trained
+networks. We
+compare the edits with fine-tuning of all weights and check them compound by compound on 16 Yb(II) compounds.
+Here we show that, across the tested model pairs, Yb bond lengths follow the pseudopotential convention of the
+training labels rather than the valence of the compound, and that training only ytterbium-specific weights largely
+removes the Yb(III) excess in three models, at a cost to Yb(II) compounds that depends on the edit.

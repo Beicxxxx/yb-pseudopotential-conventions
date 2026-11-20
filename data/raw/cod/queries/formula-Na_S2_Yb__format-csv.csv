@@ -1,0 +1,13 @@
+# Search results of SQL query from the Crystallography Open Database
+# Date and time performed: 2026-11-11T19:05:51+02:00
+# Query:
+# SELECT data.*
+# FROM
+#  data 
+# WHERE
+#  (status is null or status != 'retracted') and
+#  (formula LIKE '- Na S2 Yb -' AND duplicateof IS NULL AND (status is NULL OR status != 'errors') AND (method is NULL OR method != 'theoretical'))
+# ORDER BY file asc
+file,a,siga,b,sigb,c,sigc,alpha,sigalpha,beta,sigbeta,gamma,siggamma,vol,sigvol,celltemp,sigcelltemp,diffrtemp,sigdiffrtemp,cellpressure,sigcellpressure,diffrpressure,sigdiffrpressure,thermalhist,pressurehist,compoundsource,nel,sg,sgHall,sgNumber,commonname,chemname,mineral,formula,calcformula,cellformula,Z,Zprime,acce_code,authors,title,journal,year,volume,issue,firstpage,lastpage,doi,method,radiation,wavelength,radType,radSymbol,Rall,Robs,Rref,wRall,wRobs,wRref,RFsqd,RI,gofall,gofobs,gofgt,gofref,duplicateof,optimal,status,flags,svnrevision,date,time,onhold
+"1537918","3.91","","3.91","","20","","90","","90","","120","","264.798","","","","","","","","","","","","","3","R -3 m :H","-R 3 2""","166","","Na Yb S2","","- Na S2 Yb -","- Na S2 Yb -","- Na3 S6 Yb3 -","3","0.0833333","","Bruesch, P.; Schuler, C.","Raman and infrared spectra of crystals with alpha-Na Fe O2 structure","Journal of Physics and Chemistry of Solids","1971","32","","1025","1038","","","","","","","","","","","","","","","","","","","","","","has coordinates","176429","2020-10-21","18:00:00",""
+"4030532","3.9012","0.0002","3.9012","0.0002","19.736","0.0009","90","","90","","120","","260.13","0.02","","","293","","","","","","","","","3","R -3 m :H","-R 3 2""","166","","","","- Na S2 Yb -","- Na S2 Yb -","- Na3 S6 Yb3 -","3","0.0833333","","Schleid, T.; Lissner, F.","Single crystals of NaMS2 (M = Ho-Lu) from reactions of the lanthanides with sulfur in the presence of NaCl","European Journal of Solid State and Inorganic Chemistry","1993","30","","829","836","","","x-ray","0.5609","AgKα","","","0.015","","","0.014","","","","","","","","","","","has coordinates","178484","2020-10-21","18:00:00",""

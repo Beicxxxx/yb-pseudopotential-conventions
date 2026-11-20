@@ -1,0 +1,14 @@
+{
+ "variant": "site_int0",
+ "rule": "group:int0",
+ "n_trainable_entries": 16384,
+ "parameters": {
+  "interactions.0.skip_tp.weight": {
+   "shape": [
+    1458176
+   ],
+   "n": 16384,
+   "sha256": "868d5a271b198614d42c97a05cf0a88b8ebce7d373cb8ea8f77c66918d65c0e9"
+  }
+ }
+}

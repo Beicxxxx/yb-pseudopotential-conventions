@@ -1,0 +1,4 @@
+# SHA-256 of SevenNet checkpoints (downloaded by sevenn 0.13.0 into the env; never committed)
+a7ff190d41efe5b8317a03d20a468e4036a1a3e64e0b14fdbab64ac3f4bfc09d  SevenNet_l3i5/checkpoint_l3i5.pth
+52d7111451a39e6d66b1f4c85cb7cb240dbda48e7bb7341b834ffa0cd8bdc29a  SevenNet_omat/checkpoint_sevennet_omat.pth
+7b7c97509f063cc49bcd4ce9205524a8ac937cbbbc453026eac14b8f4f1f91c8  SevenNet_MF_ompa/checkpoint_sevennet_mf_ompa.pth

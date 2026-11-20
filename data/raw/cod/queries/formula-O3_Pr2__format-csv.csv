@@ -1,0 +1,12 @@
+# Search results of SQL query from the Crystallography Open Database
+# Date and time performed: 2026-11-06T18:14:09+02:00
+# Query:
+# SELECT data.*
+# FROM
+#  data 
+# WHERE
+#  (status is null or status != 'retracted') and
+#  (formula LIKE '- O3 Pr2 -' AND duplicateof IS NULL AND (status is NULL OR status != 'errors') AND (method is NULL OR method != 'theoretical'))
+# ORDER BY file asc
+file,a,siga,b,sigb,c,sigc,alpha,sigalpha,beta,sigbeta,gamma,siggamma,vol,sigvol,celltemp,sigcelltemp,diffrtemp,sigdiffrtemp,cellpressure,sigcellpressure,diffrpressure,sigdiffrpressure,thermalhist,pressurehist,compoundsource,nel,sg,sgHall,sgNumber,commonname,chemname,mineral,formula,calcformula,cellformula,Z,Zprime,acce_code,authors,title,journal,year,volume,issue,firstpage,lastpage,doi,method,radiation,wavelength,radType,radSymbol,Rall,Robs,Rref,wRall,wRobs,wRref,RFsqd,RI,gofall,gofobs,gofgt,gofref,duplicateof,optimal,status,flags,svnrevision,date,time,onhold
+"1010280","3.85","","3.85","","6","","90","","90","","120","","77","","","","","","","","","","","","","2","P 3 2 1","P 3 2""","150","","Praseodymium oxide - A","","- O3 Pr2 -","- O3 Pr2 -","- O3 Pr2 -","1","0.166667","","Zachariasen, W H","Die Kristallstruktur der A-Modifikation von den Sesquioxiden der seltenen Erdmetalle. ( La~2~ O~3~, Ce~2~ O~3~, Pr~2~ O~3~, Nd~2~ O~3~ )","Zeitschrift fuer Physikalische Chemie (Leipzig)","1926","123","","134","150","","","","","","","","","","","","","","","","","","","","","","has coordinates","201954","2020-10-21","18:00:00",""

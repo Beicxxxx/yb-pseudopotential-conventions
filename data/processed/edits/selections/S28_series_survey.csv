@@ -1,0 +1,229 @@
+family,ln,n_sg,n_pass,chosen,skipped,isostructural,tier
+NaLnS2_R-3m,Yb,2,2,4030532,,True,strict
+NaLnS2_R-3m,Lu,2,2,2019541,,True,strict
+NaLnS2_R-3m,La,0,0,,,,strict
+NaLnS2_R-3m,Ce,0,0,,,,strict
+NaLnS2_R-3m,Pr,0,0,,,,strict
+NaLnS2_R-3m,Nd,0,0,,,,strict
+NaLnS2_R-3m,Sm,0,0,,,,strict
+NaLnS2_R-3m,Eu,0,0,,,,strict
+NaLnS2_R-3m,Gd,3,2,4004089,,True,strict
+NaLnS2_R-3m,Tb,0,0,,,,strict
+NaLnS2_R-3m,Dy,0,0,,,,strict
+NaLnS2_R-3m,Ho,1,1,4030529,,True,strict
+NaLnS2_R-3m,Er,2,2,4030530,,True,strict
+NaLnS2_R-3m,Tm,1,1,4030531,,True,strict
+KLnS2_R-3m,Yb,1,1,2020016,,True,strict
+KLnS2_R-3m,Lu,1,1,2105802,,True,strict
+KLnS2_R-3m,La,1,1,2105798,,True,strict
+KLnS2_R-3m,Ce,0,0,,,,strict
+KLnS2_R-3m,Pr,1,1,2105799,,True,strict
+KLnS2_R-3m,Nd,1,1,2020009,,True,strict
+KLnS2_R-3m,Sm,1,1,2020010,,True,strict
+KLnS2_R-3m,Eu,1,1,2105800,,True,strict
+KLnS2_R-3m,Gd,2,2,2105801,,True,strict
+KLnS2_R-3m,Tb,1,1,2020011,,True,strict
+KLnS2_R-3m,Dy,1,1,2020012,,True,strict
+KLnS2_R-3m,Ho,1,0,,,,strict
+KLnS2_R-3m,Er,1,1,2020014,,True,strict
+KLnS2_R-3m,Tm,1,1,2020015,,True,strict
+RbLnS2_R-3m,Yb,1,1,4030789,,True,strict
+RbLnS2_R-3m,Lu,1,1,4030790,,True,strict
+RbLnS2_R-3m,La,1,1,4030785,,True,strict
+RbLnS2_R-3m,Ce,1,1,4030791,,True,strict
+RbLnS2_R-3m,Pr,1,1,4030792,,True,strict
+RbLnS2_R-3m,Nd,1,1,4030793,,True,strict
+RbLnS2_R-3m,Sm,1,1,4030794,,True,strict
+RbLnS2_R-3m,Eu,1,1,4030795,,True,strict
+RbLnS2_R-3m,Gd,2,2,4030796,,True,strict
+RbLnS2_R-3m,Tb,1,1,4030797,,True,strict
+RbLnS2_R-3m,Dy,1,1,4030798,,True,strict
+RbLnS2_R-3m,Ho,1,1,4030786,,True,strict
+RbLnS2_R-3m,Er,1,1,4030787,,True,strict
+RbLnS2_R-3m,Tm,1,1,4030788,,True,strict
+CuLnS2_Pnma,Yb,1,1,7221520,,True,strict
+CuLnS2_Pnma,Lu,1,1,7221521,,True,strict
+CuLnS2_Pnma,La,0,0,,,,strict
+CuLnS2_Pnma,Ce,0,0,,,,strict
+CuLnS2_Pnma,Pr,0,0,,,,strict
+CuLnS2_Pnma,Nd,0,0,,,,strict
+CuLnS2_Pnma,Sm,0,0,,,,strict
+CuLnS2_Pnma,Eu,0,0,,,,strict
+CuLnS2_Pnma,Gd,0,0,,,,strict
+CuLnS2_Pnma,Tb,0,0,,,,strict
+CuLnS2_Pnma,Dy,1,1,7221516,,True,strict
+CuLnS2_Pnma,Ho,1,1,7221517,,True,strict
+CuLnS2_Pnma,Er,1,1,7221518,,True,strict
+CuLnS2_Pnma,Tm,1,1,7221519,,True,strict
+CuLnSe2_P-3m1,Yb,1,1,,1528433:disordered,,not selected (no usable Yb entry; the other lanthanides were not queried)
+CsCu3Ln2Se5_Cmcm,Yb,1,1,1535239,,True,strict
+CsCu3Ln2Se5_Cmcm,Lu,1,1,1535228,,True,strict
+CsCu3Ln2Se5_Cmcm,La,0,0,,,,strict
+CsCu3Ln2Se5_Cmcm,Ce,0,0,,,,strict
+CsCu3Ln2Se5_Cmcm,Pr,0,0,,,,strict
+CsCu3Ln2Se5_Cmcm,Nd,0,0,,,,strict
+CsCu3Ln2Se5_Cmcm,Sm,1,1,1535232,,True,strict
+CsCu3Ln2Se5_Cmcm,Eu,0,0,,,,strict
+CsCu3Ln2Se5_Cmcm,Gd,2,2,1535225,,True,strict
+CsCu3Ln2Se5_Cmcm,Tb,2,2,1535236,,True,strict
+CsCu3Ln2Se5_Cmcm,Dy,1,1,1535220,,True,strict
+CsCu3Ln2Se5_Cmcm,Ho,1,1,1535226,,True,strict
+CsCu3Ln2Se5_Cmcm,Er,1,1,1535223,,True,strict
+CsCu3Ln2Se5_Cmcm,Tm,1,1,1535238,,True,strict
+Ln2S3_corundum,Yb,2,2,2009444,,True,minimal
+Ln2S3_corundum,Lu,1,1,1537314,,True,minimal
+Ln2S3_corundum,La,0,0,,,,minimal
+Ln2S3_corundum,Ce,0,0,,,,minimal
+Ln2S3_corundum,Pr,0,0,,,,minimal
+Ln2S3_corundum,Nd,0,0,,,,minimal
+Ln2S3_corundum,Sm,0,0,,,,minimal
+Ln2S3_corundum,Eu,0,0,,,,minimal
+Ln2S3_corundum,Gd,0,0,,,,minimal
+Ln2S3_corundum,Tb,0,0,,,,minimal
+Ln2S3_corundum,Dy,0,0,,,,minimal
+Ln2S3_corundum,Ho,0,0,,,,minimal
+Ln2S3_corundum,Er,0,0,,,,minimal
+Ln2S3_corundum,Tm,1,1,9007753,,True,minimal
+AgLnS2_Fm-3m,Yb,2,2,,1509526:disordered 1509525:disordered,,not selected (no usable Yb entry; the other lanthanides were not queried)
+LnN_rocksalt,Yb,1,1,9008771,,True,strict
+LnN_rocksalt,Lu,1,1,9008670,,True,strict
+LnN_rocksalt,La,3,3,1537959,,True,strict
+LnN_rocksalt,Ce,1,1,9008612,,True,strict
+LnN_rocksalt,Pr,5,5,1538278,,True,strict
+LnN_rocksalt,Nd,5,5,1538276,,True,strict
+LnN_rocksalt,Sm,2,2,1537955,,True,strict
+LnN_rocksalt,Eu,1,1,9008631,,True,strict
+LnN_rocksalt,Gd,1,1,9008638,,True,strict
+LnN_rocksalt,Tb,1,1,9008735,,True,strict
+LnN_rocksalt,Dy,1,1,9008624,,True,strict
+LnN_rocksalt,Ho,2,2,9008644,,True,strict
+LnN_rocksalt,Er,2,2,1527646,,True,strict
+LnN_rocksalt,Tm,1,1,9008751,,True,strict
+LnF(AuF4)2_Pbcn,Yb,1,1,1510409,,True,minimal
+LnF(AuF4)2_Pbcn,Lu,1,1,1510407,,True,minimal
+LnF(AuF4)2_Pbcn,La,0,0,,,,minimal
+LnF(AuF4)2_Pbcn,Ce,0,0,,,,minimal
+LnF(AuF4)2_Pbcn,Pr,0,0,,,,minimal
+LnF(AuF4)2_Pbcn,Nd,0,0,,,,minimal
+LnF(AuF4)2_Pbcn,Sm,0,0,,,,minimal
+LnF(AuF4)2_Pbcn,Eu,0,0,,,,minimal
+LnF(AuF4)2_Pbcn,Gd,0,0,,,,minimal
+LnF(AuF4)2_Pbcn,Tb,0,0,,,,minimal
+LnF(AuF4)2_Pbcn,Dy,0,0,,,,minimal
+LnF(AuF4)2_Pbcn,Ho,0,0,,,,minimal
+LnF(AuF4)2_Pbcn,Er,0,0,,,,minimal
+LnF(AuF4)2_Pbcn,Tm,1,1,1510408,,True,minimal
+KLn3F10_P63mc,Yb,2,2,2107060,1008043:no usable coordinates,True,not selected
+KLn3F10_P63mc,Lu,1,1,2107300,,True,not selected
+KLn3F10_P63mc,La,0,0,,,,not selected
+KLn3F10_P63mc,Ce,0,0,,,,not selected
+KLn3F10_P63mc,Pr,0,0,,,,not selected
+KLn3F10_P63mc,Nd,0,0,,,,not selected
+KLn3F10_P63mc,Sm,0,0,,,,not selected
+KLn3F10_P63mc,Eu,0,0,,,,not selected
+KLn3F10_P63mc,Gd,0,0,,,,not selected
+KLn3F10_P63mc,Tb,0,0,,,,not selected
+KLn3F10_P63mc,Dy,0,0,,,,not selected
+KLn3F10_P63mc,Ho,0,0,,,,not selected
+KLn3F10_P63mc,Er,0,0,,,,not selected
+KLn3F10_P63mc,Tm,0,0,,,,not selected
+CdLn2S4_spinel,Yb,1,1,1537162,,True,not selected
+CdLn2S4_spinel,Lu,1,1,1537166,,True,not selected
+CdLn2S4_spinel,La,0,0,,,,not selected
+CdLn2S4_spinel,Ce,0,0,,,,not selected
+CdLn2S4_spinel,Pr,0,0,,,,not selected
+CdLn2S4_spinel,Nd,0,0,,,,not selected
+CdLn2S4_spinel,Sm,0,0,,,,not selected
+CdLn2S4_spinel,Eu,0,0,,,,not selected
+CdLn2S4_spinel,Gd,0,0,,,,not selected
+CdLn2S4_spinel,Tb,0,0,,,,not selected
+CdLn2S4_spinel,Dy,0,0,,,,not selected
+CdLn2S4_spinel,Ho,1,1,,1537147:disordered,,not selected
+CdLn2S4_spinel,Er,2,2,1525393,,True,not selected
+CdLn2S4_spinel,Tm,0,0,,,,not selected
+MgLn2S4_spinel,Yb,1,1,1536470,,True,not selected
+MgLn2S4_spinel,Lu,1,1,1536482,,True,not selected
+MgLn2S4_spinel,La,0,0,,,,not selected
+MgLn2S4_spinel,Ce,0,0,,,,not selected
+MgLn2S4_spinel,Pr,0,0,,,,not selected
+MgLn2S4_spinel,Nd,0,0,,,,not selected
+MgLn2S4_spinel,Sm,0,0,,,,not selected
+MgLn2S4_spinel,Eu,0,0,,,,not selected
+MgLn2S4_spinel,Gd,0,0,,,,not selected
+MgLn2S4_spinel,Tb,0,0,,,,not selected
+MgLn2S4_spinel,Dy,0,0,,,,not selected
+MgLn2S4_spinel,Ho,0,0,,,,not selected
+MgLn2S4_spinel,Er,0,0,,,,not selected
+MgLn2S4_spinel,Tm,0,0,,,,not selected
+MnLn2S4_spinel,Yb,1,1,1536474,,True,not selected
+MnLn2S4_spinel,Lu,1,1,1536485,,True,not selected
+MnLn2S4_spinel,La,0,0,,,,not selected
+MnLn2S4_spinel,Ce,0,0,,,,not selected
+MnLn2S4_spinel,Pr,0,0,,,,not selected
+MnLn2S4_spinel,Nd,0,0,,,,not selected
+MnLn2S4_spinel,Sm,0,0,,,,not selected
+MnLn2S4_spinel,Eu,0,0,,,,not selected
+MnLn2S4_spinel,Gd,0,0,,,,not selected
+MnLn2S4_spinel,Tb,0,0,,,,not selected
+MnLn2S4_spinel,Dy,0,0,,,,not selected
+MnLn2S4_spinel,Ho,0,0,,,,not selected
+MnLn2S4_spinel,Er,0,0,,,,not selected
+MnLn2S4_spinel,Tm,0,0,,,,not selected
+FeLn2S4_spinel,Yb,1,1,1536478,,True,not selected
+FeLn2S4_spinel,Lu,1,1,1536488,,True,not selected
+FeLn2S4_spinel,La,0,0,,,,not selected
+FeLn2S4_spinel,Ce,0,0,,,,not selected
+FeLn2S4_spinel,Pr,0,0,,,,not selected
+FeLn2S4_spinel,Nd,0,0,,,,not selected
+FeLn2S4_spinel,Sm,0,0,,,,not selected
+FeLn2S4_spinel,Eu,0,0,,,,not selected
+FeLn2S4_spinel,Gd,0,0,,,,not selected
+FeLn2S4_spinel,Tb,0,0,,,,not selected
+FeLn2S4_spinel,Dy,0,0,,,,not selected
+FeLn2S4_spinel,Ho,0,0,,,,not selected
+FeLn2S4_spinel,Er,0,0,,,,not selected
+FeLn2S4_spinel,Tm,0,0,,,,not selected
+Ln2Se3_Fddd,Yb,2,2,9007953,,True,not selected (no usable Lu entry; the other lanthanides were not queried)
+Ln2Se3_Fddd,Lu,1,1,,1529123:disordered,,not selected (no usable Lu entry; the other lanthanides were not queried)
+LnS_rocksalt,Yb,1,1,1538573,,True,relaxed
+LnS_rocksalt,Lu,3,3,1537658,,True,relaxed
+LnS_rocksalt,La,3,3,1539531,,True,relaxed
+LnS_rocksalt,Ce,2,2,1525425,,True,relaxed
+LnS_rocksalt,Pr,5,5,1538167,,True,relaxed
+LnS_rocksalt,Nd,5,5,1538687,,True,relaxed
+LnS_rocksalt,Sm,4,4,1538008,,True,relaxed
+LnS_rocksalt,Eu,4,4,9008632,,True,relaxed
+LnS_rocksalt,Gd,0,0,,,,relaxed
+LnS_rocksalt,Tb,1,1,9008737,,True,relaxed
+LnS_rocksalt,Dy,0,0,,,,relaxed
+LnS_rocksalt,Ho,3,3,1538010,,True,relaxed
+LnS_rocksalt,Er,1,1,1527342,,True,relaxed
+LnS_rocksalt,Tm,0,0,,,,relaxed
+LnSe_rocksalt,Yb,5,5,1539487,,True,strict
+LnSe_rocksalt,Lu,1,1,1538176,,True,strict
+LnSe_rocksalt,La,3,3,1539378,,True,strict
+LnSe_rocksalt,Ce,3,3,9008616,,True,strict
+LnSe_rocksalt,Pr,3,3,1538158,,True,strict
+LnSe_rocksalt,Nd,3,3,1539309,,True,strict
+LnSe_rocksalt,Sm,2,2,9008721,,True,strict
+LnSe_rocksalt,Eu,2,2,9008634,,True,strict
+LnSe_rocksalt,Gd,1,1,9008640,,True,strict
+LnSe_rocksalt,Tb,1,1,9008739,,True,strict
+LnSe_rocksalt,Dy,0,0,,,,strict
+LnSe_rocksalt,Ho,2,2,1538304,,True,strict
+LnSe_rocksalt,Er,0,0,,,,strict
+LnSe_rocksalt,Tm,2,2,1538049,,True,strict
+LnTe_rocksalt,Yb,5,5,1539725,,True,strict
+LnTe_rocksalt,Lu,1,1,1538178,,True,strict
+LnTe_rocksalt,La,4,4,1538161,,True,strict
+LnTe_rocksalt,Ce,1,1,9008617,,True,strict
+LnTe_rocksalt,Pr,3,3,1538170,,True,strict
+LnTe_rocksalt,Nd,4,4,1539503,,True,strict
+LnTe_rocksalt,Sm,3,3,1541182,,True,strict
+LnTe_rocksalt,Eu,2,2,9008635,,True,strict
+LnTe_rocksalt,Gd,0,0,,,,strict
+LnTe_rocksalt,Tb,3,3,1539731,,True,strict
+LnTe_rocksalt,Dy,1,1,9008626,,True,strict
+LnTe_rocksalt,Ho,3,3,1539383,,True,strict
+LnTe_rocksalt,Er,1,1,9008630,,True,strict
+LnTe_rocksalt,Tm,5,5,1539394,,True,strict

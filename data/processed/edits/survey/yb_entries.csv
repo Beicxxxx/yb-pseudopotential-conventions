@@ -1,0 +1,289 @@
+cod_id,formula,reduced,nel,sg,sgNumber,has_O,has_H,yb_states_charge_balance,passes_entry_filter,R,T,P_kPa,year,doi,flags,title
+2017318,Ba Se4 Yb2,Ba(YbSe2)2,3,P n m a,62,False,False,2/3,False,0.0182,100,,2009,10.1107/S0108270109030571,"has coordinates,has Fobs","Ba<i>Ln</i>~2~Se~4~ (<i>Ln</i> = Er, Tm and Yb)"
+1510677,B2 Ba2 Cl O6 Yb,Ba2YbB2ClO6,5,P 1 21/m 1,11,True,False,3,True,,,,1989,,has coordinates,"Crystal structures of Ba2 TR (B O3)2 Cl (TR= Ho, Yb)"
+1535933,Ba2 O6 Sb Yb,Ba2YbSbO6,4,F m -3 m,225,True,False,3,True,,,,1984,,has coordinates,"On the Perovskites Ba2 Ln Sb O6 (Ln= Nd, Sm, Eu, Gd, Tb, Dy, Ho, Er, Yb)"
+1510878,B3 Ba3 O9 Yb,Ba3Yb(BO3)3,4,P 63 c m,185,True,False,3,True,,,,1999,10.1006/jssc.1999.8163,has coordinates,"The double borates Ba3 Ln (B O3)3, Ln = La-Lu, Y"
+1510879,B3 Ba3 O9 Yb,Ba3Yb(BO3)3,4,P 63 c m,185,True,False,3,True,,,,1993,,has coordinates,"Crystal structures of double borates LnBa3(BO3)3(Ln=Dy,Ho,Tm,Yb,Lu)"
+1562612,Ba3 O5 Te Yb2,Ba3Yb2TeO5,4,P 4/m m m,123,True,False,3,False,0.0521,180,,2013,10.1016/j.jssc.2013.04.030,has coordinates,A new oxytelluride: Perovskite and CsCl intergrowth in Ba3Yb2O5Te
+4330747,Ba3 In S6 Yb,Ba3YbInS6,4,R -3 c :H,167,False,False,2/3,False,0.0177,153,,2012,10.1021/ic301750x,has coordinates,"Ba3LnInS6 (Ln = Pr, Sm, Gd, Yb) and Ba2LnGaS5 (Ln = Pr, Nd): Syntheses, Structures, and Magnetic and Optical Properties"
+1534931,Ba4 F17 Yb3,Ba4Yb3F17,3,R -3 :H,148,False,False,3,True,,,,1996,,has coordinates,"The fluorite-matrix-based Ba4 R3 F17 (R= Y, Yb) crystal structure. Ordering of cations and specific features of the anionic motif."
+2311786,Ba2 F2 O12 Si4 Yb2,BaYbSi2O6F,5,P -1,2,True,False,3,True,0.0141,300,,2017,10.1107/S2052520617009544,has coordinates,Crystal chemistry and the role of ionic radius in rare earth tetrasilicates: Ba<sub>2</sub>RE<sub>2</sub>Si<sub>4</sub>O<sub>12</sub>F<sub>2</sub> (RE = Er<sup>3+</sup>-Lu<sup>3+</sup>) and Ba<sub>2</
+8103841,Ca S4 Yb2,Ca(YbS2)2,3,I -4 3 d,220,False,False,2/3,True,,,,1996,,has coordinates,"Crystal Structure of calcium ytterbium sulfide (1/2/4), high pressure modification , Ca Yb2 S"
+1534643,Ca26 F67 Yb5,Ca26Yb5F67,3,R -3 :H,148,False,False,3,True,,,,1993,,has coordinates,The fifth rhombohedral modification of fluoride-like structures built from M8R6F69 clusters
+4030190,Ca2 F7 Yb,Ca2YbF7,3,I 4/m,87,False,False,3,True,0.039,293,,1988,,has coordinates,Cuboctahedral anion clusters in fluorite-related superstructures : the structure of Ca2YbF7. Part 2
+1530685,Cs3 O12 S3 Yb,Cs3Yb(SO4)3,4,R 3 c :H,161,True,False,3,True,,,,1980,,has coordinates,Structure of Cs3 Yb (S O4)3
+4126546,Cs3 F2 O10 Si4 Yb,Cs3YbSi4(O5F)2,5,P -1,2,True,False,3,True,0.0213,302,,2017,10.1021/jacs.7b08559,has coordinates,"Observation of Intense X-ray Scintillation in a Family of Mixed Anion Silicates, Cs3RESi4O10F2 (RE = Y, Eu-Lu), Obtained via an Enhanced Flux Crystal Growth Technique."
+2005256,Cl7 Cs4 Yb,Cs4YbCl7,3,R -3 m :H,166,False,False,3,True,0.0395,293,,1996,10.1107/S0108270196003137,has coordinates,Tetracaesium Ytterbium Heptachloride with Partly Disordered Chloride Ions
+2012800,Cs K2 O8 P2 Yb,CsK2Yb(PO4)2,5,P -3 m 1,164,True,False,3,True,0.016,293,,2002,10.1107/S0108270102008107,"has coordinates,has Fobs",K~2~CsYb(PO~4~)~2~
+1535239,Cs Cu3 Se5 Yb2,CsYb2Cu3Se5,4,C m c m,63,False,False,2/3,True,,,,2004,,has coordinates,"Quaternaere Caesium - Kupfer(I) - Lanthanoid(III) - Selenide vom Typ Cs Cu3 M2 Se5 (M = Sm, Gd - Lu)"
+1008349,Cs F10 Yb3,CsYb3F10,3,P 63 m c,186,False,False,3,True,0.0538,,,1985,10.1016/0022-4596(85)90239-7,has coordinates,Etude par diffraction neutronique de la phase Cs~4-x~ Yb~12~ F~40-x~ (0 <= X <=1): Hypothese Structurale.
+1008347,Cs F13 Yb4,CsYb4F13,3,P 63 m c,186,False,False,3,True,0.0593,,,1985,10.1016/0022-4596(85)90239-7,has coordinates,Etude par diffraction neutronique de la phase Cs~4-x~ Yb~12~ F~40-x~ (0 <= X <=1): Hypothese Structurale.
+8104441,Cs O7 P2 Yb,CsYbP2O7,4,P 1 21/c 1,14,True,False,3,True,,,,1991,,has coordinates,Crystal structure of cesium ytterbium diphosphate
+2205175,Cs Se2 Yb,CsYbSe2,3,P 63/m m c,194,False,False,2/3,False,0.0186,153,,2005,10.1107/S1600536805001157,"has coordinates,has Fobs",CsYbSe~2~
+4317676,Cs Se3 Yb Zn,CsYbZnSe3,4,C m c m,63,False,False,2/3,False,0.0288,153,,2002,10.1021/ic011200u,has coordinates,"Tuning of Optical Band Gaps: Syntheses, Structures, Magnetic Properties, and Optical Properties of CsLnZnSe3 (Ln = Sm, Tb, Dy, Ho, Er, Tm, Yb, and Y)"
+7215134,B45 K21 O90 Yb8,K21Yb8(BO2)45,4,R 3 2 :H,155,True,False,3,False,0.0173,153,,2013,10.1039/c3ce40545a,has coordinates,A novel UV nonlinear optical crystal material: K21Yb8B45O90
+2103457,K2 O12 P3 Ti Yb,K2YbTi(PO4)3,5,P 21 3,198,True,False,3,True,0.022,293,,2002,10.1107/S0108768102013782,"has coordinates,has Fobs","New phosphate langbeinites, K~2~<i>M</i>Ti(PO~4~)~3~ (<i>M</i> = Er, Yb or Y), and an alternative description of the langbeinite framework"
+1529797,K3 O12 S3 Yb,K3Yb(SO4)3,4,B 1 1 b,9,True,False,3,True,,,,1978,,has coordinates,Crystal structure of K3 Yb (S O4)3
+1559832,B4 K3 O12 Yb3,K3Yb3(BO3)4,4,P 1 21/c 1,14,True,False,3,True,0.0224,303,,2020,10.1007/s10853-020-05506-5,has coordinates,"Synthesis and crystal structures of novel alkali rare-earth orthoborates K3RE3(BO3)4 (RE = Pr, Nd, Sm‒Lu)"
+4112969,K6 P5 S20 Yb3,K6Yb3(PS4)5,4,C 1 2/c 1,15,False,False,2/3,False,0.0676,173,,2004,10.1021/ja0474648,has coordinates,Interwoven Pair of Open Frameworks in the Thiosphosphate K6Yb3(PS4)5
+1530624,H K8 O33 Si12 Yb3,K8Yb3Si12HO33,5,P -1,2,True,True,3,True,,,,1981,,has coordinates,The crystal structure of K8 Yb3 (Si6 O16)2 (O H) polymorphism of the radicals (Si3 O8)
+4350781,B2 K Li2 O6 Yb,KLi2Yb(BO3)2,5,P 1 21/n 1,14,True,False,3,True,0.0118,300,,2020,10.1021/acs.inorgchem.0c02684,has coordinates,"KLi2RE(BO3)2 (RE = Dy, Ho, Er, Tm, Yb, and Y): Structural, Spectroscopic, And Thermogravimetric Studies on a Series of Mixed-Alkali Rare-Earth Orthoborates"
+2019203,B4 H16 K Yb,KYb(BH4)4,4,C m c m,63,False,True,3,True,0.0204,293,,2013,10.1107/S0108270113027145,has coordinates,"<i>M</i>Yb(BH~4~)~4~ (<i>M</i> = K, Na) from laboratory X-ray powder data"
+1541077,K O12 P4 Yb,KYb(PO3)4,4,P 1 21/n 1,14,True,False,3,True,,,,1981,,has coordinates,The structure of crystals of potassium ytterbium polyphosphate K Yb (P O3)4
+1008916,F7 K Yb2,KYb2F7,3,P 1 2 1,3,False,False,3,True,0.04,,,1980,10.1016/0022-4596(80)90459-4,has coordinates,Structure cristalline de la phase $-beta-K Yb2 F7
+1008043,F10 K Yb3,KYb3F10,3,P 63 m c,186,False,False,3,True,,,,1978,,,Quelques Fluorures Mixtes Terre Rare - Metal Alcalin de Structures derivees de celle de la Fluorine
+1541627,F10 K Yb3,KYb3F10,3,F m -3 m,225,False,False,3,True,,,,1974,,has coordinates,Etude du systeme K F - Yb F3
+2107060,F10 K Yb3,KYb3F10,3,P 63 m c,186,False,False,3,True,,,,1976,,has coordinates,Structure cristalline de la phase beta - K Yb3 F10
+1000444,F10 H2 K O Yb3,KYb3H2OF10,5,F d -3 m :2,227,True,True,3,True,0.061,,,1997,10.1006/jssc.1996.7145,has coordinates,"""Chimie douce"" synthesis and ab initio structure determination of (H3 O) Yb3 F10 . (H2 O) : a diamond type stacking of U O A8"
+7020657,F4 K Yb,KYbF4,3,P 32,145,False,False,3,False,0.0828,293,,2013,10.1039/c2dt31483e,has coordinates,"Crystal structures and stability of trigonal KLnF4 fluorides (Ln = Y, Ho, Er, Tm, Yb)."
+7020658,F4 K Yb,KYbF4,3,P 32,145,False,False,3,True,0.0381,293,,2013,10.1039/c2dt31483e,has coordinates,"Crystal structures and stability of trigonal KLnF4 fluorides (Ln = Y, Ho, Er, Tm, Yb)."
+2212297,K O7 P2 Yb,KYbP2O7,4,P 1 21/c 1,14,True,False,3,True,0.0349,298,,2007,10.1107/S1600536806054845,"has coordinates,has Fobs",Potassium ytterbium diphosphate
+1536419,H12 K O18 P4 Yb,KYbP4(H2O3)6,5,C 1 2/c 1,15,True,True,3,True,,,,1990,,has coordinates,"The structures of the crystalline double tetracyclophosphate hydrates M(I) Ln P4 O12 . 6 (H2 O) (M(I)= K, Ln = Yb; M(I)= Cs, Ln = Tm)"
+2020016,K S2 Yb,KYbS2,3,R -3 m :H,166,False,False,2/3,True,0.0287,301,,2015,10.1107/S2053229615011833,"has coordinates,has Fobs","Structure determination of KScS~2~, RbScS~2~ and KLnS~2~ (Ln = Nd, Sm, Tb, Dy, Ho, Er, Tm and Yb) and crystal‒chemical discussion"
+8100307,K Se2 Yb,KYbSe2,3,R -3 m :H,166,False,False,2/3,True,,293,,2003,,has coordinates,"Crystal structure of potassium ytterbium(III) selenide, KYbSe~2~"
+8102900,K S4 Si Yb,KYbSiS4,4,P 1 21 1,4,False,False,2/3,True,0.0254,298,,2005,,has coordinates,"Crystal structure of potassium ytterbium(III) tetrathiosilicate, KYbSiS~4~"
+4000744,Cu La2 S5 Yb,La2YbCuS5,4,P n m a,62,False,False,2/3,False,0.0261,193,,2011,10.1021/cm103347u,has coordinates,"Syntheses, Structure, Magnetism, and Optical Properties of the Ordered Interlanthanide Copper Chalcogenides Ln2YbCuQ5(Ln = La, Ce, Pr, Nd, Sm; Q = S, Se): Evidence for Unusual Magnetic Ordering in Sm2"
+4000745,Cu La2 Se5 Yb,La2YbCuSe5,4,P n m a,62,False,False,2/3,False,0.0369,193,,2011,10.1021/cm103347u,has coordinates,"Syntheses, Structure, Magnetism, and Optical Properties of the Ordered Interlanthanide Copper Chalcogenides Ln2YbCuQ5(Ln = La, Ce, Pr, Nd, Sm; Q = S, Se): Evidence for Unusual Magnetic Ordering in Sm2"
+1538692,La5 S8 Yb,La5YbS8,3,I -4 3 d,220,False,False,2/3,True,,,,1988,,has coordinates,"Thermoelectric properties of lanthanum sulfide with Sm, Eu, and Yb additives"
+1532896,La S3 Yb,LaYbS3,3,C m c m,63,False,False,2/3,True,,,,2004,,has coordinates,"Syntheses, structure and magnetic properties of several Ln Yb Q3 chalcogenides, Q = S, Se"
+4001295,La3 S9 Yb3,LaYbS3,3,P n m a,62,False,False,2/3,False,0.0328,193,,2007,10.1021/cm062349c,has coordinates,"Syntheses, Structure, Magnetism, and Optical Properties of the Ordered Mixed-Lanthanide Sulfides γ-LnLn‘S3(Ln = La, Ce; Ln‘ = Er, Tm, Yb)"
+1532898,La Se3 Yb,LaYbSe3,3,C m c m,63,False,False,2/3,True,,,,2004,,has coordinates,"Syntheses, structure and magnetic properties of several Ln Yb Q3 chalcogenides, Q = S, Se"
+1510928,B3 Li2 O13 Yb5,Li2Yb5B3O13,4,P 1 21/m 1,11,True,False,3,True,,,,2001,10.1006/jssc.2000.8977,has coordinates,"A new oxyborate in the ternary phase diagrams Li2 O-Ln2 O3-B2 O3: Li2 Ln5 O4 (B O3)3 (Ln = Yb, Lu): Crystal structure of the ytterbium phase"
+1510934,B3 Li6 O9 Yb,Li6Yb(BO3)3,4,P 1 1 21/b,14,True,False,3,True,,,,1977,,has coordinates,Crystal structure of the double lithium ytterbium orthoborate Li6 Yb (B O3)3
+2203970,Li O12 P4 Yb,LiYb(PO3)4,4,C 1 2/c 1,15,True,False,3,True,0.0176,293,,2004,10.1107/S1600536804017283,has coordinates,LiYb(PO~3~)~4~
+9007978,Li O12 P4 Yb,LiYb(PO3)4,4,C 1 2/c 1,15,True,False,3,True,,,,2004,10.1107/S1600536804017283,has coordinates,LiYb(PO3)4
+1519034,Al F6 Li Yb,LiYbAlF6,4,P -3 m 1,164,False,False,2,True,0.022,293,,1999,,has coordinates,"Syntheses and structures of novel complex Yb(II) fluorides : YBeF4, YAlF5 and LiYbAlF6"
+4344179,F4 Li Yb,LiYbF4,3,I 41/a :2,88,False,False,3,True,,,,1970,,has coordinates,Equilibrium Relations and Crystal Structure of Lithium Fluorolanthanate Phases
+4342407,B2 Na2 O10 Te Yb2,Na2Yb2B2TeO10,5,P 1 21/c 1,14,True,False,3,True,0.0373,293,,2015,10.1021/ic503068s,has coordinates,"Na2RE2TeO4(BO3)2 (RE = Y, Dy-Lu): Luminescent and Structural Studies on a Series of Mixed Metal Borotellurates."
+1536795,Cd F7 Na2 Yb,Na2YbCdF7,4,F m -3 m,225,False,False,3,True,,,,1992,,has coordinates,Neue Untersuchungen an quaternaeren Fluoriden
+1524479,H12 N6 Na3 Yb,Na3Yb(H2N)6,4,P b c a,61,False,True,2/3,True,,,,1972,,has coordinates,"Darstellung, Eigenschaften und Kristallstruktur von Na3 Yb (N H2)6"
+4301477,H108 Na4 O127 W22 Yb2,Na4Yb2H108W22O127,5,P -1,2,True,True,,False,0.043,173,,2009,10.1021/ic801946m,has coordinates,22-Isopolytungstate Fragment [H2W22O74]14-Coordinated to Lanthanide Ions
+1008701,F8 Li Na Yb2,NaLiYb2F8,4,C 1 2/c 1,15,False,False,3,True,0.021,,,1986,10.1016/0022-4596(86)90055-1,has coordinates,Structure cristalline de Na Li Yb2 F8: Composes isotypes
+2019204,B4 H16 Na Yb,NaYb(BH4)4,4,C m c m,63,False,True,3,True,0.0156,293,,2013,10.1107/S0108270113027145,has coordinates,"<i>M</i>Yb(BH~4~)~4~ (<i>M</i> = K, Na) from laboratory X-ray powder data"
+1526108,Na P2 S6 Yb,NaYb(PS3)2,4,P -1,2,False,False,2/3,True,,,,2001,,has coordinates,"Structure modification on quaternary rare earth thiophosphates: Na Yb P2 S6, Na Sm P2 S6 and K Sm P2 S7"
+8100233,Na O7 P2 Yb,NaYbP2O7,4,P 1 21/n 1,14,True,False,3,True,,293,,2004,,has coordinates,"Crystal structure of sodium ytterbium diphosphate, NaYbP~2~O~7~"
+1537918,Na S2 Yb,NaYbS2,3,R -3 m :H,166,False,False,2/3,True,,,,1971,,has coordinates,Raman and infrared spectra of crystals with alpha-Na Fe O2 structure
+4030532,Na S2 Yb,NaYbS2,3,R -3 m :H,166,False,False,2/3,True,0.015,293,,1993,,has coordinates,Single crystals of NaMS2 (M = Ho-Lu) from reactions of the lanthanides with sulfur in the presence of NaCl
+8100306,Na Se2 Yb,NaYbSe2,3,R -3 m :H,166,False,False,2/3,True,,298,,2003,,has coordinates,"Crystal structure of sodium ytterbium(III) selenide, NaYbSe~2~"
+2014608,O12 P3 Rb2 Ti Yb,Rb2YbTi(PO4)3,5,P 21 3,198,True,False,3,True,0.024,293,,2005,10.1107/S0108270104030525,has coordinates,"Two new phosphate langbeinites, Rb~2~YbTi(PO~4~)~3~ and Rb~2~Yb~0.32~Ti~1.68~(PO~4~)~3~, investigated at 293 and 150K"
+2014609,O12 P3 Rb2 Ti Yb,Rb2YbTi(PO4)3,5,P 21 3,198,True,False,3,False,0.023,150,,2005,10.1107/S0108270104030525,"has coordinates,has Fobs","Two new phosphate langbeinites, Rb~2~YbTi(PO~4~)~3~ and Rb~2~Yb~0.32~Ti~1.68~(PO~4~)~3~, investigated at 293 and 150K"
+4003833,O8 P2 Rb3 Yb,Rb3Yb(PO4)2,4,P -3 m 1,164,True,False,3,True,0.0182,298,,2020,10.1021/acs.chemmater.0c03850,"has coordinates,has disorder","Crystal Growth, Structure, and Magnetism of the 2D Spin 1/2 Triangular Lattice Material Rb3Yb(PO4)2"
+7127494,Cl Mn7 Rb6 Se44 Yb23,Rb6Yb23Mn7Se44Cl,5,R -3 m :H,166,False,False,2/3,True,0.0306,293,,2020,10.1039/d0cc06306a,"has coordinates,has disorder",A new type of novel salt-inclusion chalcogenide with ultralow thermal conductivity.
+2237250,O12 P4 Rb Yb,RbYb(PO3)4,4,P 1 21/n 1,14,True,False,3,True,0.0432,296,,2013,10.1107/S1600536812050969,"has coordinates,has Fobs",RbYb(PO~3~)~4~
+7720616,P2 Rb Se6 Yb,RbYb(PSe3)2,4,P 21 21 21,19,False,False,2/3,True,0.0203,297,,2026,10.1039/d6dt00254d,has coordinates,"Centrosymmetric to noncentrosymmetric structure transition of the RbREP<sub>2</sub>Se<sub>6</sub> (RE = La-Nd, Sm, Ho-Yb) series: crystal growth, magnetic and optical properties."
+1530704,H2 O9 Rb S2 Yb,RbYbH2S2O9,5,P 1 21/c 1,14,True,True,3,True,,,,1984,,has coordinates,"Crystal structure of Rb Ln (S O4)2 (H2 O) (Ln=Gd, Ho, Yb)"
+4030789,Rb S2 Yb,RbYbS2,3,R -3 m :H,166,False,False,2/3,True,0.018,293,,1996,,has coordinates,Ternary rubidium rare-earth sulphides; synthesis and structure
+1538239,S4 Sr Yb2,Sr(YbS2)2,3,I -4 3 d,220,False,False,2/3,True,,,,1979,,has coordinates,"Syntheses of Eu Ln2 S4 and Sr Ln2S 4 (Ln= Lu, Yb, Er, Y) with Th3P4 type structure"
+1522257,As4 Rh6 Yb,Yb(As2Rh3)2,3,P -6 m 2,187,False,False,,True,,,,1999,,has coordinates,Neue Rhodiumverbindungen mit Li Co6 P4 - Struktur
+6000540,Cl3 O12 Yb,Yb(ClO4)3,3,P 63/m,,True,False,,True,,,,1998,10.1021/ic9712683,,Thermal behavior and X-ray powder diffraction structures of two polymorphic phases of anhydrous Yb(ClO4)(3)
+6000541,Cl3 O12 Yb,Yb(ClO4)3,3,R 3 c :H,161,True,False,,True,,,,1998,10.1021/ic9712683,,Thermal behavior and X-ray powder diffraction structures of two polymorphic phases of anhydrous Yb(ClO4)(3)
+4347867,H4 N2 Yb,Yb(H2N)2,3,I 41/a m d :1,141,False,True,2/3,True,0.0453,293,,2016,10.1021/acs.inorgchem.6b00736,has coordinates,"Ammonothermal Synthesis, Crystal Structure, and Properties of the Ytterbium(II) and Ytterbium(III) Amides and the First Two Rare-Earth-Metal Guanidinates, YbC(NH)3 and Yb(CN3H4)3."
+4326720,Bi2 Mg2 Yb,Yb(MgBi)2,3,P -3 m 1,164,False,False,,False,0.0172,173,,2011,10.1021/ic2016808,has coordinates,"Structure and Properties of Single Crystalline CaMg2Bi2, EuMg2Bi2, and YbMg2Bi2"
+7222677,Mg2 Sb2 Yb,Yb(MgSb)2,3,P -3 m 1,164,False,False,2,True,,,,2002,,has coordinates,Neue Pnictide im (Ca Al2 Si2)-Typ und dessen Existenzgebiet
+1525186,As2 Mn2 Yb,Yb(MnAs)2,3,P -3 m 1,164,False,False,2,True,,,,1979,,has coordinates,New pnictides with Ce2 O2 S - type structure
+1525187,Mn2 Sb2 Yb,Yb(MnSb)2,3,P -3 m 1,164,False,False,2,True,,,,1979,,has coordinates,New pnictides with Ce2 O2 S - type structure
+1530563,Mo6 S8 Yb,Yb(Mo3S4)2,3,R -3 :R,148,False,False,2/3,True,,,,1984,,has coordinates,Growth of single crystals of the Yb Mo6 S8 phase and refinement of its crystal structure
+1521471,Ni4 P2 Yb,Yb(Ni2P)2,3,P 42/m n m,136,False,False,2,True,,,,2000,,has coordinates,Yb - Ni - P system
+1538727,Ni2 P2 Yb,Yb(NiP)2,3,I 4/m m m,139,False,False,2/3,True,,,,1978,,has coordinates,Ternary lanthanoid-transition metal pnictides with ThCr2Si2-type structure
+1534594,O36 P12 Yb4,Yb(PO3)3,3,R -3 :H,148,True,False,3,True,,,,1992,,has coordinates,Synthesis and crystal structure of new modification of Yb (P O3)3
+1539077,Sb2 Te4 Yb,Yb(SbTe2)2,3,I -4 3 d,220,False,False,2/3,True,,,,1981,,has coordinates,Phase equilibria in the Yb-Sb-Te system over the cross section Yb Te - Sb2 Te3
+8103564,P2 Yb Zn2,Yb(ZnP)2,3,P -3 m 1,164,False,False,2,True,,,,1979,,has coordinates,"(A B2 X2) - Verbindungen im Ca Al2 Si2 -Typ, VI. Zur Struktur von Th Cu2 P2, Yb Zn2 P2 und Yb Zn Cu P2 sowie den verwandten Verbindungen Yb Cu3 P2 und Yb Cu2 P2"
+1539044,S22 U4 Yb11,Yb11(U2S11)2,3,C 1 2/m 1,12,False,False,2,True,,,,1976,,has coordinates,Structure cristalline d'un sulfure mixte d'uranium et d'ytterbium de formule U3.7 Yb10.8 S22
+7030267,Al2 Sb18 Yb22,Yb11AlSb9,3,I b a 2,45,False,False,2,False,0.0303,15,,2012,10.1039/c2dt30278k,has coordinates,Crystal structure and chemical bonding of the intermetallic Zintl phase Yb11AlSb9.
+4344217,Sb10 Yb11,Yb11Sb10,2,I 4/m m m,139,False,False,2,True,,,,1970,,has coordinates,The Crystal Structure of Yb11 Sb10
+4002167,Mg Sb11 Yb14,Yb14MgSb11,3,I 41/a c d :2,142,False,False,2,False,0.0194,90,,2015,10.1021/cm504059t,has coordinates,"Yb14MgSb11and Ca14MgSb11—New Mg-Containing Zintl Compounds and Their Structures, Bonding, and Thermoelectric Properties"
+7024693,Mn Sb11 Yb14,Yb14MnSb11,3,I 41/a c d :2,142,False,False,2,False,0.0287,90,,2010,10.1039/b920250a,has coordinates,"Synthesis, structure, magnetism, and high temperature thermoelectric properties of Ge doped Yb14MnSb11."
+8102883,B9 Ni15 Yb2,Yb2(Ni5B3)3,3,C m c a,64,False,False,2/3,True,0.0333,293,,2005,10.1524/ncrs.2005.220.14.1,has coordinates,"Crystal structure of diytterbium pentadecanickel nonaboride, Yb~2~Ni~15~B~9~"
+1511634,B6 Ni3 Yb2,Yb2(NiB2)3,3,C m m m,65,False,False,2/3,True,,,,1991,,has coordinates,A new boride Yb2Ni3B6 and its structure
+1563181,O48 S12 Yb8,Yb2(SO4)3,3,R 3 c :H,161,True,False,3,False,0.0755,293,,2011,10.1016/j.jssc.2011.06.018,has coordinates,"The crystal structure of Yb2(SO4)3·3H2O and its decomposition product, β-Yb2(SO4)3"
+1535888,O12 Se3 Yb2,Yb2(SeO4)3,3,P 1 21/n 1,14,True,False,3,True,,,,1995,,has coordinates,Synthesis and structure of Yb2 (Se O4)3
+1572656,O9 Te3 Yb2,Yb2(TeO3)3,3,P -1,2,True,False,2/3,True,0.0325,293,,2024,10.1107/S2414314624008885,has coordinates,C-type Yb2Te3O9
+1561536,Mn4 Sb18 Yb21,Yb21(Mn2Sb9)2,3,C 1 2/c 1,15,False,False,2,False,0.0464,200,,2016,10.1016/j.jssc.2016.03.044,has coordinates,The new Zintl phases Eu21Cd4Sb18 and Eu21Mn4Sb18
+4002985,Mn4 Sb18 Yb21,Yb21(Mn2Sb9)2,3,C 1 2/c 1,15,False,False,2,False,0.0224,100,,2019,10.1021/acs.chemmater.9b02671,"has coordinates,has disorder",Structural Complexity and High Thermoelectric Performance of the Zintl Phase: Yb21Mn4Sb18
+1535338,Al B6 Yb2,Yb2AlB6,3,P b a m,55,False,False,,True,,,,1980,,has coordinates,Ternary borides containing rare earth metals and aluminum with structures of Y Cr B4 and Y2 Re B6 types
+1537162,Cd S4 Yb2,Yb2CdS4,3,F d -3 m :1,227,False,False,2/3,True,,,,1972,,has coordinates,"Crystallographic, Magnetic and Electric Properties of Rare Earth Chalcogenide Spinels"
+4109270,Cd Sb2 Yb2,Yb2CdSb2,3,C m c 21,36,False,False,2,False,0.0216,120,,2007,10.1021/ja069261k,has coordinates,Cation-Anion Interactions as Structure Directing Factors: Structure and Bonding of Ca2CdSb2 and Yb2CdSb2
+1537158,Cd Se4 Yb2,Yb2CdSe4,3,F d -3 m :1,227,False,False,2/3,True,,,,1972,,has coordinates,"Crystallographic, magnetic and electric properties of rare earth chalcogenide spinels"
+1531204,Co12 P7 Yb2,Yb2Co12P7,3,P -6,174,False,False,2/3,True,,,,2002,,has coordinates,The system Yb - Co - P
+1535742,As3 Cu4 Yb2,Yb2Cu4As3,3,P -6 2 m,189,False,False,2,True,,,,2003,,has coordinates,New arsenide Yb2 Cu4 As3: crystal structure and electronic state of ytterbium
+4001918,Cu O14 S2 Te2 Yb2,Yb2CuTe2(SO7)2,5,P -1,2,True,False,2/3,False,0.0188,100,,2014,10.1021/cm500252q,has coordinates,"Challenges in the Search for Magnetic Coupling in 3d/4f Materials: Syntheses, Structures, and Magnetic Properties of the Lanthanide Copper Heterobimetallic Compounds, RE2Cu(TeO3)2(SO4)2"
+1536478,Fe S4 Yb2,Yb2FeS4,3,F d -3 m :1,227,False,False,2/3,True,,,,1964,,has coordinates,"Sur une nouvelle serie de spinelles soufres, contenant des terres rares ou du scandium"
+2312981,H4 O12 Se3 Yb2,Yb2H4(SeO4)3,4,C 1 2/c 1,15,True,True,2/3,True,0.017,293,,2026,10.1107/S2053229626005449,"has coordinates,has Fobs","Synthesis and structural characterization of rare-earth selenates: Yb<sub>2</sub>(SeO<sub>3</sub>)(SeO<sub>4</sub>)<sub>2</sub>(H<sub>2</sub>O)<sub>2</sub>, Yb(HSeO<sub>3</sub>)(SeO<sub>4</sub>), and "
+1563180,H6 O15 S3 Yb2,Yb2H6(SO5)3,4,C m c 21,36,True,True,3,True,0.0145,296,,2011,10.1016/j.jssc.2011.06.018,has coordinates,"The crystal structure of Yb2(SO4)3·3H2O and its decomposition product, β-Yb2(SO4)3"
+4343592,H6 Ru Yb2,Yb2H6Ru,3,F m -3 m,225,False,True,2,True,,,,1976,,has coordinates,"Preparation, structure, and properties of ytterbium ruthenium hydride"
+1536470,Mg S4 Yb2,Yb2MgS4,3,F d -3 m :1,227,False,False,2/3,True,,,,1964,,has coordinates,"Sur une nouvelle serie de spinelles soufres, contenant des terres rares ou du scandium"
+1537777,Mg S4 Yb2,Yb2MgS4,3,I -4 3 d,220,False,False,2/3,True,,,,1980,,has coordinates,Structure and magnetic properties of sulfides of the type Cd RE2 S4 and Mg (Gdx Yb1-x)2 S4
+4002248,Mn3 O14 Sb3 Yb2,Yb2Mn3Sb3O14,4,F d -3 m :2,227,True,False,2/3,True,,,,2000,,has coordinates,"A new family of manganese(II,III) - rare earth pyrochlores"
+1536474,Mn S4 Yb2,Yb2MnS4,3,F d -3 m :1,227,False,False,2/3,True,,,,1964,,has coordinates,"Sur une nouvelle serie de spinelles soufres, contenant des terres rares ou du scandium"
+1538253,Mn S4 Yb2,Yb2MnS4,3,I -4 3 d,220,False,False,2/3,True,,,,1976,,has coordinates,Transition of sulfospinel to Th3P4 type phase under pressure
+1521472,Ni12 P7 Yb2,Yb2Ni12P7,3,P -6,174,False,False,2/3,True,,,,2000,,has coordinates,Yb - Ni - P system
+1537313,S3 Yb2,Yb2S3,2,R -3 c :R,167,False,False,2/3,True,,,,1964,,has coordinates,Structure cristalline des sulfures de lutecium et d'ytterbium Lu S3 et Yb2 S3
+2009444,S3 Yb2,Yb2S3,2,R -3 c :R,167,False,False,2/3,True,0.029,293,,1994,10.1107/S0108270193006705,has coordinates,"Structure du sulfur d'ytterbium, Yb~2~S~3~"
+2202290,Se3 Yb2,Yb2Se3,2,F d d d :2,70,False,False,2/3,True,,298,,2003,10.1107/S1600536803013242,has coordinates,The sesquiselenide Yb~2~Se~3~
+9007953,Se3 Yb2,Yb2Se3,2,F d d d :2,70,False,False,2/3,True,,,,2003,10.1107/S1600536803013242,has coordinates,Ytterbium sesquiselenide Yb2Se3
+2310838,O2 Se Yb2,Yb2SeO2,3,P -3 m 1,164,True,False,3,True,,,,1960,,has coordinates,The crystal structure and lattice parameters of some rare earth mono-seleno oxides
+4031664,S4 Sm Yb2,Yb2SmS4,3,I -4 3 d,220,False,False,2/3,True,,,,1987,,has coordinates,The double sulphide Sm Yb2 S4
+4340762,O13 S2 Te2 Yb2,Yb2Te2S2O13,4,P -1,2,True,False,2/3,True,0.0186,298,,2014,10.1021/ic501163x,has coordinates,Dimensional and coordination number reductions in a large family of lanthanide tellurite sulfates.
+7222553,O11 Te4 Yb2,Yb2Te4O11,3,C 1 2/c 1,15,True,False,2/3,True,,,,2004,,has coordinates,"Oxotellurate(IV) der Lanthanide: I. Die isotype Reihe M2 Te4 O11 (M = La-Nd, Sm-Yb)"
+4340769,O14 S Te4 Yb2,Yb2Te4SO14,4,P -1,2,True,False,2/3,False,0.023,100,,2014,10.1021/ic501163x,has coordinates,Dimensional and coordination number reductions in a large family of lanthanide tellurite sulfates.
+7222558,O13 Te5 Yb2,Yb2Te5O13,3,P -1,2,True,False,2/3,True,,,,2005,,has coordinates,Oxotellurate(IV) der Lanthanide: II. Die isotype Reihe M2 Te5 O13 (M = Dy - Lu)
+4303022,O2 S3 U Yb2,Yb2US3O2,4,I 4/m m m,139,True,False,2/3,False,0.0256,100,,2009,10.1021/ic900860c,has coordinates,"Reinvestigation of the Uranium(3.5+) Rare-Earth Oxysulfides ""(UO)2LnS3"" (Ln = Yb, Y)"
+1563075,O2 Se3 U Yb2,Yb2USe3O2,4,I 4/m m m,139,True,False,2/3,False,0.0273,100,,2012,10.1016/j.jssc.2011.12.002,has coordinates,"Syntheses and crystal structures of the quaternary uranium lanthanide oxyselenides UYb2O2Se3 and U2Ln2O4Se3 (Ln=Pr, Sm, Gd)"
+1526483,F4 S2 Yb3,Yb3(SF2)2,3,I 4/m m m,139,False,False,2,True,,,,2000,,has coordinates,Yb3 F4 S2: ein gemischtvalentes Ytterbiumfluoridsulfid gemaess (Yb F2) * 2(Yb F S)
+4000577,B5 O12 Yb3,Yb3B5O12,3,P m n a,53,True,False,3,True,0.0445,293,,2005,10.1021/cm047741+,has coordinates,"Associating Borate and Silicate Chemistry by Extreme Conditions: High-Pressure Synthesis, Crystal Structure, and Properties of the New Borates RE~3~B~5~O~12~ (RE = Er–Lu)"
+4103141,Cl H10 O9 Yb3,Yb3H10ClO9,4,C m c m,63,True,True,3,False,0.0582,120,,2010,10.1021/ja104636x,has coordinates,Yb3O(OH)6Cl.2H2O: An Anion-Exchangeable Hydroxide with a Cationic Inorganic Framework Structure
+1000443,F10 H5 O2 Yb3,Yb3H5(OF5)2,4,F d -3 m :2,227,True,True,3,True,0.061,,,1997,10.1006/jssc.1996.7145,has coordinates,"""Chimie douce"" synthesis and ab initio structure determination of (H3 O) Yb3 F10 . (H2 O) : a diamond type stacking of U O A8"
+1527236,S4 Yb3,Yb3S4,2,P n m a,62,False,False,2,True,,,,1967,,has coordinates,Structure cristallographique Yb3 S4
+1539712,O12 Sb5 Yb3,Yb3Sb5O12,3,I -4 3 m,217,True,False,2/3,True,,,,1989,,has coordinates,X-Ray diffraction data and magnetic properties of the oxides R3 Sb5 O12
+1539484,Se4 Yb3,Yb3Se4,2,P n m a,62,False,False,2,True,,,,1969,,has coordinates,No3. Systemes Yb Se - L2 Se3
+4343702,Cl O8 Si2 Yb3,Yb3Si2ClO8,4,P n m a,62,True,False,3,True,,,,1973,,has coordinates,"Synthesis and crystal structure of triytterbium chloroorthosilicate, Yb3 (Si O4)2 Cl"
+4031672,S8 Sm3 Yb3,Yb3Sm3S8,3,I -4 3 d,220,False,False,2/3,True,,,,1990,,has coordinates,Solid solutions based on Sm3 S4
+1561620,Se8 U Yb3,Yb3USe8,3,P b c m,57,False,False,2/3,False,0.0134,100,,2016,10.1016/j.jssc.2015.10.003,has coordinates,"Syntheses, crystal structures, and resistivities of the two new ternary uranium selenides, Er3USe8 and Yb3USe8"
+1532359,As3 Yb4,Yb4As3,2,R 3 c :H,161,False,False,2,True,,,,2002,,has coordinates,"Charge order and crystal structure below the first-order ""metal-insulator"" transition in Yb4 As3"
+1526973,As6 Rh7 Yb4,Yb4As6Rh7,3,I m -3 m,229,False,False,,True,,,,2001,,has coordinates,Neue ternaere Rhodium- und Iridium-Phosphide und -Arsenide mit (U4 Re7 Si6) - Struktur
+4001272,Cl2 O13 Yb4,Yb4Cl2O13,3,P c a 21,29,True,False,,False,0.033,120,,2008,10.1021/cm802301a,has coordinates,"Synthesis and Crystal Structures of New Lanthanide Hydroxyhalide Anion Exchange Materials, Ln2(OH)5X·1.5H2O (X = Cl, Br; Ln = Y, Dy, Er, Yb)"
+1530721,Cl6 O Yb4,Yb4Cl6O,3,P 63 m c,186,True,False,2,True,,,,1987,,has coordinates,An oxychloride of divalent ytterbium: Yb4 O Cl6
+1529786,F6 Ge3 O9 Yb4,Yb4Ge3(O3F2)3,4,C m c m,63,True,False,3,True,,,,1980,,has coordinates,"Tr4 Ge3 O9 (O H, F)6, a new structural type in the series of rare-earth germanates"
+1538042,Sb3 Yb4,Yb4Sb3,2,I -4 3 d,220,False,False,2,True,,,,1967,,has coordinates,Rare-earth-Sb and -Bi compounds with the Gd4Bi3 (anti-Th3P4) structure
+8102949,Rh7 Sb6 Yb4,Yb4Sb6Rh7,3,I m -3 m,229,False,False,,True,0.0114,293,,2006,,has coordinates,"Crystal structure of tetraytterbium septarhodium hexaantimony, Yb~4~Rh~7~Sb~6~"
+8104158,O7 S3 Si2 Yb4,Yb4Si2S3O7,4,I 41/a m d :2,141,True,False,2/3,True,,,,1996,,has coordinates,"Crystal structure of ytterbium(III) trisulfide disilicate, Yb4 S3 (Si2 O7)"
+4302187,Al2 Sb6 Yb5,Yb5(AlSb3)2,3,P b a m,55,False,False,2,True,0.0299,293,,2009,10.1021/ic900035a,has coordinates,"Synthesis, Structure and Charge Transport Properties of Yb5Al2Sb6: A Zintl Phase with Incomplete Electron Transfer"
+8103017,Al2 Sb6 Yb5,Yb5(AlSb3)2,3,P b a m,55,False,False,2,True,0.0291,294,,2009,,has coordinates,"Crystal structure of ytterbium aluminium antimonide, Yb5Al2Sb6"
+4336889,Ga2 Sb6 Yb5,Yb5(GaSb3)2,3,P b a m,55,False,False,2,True,0.0329,296,,2013,10.1021/ic402185s,has coordinates,Yb5Ga2Sb6: A Mixed Valent and Narrow-Band Gap Material in the RE5M2X6 Family
+1526631,In2 Sb6 Yb5,Yb5(InSb3)2,3,P b a m,55,False,False,2/3,True,,,,2000,,has coordinates,Yb5 In2 Sb6: a new rare earth Zintl phase with a narrow band gap
+7711008,Sb12 Yb10 Zn6,Yb5(ZnSb2)3,3,C m m m,65,False,False,2,False,0.025,199.99,,2022,10.1039/D2DT02011D,has coordinates,Synthesis and structural characterization of the new Zintl phases Eu10Mn6Bi12 and Yb10Zn6Sb12
+7221493,Bi3 Yb5,Yb5Bi3,2,P n m a,62,False,False,,True,,,,2007,,has coordinates,Chemical bonding and physical properties of Yb5 Bi3
+4002408,Sb3 Yb5,Yb5Sb3,2,P 63/m c m,193,False,False,,True,,,,2006,,has coordinates,Hydrogen in polar intermetallics. Binary pnictides of divalent metals with Mn5 Si3-type structures and their isotypic ternary hydride solutions
+4344199,Sb3 Yb5,Yb5Sb3,2,P n m a,62,False,False,,True,,,,1971,,has coordinates,"The crystal structure of beta-ytterbium triantimonide, a low-temperature phase"
+1536816,Se7 Yb5,Yb5Se7,2,C 1 2/m 1,12,False,False,2,True,,,,1990,,has coordinates,A new phase in the Yb-Se system: high pressure synthesis and structure refinement of Yb5 Se7
+1536546,O12 S Si3 Yb5,Yb5Si3SO12,4,P 63/m,176,True,False,2,True,,,,2002,,has coordinates,Eu4 F (Si O4)3 und Yb5 S (Si O4)3: gemischtvalente Lanthanoid - Silicate mit Apatit-Struktur
+2010165,Fe2 S11 Yb6,Yb6Fe2S11,3,C m c m,,False,False,2/3,True,0.0534,293,,1994,10.1107/S0108270194000971,has coordinates,"l'Undecasulfure de difer et d'hexaytterbium, Fe~2~Yb~6~S~11~"
+7044166,Ga4 S15 Yb6,Yb6Ga4S15,3,C 1 2/m 1,12,False,False,2/3,True,0.0232,293,,2017,10.1039/C7DT02545A,has coordinates,"Two new phases in the ternary RE‒Ga‒S systems with unique interlinkage of GaS4 building units: synthesis, structure, and properties"
+4309806,N8 O49 Yb6,Yb6N8O49,3,P -1,2,True,False,,True,0.036,298,,2005,10.1021/ic0401086,has coordinates,Polynuclear Lanthanide Hydroxo Complexes: New Chemical Precursors for Coordination Polymers
+1536733,P19 Rh30 Yb6,Yb6P19Rh30,3,P 63/m,176,False,False,,True,,,,2002,,has coordinates,Synthese und Kristallstrukturen ternaerer Phosphide und Arsenide des Rhodiums und Iridiums
+4112413,Ge3 Sb5 Yb8,Yb8Ge3Sb5,3,I 4/m m m,139,False,False,,True,0.0276,293,,2004,10.1021/ja0395487,has coordinates,"Yb8Ge3Sb5, a Metallic Mixed-Valent Zintl Phase Containing the Polymeric 1\ιnfty[Ge34-] Anions"
+4109761,Bi9 Cd4 Yb9,Yb9Cd4Bi9,3,P b a m,55,False,False,,False,0.0367,120,,2007,10.1021/ja0728425,has coordinates,"Interplay between Size and Electronic Effects in Determining the Homogeneity Range of the A9Zn4+xPn9 and A9Cd4+xPn9 Phases (0 <=x<= 0.5), A = Ca, Sr, Yb, Eu; Pn = Sb, Bi"
+4000933,Bi9 Mn4 Yb9,Yb9Mn4Bi9,3,P b a m,55,False,False,,False,0.026,90,,2010,10.1021/cm901633r,has coordinates,"New Manganese-Bearing Antimonides and Bismuthides with Complex Structures. Synthesis, Structural Characterization, and Electronic Properties of Yb9Mn4+xPn9(Pn= Sb or Bi)†"
+4115854,Bi9 Yb9 Zn4,Yb9Zn4Bi9,3,P b a m,55,False,False,,True,0.0378,293,,2001,10.1021/ja0168965,has coordinates,Yb9Zn4Bi9: Extension of the Zintl Concept to the Mixed-Valent Spectator Cations
+1509524,Ag S2 Yb,YbAgS2,3,I 41/a m d :1,141,False,False,2/3,True,,,,1966,,has coordinates,Une classe de nouveaux composes sulfures de terres rares et d'argent de type Ag T S2
+1509525,Ag S2 Yb,YbAgS2,3,F m -3 m,225,False,False,2/3,True,,,,1966,,has coordinates,Une classe de nouveaux composes sulfures de terres rares et d'argent de type AgTS2
+1509526,Ag S2 Yb,YbAgS2,3,F m -3 m,225,False,False,2/3,True,,,,1992,10.1016/0925-8388(92)90247-7,has coordinates,Syntheses and structures of Ag Ln S2 (Ln= Sm-Yb) compounds
+2101597,Ag S2 Yb,YbAgS2,3,I 41 m d,,False,False,2/3,True,,,,1996,10.1107/S0108768196004594,has coordinates,New ferroelectric inorganic materials predicted in point group 4<i>mm</i>
+1509536,Ag Sb Yb,YbAgSb,3,P n m a,62,False,False,2,True,,,,1997,10.1016/S0925-8388(96)03007-1,has coordinates,"The crystal structure and magnetic properties of Yb M Sb, M = Cu, Ag, Au"
+1532380,Al3 B4 O12 Yb,YbAl3(BO3)4,4,R 3 2 :H,155,True,False,3,True,,,,2002,,has coordinates,Growth and crystal structure of Yb Al3 (B O3)4
+4002012,Al B4 Yb,YbAlB4,3,P b a m,55,False,False,3,True,0.053,298,,2007,10.1021/cm062244+,has coordinates,"Crystal Structure and Physical Properties of Polymorphs of LnAlB4(Ln = Yb, Lu)"
+1519033,Al F5 Yb,YbAlF5,3,I 4/m,87,False,False,2,True,0.0236,293,,1999,,has coordinates,"Syntheses and structures of novel complex Yb(II) fluorides : YBeF4, YAlF5 and LiYbAlF6"
+4002009,Al B4 Si Yb,YbAlSiB4,4,C m m m,65,False,False,,True,0.0568,298,,2007,10.1021/cm062244+,has coordinates,"Crystal Structure and Physical Properties of Polymorphs of LnAlB4(Ln = Yb, Lu)"
+9008770,As Yb,YbAs,2,F m -3 m,225,False,False,2/3,True,,,,1963,,has coordinates,"Second edition. Interscience Publishers, New York, New York rocksalt structure"
+1007121,As O4 Yb,YbAsO4,3,I 41/a m d :2,141,True,False,3,True,,,,1957,,,Sur quelques arseniates des terres rares a structure zircon.
+2207683,As O4 Yb,YbAsO4,3,I 41/a m d :2,141,True,False,3,True,0.009,293,,2005,10.1107/S1600536805036457,has coordinates,Xenotime-type Yb[AsO~4~]
+1510409,Au2 F9 Yb,YbAu2F9,3,P b c n,60,False,False,3,True,,,,1993,10.1002/zaac.19936191004,has coordinates,"Tetrafluoroaurate(III) der Lanthaniden MF(AuF4)2 (M = Tm, Yb, Lu)"
+7049233,B2 O24 S6 Yb2,YbB(SO4)3,4,C 1 2/c 1,15,True,False,3,True,0.0128,300,,2019,10.1039/c9dt00445a,has coordinates,"RE<sub>2</sub>[B<sub>2</sub>(SO<sub>4</sub>)<sub>6</sub>] (RE = Y, La-Nd, Sm, Eu, Tb-Lu): a silicate-analogous host structure with weak coordination behaviour."
+2108722,B12 Yb,YbB12,2,F m -3 m,225,False,False,,False,0.0099,88,,2020,10.1107/S2052520620013566,"has coordinates,has Fobs",Fine details of crystal structure and atomic vibrations in YbB~12~ with a metal‒insulator transition
+2108723,B12 Yb,YbB12,2,F m -3 m,225,False,False,,False,0.01,99.91,,2020,10.1107/S2052520620013566,"has coordinates,has Fobs",Fine details of crystal structure and atomic vibrations in YbB~12~ with a metal‒insulator transition
+2108724,B12 Yb,YbB12,2,F m -3 m,225,False,False,,False,0.0112,109.99,,2020,10.1107/S2052520620013566,"has coordinates,has Fobs",Fine details of crystal structure and atomic vibrations in YbB~12~ with a metal‒insulator transition
+2108725,B12 Yb,YbB12,2,F m -3 m,225,False,False,,False,0.0081,119.9,,2020,10.1107/S2052520620013566,"has coordinates,has Fobs",Fine details of crystal structure and atomic vibrations in YbB~12~ with a metal‒insulator transition
+2108726,B12 Yb,YbB12,2,F m -3 m,225,False,False,,False,0.0114,130.02,,2020,10.1107/S2052520620013566,"has coordinates,has Fobs",Fine details of crystal structure and atomic vibrations in YbB~12~ with a metal‒insulator transition
+2108727,B12 Yb,YbB12,2,F m -3 m,225,False,False,,False,0.0116,139.9,,2020,10.1107/S2052520620013566,"has coordinates,has Fobs",Fine details of crystal structure and atomic vibrations in YbB~12~ with a metal‒insulator transition
+2108728,B12 Yb,YbB12,2,F m -3 m,225,False,False,,False,0.0106,159.97,,2020,10.1107/S2052520620013566,"has coordinates,has Fobs",Fine details of crystal structure and atomic vibrations in YbB~12~ with a metal‒insulator transition
+2108729,B12 Yb,YbB12,2,F m -3 m,225,False,False,,False,0.0116,200.01,,2020,10.1107/S2052520620013566,"has coordinates,has Fobs",Fine details of crystal structure and atomic vibrations in YbB~12~ with a metal‒insulator transition
+2108730,B12 Yb,YbB12,2,F m -3 m,225,False,False,,True,0.0163,293,,2020,10.1107/S2052520620013566,"has coordinates,has Fobs",Fine details of crystal structure and atomic vibrations in YbB~12~ with a metal‒insulator transition
+1510855,B2 Yb,YbB2,2,P 6/m m m,191,False,False,,True,,,,1974,,has coordinates,Sur le diborure d'ytterbium
+4331432,B2 Ru3 Yb,YbB2Ru3,3,P 6/m m m,191,False,False,,True,,,,1980,10.1021/ic50213a022,has coordinates,Magnetic behavior and structural chemistry of RE Ru3 B2 borides
+2311005,B6 Yb,YbB6,2,P m -3 m,221,False,False,,True,,,,1954,,has coordinates,Contribution a l'etude des borures a teneur elevee en bore
+1511287,B O3 Yb,YbBO3,3,P 63/m m c,194,True,False,3,True,,,,1963,10.1111/j.1151-2916.1963.tb11721.x,has coordinates,Crystal structure of yttrium and other rare-earth borates
+2310096,B O3 Yb,YbBO3,3,P -6 c 2,188,True,False,3,True,,,,1966,10.1107/S0365110X66000549,has coordinates,The vaterite-type A B O3 rare-earth borates
+7209473,B O3 Yb,YbBO3,3,R -3 c :H,167,True,False,3,True,,,,2001,,has coordinates,Multianvil pressure synthesis and crystal structure of beta-(Yb B O3)
+1511301,B Pd3 Yb,YbBPd3,3,P m -3 m,221,False,False,,True,,,,1981,10.1016/0025-5408(81)90028-3,has coordinates,Boron addition to R Pd3 compounds (R = rare earth)
+1511320,B Rh3 Yb,YbBRh3,3,P m -3 m,221,False,False,,True,,,,1985,,has coordinates,Studies on Ce- and Eu-based mixed valent materials
+1519032,Be F4 Yb,YbBeF4,3,P 1 21/c 1,14,False,False,2,True,0.0332,293,,1999,,has coordinates,"Syntheses and structures of novel complex Yb(II) fluorides : YBeF4, YAlF5 and LiYbAlF6"
+1526529,Bi2 Br O4 Yb,YbBi2BrO4,4,P 4/m m m,123,True,False,2/3,True,,,,2000,,has coordinates,"Untersuchungen zu Bismutseltenerdoxidhalogeniden der Zusammensetzung Bi2 SE O4 X (X=Cl,Br,I)"
+1526506,Bi2 Cl O4 Yb,YbBi2ClO4,4,P 4/m m m,123,True,False,2/3,True,,,,2000,,has coordinates,"Untersuchungen zu Bismutseltenerdoxidhalogeniden der Zusammensetzung Bi2 SE O4 X (X=Cl,Br,I)"
+1526555,Bi2 I O4 Yb,YbBi2IO4,4,P 4/m m m,123,True,False,2/3,True,,,,2000,,has coordinates,"Untersuchungen zu Bismutseltenerdoxidhalogeniden der Zusammensetzung Bi2 SE O4 X (X=Cl,Br,I)"
+1510603,Au Bi Yb,YbBiAu,3,F -4 3 m,216,False,False,,True,,,,1990,10.1016/0022-5088(90)90014-B,has coordinates,"R M X compounds formed by alkaline earths, europium and ytterbium - I. Ternary phases with M= Cu, Ag, Au; X= Sb, Bi"
+1534245,Br2 Yb,YbBr2,2,P n n m,58,False,False,2,True,,,,1971,,has coordinates,Zur Kristallchemie der Ytterbium(II)-Halogenide Yb Cl2 und Yb Br2
+1542172,Br O Yb,YbBrO,3,P 4/n m m :1,129,True,False,3,True,,,,1965,,has coordinates,"Darstellung und Kristallstruktur der Samarium-, Europium- und Ytterbium-oxidbromide Ln O Br und Ln3 O4 Br"
+2013548,Cd3 Cl9 H30 O15 Yb,YbCd3H30(Cl3O5)3,5,P 1 21/n 1,14,True,True,3,True,0.0268,293,,2003,10.1107/S0108270103015877,"has coordinates,has Fobs",[Yb(H~2~O)~8~][Cd~3~Cl~9~(H~2~O)]·6H~2~O
+7054438,B3 Cd4 O10 Yb,YbCd4B3O10,4,C 1 m 1,8,True,False,3,True,0.0527,293,,2014,10.1039/C4NJ01421A,has coordinates,Synthesis and characterization of Cd4YbO(BO3)3‒ a congruent melting cadmium‒ytterbium oxyborate with large nonlinear optical properties
+4000742,Ce2 Cu S5 Yb,YbCe2CuS5,4,P n m a,62,False,False,2/3,False,0.0242,193,,2011,10.1021/cm103347u,has coordinates,"Syntheses, Structure, Magnetism, and Optical Properties of the Ordered Interlanthanide Copper Chalcogenides Ln2YbCuQ5(Ln = La, Ce, Pr, Nd, Sm; Q = S, Se): Evidence for Unusual Magnetic Ordering in Sm2"
+4000743,Ce2 Cu Se5 Yb,YbCe2CuSe5,4,P n m a,62,False,False,2/3,False,0.029,193,,2011,10.1021/cm103347u,has coordinates,"Syntheses, Structure, Magnetism, and Optical Properties of the Ordered Interlanthanide Copper Chalcogenides Ln2YbCuQ5(Ln = La, Ce, Pr, Nd, Sm; Q = S, Se): Evidence for Unusual Magnetic Ordering in Sm2"
+4001292,Ce3 S9 Yb3,YbCeS3,3,P n m a,62,False,False,2/3,False,0.0286,193,,2007,10.1021/cm062349c,has coordinates,"Syntheses, Structure, Magnetism, and Optical Properties of the Ordered Mixed-Lanthanide Sulfides γ-LnLn‘S3(Ln = La, Ce; Ln‘ = Er, Tm, Yb)"
+1532899,Ce Se3 Yb,YbCeSe3,3,C m c m,63,False,False,2/3,True,,,,2004,,has coordinates,"Syntheses, structure and magnetic properties of several Ln Yb Q3 chalcogenides, Q = S, Se"
+1534244,Cl2 Yb,YbCl2,2,P b c a,61,False,False,2,True,,,,1971,,has coordinates,Zur Kristallchemie der Ytterbium(II)-Halogenide Yb Cl2 und Yb Br2
+1511538,B5 Co O10 Yb,YbCo(BO2)5,4,P 1 21/n 1,14,True,False,2/3,True,,,,1985,,has coordinates,The structure of ytterbium and cobalt pentametaborate Yb Co (B O2)5
+1510630,B2 Co3 Yb,YbCo3B2,3,P 6/m m m,191,False,False,2/3,True,,,,1973,,has coordinates,Ueber SE-Metall-Kobaltboride
+1531206,Co3 P2 Yb,YbCo3P2,3,P m m n :2,59,False,False,2/3,True,,,,2002,,has coordinates,The system Yb - Co - P
+1511661,B4 Co Yb,YbCoB4,3,P b a m,55,False,False,2/3,True,,,,1985,,has coordinates,New compounds with Y Cr B4-type structure
+4000575,Cr Sb3 Yb,YbCrSb3,3,P b c m,57,False,False,2/3,True,0.059,295,,2005,10.1021/cm0506151,has coordinates,Structure and Physical Properties of Ternary Antimonide YbCr~3~Sb~3~
+1536173,As2 Cu Yb,YbCuAs2,3,P 4/n m m :2,129,False,False,2/3,True,,,,2002,,has coordinates,"On Ln Cu1+d As2 compounds. Single crystal structure determination of Nd Cu1.06 As2, Sm Cu1.05 As2, Ho Cu As2 and Yb Cu As2"
+7221520,Cu S2 Yb,YbCuS2,3,P n m a,62,False,False,2/3,True,,,,2007,,has coordinates,Muenzmetall-Lanthanid-Chalkogenide: II. Kupfer(I)-Lanthanid(III)-Sulfide der Zusammensetzung Cu M S2 (M = Dy - Lu) im orthorhombischen B-Typ
+1528433,Cu Se2 Yb,YbCuSe2,3,P -3 m 1,164,False,False,2/3,True,,,,2008,,has coordinates,"Comparative investigation of the crystal structure of Ln Cu Se2 compounds (Ln = Tb, Dy, Ho, Er, Tm, Yb and Lu)"
+4000152,Eu13 Mn Sb11 Yb,YbEu13MnSb11,4,I 41/a c d :2,142,False,False,2/3,False,0.0383,90,,2002,10.1021/cm011624m,has coordinates,
+2006836,Eu N7 Si4 Yb,YbEuSi4N7,4,P 63 m c,186,False,False,2/3,True,0.0212,293,,1997,10.1107/S0108270197008767,has coordinates,Eu~2~Si~5~N~8~ and EuYbSi~4~N~7~. The First Nitridosilicates with a Divalent Rare Earth Metal
+1532778,F3 Yb,YbF3,2,P n m a,62,False,False,3,True,,,,1977,,has coordinates,"Crystal-chemical investigation of the orthorhombic trifluorides of samarium, holmium, and ytterbium"
+7204508,Bi Ge O5 Yb,YbGeBiO5,4,P b c a,61,True,False,2/3,False,4.9,295,,2002,10.1039/b207638c,has coordinates,"New rare-earth (Y, Yb) bismuth(III) germanates. An initial study of a promising series"
+1573340,Cl3 H12 O6 Yb,YbH12(ClO2)3,4,P 1 2/c 1,13,True,True,3,False,0.0079,100,,,10.1107/S2056989024011319,has coordinates,
+2240618,Cl3 H12 O6 Yb,YbH12(ClO2)3,4,P 1 2/c 1,13,True,True,3,False,0.0178,110,,2015,10.1107/S2056989015008488,"has coordinates,has Fobs",Crystal structure of hexaaquadichloridoytterbium(III) chloride
+2107390,Br3 H18 O18 Yb,YbH18(BrO6)3,4,P 63/m m c,194,True,True,3,True,,,,1977,,has coordinates,The geometry of the nonaaqualanthanoid(3+) complex in the solid bromates and ethyl sulphates
+1538847,H2 Yb,YbH2,2,F m -3 m,225,False,True,2,True,,,,1968,,has coordinates,A crystallographic study of the orthorhombic to cubic phase transition in ytterbium dihydride
+4124684,H2 Yb,YbH2,2,F m -3 m,225,False,True,2,True,,,,1961,,has coordinates,A higher hydride of ytterbium
+2005227,Cl3 H2 O13 Yb,YbH2Cl3O13,4,P -1,2,True,True,,True,0.0313,298,,1996,10.1107/S0108270196001709,has coordinates,"Triperchloratoytterbium(III) Monohydrate, Yb(ClO~4~)~3~.H~2~O"
+4315698,Cl H2 O2 Yb,YbH2ClO2,4,P 1 21/m 1,11,True,True,3,False,0.0246,141,,2010,10.1021/ic901617c,has coordinates,"Investigation of the Structural Properties of an Extended Series of Lanthanide Bis-hydroxychlorides Ln(OH)2Cl (Ln = Nd-Lu, except Pm and Sm)"
+4315701,Cl H2 O2 Yb,YbH2ClO2,4,P n m a,62,True,True,3,False,0.0679,140,,2010,10.1021/ic901617c,has coordinates,"Investigation of the Structural Properties of an Extended Series of Lanthanide Bis-hydroxychlorides Ln(OH)2Cl (Ln = Nd-Lu, except Pm and Sm)"
+1536516,H4 I3 O11 Yb,YbH4I3O11,4,P -1,2,True,True,3,True,,,,2004,,has coordinates,"Hydrothermal synthesis of rare earth iodates from the corresponding periodates: II. Synthesis and structures of Ln (I O3)3 (Ln = Pr, Nd, Sm, Eu, Gd, Tb, Ho, Er) and Ln (I O3)3 * 2(H2 O) (Ln = Eu, Gd, "
+8102944,H4 I3 O11 Yb,YbH4I3O11,4,P -1,2,True,True,3,True,0.0278,293,,2006,,has coordinates,"Crystal structure of ytterbium triiodate dihydrate, Yb[IO~3~]~3~ · 2H~2~O"
+1542063,H6 N3 O12 Yb,YbH6(NO4)3,4,R -3 :H,148,True,True,3,True,,,,1992,,has coordinates,"Molecular and Crystal Structure of Ytterbium(III)triaqua-trinitrate, Yb (H2O)3 (NO3)3"
+1528064,H8 I O9 Yb,YbH8IO9,4,P 1 1 21/b,14,True,True,,True,,,,1977,,has coordinates,Structure of periodates of the rare-earth elements Ln I O5 (H2 O)4 (Ln = Pr-Lu And Y)
+1527886,H O2 Yb,YbHO2,3,P -4 21 m,113,True,True,3,True,,,,1972,,has coordinates,The Crystal Structure of the Tetragonal Modification of Yb O O H
+2107102,H O2 Yb,YbHO2,3,P 1 21/m 1,11,True,True,3,True,,,,1981,,has coordinates,Magnetic transition temperature of terbium hydroxide oxide. structure of ytterbium hydroxide oxide
+4324288,H O5 S Yb,YbHSO5,4,P 1 21/n 1,14,True,True,3,False,0.0262,100,,2011,10.1021/ic101350f,has coordinates,"Effect of Inclining Strain on the Crystal Lattice along an Extended Series of Lanthanide Hydroxysulfates Ln(OH)SO4 (Ln = Pr-Yb, except Pm)"
+2312982,H O7 Se2 Yb,YbHSe2O7,4,P 1 21/c 1,14,True,True,3,True,0.0219,293,,2026,10.1107/S2053229626005449,"has coordinates,has Fobs","Synthesis and structural characterization of rare-earth selenates: Yb<sub>2</sub>(SeO<sub>3</sub>)(SeO<sub>4</sub>)<sub>2</sub>(H<sub>2</sub>O)<sub>2</sub>, Yb(HSeO<sub>3</sub>)(SeO<sub>4</sub>), and "
+1010545,I2 Yb,YbI2,2,P -3 m 1,164,False,False,2,True,,,,1939,10.1002/zaac.19392410211,,Ueber die Struktur einiger Dihalogenide
+2001495,In2 S4 Yb2,YbInS2,3,F d -3 m,,False,False,2/3,True,0.047,293,,1993,10.1107/S0108270192013131,has coordinates,Structure cristalline du sulfure d'ytterbium et d'indium: Yb~4/3~In~4/3~S~4~
+7048841,I Mo2 O12 Yb,YbMo2IO12,4,P 1 21/n 1,14,True,False,,False,0.0329,173,,2019,10.1039/c8dt05120h,has coordinates,"Expansion of the structural diversity of f-element bearing molybdate iodates: synthesis, structures, and optical properties."
+9008771,N Yb,YbN,2,F m -3 m,225,False,False,2/3,True,,,,1963,,has coordinates,"Second edition. Interscience Publishers, New York, New York rocksalt structure"
+1532902,Nd Se3 Yb,YbNdSe3,3,C m c m,63,False,False,2/3,True,,,,2004,,has coordinates,"Syntheses, structure and magnetic properties of several Ln Yb Q3 chalcogenides, Q = S, Se"
+8102895,B4 Ni Yb,YbNiB4,3,P b a m,55,False,False,2/3,True,0.025,295.15,,2005,,has coordinates,"Refinement of the crystal structure of ytterbium nickel tetraboride, YbNiB~4~"
+1523480,Ni Sb Yb,YbNiSb,3,F -4 3 m,216,False,False,2,True,,,,1974,,has coordinates,"The crystal structure of Dy Ni Sb, Dy Pt Sb and related compounds"
+6000701,F O Yb,YbOF,3,P 1 21/c 1,,True,False,3,True,,,,1994,10.1016/0025-5408(94)90183-X,,"Synthesis and crystal-structure of 3 new rare-earth oxyfluorides related to baddeleyite [LnOF-Ln=Tm, Yb, Lu]"
+1539819,P Yb,YbP,2,F m -3 m,225,False,False,2/3,True,,,,1990,,has coordinates,Antiferromagnetism of type II in nonstoichiometric Yb P
+2220384,H4 N O7 P2 Yb,YbP2H4NO7,5,P 1 21/c 1,14,True,True,2/3,False,0.0163,120,,2008,10.1107/S1600536808039664,"has coordinates,has Fobs",Ammonium ytterbium(III) diphosphate(V)
+2212579,H7 O10 P2 Yb,YbP2H7O10,4,P -1,2,True,True,3,True,0.0261,294,,2007,10.1107/S1600536807008331,has coordinates,Ytterbium hydrogendiphosphate trihydrate: synthesis and non-merohedral twinning
+1530541,H7 O9 P2 Yb,YbP2H7O9,4,P 2 n n,34,True,True,2/3,True,,,,1984,,has coordinates,Crystal structure of acid ytterbium hypophosphate Yb H P2 O6 (H2 O)3
+4322543,H6 O6 P3 Yb,YbP3(HO)6,4,C 1 2/m 1,12,True,True,2/3,True,0.035,293,,1999,10.1021/ic990188r,has coordinates,"Synthesis, Structure, and Spectroscopy of Rare Earth Hypophosphites. 2. Uranyl Hypophosphite Monohydrate and Uranyl Hypophosphite-Hypophosphorous Acid (1/1)"
+1530539,H2 O10 P3 Yb,YbP3(HO5)2,4,A 1 2 1,5,True,True,3,True,,,,1979,,has coordinates,Structure of crystals of acid ytterbium tripolyphosphate Yb H2 P3 O10
+2020226,H32 O34 P6 Yb2,YbP3H16O17,4,P 21 21 21,19,True,True,3,True,,,,1992,,has coordinates,Crystal chemistry of cyclo-hexaphosphates. XXI. Structure of ytterbium cyclo-hexaphosphate hexadecahydrate
+1529049,O4 P Yb,YbPO4,3,I 41/a m d :2,141,True,False,3,True,,,,2008,,has coordinates,Pressure-induced zircon-type to scheelite-type phase transitions on Yb P O4 and Lu P O4
+1529050,O4 P Yb,YbPO4,3,I 41/a :2,88,True,False,3,True,,,,2008,,has coordinates,Pressure-induced zircon-type to scheelite-type phase transitions on Yb P O4 and Lu P O4
+9001660,O4 P Yb,YbPO4,3,I 41/a m d :2,141,True,False,3,True,,,,1995,,has coordinates,Crystal chemistry of the monazite and xenotime structures Yb(PO4)
+1538959,P S4 Yb,YbPS4,3,I 41/a c d :1,142,False,False,2/3,True,,,,1989,,has coordinates,The crystal structure of Yb P S4
+1532901,Pr Se3 Yb,YbPrSe3,3,C m c m,63,False,False,2/3,True,,,,2004,,has coordinates,"Syntheses, structure and magnetic properties of several Ln Yb Q3 chalcogenides, Q = S, Se"
+1531914,H8 O16 Re3 Yb,YbRe3(HO2)8,4,P 1 21/n 1,14,True,True,3,True,,,,2003,,has coordinates,Synthesis and crystal structure of the monoclinic modification of Yb (Re O4)3 (H2 O)4
+1541706,H8 O16 Re3 Yb,YbRe3(HO2)8,4,P -1,2,True,True,3,True,,,,1976,,has coordinates,"Building and Certain Characteristics of Heavy Rare Earth Perrhenates Ln (Re O4)3 (H2 O)4 (Ln = Ho-Lu, Y)"
+1538573,S Yb,YbS,2,F m -3 m,225,False,False,2,True,,,,1977,,has coordinates,Valence instabilities and related narrow-band phenomena
+7222926,S2 Yb,YbS2,2,C 1 2/c 1,15,False,False,2/3,True,,,,1974,,has coordinates,The crystal structure of ytterbium disulfide: Yb S2
+9008335,S2 Yb,YbS2,2,P 4/n m m :1,129,False,False,2/3,True,,,,1985,,has coordinates,The Cu2Sb and related structures
+1539153,Sb Yb,YbSb,2,F m -3 m,225,False,False,2/3,True,,,,1974,,has coordinates,Thermal expansion of the rare earth monoantimonides
+9008773,Sb Yb,YbSb,2,F m -3 m,225,False,False,2/3,True,,,,1963,,has coordinates,"Second edition. Interscience Publishers, New York, New York rocksalt structure"
+1510287,Au Sb Yb,YbSbAu,3,P 63 m c,186,False,False,,True,,,,1990,10.1016/0022-5088(90)90014-B,has coordinates,"R M X compounds formed by alkaline earths, europium and ytterbium. I. Ternary phases with M= Cu, Ag, Au; X= Sb, Bi"
+1510288,Au Sb Yb,YbSbAu,3,P 63 m c,186,False,False,,True,,,,1997,10.1016/S0925-8388(96)03007-1,has coordinates,"The crystal structure and magnetic properties of Yb M Sb, M = Cu, Ag, Au"
+7714041,O4 Sb Yb,YbSbO4,3,P 1 21/c 1,14,True,False,3,False,,298,100000000,2023,10.1039/D3DT02480F,has coordinates,Exploring the crystal structure and properties of ytterbium orthoantimonate under high pressure
+1538721,Pd Sb Yb,YbSbPd,3,F -4 3 m,216,False,False,,True,,,,1980,,has coordinates,CaIn2-type and MgAgAs-type RESbPd compounds (RE = rare earth element)
+7222616,Pd Sb Yb,YbSbPd,3,P n m a,62,False,False,,True,,,,2002,,has coordinates,"Ternary antimonides Yb T Sb (T = Ni, Pd, Pt, Cu, Ag, Au) - synthesis, structure, homogeneity ranges and (121)Sb Mossbauer spectroscopy"
+7222617,Pd Sb Yb,YbSbPd,3,F -4 3 m,216,False,False,,True,,,,2002,,has coordinates,"Ternary antimonides Yb T Sb (T = Ni, Pd, Pt, Cu, Ag, Au) - synthesis, structure, homogeneity ranges and (121)Sb Mossbauer spectroscopy"
+1010894,Se Yb,YbSe,2,F m -3 m,225,False,False,2,True,,,,1939,10.1002/zaac.19392420111,has coordinates,Ytterbochalkogenide
+1527370,Se Yb,YbSe,2,F m -3 m,225,False,False,2,True,,,,1963,,has coordinates,"Nouveaux resultats relatifs a l'etude cristallographique des sulfures, seleniures et tellurures L2 X3 des elements des terres rares, de l'yttrium et du scandium"
+1539317,Se Yb,YbSe,2,F m -3 m,225,False,False,2,True,,,,1939,,has coordinates,Ytterbochalkogenide
+1539487,Se Yb,YbSe,2,F m -3 m,225,False,False,2,True,,,,1967,,has coordinates,Sur les systemes formes entre le seleniure d'ytterbium divalent Yb Se et les seleniures de terres rares L2 Se3
+9008774,Se Yb,YbSe,2,F m -3 m,225,False,False,2,True,,,,1963,,has coordinates,"Second edition. Interscience Publishers, New York, New York rocksalt structure"
+4000746,Cu S5 Sm2 Yb,YbSm2CuS5,4,P n m a,62,False,False,2/3,False,0.0263,193,,2011,10.1021/cm103347u,has coordinates,"Syntheses, Structure, Magnetism, and Optical Properties of the Ordered Interlanthanide Copper Chalcogenides Ln2YbCuQ5(Ln = La, Ce, Pr, Nd, Sm; Q = S, Se): Evidence for Unusual Magnetic Ordering in Sm2"
+1538574,S4 Sm3 Yb,YbSm3S4,3,F m -3 m,225,False,False,2,True,,,,1975,,has coordinates,"Study of the valence transition in Sm S induced by alloying, temperature, and pressure"
+1532904,Se3 Sm Yb,YbSmSe3,3,C m c m,63,False,False,2/3,True,,,,2004,,has coordinates,"Syntheses, structure and magnetic properties of several Ln Yb Q3 chalcogenides, Q = S, Se"
+1010893,Te Yb,YbTe,2,F m -3 m,225,False,False,2,True,,,,1939,10.1002/zaac.19392420111,has coordinates,Ytterbochalkogenide
+1527816,Te Yb,YbTe,2,F m -3 m,225,False,False,2,True,,,,1962,,has coordinates,Studies on the selenides and tellurides of selected rare earth metals
+1539725,Te Yb,YbTe,2,F m -3 m,225,False,False,2,True,,,,1972,,has coordinates,Pressure-induced electronic collapse and stuctural changes in rare-earth monochalcogenides
+1540129,Te Yb,YbTe,2,F m -3 m,225,False,False,2,True,,,,1967,,has coordinates,"Comportement structural et magnetique de quelques composes MX du samarium, d'leuropium, du thulium et de l'ytterbium avec le souffre, le selenium et le tellure"
+9008775,Te Yb,YbTe,2,F m -3 m,225,False,False,2,True,,,,1963,,has coordinates,"Second edition. Interscience Publishers, New York, New York rocksalt structure"
+1530306,F O5 Ti2 Yb,YbTi2O5F,4,P b c n,60,True,False,3,True,,,,1984,,has coordinates,Synthesis and Crystal Structure of Yb Ti2 O5 F
+1529550,Cd O7 Sb Ti Yb,YbTiCdSbO7,5,F d -3 m :2,227,True,False,3,True,,,,1987,,has coordinates,"Preparation and X-ray powder diffraction study of the pyrochlores Cd Ln (Ti Sb) O7 (Ln=Nd,Gd,Yb) and Na0.5 Ln1.5 (Ti Sb) O7 (Ln=Nd,Sm,Gd,Dy,Yb)"
+8103565,Cu P2 Yb Zn,YbZnCuP2,4,P -3 m 1,164,False,False,2/3,True,,,,1979,,has coordinates,"(A B2 X2) - Verbindungen im Ca Al2 Si2 -Typ, VI. Zur Struktur von Th Cu2 P2, Yb Zn2 P2 und Yb Zn Cu P2 sowie den verwandten Verbindungen Yb Cu3 P2 und Yb Cu2 P2"

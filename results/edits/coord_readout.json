@@ -1,0 +1,473 @@
+{
+ "n_compounds": 20,
+ "n_converged": {
+  "mace_mp": 16,
+  "mace_mpa": 16,
+  "mace_omat": 16
+ },
+ "mp_and_omat": {
+  "n": 13,
+  "keys": [
+   "4515069",
+   "7044657",
+   "7044667",
+   "7062646",
+   "7124119",
+   "7127166",
+   "7220267",
+   "7223448",
+   "7224721",
+   "7225096",
+   "7234025",
+   "7713219",
+   "8107462"
+  ],
+  "mace_mp": {
+   "mean_error": 0.13764790421727818,
+   "mae": 0.13764790421727818
+  },
+  "mace_omat": {
+   "mean_error": 0.014314048714703166,
+   "mae": 0.015889188098644633
+  },
+  "mp_minus_omat": {
+   "mean": 0.123333855502575,
+   "min": 0.06712089257398413,
+   "max": 0.2230687728552545,
+   "n_positive": 13
+  },
+  "n_omat_closer": 13
+ },
+ "all_three": {
+  "n": 11,
+  "keys": [
+   "4515069",
+   "7044667",
+   "7062646",
+   "7124119",
+   "7127166",
+   "7220267",
+   "7224721",
+   "7225096",
+   "7234025",
+   "7713219",
+   "8107462"
+  ],
+  "mace_mp": {
+   "mean_error": 0.127104308453889,
+   "mae": 0.127104308453889
+  },
+  "mace_mpa": {
+   "mean_error": 0.13886295807294982,
+   "mae": 0.13886295807294982
+  },
+  "mace_omat": {
+   "mean_error": 0.012735122043422642,
+   "mae": 0.014596650406262558
+  },
+  "mp_minus_omat": {
+   "mean": 0.11436918641046635,
+   "min": 0.06712089257398413,
+   "max": 0.2230687728552545,
+   "n_positive": 11
+  },
+  "n_omat_closer": 11
+ },
+ "rows": [
+  {
+   "key": "4348093",
+   "formula": "YbH9C4(NO4)2",
+   "x": [
+    "N",
+    "O"
+   ],
+   "cn_mean": 8.0,
+   "d_exp": 2.337512624343816,
+   "d": {
+    "mace_mp": null,
+    "mace_mpa": 2.460503742299308,
+    "mace_omat": 2.3582761329587427
+   },
+   "source": {
+    "mace_mp": null,
+    "mace_mpa": "continued",
+    "mace_omat": "2,000 steps"
+   }
+  },
+  {
+   "key": "4515069",
+   "formula": "YbH15C7N8O13",
+   "x": [
+    "N",
+    "O"
+   ],
+   "cn_mean": 10.0,
+   "d_exp": 2.444196460929125,
+   "d": {
+    "mace_mp": 2.5781646466490087,
+    "mace_mpa": 2.724401645602173,
+    "mace_omat": 2.43853929071802
+   },
+   "source": {
+    "mace_mp": "2,000 steps",
+    "mace_mpa": "2,000 steps",
+    "mace_omat": "continued"
+   }
+  },
+  {
+   "key": "7044657",
+   "formula": "YbH23C7(SO10)2",
+   "x": [
+    "O",
+    "S"
+   ],
+   "cn_mean": 8.0,
+   "d_exp": 2.3129928860180016,
+   "d": {
+    "mace_mp": 2.5232161375710316,
+    "mace_mpa": null,
+    "mace_omat": 2.3371783292902935
+   },
+   "source": {
+    "mace_mp": "continued",
+    "mace_mpa": null,
+    "mace_omat": "continued"
+   }
+  },
+  {
+   "key": "7044667",
+   "formula": "YbH11C7SO10",
+   "x": [
+    "O",
+    "S"
+   ],
+   "cn_mean": 8.0,
+   "d_exp": 2.3358859973881754,
+   "d": {
+    "mace_mp": 2.455034228858447,
+    "mace_mpa": 2.4390705816308618,
+    "mace_omat": 2.3516308820248506
+   },
+   "source": {
+    "mace_mp": "continued",
+    "mace_mpa": "continued",
+    "mace_omat": "continued"
+   }
+  },
+  {
+   "key": "7062646",
+   "formula": "YbH21(C7O4)3",
+   "x": [
+    "O"
+   ],
+   "cn_mean": 8.0,
+   "d_exp": 2.3216832779436984,
+   "d": {
+    "mace_mp": 2.4641557596977113,
+    "mace_mpa": 2.4654515634082728,
+    "mace_omat": 2.354458165006333
+   },
+   "source": {
+    "mace_mp": "2,000 steps",
+    "mace_mpa": "continued",
+    "mace_omat": "continued"
+   }
+  },
+  {
+   "key": "7124119",
+   "formula": "Yb3H22C28O19",
+   "x": [
+    "O"
+   ],
+   "cn_mean": 7.666666666666667,
+   "d_exp": 2.322739201861524,
+   "d": {
+    "mace_mp": 2.559742665231053,
+    "mace_mpa": 2.5576687582722735,
+    "mace_omat": 2.3366738923757984
+   },
+   "source": {
+    "mace_mp": "continued",
+    "mace_mpa": "continued",
+    "mace_omat": "continued"
+   }
+  },
+  {
+   "key": "7127166",
+   "formula": "YbH27C21(N3O7)2",
+   "x": [
+    "N",
+    "O"
+   ],
+   "cn_mean": 8.0,
+   "d_exp": 2.333510497707363,
+   "d": {
+    "mace_mp": 2.408359853656599,
+    "mace_mpa": 2.4367269160069474,
+    "mace_omat": 2.341238961082615
+   },
+   "source": {
+    "mace_mp": "continued",
+    "mace_mpa": "continued",
+    "mace_omat": "continued"
+   }
+  },
+  {
+   "key": "7220267",
+   "formula": "Yb2H26C42N4O13",
+   "x": [
+    "N",
+    "O"
+   ],
+   "cn_mean": 8.0,
+   "d_exp": 2.357832969902594,
+   "d": {
+    "mace_mp": 2.5071500920474556,
+    "mace_mpa": 2.4585441234966647,
+    "mace_omat": 2.3810928134310414
+   },
+   "source": {
+    "mace_mp": "continued",
+    "mace_mpa": "continued",
+    "mace_omat": "continued"
+   }
+  },
+  {
+   "key": "7223448",
+   "formula": "YbH57C60N8O11",
+   "x": [
+    "N",
+    "O"
+   ],
+   "cn_mean": 9.0,
+   "d_exp": 2.4125874801301848,
+   "d": {
+    "mace_mp": 2.593639590408992,
+    "mace_mpa": null,
+    "mace_omat": 2.434398327671385
+   },
+   "source": {
+    "mace_mp": "continued",
+    "mace_mpa": null,
+    "mace_omat": "continued"
+   }
+  },
+  {
+   "key": "7224721",
+   "formula": "YbH29C27N2O9",
+   "x": [
+    "N",
+    "O"
+   ],
+   "cn_mean": 8.0,
+   "d_exp": 2.342632482250089,
+   "d": {
+    "mace_mp": 2.457018920006033,
+    "mace_mpa": 2.4381242403694716,
+    "mace_omat": 2.3567092387218533
+   },
+   "source": {
+    "mace_mp": "continued",
+    "mace_mpa": "continued",
+    "mace_omat": "continued"
+   }
+  },
+  {
+   "key": "7225096",
+   "formula": "YbH40C52N2O7",
+   "x": [
+    "N",
+    "O"
+   ],
+   "cn_mean": 8.0,
+   "d_exp": 2.3485479883893934,
+   "d": {
+    "mace_mp": 2.439087036182154,
+    "mace_mpa": 2.4409753991393917,
+    "mace_omat": 2.355030927149522
+   },
+   "source": {
+    "mace_mp": "continued",
+    "mace_mpa": "continued",
+    "mace_omat": "continued"
+   }
+  },
+  {
+   "key": "7228054",
+   "formula": "YbH5(C3O2)3",
+   "x": [
+    "O"
+   ],
+   "cn_mean": 8.0,
+   "d_exp": 2.3386454973937285,
+   "d": {
+    "mace_mp": null,
+    "mace_mpa": 2.4595359517550346,
+    "mace_omat": 2.3728898697635903
+   },
+   "source": {
+    "mace_mp": null,
+    "mace_mpa": "2,000 steps",
+    "mace_omat": "continued"
+   }
+  },
+  {
+   "key": "7233094",
+   "formula": "YbH20C22N11O10",
+   "x": [
+    "N",
+    "O"
+   ],
+   "cn_mean": 9.0,
+   "d_exp": 2.40144721895925,
+   "d": {
+    "mace_mp": 2.5235635209211877,
+    "mace_mpa": 2.592655297871653,
+    "mace_omat": null
+   },
+   "source": {
+    "mace_mp": "continued",
+    "mace_mpa": "continued",
+    "mace_omat": null
+   }
+  },
+  {
+   "key": "7234025",
+   "formula": "Yb2H8C12O13",
+   "x": [
+    "O"
+   ],
+   "cn_mean": 6.5,
+   "d_exp": 2.2438791121246093,
+   "d": {
+    "mace_mp": 2.3529793522668863,
+    "mace_mpa": 2.326743362777885,
+    "mace_omat": 2.2427322148937625
+   },
+   "source": {
+    "mace_mp": "continued",
+    "mace_mpa": "2,000 steps",
+    "mace_omat": "2,000 steps"
+   }
+  },
+  {
+   "key": "7245907",
+   "formula": "YbH30C31N3O8",
+   "x": [
+    "N",
+    "O"
+   ],
+   "cn_mean": 7.0,
+   "d_exp": 2.2722784334263393,
+   "d": {
+    "mace_mp": null,
+    "mace_mpa": 2.3932202408176964,
+    "mace_omat": 2.2841507663045784
+   },
+   "source": {
+    "mace_mp": null,
+    "mace_mpa": "continued",
+    "mace_omat": "continued"
+   }
+  },
+  {
+   "key": "7708217",
+   "formula": "YbC33N6O7",
+   "x": [
+    "N",
+    "O"
+   ],
+   "cn_mean": 9.0,
+   "d_exp": 2.4158450565568406,
+   "d": {
+    "mace_mp": null,
+    "mace_mpa": null,
+    "mace_omat": null
+   },
+   "source": {
+    "mace_mp": null,
+    "mace_mpa": null,
+    "mace_omat": null
+   }
+  },
+  {
+   "key": "7708221",
+   "formula": "YbC18(NO2)3",
+   "x": [
+    "N",
+    "O"
+   ],
+   "cn_mean": 9.0,
+   "d_exp": 2.413830813679898,
+   "d": {
+    "mace_mp": 2.9316618725139216,
+    "mace_mpa": null,
+    "mace_omat": null
+   },
+   "source": {
+    "mace_mp": "continued",
+    "mace_mpa": null,
+    "mace_omat": null
+   }
+  },
+  {
+   "key": "7713173",
+   "formula": "YbH22C12(N3O5)3",
+   "x": [
+    "N",
+    "O"
+   ],
+   "cn_mean": 10.0,
+   "d_exp": 2.400974039996528,
+   "d": {
+    "mace_mp": 2.5098097783569555,
+    "mace_mpa": 2.7141699737543385,
+    "mace_omat": null
+   },
+   "source": {
+    "mace_mp": "2,000 steps",
+    "mace_mpa": "continued",
+    "mace_omat": null
+   }
+  },
+  {
+   "key": "7713219",
+   "formula": "YbH8(C3O5)2",
+   "x": [
+    "O"
+   ],
+   "cn_mean": 8.0,
+   "d_exp": 2.3394191866841227,
+   "d": {
+    "mace_mp": 2.4499149662911632,
+    "mace_mpa": 2.4646215499615045,
+    "mace_omat": 2.335984848130455
+   },
+   "source": {
+    "mace_mp": "continued",
+    "mace_mpa": "continued",
+    "mace_omat": "continued"
+   }
+  },
+  {
+   "key": "8107462",
+   "formula": "YbH39C42(NO7)2",
+   "x": [
+    "N",
+    "O"
+   ],
+   "cn_mean": 9.0,
+   "d_exp": 2.438855601460018,
+   "d": {
+    "mace_mp": 2.55572264874698,
+    "mace_mpa": 2.604347174777714,
+    "mace_omat": 2.4751778855841096
+   },
+   "source": {
+    "mace_mp": "continued",
+    "mace_mpa": "continued",
+    "mace_omat": "continued"
+   }
+  }
+ ]
+}

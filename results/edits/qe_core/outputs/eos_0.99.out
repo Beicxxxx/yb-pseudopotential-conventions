@@ -1,0 +1,381 @@
+[qe-ybn-eos-20261118-1335][[56833,1],0][btl_tcp_proc.c:266:mca_btl_tcp_proc_create_interface_graph] Unable to find reachable pairing between local and remote interfaces
+[qe-ybn-eos-20261118-1335][[56833,1],3][btl_tcp_proc.c:266:mca_btl_tcp_proc_create_interface_graph] Unable to find reachable pairing between local and remote interfaces
+[qe-ybn-eos-20261118-1335][[56833,1],0][btl_tcp_proc.c:266:mca_btl_tcp_proc_create_interface_graph] Unable to find reachable pairing between local and remote interfaces
+[qe-ybn-eos-20261118-1335][[56833,1],2][btl_tcp_proc.c:266:mca_btl_tcp_proc_create_interface_graph] Unable to find reachable pairing between local and remote interfaces
+[qe-ybn-eos-20261118-1335][[56833,1],3][btl_tcp_proc.c:266:mca_btl_tcp_proc_create_interface_graph] Unable to find reachable pairing between local and remote interfaces
+[qe-ybn-eos-20261118-1335][[56833,1],1][btl_tcp_proc.c:266:mca_btl_tcp_proc_create_interface_graph] Unable to find reachable pairing between local and remote interfaces
+[qe-ybn-eos-20261118-1335][[56833,1],1][btl_tcp_proc.c:266:mca_btl_tcp_proc_create_interface_graph] Unable to find reachable pairing between local and remote interfaces
+[qe-ybn-eos-20261118-1335][[56833,1],3][btl_tcp_proc.c:266:mca_btl_tcp_proc_create_interface_graph] Unable to find reachable pairing between local and remote interfaces
+[qe-ybn-eos-20261118-1335][[56833,1],0][btl_tcp_proc.c:266:mca_btl_tcp_proc_create_interface_graph] Unable to find reachable pairing between local and remote interfaces
+[qe-ybn-eos-20261118-1335][[56833,1],2][btl_tcp_proc.c:266:mca_btl_tcp_proc_create_interface_graph] Unable to find reachable pairing between local and remote interfaces
+[qe-ybn-eos-20261118-1335][[56833,1],2][btl_tcp_proc.c:266:mca_btl_tcp_proc_create_interface_graph] Unable to find reachable pairing between local and remote interfaces
+[qe-ybn-eos-20261118-1335][[56833,1],1][btl_tcp_proc.c:266:mca_btl_tcp_proc_create_interface_graph] Unable to find reachable pairing between local and remote interfaces
+
+     Program PWSCF v.7.6 starts on 18Nov2026 at 13:38:39 
+
+     This program is part of the open-source Quantum ESPRESSO suite
+     for quantum simulation of materials; please cite
+         "P. Giannozzi et al., J. Phys.:Condens. Matter 21 395502 (2009);
+         "P. Giannozzi et al., J. Phys.:Condens. Matter 29 465901 (2017);
+         "P. Giannozzi et al., J. Chem. Phys. 152 154105 (2020);
+          URL http://www.quantum-espresso.org", 
+     in publications or presentations arising from this work. More details at
+     http://www.quantum-espresso.org/quote
+
+     Parallel version (MPI & OpenMP), running on       4 processor cores
+     Number of MPI processes:                 4
+     Threads/MPI process:                     1
+
+     MPI processes distributed on     1 nodes
+     28357 MiB available memory on the printing compute node when the environment starts
+
+     Reading input from eos_0.99.in
+Warning: card &CELL ignored
+Warning: card &FCP ignored
+Warning: card &RISM ignored
+
+     Current dimensions of program PWSCF are:
+     Max number of different atomic species (ntypx) = 10
+     Max number of k-points (npk) =  40000
+     Max angular momentum in pseudopotentials (lmaxx) =  4
+     file Yb.pbe-spdn-kjpaw_psl.0.3.1.UPF: wavefunction(s)  5S 5P renormalized
+     file N.pbe-n-kjpaw_psl.0.1.UPF: wavefunction(s)  2P renormalized
+     Message from routine setup:
+     using ibrav=0 with symmetry is DISCOURAGED, use correct ibrav instead
+
+     K-points division:     npool     =       4
+     Subspace diagonalization in iterative solution of the eigenvalue problem:
+     a serial algorithm will be used
+
+
+     G-vector sticks info
+     --------------------
+     sticks:   dense  smooth     PW     G-vecs:    dense   smooth      PW
+     Sum        1333     661    211                31879    11191    1989
+
+     Using Slab Decomposition
+
+
+
+     bravais-lattice index     =            0
+     lattice parameter (alat)  =       6.3302  a.u.
+     unit-cell volume          =     179.3670 (a.u.)^3
+     number of atoms/cell      =            2
+     number of atomic types    =            2
+     number of electrons       =        16.00
+     number of Kohn-Sham states=           12
+     kinetic-energy cutoff     =      60.0000  Ry
+     charge density cutoff     =     480.0000  Ry
+     scf convergence threshold =      1.0E-10
+     mixing beta               =       0.3000
+     number of iterations used =            8  plain     mixing
+     Exchange-correlation= SLA  PW   PBX  PBC
+                           (   1   4   3   4   0   0   0)
+
+     celldm(1)=   6.330225  celldm(2)=   0.000000  celldm(3)=   0.000000
+     celldm(4)=   0.000000  celldm(5)=   0.000000  celldm(6)=   0.000000
+
+     crystal axes: (cart. coord. in units of alat)
+               a(1) = (   0.000000   0.707107   0.707107 )  
+               a(2) = (   0.707107   0.000000   0.707107 )  
+               a(3) = (   0.707107   0.707107   0.000000 )  
+
+     reciprocal axes: (cart. coord. in units 2 pi/alat)
+               b(1) = ( -0.707107  0.707107  0.707107 )  
+               b(2) = (  0.707107 -0.707107  0.707107 )  
+               b(3) = (  0.707107  0.707107 -0.707107 )  
+
+
+     PseudoPot. # 1 for Yb read from file:
+     /home/ubuntu/pp/Yb.pbe-spdn-kjpaw_psl.0.3.1.UPF
+     MD5 check sum: 635440ebb0fbbb07c771585c4d9b8cde
+     Pseudo is Projector augmented-wave + core cor, Zval = 11.0
+     Generated using 'atomic' code by A. Dal Corso  v.7.6
+     Shape of augmentation charge: PSQ
+     Using radial grid of 1269 points,  6 beta functions with: 
+                l(1) =   0
+                l(2) =   0
+                l(3) =   1
+                l(4) =   1
+                l(5) =   2
+                l(6) =   2
+     Q(r) pseudized with 0 coefficients 
+
+
+     PseudoPot. # 2 for N  read from file:
+     /home/ubuntu/pp/N.pbe-n-kjpaw_psl.0.1.UPF
+     MD5 check sum: 74d906762bba9a8a04e8fdddf061bad0
+     Pseudo is Projector augmented-wave + core cor, Zval =  5.0
+     Generated using 'atomic' code by A. Dal Corso  v.7.6
+     Shape of augmentation charge: PSQ
+     Using radial grid of 1085 points,  4 beta functions with: 
+                l(1) =   0
+                l(2) =   0
+                l(3) =   1
+                l(4) =   1
+     Q(r) pseudized with 0 coefficients 
+
+
+     atomic species   valence    mass     pseudopotential
+     Yb               11.00   173.05400     Yb( 1.00)
+     N                 5.00    14.00700     N ( 1.00)
+
+     48 Sym. Ops., with inversion, found
+
+
+
+   Cartesian axes
+
+     site n.     atom                  positions (alat units)
+         1        Yb     tau(   1) = (   0.0000000   0.0000000   0.0000000  )
+         2        N      tau(   2) = (   0.7071068   0.7071068   0.7071068  )
+
+     number of k points=   145  Marzari-Vanderbilt smearing, width (Ry)=  0.0100
+
+     Number of k-points >= 100: set verbosity='high' to print them.
+
+     Dense  grid:    31879 G-vectors     FFT dimensions: (  45,  45,  45)
+
+     Smooth grid:    11191 G-vectors     FFT dimensions: (  32,  32,  32)
+
+     Estimated max dynamical RAM per process >      58.82 MB
+
+     Estimated total dynamical RAM >     211.94 MB
+
+     Initial potential from superposition of free atoms
+
+     starting charge      15.9820, renormalised to      16.0000
+     Starting wfcs are   17 randomized atomic wfcs
+     Checking if some PAW data can be deallocated... 
+
+     total cpu time spent up to now is        1.5 secs
+
+     per-process dynamical memory:    39.4 Mb
+
+     Self-consistent Calculation
+
+     iteration #  1     ecut=    60.00 Ry     beta= 0.30
+     Davidson diagonalization with overlap
+     ethr =  1.00E-02,  avg # of iterations =  2.0
+
+     total cpu time spent up to now is        2.1 secs
+
+     total energy              =    -679.25585997 Ry
+     estimated scf accuracy    <       0.70325216 Ry
+
+     iteration #  2     ecut=    60.00 Ry     beta= 0.30
+     Davidson diagonalization with overlap
+     ethr =  4.40E-03,  avg # of iterations =  2.0
+
+     total cpu time spent up to now is        2.7 secs
+
+     total energy              =    -679.38228349 Ry
+     estimated scf accuracy    <       0.01312630 Ry
+
+     iteration #  3     ecut=    60.00 Ry     beta= 0.30
+     Davidson diagonalization with overlap
+     ethr =  8.20E-05,  avg # of iterations =  4.7
+
+     total cpu time spent up to now is        3.5 secs
+
+     total energy              =    -679.38402076 Ry
+     estimated scf accuracy    <       0.00947542 Ry
+
+     iteration #  4     ecut=    60.00 Ry     beta= 0.30
+     Davidson diagonalization with overlap
+     ethr =  5.92E-05,  avg # of iterations =  4.0
+
+     total cpu time spent up to now is        4.1 secs
+
+     total energy              =    -679.38249735 Ry
+     estimated scf accuracy    <       0.01759003 Ry
+
+     iteration #  5     ecut=    60.00 Ry     beta= 0.30
+     Davidson diagonalization with overlap
+     ethr =  5.92E-05,  avg # of iterations =  3.5
+
+     total cpu time spent up to now is        4.7 secs
+
+     WARNING: integrated charge=    16.00081283, expected=    16.00000000
+
+     total energy              =    -679.38492766 Ry
+     estimated scf accuracy    <       0.00007552 Ry
+
+     iteration #  6     ecut=    60.00 Ry     beta= 0.30
+     Davidson diagonalization with overlap
+     ethr =  4.72E-07,  avg # of iterations =  5.5
+
+     total cpu time spent up to now is        5.5 secs
+
+     WARNING: integrated charge=    16.00090119, expected=    16.00000000
+
+     total energy              =    -679.38496444 Ry
+     estimated scf accuracy    <       0.00032642 Ry
+
+     iteration #  7     ecut=    60.00 Ry     beta= 0.30
+     Davidson diagonalization with overlap
+     ethr =  4.72E-07,  avg # of iterations =  4.0
+
+     total cpu time spent up to now is        6.1 secs
+
+     WARNING: integrated charge=    16.00070727, expected=    16.00000000
+
+     total energy              =    -679.38530516 Ry
+     estimated scf accuracy    <       0.00000041 Ry
+
+     iteration #  8     ecut=    60.00 Ry     beta= 0.30
+     Davidson diagonalization with overlap
+     ethr =  2.58E-09,  avg # of iterations =  3.6
+
+     total cpu time spent up to now is        6.8 secs
+
+     WARNING: integrated charge=    16.00074084, expected=    16.00000000
+
+     total energy              =    -679.38529083 Ry
+     estimated scf accuracy    <       0.00000033 Ry
+
+     iteration #  9     ecut=    60.00 Ry     beta= 0.30
+     Davidson diagonalization with overlap
+     ethr =  2.04E-09,  avg # of iterations =  1.1
+
+     total cpu time spent up to now is        7.3 secs
+
+     WARNING: integrated charge=    16.00072742, expected=    16.00000000
+
+     total energy              =    -679.38529728 Ry
+     estimated scf accuracy    <          4.0E-09 Ry
+
+     iteration # 10     ecut=    60.00 Ry     beta= 0.30
+     Davidson diagonalization with overlap
+     ethr =  2.47E-11,  avg # of iterations =  4.3
+
+     total cpu time spent up to now is        8.0 secs
+
+     WARNING: integrated charge=    16.00073927, expected=    16.00000000
+
+     total energy              =    -679.38529516 Ry
+     estimated scf accuracy    <       0.00000006 Ry
+
+     iteration # 11     ecut=    60.00 Ry     beta= 0.30
+     Davidson diagonalization with overlap
+     ethr =  2.47E-11,  avg # of iterations =  4.6
+
+     total cpu time spent up to now is        8.6 secs
+
+     WARNING: integrated charge=    16.00073914, expected=    16.00000000
+
+     total energy              =    -679.38529834 Ry
+     estimated scf accuracy    <          4.7E-09 Ry
+
+     iteration # 12     ecut=    60.00 Ry     beta= 0.30
+     Davidson diagonalization with overlap
+     ethr =  2.47E-11,  avg # of iterations =  1.0
+
+     total cpu time spent up to now is        9.1 secs
+
+     WARNING: integrated charge=    16.00074042, expected=    16.00000000
+
+     total energy              =    -679.38529879 Ry
+     estimated scf accuracy    <          8.5E-09 Ry
+
+     iteration # 13     ecut=    60.00 Ry     beta= 0.30
+     Davidson diagonalization with overlap
+     ethr =  2.47E-11,  avg # of iterations =  2.0
+
+     total cpu time spent up to now is        9.6 secs
+
+     WARNING: integrated charge=    16.00074075, expected=    16.00000000
+
+     total energy              =    -679.38529754 Ry
+     estimated scf accuracy    <          1.0E-09 Ry
+
+     iteration # 14     ecut=    60.00 Ry     beta= 0.30
+     Davidson diagonalization with overlap
+     ethr =  6.36E-12,  avg # of iterations =  3.7
+
+     total cpu time spent up to now is       10.2 secs
+
+     End of self-consistent calculation
+
+     Number of k-points >= 100: set verbosity='high' to print the bands.
+
+     the Fermi energy is    13.1836 ev
+
+     WARNING: integrated charge=    16.00074083, expected=    16.00000000
+
+!    total energy              =    -679.38529702 Ry
+     total all-electron energy =    -28229.377231 Ry
+     estimated scf accuracy    <          9.6E-12 Ry
+     smearing contrib. (-TS)   =       0.00000801 Ry
+     internal energy E=F+TS    =    -679.38530503 Ry
+
+     The total energy is F=E-TS. E is the sum of the following terms:
+     one-electron contribution =      -5.01579985 Ry
+     hartree contribution      =      12.68643834 Ry
+     xc contribution           =     -61.99435789 Ry
+     ewald contribution        =     -88.16296788 Ry
+     one-center paw contrib.   =    -536.89861775 Ry
+
+     convergence has been achieved in  14 iterations
+
+
+     Computing stress (Cartesian axis) and pressure
+
+          total   stress  (Ry/bohr**3)                   (kbar)     P=       25.22
+   0.00017145  -0.00000000   0.00000000           25.22       -0.00        0.00
+  -0.00000000   0.00017145  -0.00000000           -0.00       25.22       -0.00
+  -0.00000000  -0.00000000   0.00017145           -0.00       -0.00       25.22
+
+
+     Writing all to output data dir ./tmp/eos0.99.save/ :
+     XML data file, charge density, pseudopotentials, collected wavefunctions
+
+     init_run     :      1.24s CPU      1.29s WALL (       1 calls)
+     electrons    :      8.49s CPU      8.69s WALL (       1 calls)
+     stress       :      0.40s CPU      0.41s WALL (       1 calls)
+
+     Called by init_run:
+     wfcinit      :      0.32s CPU      0.32s WALL (       1 calls)
+     potinit      :      0.30s CPU      0.32s WALL (       1 calls)
+     hinit0       :      0.59s CPU      0.59s WALL (       1 calls)
+
+     Called by electrons:
+     c_bands      :      5.56s CPU      5.69s WALL (      14 calls)
+     sum_band     :      1.25s CPU      1.29s WALL (      14 calls)
+     v_of_rho     :      0.33s CPU      0.34s WALL (      15 calls)
+     newd         :      0.25s CPU      0.27s WALL (      15 calls)
+     PAW_pot      :      1.16s CPU      1.20s WALL (      15 calls)
+     mix_rho      :      0.03s CPU      0.03s WALL (      14 calls)
+
+     Called by c_bands:
+     init_us_2    :      0.30s CPU      0.30s WALL (    1110 calls)
+     cegterg      :      4.75s CPU      4.86s WALL (     518 calls)
+
+     Called by *egterg:
+     cdiaghg      :      0.21s CPU      0.22s WALL (    2254 calls)
+     h_psi        :      4.08s CPU      4.16s WALL (    2291 calls)
+     s_psi        :      0.12s CPU      0.13s WALL (    2291 calls)
+     g_psi        :      0.07s CPU      0.08s WALL (    1736 calls)
+
+     Called by h_psi:
+     h_psi:calbec :      0.14s CPU      0.15s WALL (    2291 calls)
+     vloc_psi     :      3.79s CPU      3.85s WALL (    2291 calls)
+     add_vuspsi   :      0.13s CPU      0.13s WALL (    2291 calls)
+
+     General routines
+     calbec       :      0.22s CPU      0.22s WALL (    3290 calls)
+     fft          :      0.23s CPU      0.23s WALL (     207 calls)
+     ffts         :      0.12s CPU      0.12s WALL (      29 calls)
+     fftw         :      3.81s CPU      3.87s WALL (   40010 calls)
+     interpolate  :      0.13s CPU      0.13s WALL (      15 calls)
+
+     Parallel routines
+
+     PWSCF        :     10.37s CPU     10.65s WALL
+
+
+   This run was terminated on:  13:38:49  18Nov2026            
+
+=------------------------------------------------------------------------------=
+   JOB DONE.
+=------------------------------------------------------------------------------=

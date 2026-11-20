@@ -1,0 +1,12 @@
+# Search results of SQL query from the Crystallography Open Database
+# Date and time performed: 2026-11-11T19:25:51+02:00
+# Query:
+# SELECT data.*
+# FROM
+#  data 
+# WHERE
+#  (status is null or status != 'retracted') and
+#  (formula LIKE '- F10 K Tb3 -' AND duplicateof IS NULL AND (status is NULL OR status != 'errors') AND (method is NULL OR method != 'theoretical'))
+# ORDER BY file asc
+file,a,siga,b,sigb,c,sigc,alpha,sigalpha,beta,sigbeta,gamma,siggamma,vol,sigvol,celltemp,sigcelltemp,diffrtemp,sigdiffrtemp,cellpressure,sigcellpressure,diffrpressure,sigdiffrpressure,thermalhist,pressurehist,compoundsource,nel,sg,sgHall,sgNumber,commonname,chemname,mineral,formula,calcformula,cellformula,Z,Zprime,acce_code,authors,title,journal,year,volume,issue,firstpage,lastpage,doi,method,radiation,wavelength,radType,radSymbol,Rall,Robs,Rref,wRall,wRobs,wRref,RFsqd,RI,gofall,gofobs,gofgt,gofref,duplicateof,optimal,status,flags,svnrevision,date,time,onhold
+"1541546","11.611","","11.611","","11.611","","90","","90","","90","","1565.34","","","","","","","","","","","","","3","F m -3 m","-F 4 2 3","225","","K Tb3 F10","","- F10 K Tb3 -","- F10 K Tb3 -","- F80 K8 Tb24 -","8","0.0416667","","Podberezskaya, N.V.; Potapova, O.G.; Borisov, S.V.; Gatilov, Yu.V.","Crystal structure of K Tb3 F10 - cubic packing of the polyanion (Tb6 F32)(14-)","Zhurnal Strukturnoi Khimii (Issue-No. from 1981)","1976","17","","948","950","","","","","","","","","","","","","","","","","","","","","","has coordinates","176429","2020-10-21","18:00:00",""

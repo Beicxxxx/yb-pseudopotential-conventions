@@ -1,0 +1,12 @@
+# Search results of SQL query from the Crystallography Open Database
+# Date and time performed: 2026-11-11T19:18:48+02:00
+# Query:
+# SELECT data.*
+# FROM
+#  data 
+# WHERE
+#  (status is null or status != 'retracted') and
+#  (formula LIKE '- Rb S2 Tb -' AND duplicateof IS NULL AND (status is NULL OR status != 'errors') AND (method is NULL OR method != 'theoretical'))
+# ORDER BY file asc
+file,a,siga,b,sigb,c,sigc,alpha,sigalpha,beta,sigbeta,gamma,siggamma,vol,sigvol,celltemp,sigcelltemp,diffrtemp,sigdiffrtemp,cellpressure,sigcellpressure,diffrpressure,sigdiffrpressure,thermalhist,pressurehist,compoundsource,nel,sg,sgHall,sgNumber,commonname,chemname,mineral,formula,calcformula,cellformula,Z,Zprime,acce_code,authors,title,journal,year,volume,issue,firstpage,lastpage,doi,method,radiation,wavelength,radType,radSymbol,Rall,Robs,Rref,wRall,wRobs,wRref,RFsqd,RI,gofall,gofobs,gofgt,gofref,duplicateof,optimal,status,flags,svnrevision,date,time,onhold
+"4030797","4.08","0.001","4.08","0.001","22.874","0.008","90","","90","","120","","329.76","0.16","","","293","","","","","","","","","3","R -3 m :H","-R 3 2""","166","","","","- Rb S2 Tb -","- Rb S2 Tb -","- Rb3 S6 Tb3 -","3","0.0833333","","Bronger, W.; Eyck, J.; Kruse, K.; Schmitz, D.","Ternary rubidium rare-earth sulphides; synthesis and structure","European Journal of Solid State and Inorganic Chemistry","1996","33","","213","216","","","x-ray","0.71073","MoKα","","","0.044","","","","","","","","","","","","","","has coordinates","178486","2020-10-21","18:00:00",""

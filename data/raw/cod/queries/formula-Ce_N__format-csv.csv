@@ -1,0 +1,13 @@
+# Search results of SQL query from the Crystallography Open Database
+# Date and time performed: 2026-11-11T19:24:38+02:00
+# Query:
+# SELECT data.*
+# FROM
+#  data 
+# WHERE
+#  (status is null or status != 'retracted') and
+#  (formula LIKE '- Ce N -' AND duplicateof IS NULL AND (status is NULL OR status != 'errors') AND (method is NULL OR method != 'theoretical'))
+# ORDER BY file asc
+file,a,siga,b,sigb,c,sigc,alpha,sigalpha,beta,sigbeta,gamma,siggamma,vol,sigvol,celltemp,sigcelltemp,diffrtemp,sigdiffrtemp,cellpressure,sigcellpressure,diffrpressure,sigdiffrpressure,thermalhist,pressurehist,compoundsource,nel,sg,sgHall,sgNumber,commonname,chemname,mineral,formula,calcformula,cellformula,Z,Zprime,acce_code,authors,title,journal,year,volume,issue,firstpage,lastpage,doi,method,radiation,wavelength,radType,radSymbol,Rall,Robs,Rref,wRall,wRobs,wRref,RFsqd,RI,gofall,gofobs,gofgt,gofref,duplicateof,optimal,status,flags,svnrevision,date,time,onhold
+"1010796","5.011","","5.011","","5.011","","90","","90","","90","","125.8","","","","","","","","","","","","","2","","","","","Cerium nitride","","- Ce N -","","","","","","Iandelli, A; Botti, E","Sulla struttura cristallina dei composti delle terre rare con i metalloidi del V gruppo. - Azoturi di Lantanio, Cerio e Praseodimio.","Atti della Accademia Nazionale dei Lincei, Classe di Scienze Fisiche, Matematiche e Naturali, Rendiconti, Serie 7 (1, 1925-1945)","1937","25","","129","132","","","","","","","","","","","","","","","","","","","","","","","35911","2020-10-21","18:00:00",""
+"9008612","5.011","","5.011","","5.011","","90","","90","","90","","125.827","","","","","","","","","","","","","2","F m -3 m","-F 4 2 3","225","","","","- Ce N -","- Ce N -","- Ce4 N4 -","4","0.0208333","","Wyckoff, R. W. G.","Second edition. Interscience Publishers, New York, New York rocksalt structure","Crystal Structures","1963","1","","85","237","","","","","","","","","","","","","","","","","","","","","","has coordinates","291735","2024-05-06","07:55:59",""

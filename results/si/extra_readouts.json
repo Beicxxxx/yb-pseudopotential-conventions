@@ -1,0 +1,1994 @@
+{
+ "_meta": {
+  "label": "post hoc, descriptive, enters no verdict",
+  "script": "scripts/si_extra_readouts.py",
+  "note": "No model is loaded or run. Every item enters no verdict and no frozen rule."
+ },
+ "ce_eu_deltas": {
+  "label": "post hoc, descriptive, enters no verdict",
+  "source": "results/fingerprint/analysis.json, H1 (MACE = M_MP vs M_OMAT; eqV2-S, Nequix = replication pairs; SevenNet = supporting pair, outside the verdict)",
+  "definitions": {
+   "delta": "d(model a) - d(model b) in A, a = MPtrj-only model, b = OMat24-only model",
+   "Delta": "delta(Ln) minus linear interpolation in Z between the nearest clean lanthanides present on each side (frozen function t10.excess); null if one side has none",
+   "clean_lanthanides": [
+    "La",
+    "Pr",
+    "Nd",
+    "Pm",
+    "Sm",
+    "Tb",
+    "Dy",
+    "Ho",
+    "Er",
+    "Tm",
+    "Lu"
+   ],
+   "clean_max_abs_Delta": "max |Delta| over clean members of the family with a computable Delta"
+  },
+  "pairs": {
+   "MACE": {
+    "verdict_of_pair_for_reference": "supported",
+    "families": {
+     "Ln2O3_C-type": {
+      "members_in_series": [
+       "La",
+       "Nd",
+       "Sm",
+       "Eu",
+       "Gd",
+       "Tb",
+       "Dy",
+       "Ho",
+       "Er",
+       "Tm",
+       "Yb",
+       "Lu"
+      ],
+      "Yb": {
+       "delta": 0.057782952236949736,
+       "Delta": 0.05666372128001296,
+       "rank_Yb": 1,
+       "ranked_set_size": 8
+      },
+      "clean_max_abs_Delta": 0.003543095528827145,
+      "clean_max_abs_Delta_at": "Dy",
+      "n_clean_with_Delta": 7,
+      "clean_delta_min_max": [
+       -0.0021236695662119054,
+       0.003942025033577323
+      ],
+      "ln": {
+       "Ce": {
+        "status": "not in this family's S_exp series (no COD entry or run), nothing to report"
+       },
+       "Eu": {
+        "delta": 0.009342063097344866,
+        "Delta": 0.009126522249732835,
+        "delta_vol_pct": 1.4292487582553999,
+        "Delta_vol_pct": 1.441788661745413,
+        "left_neighbour": "Sm",
+        "right_neighbour": "Tb",
+        "ratio_Delta_to_Delta_Yb": 0.16106464671871173,
+        "abs_delta_over_clean_max_abs_Delta": 2.636695234812742
+       },
+       "Gd": {
+        "delta": 0.0021233399205020653,
+        "Delta": 0.0017046670636921373,
+        "delta_vol_pct": 0.3051376254692631,
+        "Delta_vol_pct": 0.2774230713862887,
+        "left_neighbour": "Sm",
+        "right_neighbour": "Tb",
+        "ratio_Delta_to_Delta_Yb": 0.030083923631987544,
+        "abs_delta_over_clean_max_abs_Delta": 0.5992894922607253
+       }
+      }
+     },
+     "LnPO4_xenotime": {
+      "members_in_series": [
+       "Tb",
+       "Dy",
+       "Ho",
+       "Er",
+       "Tm",
+       "Yb",
+       "Lu"
+      ],
+      "Yb": {
+       "delta": 0.11316943730801388,
+       "Delta": 0.10954768869818832,
+       "rank_Yb": 1,
+       "ranked_set_size": 5
+      },
+      "clean_max_abs_Delta": 0.001574508572323996,
+      "clean_max_abs_Delta_at": "Ho",
+      "n_clean_with_Delta": 4,
+      "clean_delta_min_max": [
+       0.0018297973082064267,
+       0.0054136999114446915
+      ],
+      "ln": {
+       "Ce": {
+        "status": "not in this family's S_exp series (no COD entry or run), nothing to report"
+       },
+       "Eu": {
+        "status": "not in this family's S_exp series (no COD entry or run), nothing to report"
+       },
+       "Gd": {
+        "status": "not in this family's S_exp series (no COD entry or run), nothing to report"
+       }
+      }
+     },
+     "LnVO4_zircon": {
+      "members_in_series": [
+       "Ce",
+       "Pr",
+       "Nd",
+       "Sm",
+       "Eu",
+       "Gd",
+       "Tb",
+       "Dy",
+       "Ho",
+       "Er",
+       "Tm",
+       "Yb",
+       "Lu"
+      ],
+      "Yb": {
+       "delta": 0.09177633580905864,
+       "Delta": 0.0903650561229703,
+       "rank_Yb": 1,
+       "ranked_set_size": 8
+      },
+      "clean_max_abs_Delta": 0.0026409079440443683,
+      "clean_max_abs_Delta_at": "Tb",
+      "n_clean_with_Delta": 7,
+      "clean_delta_min_max": [
+       0.00046526403320390486,
+       0.008930240620139251
+      ],
+      "ln": {
+       "Ce": {
+        "delta": 0.04499227297351904,
+        "Delta": null,
+        "delta_vol_pct": 3.2139493440071982,
+        "Delta_vol_pct": null,
+        "left_neighbour": null,
+        "right_neighbour": "Pr",
+        "ratio_Delta_to_Delta_Yb": null,
+        "why_Delta_null": "no clean lanthanide on the lower-Z side of Ce in this family; clean members present: ['Pr', 'Nd', 'Sm', 'Tb', 'Dy', 'Ho', 'Er', 'Tm', 'Lu']. Delta needs a clean neighbour on each side.",
+        "abs_delta_over_clean_max_abs_Delta": 17.036668421170518
+       },
+       "Eu": {
+        "delta": 0.013969140826168402,
+        "Delta": 0.007218067446443785,
+        "delta_vol_pct": 1.3086359068645694,
+        "Delta_vol_pct": 0.6397727082619061,
+        "left_neighbour": "Sm",
+        "right_neighbour": "Tb",
+        "ratio_Delta_to_Delta_Yb": 0.0798767549772925,
+        "abs_delta_over_clean_max_abs_Delta": 5.289522059135324
+       },
+       "Gd": {
+        "delta": 0.010543173315624266,
+        "Delta": 0.002702516315692332,
+        "delta_vol_pct": 1.0041280422098338,
+        "Delta_vol_pct": 0.22708189734307394,
+        "left_neighbour": "Sm",
+        "right_neighbour": "Tb",
+        "ratio_Delta_to_Delta_Yb": 0.029906652323821965,
+        "abs_delta_over_clean_max_abs_Delta": 3.9922532473729935
+       }
+      }
+     }
+    }
+   },
+   "eqV2-S": {
+    "verdict_of_pair_for_reference": "supported",
+    "families": {
+     "Ln2O3_C-type": {
+      "members_in_series": [
+       "La",
+       "Nd",
+       "Sm",
+       "Eu",
+       "Gd",
+       "Tb",
+       "Dy",
+       "Ho",
+       "Er",
+       "Tm",
+       "Yb",
+       "Lu"
+      ],
+      "Yb": {
+       "delta": 0.052784597533292565,
+       "Delta": 0.049790125485979164,
+       "rank_Yb": 1,
+       "ranked_set_size": 8
+      },
+      "clean_max_abs_Delta": 0.0013047191974892014,
+      "clean_max_abs_Delta_at": "Tb",
+      "n_clean_with_Delta": 7,
+      "clean_delta_min_max": [
+       0.0008456828421201656,
+       0.0038761295421299025
+      ],
+      "ln": {
+       "Ce": {
+        "status": "not in this family's S_exp series (no COD entry or run), nothing to report"
+       },
+       "Eu": {
+        "delta": 0.0001986445356365607,
+        "Delta": -0.003354779730653975,
+        "delta_vol_pct": -0.0011347344926932903,
+        "Delta_vol_pct": -0.4629533409802615,
+        "left_neighbour": "Sm",
+        "right_neighbour": "Tb",
+        "ratio_Delta_to_Delta_Yb": -0.06737841485454132,
+        "abs_delta_over_clean_max_abs_Delta": 0.15225079543462822
+       },
+       "Gd": {
+        "delta": 0.002621823769498377,
+        "Delta": -0.0006088952209527916,
+        "delta_vol_pct": 0.31417015944122195,
+        "Delta_vol_pct": -0.10999197809609335,
+        "left_neighbour": "Sm",
+        "right_neighbour": "Tb",
+        "ratio_Delta_to_Delta_Yb": -0.012229236520487494,
+        "abs_delta_over_clean_max_abs_Delta": 2.0094927510408436
+       }
+      }
+     },
+     "LnPO4_xenotime": {
+      "members_in_series": [
+       "Tb",
+       "Dy",
+       "Ho",
+       "Er",
+       "Tm",
+       "Yb",
+       "Lu"
+      ],
+      "Yb": {
+       "delta": 0.09337346672665392,
+       "Delta": 0.09277243736596219,
+       "rank_Yb": 1,
+       "ranked_set_size": 5
+      },
+      "clean_max_abs_Delta": 0.002262775277471836,
+      "clean_max_abs_Delta_at": "Tm",
+      "n_clean_with_Delta": 4,
+      "clean_delta_min_max": [
+       -0.00032207763501101994,
+       0.0021489782854939854
+      ],
+      "ln": {
+       "Ce": {
+        "status": "not in this family's S_exp series (no COD entry or run), nothing to report"
+       },
+       "Eu": {
+        "status": "not in this family's S_exp series (no COD entry or run), nothing to report"
+       },
+       "Gd": {
+        "status": "not in this family's S_exp series (no COD entry or run), nothing to report"
+       }
+      }
+     },
+     "LnVO4_zircon": {
+      "members_in_series": [
+       "Ce",
+       "Pr",
+       "Nd",
+       "Sm",
+       "Eu",
+       "Gd",
+       "Tb",
+       "Dy",
+       "Ho",
+       "Er",
+       "Tm",
+       "Yb",
+       "Lu"
+      ],
+      "Yb": {
+       "delta": 0.09041260765611536,
+       "Delta": 0.08657836758526827,
+       "rank_Yb": 1,
+       "ranked_set_size": 8
+      },
+      "clean_max_abs_Delta": 0.0036562468567626167,
+      "clean_max_abs_Delta_at": "Tm",
+      "n_clean_with_Delta": 7,
+      "clean_delta_min_max": [
+       0.0013499844582818277,
+       0.006318495683412362
+      ],
+      "ln": {
+       "Ce": {
+        "delta": -0.04582939496289473,
+        "Delta": null,
+        "delta_vol_pct": -2.5285642714178995,
+        "Delta_vol_pct": null,
+        "left_neighbour": null,
+        "right_neighbour": "Pr",
+        "ratio_Delta_to_Delta_Yb": null,
+        "why_Delta_null": "no clean lanthanide on the lower-Z side of Ce in this family; clean members present: ['Pr', 'Nd', 'Sm', 'Tb', 'Dy', 'Ho', 'Er', 'Tm', 'Lu']. Delta needs a clean neighbour on each side.",
+        "abs_delta_over_clean_max_abs_Delta": 12.534546150276588
+       },
+       "Eu": {
+        "delta": 0.05891171876570089,
+        "Delta": 0.05495347091631079,
+        "delta_vol_pct": 5.756912384232561,
+        "Delta_vol_pct": 5.340457101113732,
+        "left_neighbour": "Sm",
+        "right_neighbour": "Tb",
+        "ratio_Delta_to_Delta_Yb": 0.634725191164974,
+        "abs_delta_over_clean_max_abs_Delta": 16.112620693741565
+       },
+       "Gd": {
+        "delta": 0.001332636579591373,
+        "Delta": -0.0017918423313704563,
+        "delta_vol_pct": 0.20759361455224148,
+        "Delta_vol_pct": -0.16000858464972054,
+        "left_neighbour": "Sm",
+        "right_neighbour": "Tb",
+        "ratio_Delta_to_Delta_Yb": -0.020696189837556455,
+        "abs_delta_over_clean_max_abs_Delta": 0.36448211288756943
+       }
+      }
+     }
+    }
+   },
+   "Nequix": {
+    "verdict_of_pair_for_reference": "supported",
+    "families": {
+     "Ln2O3_C-type": {
+      "members_in_series": [
+       "La",
+       "Nd",
+       "Sm",
+       "Eu",
+       "Gd",
+       "Tb",
+       "Dy",
+       "Ho",
+       "Er",
+       "Tm",
+       "Yb",
+       "Lu"
+      ],
+      "Yb": {
+       "delta": 0.056011747848461635,
+       "Delta": 0.05843917474196858,
+       "rank_Yb": 1,
+       "ranked_set_size": 8
+      },
+      "clean_max_abs_Delta": 0.0007947227253499722,
+      "clean_max_abs_Delta_at": "Ho",
+      "n_clean_with_Delta": 7,
+      "clean_delta_min_max": [
+       -0.0035836409009806225,
+       0.001163568426606254
+      ],
+      "ln": {
+       "Ce": {
+        "status": "not in this family's S_exp series (no COD entry or run), nothing to report"
+       },
+       "Eu": {
+        "delta": -0.0017922678713202522,
+        "Delta": -0.002699474351458786,
+        "delta_vol_pct": -0.41836924321170743,
+        "Delta_vol_pct": -0.50620425975732,
+        "left_neighbour": "Sm",
+        "right_neighbour": "Tb",
+        "ratio_Delta_to_Delta_Yb": -0.046192889673374114,
+        "abs_delta_over_clean_max_abs_Delta": 2.2552115525965246
+       },
+       "Gd": {
+        "delta": -0.0011204073357040656,
+        "Delta": -0.001771251869374879,
+        "delta_vol_pct": -0.17236903200683323,
+        "Delta_vol_pct": -0.22946636430131698,
+        "left_neighbour": "Sm",
+        "right_neighbour": "Tb",
+        "ratio_Delta_to_Delta_Yb": -0.03030932379171398,
+        "abs_delta_over_clean_max_abs_Delta": 1.409809106956985
+       }
+      }
+     },
+     "LnPO4_xenotime": {
+      "members_in_series": [
+       "Tb",
+       "Dy",
+       "Ho",
+       "Er",
+       "Tm",
+       "Yb",
+       "Lu"
+      ],
+      "Yb": {
+       "delta": 0.09442612272882522,
+       "Delta": 0.09437117306679133,
+       "rank_Yb": 1,
+       "ranked_set_size": 5
+      },
+      "clean_max_abs_Delta": 0.0013750719746724962,
+      "clean_max_abs_Delta_at": "Tm",
+      "n_clean_with_Delta": 4,
+      "clean_delta_min_max": [
+       -0.000857127776370703,
+       0.0022582940383371053
+      ],
+      "ln": {
+       "Ce": {
+        "status": "not in this family's S_exp series (no COD entry or run), nothing to report"
+       },
+       "Eu": {
+        "status": "not in this family's S_exp series (no COD entry or run), nothing to report"
+       },
+       "Gd": {
+        "status": "not in this family's S_exp series (no COD entry or run), nothing to report"
+       }
+      }
+     },
+     "LnVO4_zircon": {
+      "members_in_series": [
+       "Ce",
+       "Pr",
+       "Nd",
+       "Sm",
+       "Eu",
+       "Gd",
+       "Tb",
+       "Dy",
+       "Ho",
+       "Er",
+       "Tm",
+       "Yb",
+       "Lu"
+      ],
+      "Yb": {
+       "delta": 0.09374165596420925,
+       "Delta": 0.0936057374893755,
+       "rank_Yb": 1,
+       "ranked_set_size": 8
+      },
+      "clean_max_abs_Delta": 0.0013325772130962457,
+      "clean_max_abs_Delta_at": "Tm",
+      "n_clean_with_Delta": 7,
+      "clean_delta_min_max": [
+       -0.0011463405898424206,
+       0.0011718306092474151
+      ],
+      "ln": {
+       "Ce": {
+        "delta": -0.0320072830201763,
+        "Delta": null,
+        "delta_vol_pct": -2.257008078144418,
+        "Delta_vol_pct": null,
+        "left_neighbour": null,
+        "right_neighbour": "Pr",
+        "ratio_Delta_to_Delta_Yb": null,
+        "why_Delta_null": "no clean lanthanide on the lower-Z side of Ce in this family; clean members present: ['Pr', 'Nd', 'Sm', 'Tb', 'Dy', 'Ho', 'Er', 'Tm', 'Lu']. Delta needs a clean neighbour on each side.",
+        "abs_delta_over_clean_max_abs_Delta": 24.01908325132419
+       },
+       "Eu": {
+        "delta": 0.015594922128050026,
+        "Delta": 0.014926318402624261,
+        "delta_vol_pct": 1.1442973871714113,
+        "Delta_vol_pct": 1.1224412485435729,
+        "left_neighbour": "Sm",
+        "right_neighbour": "Tb",
+        "ratio_Delta_to_Delta_Yb": 0.15945943916438282,
+        "abs_delta_over_clean_max_abs_Delta": 11.70282815493685
+       },
+       "Gd": {
+        "delta": 0.004560153163545078,
+        "Delta": 0.0041889493004294565,
+        "delta_vol_pct": 0.6152850961097451,
+        "Delta_vol_pct": 0.6404913552477233,
+        "left_neighbour": "Sm",
+        "right_neighbour": "Tb",
+        "ratio_Delta_to_Delta_Yb": 0.04475098869772713,
+        "abs_delta_over_clean_max_abs_Delta": 3.4220554867132638
+       }
+      }
+     }
+    }
+   },
+   "SevenNet": {
+    "verdict_of_pair_for_reference": "supported",
+    "families": {
+     "Ln2O3_C-type": {
+      "members_in_series": [
+       "La",
+       "Nd",
+       "Sm",
+       "Eu",
+       "Gd",
+       "Tb",
+       "Dy",
+       "Ho",
+       "Er",
+       "Tm",
+       "Yb",
+       "Lu"
+      ],
+      "Yb": {
+       "delta": 0.05378381582817404,
+       "Delta": 0.05345141854023594,
+       "rank_Yb": 1,
+       "ranked_set_size": 8
+      },
+      "clean_max_abs_Delta": 0.001743439264713024,
+      "clean_max_abs_Delta_at": "Tm",
+      "n_clean_with_Delta": 7,
+      "clean_delta_min_max": [
+       -0.0009846692264288137,
+       0.0016494638023050179
+      ],
+      "ln": {
+       "Ce": {
+        "status": "not in this family's S_exp series (no COD entry or run), nothing to report"
+       },
+       "Eu": {
+        "delta": 0.00285232723224782,
+        "Delta": 0.0016708892353298015,
+        "delta_vol_pct": 0.35611563620619463,
+        "Delta_vol_pct": 0.22425694027137627,
+        "left_neighbour": "Sm",
+        "right_neighbour": "Tb",
+        "ratio_Delta_to_Delta_Yb": 0.03125996055786672,
+        "abs_delta_over_clean_max_abs_Delta": 1.636034756115994
+       },
+       "Gd": {
+        "delta": 0.0015283733575941483,
+        "Delta": 0.000317874434939321,
+        "delta_vol_pct": 0.16493391758721895,
+        "Delta_vol_pct": 0.03904294650955689,
+        "left_neighbour": "Sm",
+        "right_neighbour": "Tb",
+        "ratio_Delta_to_Delta_Yb": 0.005946978464192465,
+        "abs_delta_over_clean_max_abs_Delta": 0.8766427305660824
+       }
+      }
+     },
+     "LnPO4_xenotime": {
+      "members_in_series": [
+       "Tb",
+       "Dy",
+       "Ho",
+       "Er",
+       "Tm",
+       "Yb",
+       "Lu"
+      ],
+      "Yb": {
+       "delta": 0.08992191833585839,
+       "Delta": 0.08912490826365738,
+       "rank_Yb": 1,
+       "ranked_set_size": 5
+      },
+      "clean_max_abs_Delta": 0.002262927039231588,
+      "clean_max_abs_Delta_at": "Tm",
+      "n_clean_with_Delta": 4,
+      "clean_delta_min_max": [
+       -0.0006520543153563096,
+       0.0022460744597583293
+      ],
+      "ln": {
+       "Ce": {
+        "status": "not in this family's S_exp series (no COD entry or run), nothing to report"
+       },
+       "Eu": {
+        "status": "not in this family's S_exp series (no COD entry or run), nothing to report"
+       },
+       "Gd": {
+        "status": "not in this family's S_exp series (no COD entry or run), nothing to report"
+       }
+      }
+     },
+     "LnVO4_zircon": {
+      "members_in_series": [
+       "Ce",
+       "Pr",
+       "Nd",
+       "Sm",
+       "Eu",
+       "Gd",
+       "Tb",
+       "Dy",
+       "Ho",
+       "Er",
+       "Tm",
+       "Yb",
+       "Lu"
+      ],
+      "Yb": {
+       "delta": 0.09129158960305883,
+       "Delta": 0.09085548984846281,
+       "rank_Yb": 1,
+       "ranked_set_size": 8
+      },
+      "clean_max_abs_Delta": 0.0018649470808959439,
+      "clean_max_abs_Delta_at": "Tm",
+      "n_clean_with_Delta": 7,
+      "clean_delta_min_max": [
+       -0.00013009564919119754,
+       0.0023168115133329614
+      ],
+      "ln": {
+       "Ce": {
+        "delta": -0.01253537358627721,
+        "Delta": null,
+        "delta_vol_pct": -0.6391181119581997,
+        "Delta_vol_pct": null,
+        "left_neighbour": null,
+        "right_neighbour": "Pr",
+        "ratio_Delta_to_Delta_Yb": null,
+        "why_Delta_null": "no clean lanthanide on the lower-Z side of Ce in this family; clean members present: ['Pr', 'Nd', 'Sm', 'Tb', 'Dy', 'Ho', 'Er', 'Tm', 'Lu']. Delta needs a clean neighbour on each side.",
+        "abs_delta_over_clean_max_abs_Delta": 6.721570662613686
+       },
+       "Eu": {
+        "delta": 0.016070657253830056,
+        "Delta": 0.013930987120216601,
+        "delta_vol_pct": 1.5538412960154013,
+        "Delta_vol_pct": 1.2927500216202896,
+        "left_neighbour": "Sm",
+        "right_neighbour": "Tb",
+        "ratio_Delta_to_Delta_Yb": 0.1533312642246714,
+        "abs_delta_over_clean_max_abs_Delta": 8.617218911171202
+       },
+       "Gd": {
+        "delta": 0.001179606873825012,
+        "Delta": -0.0009970837724903405,
+        "delta_vol_pct": 0.3675448368149506,
+        "Delta_vol_pct": 0.12127239720234365,
+        "left_neighbour": "Sm",
+        "right_neighbour": "Tb",
+        "ratio_Delta_to_Delta_Yb": -0.010974392127029078,
+        "abs_delta_over_clean_max_abs_Delta": 0.6325149308034597
+       }
+      }
+     }
+    }
+   }
+  },
+  "reviewer_note_check": {
+   "MACE_LnVO4_delta_Ce_A": 0.04499227297351904,
+   "Delta_Ce": null,
+   "why": "no clean lanthanide on the lower-Z side of Ce in this family; clean members present: ['Pr', 'Nd', 'Sm', 'Tb', 'Dy', 'Ho', 'Er', 'Tm', 'Lu']. Delta needs a clean neighbour on each side."
+  }
+ },
+ "eu_ii_negative_control": {
+  "label": "post hoc, descriptive, enters no verdict",
+  "selection_rule": "all compounds with centre Eu in set S_II of results/fingerprint/inputs/shells.json (Eu(II): EuO, EuS, EuF2). MOF_Eu (S_MOF) and the S_exp Eu rows are Eu(III) and are not in this list.",
+  "method": "d = mean over fixed (Eu, X) pair vectors of the relaxed cell, as in fingerprint_analyse.load / fingerprint_inputs.pair_distances (frozen function, reused through t10.load)",
+  "models_with_records": [
+   "mace_mp",
+   "mace_mpa",
+   "mace_omat"
+  ],
+  "eu_ii": {
+   "1520921": {
+    "formula": "EuS",
+    "sets": [
+     "S_II"
+    ],
+    "labels": [
+     "S_II|Eu S"
+    ],
+    "centre": "Eu",
+    "anion": [
+     "S"
+    ],
+    "n_pairs": 64,
+    "n_atoms": 24,
+    "n_centre": 12,
+    "cn_mean": 5.333333333333333,
+    "d_exp_A": 2.9503568085281886,
+    "models": {
+     "mace_mp": {
+      "d_A": 2.9158630587371253,
+      "d_minus_exp_A": -0.034493749791063344,
+      "converged": true,
+      "steps": 53,
+      "fmax_final": 0.008491520271229944,
+      "error": null
+     },
+     "mace_mpa": {
+      "d_A": 2.9141905885110537,
+      "d_minus_exp_A": -0.036166220017134876,
+      "converged": true,
+      "steps": 54,
+      "fmax_final": 0.005950351145058681,
+      "error": null
+     },
+     "mace_omat": {
+      "d_A": 2.9081880304374015,
+      "d_minus_exp_A": -0.04216877809078712,
+      "converged": true,
+      "steps": 63,
+      "fmax_final": 0.009081212352651928,
+      "error": null
+     }
+    },
+    "pairwise_A": {
+     "mace_mp_minus_mace_omat": 0.007675028299723774,
+     "mace_mpa_minus_mace_omat": 0.006002558073652242,
+     "mace_mp_minus_mace_mpa": 0.0016724702260715318
+    },
+    "abs_err_A": {
+     "mace_mp": 0.034493749791063344,
+     "mace_mpa": 0.036166220017134876,
+     "mace_omat": 0.04216877809078712
+    },
+    "closest_to_experiment": "mace_mp"
+   },
+   "9008633": {
+    "formula": "EuO",
+    "sets": [
+     "S_II"
+    ],
+    "labels": [
+     "S_II|Eu O"
+    ],
+    "centre": "Eu",
+    "anion": [
+     "O"
+    ],
+    "n_pairs": 24,
+    "n_atoms": 8,
+    "n_centre": 4,
+    "cn_mean": 6.0,
+    "d_exp_A": 2.57195,
+    "models": {
+     "mace_mp": {
+      "d_A": 2.5396599144469953,
+      "d_minus_exp_A": -0.03229008555300483,
+      "converged": true,
+      "steps": 8,
+      "fmax_final": 0.0019432966678023917,
+      "error": null
+     },
+     "mace_mpa": {
+      "d_A": 2.5410524642832812,
+      "d_minus_exp_A": -0.030897535716718938,
+      "converged": true,
+      "steps": 18,
+      "fmax_final": 0.00759754042718349,
+      "error": null
+     },
+     "mace_omat": {
+      "d_A": 2.54168334720451,
+      "d_minus_exp_A": -0.030266652795490234,
+      "converged": true,
+      "steps": 8,
+      "fmax_final": 0.003075720333610329,
+      "error": null
+     }
+    },
+    "pairwise_A": {
+     "mace_mp_minus_mace_omat": -0.0020234327575145983,
+     "mace_mpa_minus_mace_omat": -0.0006308829212287037,
+     "mace_mp_minus_mace_mpa": -0.0013925498362858946
+    },
+    "abs_err_A": {
+     "mace_mp": 0.03229008555300483,
+     "mace_mpa": 0.030897535716718938,
+     "mace_omat": 0.030266652795490234
+    },
+    "closest_to_experiment": "mace_omat"
+   },
+   "9009013": {
+    "formula": "EuF2",
+    "sets": [
+     "S_II"
+    ],
+    "labels": [
+     "S_II|Eu F2"
+    ],
+    "centre": "Eu",
+    "anion": [
+     "F"
+    ],
+    "n_pairs": 32,
+    "n_atoms": 12,
+    "n_centre": 4,
+    "cn_mean": 8.0,
+    "d_exp_A": 2.5097416201673033,
+    "models": {
+     "mace_mp": {
+      "d_A": 2.5532152193022535,
+      "d_minus_exp_A": 0.04347359913495019,
+      "converged": true,
+      "steps": 17,
+      "fmax_final": 0.009961480471816638,
+      "error": null
+     },
+     "mace_mpa": {
+      "d_A": 2.521385215605969,
+      "d_minus_exp_A": 0.011643595438665777,
+      "converged": true,
+      "steps": 10,
+      "fmax_final": 0.0013033805868289151,
+      "error": null
+     },
+     "mace_omat": {
+      "d_A": 2.532564153751701,
+      "d_minus_exp_A": 0.022822533584397675,
+      "converged": true,
+      "steps": 22,
+      "fmax_final": 0.008742336928358725,
+      "error": null
+     }
+    },
+    "pairwise_A": {
+     "mace_mp_minus_mace_omat": 0.020651065550552516,
+     "mace_mpa_minus_mace_omat": -0.011178938145731898,
+     "mace_mp_minus_mace_mpa": 0.031830003696284415
+    },
+    "abs_err_A": {
+     "mace_mp": 0.04347359913495019,
+     "mace_mpa": 0.011643595438665777,
+     "mace_omat": 0.022822533584397675
+    },
+    "closest_to_experiment": "mace_mpa"
+   }
+  },
+  "eu_iii_reference_S_exp": {
+   "1527825": {
+    "formula": "EuVO4",
+    "sets": [
+     "S_exp"
+    ],
+    "labels": [
+     "S_exp|LnVO4_zircon:Eu"
+    ],
+    "centre": "Eu",
+    "anion": [
+     "O"
+    ],
+    "n_pairs": 32,
+    "n_atoms": 24,
+    "n_centre": 4,
+    "cn_mean": 8.0,
+    "d_exp_A": 2.4651733676432226,
+    "models": {
+     "mace_mp": {
+      "d_A": 2.464860064462844,
+      "d_minus_exp_A": -0.00031330318037881,
+      "converged": true,
+      "steps": 57,
+      "fmax_final": 0.008942253734945243,
+      "error": null
+     },
+     "mace_mpa": {
+      "d_A": 2.464956724181015,
+      "d_minus_exp_A": -0.00021664346220751085,
+      "converged": true,
+      "steps": 71,
+      "fmax_final": 0.009735425513577943,
+      "error": null
+     },
+     "mace_omat": {
+      "d_A": 2.4508909236366754,
+      "d_minus_exp_A": -0.014282444006547212,
+      "converged": true,
+      "steps": 64,
+      "fmax_final": 0.007256221376675612,
+      "error": null
+     },
+     "eqv2_mp": {
+      "d_A": 2.462321424502798,
+      "d_minus_exp_A": -0.0028519431404245843,
+      "converged": true,
+      "steps": 52,
+      "fmax_final": 0.009550534274980491,
+      "error": null
+     },
+     "eqv2_omat": {
+      "d_A": 2.403409705737097,
+      "d_minus_exp_A": -0.06176366190612548,
+      "converged": true,
+      "steps": 38,
+      "fmax_final": 0.00910639219186607,
+      "error": null
+     },
+     "nequix_mp": {
+      "d_A": 2.4686354847910152,
+      "d_minus_exp_A": 0.0034621171477926538,
+      "converged": true,
+      "steps": 59,
+      "fmax_final": 0.009243564992161042,
+      "error": null
+     },
+     "nequix_omat": {
+      "d_A": 2.453040562662965,
+      "d_minus_exp_A": -0.012132804980257372,
+      "converged": true,
+      "steps": 63,
+      "fmax_final": 0.006611978588064934,
+      "error": null
+     },
+     "sevennet_l3i5": {
+      "d_A": 2.4667883246767666,
+      "d_minus_exp_A": 0.0016149570335439734,
+      "converged": true,
+      "steps": 54,
+      "fmax_final": 0.009450177588422528,
+      "error": null
+     },
+     "sevennet_omat": {
+      "d_A": 2.4507176674229365,
+      "d_minus_exp_A": -0.014455700220286083,
+      "converged": true,
+      "steps": 63,
+      "fmax_final": 0.00861754442376548,
+      "error": null
+     }
+    },
+    "pairwise_A": {
+     "mace_mp_minus_mace_omat": 0.013969140826168402,
+     "mace_mpa_minus_mace_omat": 0.014065800544339702,
+     "mace_mp_minus_mace_mpa": -9.665971817129915e-05
+    },
+    "abs_err_A": {
+     "mace_mp": 0.00031330318037881,
+     "mace_mpa": 0.00021664346220751085,
+     "mace_omat": 0.014282444006547212
+    },
+    "closest_to_experiment": "mace_mpa"
+   },
+   "2300536": {
+    "formula": "Eu2O3",
+    "sets": [
+     "S_exp"
+    ],
+    "labels": [
+     "S_exp|Ln2O3_C-type:Eu"
+    ],
+    "centre": "Eu",
+    "anion": [
+     "O"
+    ],
+    "n_pairs": 192,
+    "n_atoms": 80,
+    "n_centre": 32,
+    "cn_mean": 6.0,
+    "d_exp_A": 2.3469234532058394,
+    "models": {
+     "mace_mp": {
+      "d_A": 2.3681282988937546,
+      "d_minus_exp_A": 0.021204845687915252,
+      "converged": true,
+      "steps": 32,
+      "fmax_final": 0.00681241512304322,
+      "error": null
+     },
+     "mace_mpa": {
+      "d_A": 2.3663393804965813,
+      "d_minus_exp_A": 0.01941592729074193,
+      "converged": true,
+      "steps": 52,
+      "fmax_final": 0.009241841575060087,
+      "error": null
+     },
+     "mace_omat": {
+      "d_A": 2.35878623579641,
+      "d_minus_exp_A": 0.011862782590570387,
+      "converged": true,
+      "steps": 47,
+      "fmax_final": 0.009945201591735295,
+      "error": null
+     },
+     "eqv2_mp": {
+      "d_A": 2.3597303022262253,
+      "d_minus_exp_A": 0.012806849020385869,
+      "converged": true,
+      "steps": 28,
+      "fmax_final": 0.0051095056667921175,
+      "error": null
+     },
+     "eqv2_omat": {
+      "d_A": 2.3595316576905887,
+      "d_minus_exp_A": 0.012608204484749308,
+      "converged": true,
+      "steps": 51,
+      "fmax_final": 0.008567663692969253,
+      "error": null
+     },
+     "nequix_mp": {
+      "d_A": 2.3604732341647625,
+      "d_minus_exp_A": 0.013549780958923119,
+      "converged": true,
+      "steps": 59,
+      "fmax_final": 0.009814001083977248,
+      "error": null
+     },
+     "nequix_omat": {
+      "d_A": 2.3622655020360828,
+      "d_minus_exp_A": 0.015342048830243371,
+      "converged": true,
+      "steps": 48,
+      "fmax_final": 0.009700151201941603,
+      "error": null
+     },
+     "sevennet_l3i5": {
+      "d_A": 2.364123660292533,
+      "d_minus_exp_A": 0.017200207086693453,
+      "converged": true,
+      "steps": 63,
+      "fmax_final": 0.009427225645401917,
+      "error": null
+     },
+     "sevennet_omat": {
+      "d_A": 2.361271333060285,
+      "d_minus_exp_A": 0.014347879854445633,
+      "converged": true,
+      "steps": 52,
+      "fmax_final": 0.00901131834613137,
+      "error": null
+     }
+    },
+    "pairwise_A": {
+     "mace_mp_minus_mace_omat": 0.009342063097344866,
+     "mace_mpa_minus_mace_omat": 0.0075531447001715435,
+     "mace_mp_minus_mace_mpa": 0.0017889183971733225
+    },
+    "abs_err_A": {
+     "mace_mp": 0.021204845687915252,
+     "mace_mpa": 0.01941592729074193,
+     "mace_omat": 0.011862782590570387
+    },
+    "closest_to_experiment": "mace_omat"
+   }
+  },
+  "eu_potcar_convention": {
+   "MPtrj (MP, VASP PBE 52)": "Eu, POTCAR date 08Apr2002",
+   "sAlex (Alexandria PBE)": "Eu, POTCAR date 08Apr2002 (data/raw/alexandria_potcar_pbe.dat line 23)",
+   "OMat24 (VASP PBE 54)": "Eu, POTCAR date 23Dec2003",
+   "same_symbol_in_MP_and_OMat24": true,
+   "identical_POTCAR_file": false,
+   "listed_in_OMat24_Appendix_A_as_changed": true,
+   "valence_treatment": "Both datasets use the plain `Eu` symbol, not an integer-suffix variant (Eu_2, Eu_3). An earlier project note reads this as 4f in valence (a judgement); no project file gives the valence electron count of the POTCAR, so that reading is not verified from a POTCAR header.",
+   "sources": [
+    "OMat24 paper (arXiv 2410.12771), Appendix A: the POTCARs that differ between MP and OMat24",
+    "data/raw/alexandria_potcar_pbe.dat line 23"
+   ],
+   "statement": "Eu has the same VASP symbol (same valence treatment by name) in MP and OMat24 but a different POTCAR date, and Appendix A of the OMat24 paper lists it as changed. It is therefore a minor-change element, not an identical-POTCAR element; this differs from the wording 'same pseudopotential' if that implies an identical file."
+  }
+ },
+ "audit_chance_baseline": {
+  "label": "post hoc, descriptive, enters no verdict",
+  "source": "results/edits_initial/audit.json (unperturbed ranking) and the Appendix-A list (OMat24 paper, Appendix A; set parsed from scripts/edits_initial_audit.py APPENDIX_A)",
+  "N_elements_ranked": 88,
+  "appendix_A_elements_total": 28,
+  "appendix_A_elements_in_ranked_set": 28,
+  "appendix_A_elements_not_ranked": [],
+  "appendix_A_in_ranked_set": [
+   "Ag",
+   "As",
+   "Au",
+   "Ce",
+   "Cl",
+   "Co",
+   "Cr",
+   "Eu",
+   "Fe",
+   "Ga",
+   "Gd",
+   "Ge",
+   "Li",
+   "Mg",
+   "Mn",
+   "Mo",
+   "Na",
+   "P",
+   "Pd",
+   "Pt",
+   "Rh",
+   "Ru",
+   "S",
+   "Tc",
+   "W",
+   "Y",
+   "Yb",
+   "Zr"
+  ],
+  "null": "hypergeometric: the top n drawn without replacement from the N ranked elements, K of which are Appendix-A (an element-agnostic null; it ignores that the ranking is already corrected for MPtrj frame count)",
+  "top5": {
+   "expected": 1.5909090909090908,
+   "observed": 2,
+   "P_X_ge_observed": 0.5120631762218629,
+   "P_X_eq_observed": 0.3301828130829499,
+   "pmf": {
+    "0": 0.13941052107946772,
+    "1": 0.3485263026986693,
+    "2": 0.3301828130829499,
+    "3": 0.14801298517511546,
+    "4": 0.0313586832998126,
+    "5": 0.0025086946639850077
+   },
+   "elements": [
+    "Kr",
+    "Tc",
+    "Xe",
+    "Yb",
+    "Os"
+   ],
+   "appendix_A_members": [
+    "Tc",
+    "Yb"
+   ]
+  },
+  "top15": {
+   "expected": 4.7727272727272725,
+   "observed": 5,
+   "P_X_ge_observed": 0.5558601829111901,
+   "P_X_eq_observed": 0.23351628345862338,
+   "pmf": {
+    "0": 0.001676403100158534,
+    "1": 0.015306289175360527,
+    "2": 0.061550822428577436,
+    "3": 0.14447345820041094,
+    "4": 0.22113284418430243,
+    "5": 0.23351628345862338,
+    "6": 0.17551877514863848,
+    "7": 0.09547449856986379,
+    "8": 0.03782951830126679,
+    "9": 0.010897392103245576,
+    "10": 0.002258732181399992,
+    "11": 0.00033000957195779106,
+    "12": 3.280796914200262e-05,
+    "13": 2.0885709798622356e-06,
+    "14": 7.585608885698193e-08,
+    "15": 1.179983604441941e-09
+   },
+   "elements": [
+    "Kr",
+    "Tc",
+    "Xe",
+    "Yb",
+    "Os",
+    "He",
+    "Re",
+    "Np",
+    "Pu",
+    "Mo",
+    "Ru",
+    "Ac",
+    "Be",
+    "Lu",
+    "W"
+   ],
+   "appendix_A_members": [
+    "Tc",
+    "Yb",
+    "Mo",
+    "Ru",
+    "W"
+   ]
+  },
+  "top5_table": [
+   {
+    "primary_rank": 1,
+    "element": "Kr",
+    "in_appendix_A": false,
+    "mptrj_frames_containing_element": 193,
+    "S_probe_frames_containing_element": 30,
+    "S_probe_atoms": 164,
+    "D_el_meV_A": 934.5832218182192,
+    "log_D_residual": 4.357522256652709
+   },
+   {
+    "primary_rank": 2,
+    "element": "Tc",
+    "in_appendix_A": true,
+    "mptrj_frames_containing_element": 5805,
+    "S_probe_frames_containing_element": 36,
+    "S_probe_atoms": 112,
+    "D_el_meV_A": 631.1254878336035,
+    "log_D_residual": 2.228278995083363
+   },
+   {
+    "primary_rank": 3,
+    "element": "Xe",
+    "in_appendix_A": false,
+    "mptrj_frames_containing_element": 2100,
+    "S_probe_frames_containing_element": 30,
+    "S_probe_atoms": 167,
+    "D_el_meV_A": 353.32689906952237,
+    "log_D_residual": 2.166941139304993
+   },
+   {
+    "primary_rank": 4,
+    "element": "Yb",
+    "in_appendix_A": true,
+    "mptrj_frames_containing_element": 21528,
+    "S_probe_frames_containing_element": 50,
+    "S_probe_atoms": 229,
+    "D_el_meV_A": 810.7571090140943,
+    "log_D_residual": 1.810042927176647
+   },
+   {
+    "primary_rank": 5,
+    "element": "Os",
+    "in_appendix_A": false,
+    "mptrj_frames_containing_element": 10340,
+    "S_probe_frames_containing_element": 44,
+    "S_probe_atoms": 198,
+    "D_el_meV_A": 545.9547627473534,
+    "log_D_residual": 1.788765647919057
+   }
+  ],
+  "S_probe_n_frames": 2623,
+  "frame_count_note": "mptrj_frames_containing_element = frames_per_element of data/processed/selections/mptrj_element_counts.json (the regression covariate); S_probe_frames_containing_element = frames of S_probe with at least one atom of the element"
+ },
+ "collateral_by_anion": {
+  "label": "post hoc, descriptive, enters no verdict",
+  "rule": {
+   "description": "The frame composition (all atoms of the frame) is classed by the first rule that matches, in this order; the class is the anion family by element presence only (no oxidation-state analysis), so an antimonide such as NiSbYb is a 'pnictide' and a hydroxide is an 'oxide'. No match gives 'intermetallic/other'.",
+   "order": [
+    {
+     "class": "fluoride",
+     "any_of": [
+      "F"
+     ]
+    },
+    {
+     "class": "oxide",
+     "any_of": [
+      "O"
+     ]
+    },
+    {
+     "class": "chloride/bromide/iodide",
+     "any_of": [
+      "Cl",
+      "Br",
+      "I"
+     ]
+    },
+    {
+     "class": "sulfide/selenide/telluride",
+     "any_of": [
+      "S",
+      "Se",
+      "Te"
+     ]
+    },
+    {
+     "class": "pnictide",
+     "any_of": [
+      "N",
+      "P",
+      "As",
+      "Sb",
+      "Bi"
+     ]
+    },
+    {
+     "class": "hydride",
+     "any_of": [
+      "H"
+     ]
+    },
+    {
+     "class": "intermetallic/other",
+     "any_of": "none of the above"
+    }
+   ]
+  },
+  "atom_selection": "non-Yb atoms (Z != 70) of all frames, as in scripts/edits_initial_analyse.py collateral(); every frame of both sets contains Yb",
+  "baseline": "E_E0 (identical forces to M_MP; scripts/edits_initial_analyse.py line 218)",
+  "rmse": "sqrt(mean over force components of the non-Yb atoms of the class) in meV/A; rise = edit - E_E0",
+  "sets": {
+   "S_edit_test": {
+    "n_frames": 649,
+    "n_non_Yb_atoms": 7903,
+    "max_abs_force_diff_M_MP_vs_E_E0_eV_A": 8.304468224196171e-14,
+    "classes": {
+     "fluoride": {
+      "n_frames": 9,
+      "n_non_Yb_atoms": 180,
+      "E_E0": {
+       "F_rmse_nonYb_meV_A": 1395.2483496715115,
+       "sse_eV2_A2": 1051.2276969209815,
+       "rise_meV_A": 0.0,
+       "delta_sse_vs_E_E0_eV2_A2": 0.0
+      },
+      "E_emb": {
+       "F_rmse_nonYb_meV_A": 968.5399386998614,
+       "sse_eV2_A2": 506.5575909426349,
+       "rise_meV_A": -426.7084109716501,
+       "delta_sse_vs_E_E0_eV2_A2": -544.6701059783467,
+       "share_of_net_sse_change": -0.48123717305815183
+      },
+      "E_elem": {
+       "F_rmse_nonYb_meV_A": 858.9733888775245,
+       "sse_eV2_A2": 398.431052711859,
+       "rise_meV_A": -536.274960793987,
+       "delta_sse_vs_E_E0_eV2_A2": -652.7966442091225,
+       "share_of_net_sse_change": 0.02387974661961043
+      },
+      "E_emb_F": {
+       "F_rmse_nonYb_meV_A": 963.2881897976754,
+       "sse_eV2_A2": 501.07903376598847,
+       "rise_meV_A": -431.9601598738361,
+       "delta_sse_vs_E_E0_eV2_A2": -550.1486631549931,
+       "share_of_net_sse_change": -0.5200894326160113
+      },
+      "E_ref": {
+       "F_rmse_nonYb_meV_A": 706.8220731944044,
+       "sse_eV2_A2": 269.78261930361145,
+       "rise_meV_A": -688.4262764771071,
+       "delta_sse_vs_E_E0_eV2_A2": -781.4450776173701,
+       "share_of_net_sse_change": 0.0081946574905412
+      }
+     },
+     "oxide": {
+      "n_frames": 164,
+      "n_non_Yb_atoms": 3084,
+      "E_E0": {
+       "F_rmse_nonYb_meV_A": 1488.7911975458917,
+       "sse_eV2_A2": 20507.05087494348,
+       "rise_meV_A": 0.0,
+       "delta_sse_vs_E_E0_eV2_A2": 0.0
+      },
+      "E_emb": {
+       "F_rmse_nonYb_meV_A": 1450.5807886466293,
+       "sse_eV2_A2": 19467.916144862542,
+       "rise_meV_A": -38.21040889926235,
+       "delta_sse_vs_E_E0_eV2_A2": -1039.1347300809393,
+       "share_of_net_sse_change": -0.9181158547933548
+      },
+      "E_elem": {
+       "F_rmse_nonYb_meV_A": 1356.7935327271782,
+       "sse_eV2_A2": 17031.902164046143,
+       "rise_meV_A": -131.99766481871347,
+       "delta_sse_vs_E_E0_eV2_A2": -3475.148710897338,
+       "share_of_net_sse_change": 0.12712331078575503
+      },
+      "E_emb_F": {
+       "F_rmse_nonYb_meV_A": 1456.8123801312756,
+       "sse_eV2_A2": 19635.540980481517,
+       "rise_meV_A": -31.97881741461606,
+       "delta_sse_vs_E_E0_eV2_A2": -871.509894461964,
+       "share_of_net_sse_change": -0.823892007535907
+      },
+      "E_ref": {
+       "F_rmse_nonYb_meV_A": 598.7487666211188,
+       "sse_eV2_A2": 3316.8427913264372,
+       "rise_meV_A": -890.0424309247729,
+       "delta_sse_vs_E_E0_eV2_A2": -17190.208083617043,
+       "share_of_net_sse_change": 0.18026585805093448
+      }
+     },
+     "chloride/bromide/iodide": {
+      "n_frames": 15,
+      "n_non_Yb_atoms": 240,
+      "E_E0": {
+       "F_rmse_nonYb_meV_A": 339.97629058427725,
+       "sse_eV2_A2": 83.22039227480035,
+       "rise_meV_A": 0.0,
+       "delta_sse_vs_E_E0_eV2_A2": 0.0
+      },
+      "E_emb": {
+       "F_rmse_nonYb_meV_A": 309.95269660302796,
+       "sse_eV2_A2": 69.17088537467185,
+       "rise_meV_A": -30.02359398124929,
+       "delta_sse_vs_E_E0_eV2_A2": -14.049506900128492,
+       "share_of_net_sse_change": -0.012413284498759737
+      },
+      "E_elem": {
+       "F_rmse_nonYb_meV_A": 228.12643270116976,
+       "sse_eV2_A2": 37.47000189381216,
+       "rise_meV_A": -111.84985788310749,
+       "delta_sse_vs_E_E0_eV2_A2": -45.750390380988186,
+       "share_of_net_sse_change": 0.0016735804936158292
+      },
+      "E_emb_F": {
+       "F_rmse_nonYb_meV_A": 310.3693753455086,
+       "sse_eV2_A2": 69.35698738970007,
+       "rise_meV_A": -29.606915238768636,
+       "delta_sse_vs_E_E0_eV2_A2": -13.86340488510028,
+       "share_of_net_sse_change": -0.013105930930502897
+      },
+      "E_ref": {
+       "F_rmse_nonYb_meV_A": 169.65742107940756,
+       "sse_eV2_A2": 20.72422117966709,
+       "rise_meV_A": -170.3188695048697,
+       "delta_sse_vs_E_E0_eV2_A2": -62.496171095133256,
+       "share_of_net_sse_change": 0.0006553687920798983
+      }
+     },
+     "sulfide/selenide/telluride": {
+      "n_frames": 69,
+      "n_non_Yb_atoms": 1298,
+      "E_E0": {
+       "F_rmse_nonYb_meV_A": 626.61093479615,
+       "sse_eV2_A2": 1528.945080482173,
+       "rise_meV_A": 0.0,
+       "delta_sse_vs_E_E0_eV2_A2": 0.0
+      },
+      "E_emb": {
+       "F_rmse_nonYb_meV_A": 543.775859420251,
+       "sse_eV2_A2": 1151.4253695123775,
+       "rise_meV_A": -82.83507537589901,
+       "delta_sse_vs_E_E0_eV2_A2": -377.51971096979537,
+       "share_of_net_sse_change": -0.33355331325647863
+      },
+      "E_elem": {
+       "F_rmse_nonYb_meV_A": 415.9462474669873,
+       "sse_eV2_A2": 673.7059273645948,
+       "rise_meV_A": -210.6646873291627,
+       "delta_sse_vs_E_E0_eV2_A2": -855.2391531175781,
+       "share_of_net_sse_change": 0.03128523171310226
+      },
+      "E_emb_F": {
+       "F_rmse_nonYb_meV_A": 550.7136735007468,
+       "sse_eV2_A2": 1180.993932403596,
+       "rise_meV_A": -75.89726129540315,
+       "delta_sse_vs_E_E0_eV2_A2": -347.9511480785768,
+       "share_of_net_sse_change": -0.3289396617715553
+      },
+      "E_ref": {
+       "F_rmse_nonYb_meV_A": 296.82041782331316,
+       "sse_eV2_A2": 343.07059154092326,
+       "rise_meV_A": -329.7905169728368,
+       "delta_sse_vs_E_E0_eV2_A2": -1185.8744889412496,
+       "share_of_net_sse_change": 0.012435723945275666
+      }
+     },
+     "pnictide": {
+      "n_frames": 86,
+      "n_non_Yb_atoms": 727,
+      "E_E0": {
+       "F_rmse_nonYb_meV_A": 1064.6241592448769,
+       "sse_eV2_A2": 2471.9990535767847,
+       "rise_meV_A": 0.0,
+       "delta_sse_vs_E_E0_eV2_A2": 0.0
+      },
+      "E_emb": {
+       "F_rmse_nonYb_meV_A": 1024.2015347310817,
+       "sse_eV2_A2": 2287.844537348942,
+       "rise_meV_A": -40.4226245137952,
+       "delta_sse_vs_E_E0_eV2_A2": -184.15451622784258,
+       "share_of_net_sse_change": -0.16270766069710033
+      },
+      "E_elem": {
+       "F_rmse_nonYb_meV_A": 1017.1921307895985,
+       "sse_eV2_A2": 2256.6367112807593,
+       "rise_meV_A": -47.43202845527833,
+       "delta_sse_vs_E_E0_eV2_A2": -215.36234229602542,
+       "share_of_net_sse_change": 0.007878101413443247
+      },
+      "E_emb_F": {
+       "F_rmse_nonYb_meV_A": 1024.5666206176838,
+       "sse_eV2_A2": 2289.475873743075,
+       "rise_meV_A": -40.057538627193026,
+       "delta_sse_vs_E_E0_eV2_A2": -182.5231798337095,
+       "share_of_net_sse_change": -0.1725504093649684
+      },
+      "E_ref": {
+       "F_rmse_nonYb_meV_A": 723.167065101917,
+       "sse_eV2_A2": 1140.5988874289505,
+       "rise_meV_A": -341.4570941429598,
+       "delta_sse_vs_E_E0_eV2_A2": -1331.4001661478342,
+       "share_of_net_sse_change": 0.013961785232171295
+      }
+     },
+     "hydride": {
+      "n_frames": 19,
+      "n_non_Yb_atoms": 304,
+      "E_E0": {
+       "F_rmse_nonYb_meV_A": 565.0700565886933,
+       "sse_eV2_A2": 291.20540199407196,
+       "rise_meV_A": 0.0,
+       "delta_sse_vs_E_E0_eV2_A2": 0.0
+      },
+      "E_emb": {
+       "F_rmse_nonYb_meV_A": 513.5815506756593,
+       "sse_eV2_A2": 240.55460038530623,
+       "rise_meV_A": -51.48850591303403,
+       "delta_sse_vs_E_E0_eV2_A2": -50.65080160876573,
+       "share_of_net_sse_change": -0.04475194858647289
+      },
+      "E_elem": {
+       "F_rmse_nonYb_meV_A": 486.1004254804775,
+       "sse_eV2_A2": 215.49978477089877,
+       "rise_meV_A": -78.96963110821582,
+       "delta_sse_vs_E_E0_eV2_A2": -75.70561722317319,
+       "share_of_net_sse_change": 0.0027693631286368177
+      },
+      "E_emb_F": {
+       "F_rmse_nonYb_meV_A": 517.6506157508071,
+       "sse_eV2_A2": 244.38148990831698,
+       "rise_meV_A": -47.419440837886214,
+       "delta_sse_vs_E_E0_eV2_A2": -46.82391208575498,
+       "share_of_net_sse_change": -0.044265529484130456
+      },
+      "E_ref": {
+       "F_rmse_nonYb_meV_A": 414.71656264666353,
+       "sse_eV2_A2": 156.85472252811917,
+       "rise_meV_A": -150.3534939420298,
+       "delta_sse_vs_E_E0_eV2_A2": -134.3506794659528,
+       "share_of_net_sse_change": 0.0014088741913914102
+      }
+     },
+     "intermetallic/other": {
+      "n_frames": 287,
+      "n_non_Yb_atoms": 2070,
+      "E_E0": {
+       "F_rmse_nonYb_meV_A": 3831.8261219621354,
+       "sse_eV2_A2": 91180.75577378806,
+       "rise_meV_A": 0.0,
+       "delta_sse_vs_E_E0_eV2_A2": 0.0
+      },
+      "E_emb": {
+       "F_rmse_nonYb_meV_A": 3901.416963587014,
+       "sse_eV2_A2": 94522.74735057764,
+       "rise_meV_A": 69.59084162487852,
+       "delta_sse_vs_E_E0_eV2_A2": 3341.9915767895873,
+       "share_of_net_sse_change": 2.952779234890328
+      },
+      "E_elem": {
+       "F_rmse_nonYb_meV_A": 3337.290541962146,
+       "sse_eV2_A2": 69163.92568272867,
+       "rise_meV_A": -494.5355799999893,
+       "delta_sse_vs_E_E0_eV2_A2": -22016.830091059383,
+       "share_of_net_sse_change": 0.805390665845836
+      },
+      "E_emb_F": {
+       "F_rmse_nonYb_meV_A": 3895.812447927173,
+       "sse_eV2_A2": 94251.37224872498,
+       "rise_meV_A": 63.986325965037395,
+       "delta_sse_vs_E_E0_eV2_A2": 3070.61647493692,
+       "share_of_net_sse_change": 2.9028429717030844
+      },
+      "E_ref": {
+       "F_rmse_nonYb_meV_A": 1630.3393917577303,
+       "sse_eV2_A2": 16506.220565688356,
+       "rise_meV_A": -2201.486730204405,
+       "delta_sse_vs_E_E0_eV2_A2": -74674.5352080997,
+       "share_of_net_sse_change": 0.7830777322976059
+      }
+     }
+    },
+    "reproduction_of_all_frame_numbers": {
+     "tolerance_meV_A": 1e-06,
+     "per_model": {
+      "E_E0": {
+       "pooled_F_rmse_nonYb_meV_A": 2222.5346397698795,
+       "analysis_json_F_rmse_nonYb_meV_A": 2222.5346397698795,
+       "pooled_rise_meV_A": 0.0,
+       "analysis_json_rise_meV_A": 0.0,
+       "abs_diff_rmse": 0.0,
+       "abs_diff_rise": 0.0
+      },
+      "E_emb": {
+       "pooled_F_rmse_nonYb_meV_A": 2233.2482813142014,
+       "analysis_json_F_rmse_nonYb_meV_A": 2233.2482813142014,
+       "pooled_rise_meV_A": 10.713641544321945,
+       "analysis_json_rise_meV_A": 10.713641544321945,
+       "abs_diff_rmse": 0.0,
+       "abs_diff_rise": 0.0
+      },
+      "E_elem": {
+       "pooled_F_rmse_nonYb_meV_A": 1945.9304231460505,
+       "analysis_json_F_rmse_nonYb_meV_A": 1945.9304231460505,
+       "pooled_rise_meV_A": -276.60421662382896,
+       "analysis_json_rise_meV_A": -276.60421662382896,
+       "abs_diff_rmse": 0.0,
+       "abs_diff_rise": 0.0
+      },
+      "E_emb_F": {
+       "pooled_F_rmse_nonYb_meV_A": 2232.5492237294784,
+       "analysis_json_F_rmse_nonYb_meV_A": 2232.5492237294784,
+       "pooled_rise_meV_A": 10.014583959598895,
+       "analysis_json_rise_meV_A": 10.014583959598895,
+       "abs_diff_rmse": 0.0,
+       "abs_diff_rise": 0.0
+      },
+      "E_ref": {
+       "pooled_F_rmse_nonYb_meV_A": 957.8861327466236,
+       "analysis_json_F_rmse_nonYb_meV_A": 957.8861327466236,
+       "pooled_rise_meV_A": -1264.648507023256,
+       "analysis_json_rise_meV_A": -1264.648507023256,
+       "abs_diff_rmse": 0.0,
+       "abs_diff_rise": 0.0
+      }
+     },
+     "n_non_Yb_atoms_sum_over_classes": 7903,
+     "n_non_Yb_atoms_analysis_json": 7903,
+     "max_abs_diff_meV_A": 0.0,
+     "reproduced": true
+    }
+   },
+   "S_val": {
+    "n_frames": 246,
+    "n_non_Yb_atoms": 4736,
+    "max_abs_force_diff_M_MP_vs_E_E0_eV_A": 2.842170943040401e-14,
+    "classes": {
+     "fluoride": {
+      "n_frames": 15,
+      "n_non_Yb_atoms": 964,
+      "E_E0": {
+       "F_rmse_nonYb_meV_A": 861.5194826755018,
+       "sse_eV2_A2": 2146.48814863321,
+       "rise_meV_A": 0.0,
+       "delta_sse_vs_E_E0_eV2_A2": 0.0
+      },
+      "E_emb": {
+       "F_rmse_nonYb_meV_A": 386.75484040007063,
+       "sse_eV2_A2": 432.5833546087809,
+       "rise_meV_A": -474.76464227543113,
+       "delta_sse_vs_E_E0_eV2_A2": -1713.9047940244293,
+       "share_of_net_sse_change": 0.49126126742960113
+      },
+      "E_elem": {
+       "F_rmse_nonYb_meV_A": 370.59007567308277,
+       "sse_eV2_A2": 397.17861610990656,
+       "rise_meV_A": -490.929407002419,
+       "delta_sse_vs_E_E0_eV2_A2": -1749.3095325233035,
+       "share_of_net_sse_change": 0.4153696495158393
+      },
+      "E_emb_F": {
+       "F_rmse_nonYb_meV_A": 385.07072282343944,
+       "sse_eV2_A2": 428.82420287711574,
+       "rise_meV_A": -476.4487598520623,
+       "delta_sse_vs_E_E0_eV2_A2": -1717.6639457560943,
+       "share_of_net_sse_change": 0.4936264412152986
+      },
+      "E_ref": {
+       "F_rmse_nonYb_meV_A": 312.2824397299708,
+       "sse_eV2_A2": 282.0287716974287,
+       "rise_meV_A": -549.2370429455309,
+       "delta_sse_vs_E_E0_eV2_A2": -1864.4593769357814,
+       "share_of_net_sse_change": 0.3010789957278345
+      }
+     },
+     "oxide": {
+      "n_frames": 58,
+      "n_non_Yb_atoms": 1192,
+      "E_E0": {
+       "F_rmse_nonYb_meV_A": 908.5304327274514,
+       "sse_eV2_A2": 2951.728908758342,
+       "rise_meV_A": 0.0,
+       "delta_sse_vs_E_E0_eV2_A2": 0.0
+      },
+      "E_emb": {
+       "F_rmse_nonYb_meV_A": 634.9082989548701,
+       "sse_eV2_A2": 1441.516167940398,
+       "rise_meV_A": -273.62213377258126,
+       "delta_sse_vs_E_E0_eV2_A2": -1510.2127408179442,
+       "share_of_net_sse_change": 0.4328764513228733
+      },
+      "E_elem": {
+       "F_rmse_nonYb_meV_A": 648.9411454301231,
+       "sse_eV2_A2": 1505.9416061902048,
+       "rise_meV_A": -259.58928729732827,
+       "delta_sse_vs_E_E0_eV2_A2": -1445.7873025681374,
+       "share_of_net_sse_change": 0.3432989725242796
+      },
+      "E_emb_F": {
+       "F_rmse_nonYb_meV_A": 636.4692078616654,
+       "sse_eV2_A2": 1448.6127559404556,
+       "rise_meV_A": -272.061224865786,
+       "delta_sse_vs_E_E0_eV2_A2": -1503.1161528178866,
+       "share_of_net_sse_change": 0.43196917480975294
+      },
+      "E_ref": {
+       "F_rmse_nonYb_meV_A": 441.7705445893693,
+       "sse_eV2_A2": 697.8965015028338,
+       "rise_meV_A": -466.7598881380821,
+       "delta_sse_vs_E_E0_eV2_A2": -2253.8324072555083,
+       "share_of_net_sse_change": 0.3639562256543114
+      }
+     },
+     "chloride/bromide/iodide": {
+      "n_frames": 3,
+      "n_non_Yb_atoms": 92,
+      "E_E0": {
+       "F_rmse_nonYb_meV_A": 894.0179538432665,
+       "sse_eV2_A2": 220.59799609517182,
+       "rise_meV_A": 0.0,
+       "delta_sse_vs_E_E0_eV2_A2": 0.0
+      },
+      "E_emb": {
+       "F_rmse_nonYb_meV_A": 804.9398367783455,
+       "sse_eV2_A2": 178.82816686983884,
+       "rise_meV_A": -89.078117064921,
+       "delta_sse_vs_E_E0_eV2_A2": -41.769829225332984,
+       "share_of_net_sse_change": 0.011972601580378444
+      },
+      "E_elem": {
+       "F_rmse_nonYb_meV_A": 758.439888686413,
+       "sse_eV2_A2": 158.76377387118177,
+       "rise_meV_A": -135.57806515685343,
+       "delta_sse_vs_E_E0_eV2_A2": -61.834222223990054,
+       "share_of_net_sse_change": 0.0146823982467043
+      },
+      "E_emb_F": {
+       "F_rmse_nonYb_meV_A": 804.3195170741488,
+       "sse_eV2_A2": 178.5526484108042,
+       "rise_meV_A": -89.69843676911762,
+       "delta_sse_vs_E_E0_eV2_A2": -42.04534768436761,
+       "share_of_net_sse_change": 0.012083094250405496
+      },
+      "E_ref": {
+       "F_rmse_nonYb_meV_A": 442.10531097420477,
+       "sse_eV2_A2": 53.946161253681126,
+       "rise_meV_A": -451.9126428690617,
+       "delta_sse_vs_E_E0_eV2_A2": -166.6518348414907,
+       "share_of_net_sse_change": 0.026911483130696915
+      }
+     },
+     "sulfide/selenide/telluride": {
+      "n_frames": 42,
+      "n_non_Yb_atoms": 610,
+      "E_E0": {
+       "F_rmse_nonYb_meV_A": 663.1998789585425,
+       "sse_eV2_A2": 804.8963653946446,
+       "rise_meV_A": 0.0,
+       "delta_sse_vs_E_E0_eV2_A2": 0.0
+      },
+      "E_emb": {
+       "F_rmse_nonYb_meV_A": 487.1643657714573,
+       "sse_eV2_A2": 434.31228827783644,
+       "rise_meV_A": -176.0355131870852,
+       "delta_sse_vs_E_E0_eV2_A2": -370.58407711680815,
+       "share_of_net_sse_change": 0.10622153812065088
+      },
+      "E_elem": {
+       "F_rmse_nonYb_meV_A": 414.23412947762233,
+       "sse_eV2_A2": 314.00954266407297,
+       "rise_meV_A": -248.96574948092018,
+       "delta_sse_vs_E_E0_eV2_A2": -490.8868227305716,
+       "share_of_net_sse_change": 0.11655998193494393
+      },
+      "E_emb_F": {
+       "F_rmse_nonYb_meV_A": 486.5858941820072,
+       "sse_eV2_A2": 433.2814733229334,
+       "rise_meV_A": -176.6139847765353,
+       "delta_sse_vs_E_E0_eV2_A2": -371.6148920717112,
+       "share_of_net_sse_change": 0.10679559126172294
+      },
+      "E_ref": {
+       "F_rmse_nonYb_meV_A": 330.7858754091914,
+       "sse_eV2_A2": 200.23731052751197,
+       "rise_meV_A": -332.4140035493511,
+       "delta_sse_vs_E_E0_eV2_A2": -604.6590548671327,
+       "share_of_net_sse_change": 0.09764232101229006
+      }
+     },
+     "pnictide": {
+      "n_frames": 16,
+      "n_non_Yb_atoms": 235,
+      "E_E0": {
+       "F_rmse_nonYb_meV_A": 904.8386616709745,
+       "sse_eV2_A2": 577.2067675764367,
+       "rise_meV_A": 0.0,
+       "delta_sse_vs_E_E0_eV2_A2": 0.0
+      },
+      "E_emb": {
+       "F_rmse_nonYb_meV_A": 675.3487237051083,
+       "sse_eV2_A2": 321.5476085201338,
+       "rise_meV_A": -229.48993796586615,
+       "delta_sse_vs_E_E0_eV2_A2": -255.65915905630294,
+       "share_of_net_sse_change": 0.07328029126581415
+      },
+      "E_elem": {
+       "F_rmse_nonYb_meV_A": 894.1817415945521,
+       "sse_eV2_A2": 563.6904958357517,
+       "rise_meV_A": -10.656920076422352,
+       "delta_sse_vs_E_E0_eV2_A2": -13.516271740685056,
+       "share_of_net_sse_change": 0.0032094085988263513
+      },
+      "E_emb_F": {
+       "F_rmse_nonYb_meV_A": 673.1582877604802,
+       "sse_eV2_A2": 319.4651666683382,
+       "rise_meV_A": -231.68037391049427,
+       "delta_sse_vs_E_E0_eV2_A2": -257.7416009080985,
+       "share_of_net_sse_change": 0.07407040796527532
+      },
+      "E_ref": {
+       "F_rmse_nonYb_meV_A": 600.2307995106194,
+       "sse_eV2_A2": 253.99529394021596,
+       "rise_meV_A": -304.6078621603551,
+       "delta_sse_vs_E_E0_eV2_A2": -323.2114736362208,
+       "share_of_net_sse_change": 0.052193245449004264
+      }
+     },
+     "hydride": {
+      "n_frames": 0,
+      "n_non_Yb_atoms": 0,
+      "note": "no frames or no non-Yb atoms in this class"
+     },
+     "intermetallic/other": {
+      "n_frames": 112,
+      "n_non_Yb_atoms": 1643,
+      "E_E0": {
+       "F_rmse_nonYb_meV_A": 566.8738482624428,
+       "sse_eV2_A2": 1583.9142360704404,
+       "rise_meV_A": 0.0,
+       "delta_sse_vs_E_E0_eV2_A2": 0.0
+      },
+      "E_emb": {
+       "F_rmse_nonYb_meV_A": 634.962315792356,
+       "sse_eV2_A2": 1987.2601352661338,
+       "rise_meV_A": 68.08846752991315,
+       "delta_sse_vs_E_E0_eV2_A2": 403.3458991956934,
+       "share_of_net_sse_change": -0.11561214971931758
+      },
+      "E_elem": {
+       "F_rmse_nonYb_meV_A": 479.6097874636015,
+       "sse_eV2_A2": 1133.7959272300125,
+       "rise_meV_A": -87.26406079884134,
+       "delta_sse_vs_E_E0_eV2_A2": -450.11830884042797,
+       "share_of_net_sse_change": 0.10687958917940682
+      },
+      "E_emb_F": {
+       "F_rmse_nonYb_meV_A": 636.4227770017453,
+       "sse_eV2_A2": 1996.4123449059168,
+       "rise_meV_A": 69.54892873930248,
+       "delta_sse_vs_E_E0_eV2_A2": 412.4981088354764,
+       "share_of_net_sse_change": -0.11854470950245517
+      },
+      "E_ref": {
+       "F_rmse_nonYb_meV_A": 350.09675931772347,
+       "sse_eV2_A2": 604.1363948210412,
+       "rise_meV_A": -216.77708894471937,
+       "delta_sse_vs_E_E0_eV2_A2": -979.7778412493992,
+       "share_of_net_sse_change": 0.15821772902586295
+      }
+     }
+    },
+    "reproduction_of_all_frame_numbers": {
+     "tolerance_meV_A": 1e-06,
+     "per_model": {
+      "E_E0": {
+       "pooled_F_rmse_nonYb_meV_A": 763.6166512715109,
+       "analysis_json_F_rmse_nonYb_meV_A": 763.616651271511,
+       "pooled_rise_meV_A": 0.0,
+       "analysis_json_rise_meV_A": 0.0,
+       "abs_diff_rmse": 1.1368683772161603e-13,
+       "abs_diff_rise": 0.0
+      },
+      "E_emb": {
+       "pooled_F_rmse_nonYb_meV_A": 580.9988511880758,
+       "analysis_json_F_rmse_nonYb_meV_A": 580.9988511880758,
+       "pooled_rise_meV_A": -182.6178000834351,
+       "analysis_json_rise_meV_A": -182.6178000834352,
+       "abs_diff_rmse": 0.0,
+       "abs_diff_rise": 1.1368683772161603e-13
+      },
+      "E_elem": {
+       "pooled_F_rmse_nonYb_meV_A": 535.4402158933985,
+       "analysis_json_F_rmse_nonYb_meV_A": 535.4402158933985,
+       "pooled_rise_meV_A": -228.1764353781124,
+       "analysis_json_rise_meV_A": -228.1764353781125,
+       "abs_diff_rmse": 0.0,
+       "abs_diff_rise": 1.1368683772161603e-13
+      },
+      "E_emb_F": {
+       "pooled_F_rmse_nonYb_meV_A": 581.5498350050691,
+       "analysis_json_F_rmse_nonYb_meV_A": 581.5498350050691,
+       "pooled_rise_meV_A": -182.06681626644183,
+       "analysis_json_rise_meV_A": -182.06681626644195,
+       "abs_diff_rmse": 0.0,
+       "abs_diff_rise": 1.1368683772161603e-13
+      },
+      "E_ref": {
+       "pooled_F_rmse_nonYb_meV_A": 383.74198807394714,
+       "analysis_json_F_rmse_nonYb_meV_A": 383.7419880739472,
+       "pooled_rise_meV_A": -379.8746631975638,
+       "analysis_json_rise_meV_A": -379.87466319756385,
+       "abs_diff_rmse": 5.684341886080802e-14,
+       "abs_diff_rise": 5.684341886080802e-14
+      }
+     },
+     "n_non_Yb_atoms_sum_over_classes": 4736,
+     "n_non_Yb_atoms_analysis_json": 4736,
+     "max_abs_diff_meV_A": 1.1368683772161603e-13,
+     "reproduced": true
+    }
+   }
+  }
+ },
+ "h2_force_filtered": {
+  "label": "post hoc, descriptive, enters no verdict",
+  "source": "frames and DFT forces: results/edits_initial/sp/labels/S_edit_test.npz; energies: results/fingerprint/h2/energies.csv (cached M_MP and M_OMAT single points of results/fingerprint/h2); fit: scripts/fingerprint_h2_residual.fit_rms (unchanged)",
+  "cut_rule": "a frame (and its Yb->Lu copy) is kept if the largest absolute component of its DFT force over all atoms is <= the cut; the copy carries the label of its original frame (the Lu copies have no DFT forces)",
+  "full_set_reproduction": {
+   "rms_yb_meV_atom": 213.68617681603538,
+   "rms_lu_meV_atom": 154.52159613046317,
+   "ratio": 1.3828887493216115,
+   "frozen_h2_json": {
+    "rms_yb_meV_atom": 213.68617681603538,
+    "rms_lu_meV_atom": 154.52159613046317,
+    "ratio": 1.3828887493216115
+   },
+   "max_abs_diff": 0.0,
+   "reproduced_1e-9": true
+  },
+  "n_frames_full": 649,
+  "n_parents_full": 59,
+  "max_force_component_eV_A": {
+   "min": 0.03523404,
+   "median": 2.70340037,
+   "max": 219.46714945
+  },
+  "cuts": {
+   "none": {
+    "cut_eV_A": null,
+    "n_frames_kept": 649,
+    "n_frames_removed": 0,
+    "n_parents_kept": 59,
+    "n_rows_kept": 1298,
+    "refit_on_kept_frames": {
+     "rms_yb_meV_atom": 213.68617681603538,
+     "rms_lu_meV_atom": 154.52159613046317,
+     "ratio": 1.3828887493216115,
+     "ratio_below_1.5": true
+    },
+    "constants_of_full_fit_kept_frames_only": {
+     "rms_yb_meV_atom": 213.68617681603538,
+     "rms_lu_meV_atom": 154.52159613046317,
+     "ratio": 1.3828887493216115
+    }
+   },
+   "cut_50_eV_A": {
+    "cut_eV_A": 50.0,
+    "n_frames_kept": 636,
+    "n_frames_removed": 13,
+    "n_parents_kept": 58,
+    "n_rows_kept": 1272,
+    "refit_on_kept_frames": {
+     "rms_yb_meV_atom": 214.8353534879279,
+     "rms_lu_meV_atom": 155.7443762411039,
+     "ratio": 1.3794100221978274,
+     "ratio_below_1.5": true
+    },
+    "constants_of_full_fit_kept_frames_only": {
+     "rms_yb_meV_atom": 215.39470423750564,
+     "rms_lu_meV_atom": 155.07900044733378,
+     "ratio": 1.3889353401568745
+    },
+    "removed_frames_with_full_fit_constants": {
+     "rms_yb_meV_atom": 98.9770078495432,
+     "rms_lu_meV_atom": 124.23419719065873,
+     "ratio": 0.7966969649881985
+    }
+   },
+   "cut_20_eV_A": {
+    "cut_eV_A": 20.0,
+    "n_frames_kept": 561,
+    "n_frames_removed": 88,
+    "n_parents_kept": 54,
+    "n_rows_kept": 1122,
+    "refit_on_kept_frames": {
+     "rms_yb_meV_atom": 220.9349765022383,
+     "rms_lu_meV_atom": 158.8955317633897,
+     "ratio": 1.390441720105957,
+     "ratio_below_1.5": true
+    },
+    "constants_of_full_fit_kept_frames_only": {
+     "rms_yb_meV_atom": 225.42217738757728,
+     "rms_lu_meV_atom": 158.15215206908434,
+     "ratio": 1.4253500470174312
+    },
+    "removed_frames_with_full_fit_constants": {
+     "rms_yb_meV_atom": 113.17690058433277,
+     "rms_lu_meV_atom": 128.99672145224787,
+     "ratio": 0.8773626128647674
+    }
+   }
+  },
+  "bootstrap_ci": null,
+  "bootstrap_ci_reason": "not computed: the parent bootstrap of scripts/fingerprint_h2_residual.py is inline code in main(), not a function; only fit_rms is reusable unchanged, so only point values are reported",
+  "missing_data": "none: per-frame DFT forces, M_MP and M_OMAT energies of the originals and the copies are all stored"
+ }
+}

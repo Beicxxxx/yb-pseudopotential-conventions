@@ -1,0 +1,15 @@
+# Search results of SQL query from the Crystallography Open Database
+# Date and time performed: 2026-11-11T19:33:20+02:00
+# Query:
+# SELECT data.*
+# FROM
+#  data 
+# WHERE
+#  (status is null or status != 'retracted') and
+#  (formula LIKE '- S Sm -' AND duplicateof IS NULL AND (status is NULL OR status != 'errors') AND (method is NULL OR method != 'theoretical'))
+# ORDER BY file asc
+file,a,siga,b,sigb,c,sigc,alpha,sigalpha,beta,sigbeta,gamma,siggamma,vol,sigvol,celltemp,sigcelltemp,diffrtemp,sigdiffrtemp,cellpressure,sigcellpressure,diffrpressure,sigdiffrpressure,thermalhist,pressurehist,compoundsource,nel,sg,sgHall,sgNumber,commonname,chemname,mineral,formula,calcformula,cellformula,Z,Zprime,acce_code,authors,title,journal,year,volume,issue,firstpage,lastpage,doi,method,radiation,wavelength,radType,radSymbol,Rall,Robs,Rref,wRall,wRobs,wRref,RFsqd,RI,gofall,gofobs,gofgt,gofref,duplicateof,optimal,status,flags,svnrevision,date,time,onhold
+"1537773","5.7","","5.7","","5.7","","90","","90","","90","","185.193","","","","","","","","","","","","","2","F m -3 m","-F 4 2 3","225","","Sm S","","- S Sm -","- S Sm -","- S4 Sm4 -","4","0.0208333","","Beeken, R.B.; Cater, E.D.; Graham, R.L.; Henry, D.C.; Savage, W.R.; Sisson, K.J.; Schweitzer, J.W.","Magnetic susceptibilities of Sm P, Sm As, Sm Sb, Sm Bi, and their solid solutions with Sm S","Rare Earths in Modern Science and Technology","1980","2","","415","420","","","","","","","","","","","","","","","","","","","","","","has coordinates","176429","2020-10-21","18:00:00",""
+"1538008","5.965","","5.965","","5.965","","90","","90","","90","","212.242","","","","","","","","","","","","","2","F m -3 m","-F 4 2 3","225","","Sm S","","- S Sm -","- S Sm -","- S4 Sm4 -","4","0.0208333","","Finkelstein, L.D.; Lobachevskaya, N.I.; Efremova, N.N.","Samarium sulfide**","Soviet Physics - Solid State (New York)","1985","27","","2224","2225","","","","","","","","","","","","","","","","","","","","","","has coordinates","176429","2020-10-21","18:00:00",""
+"1538686","5.88","","5.88","","5.88","","90","","90","","90","","203.297","","","","","","","","","","","","","2","F m -3 m","-F 4 2 3","225","","Sm S","","- S Sm -","- S Sm -","- S4 Sm4 -","4","0.0208333","","Nadzhafov, A.I.; Ali-Zade, M.Z.; Kurbanov, T.Kh.; Rustamov, P.G.; Aliev, O.M.","Phase diagram of the system Ga S - Sm S","Inorganic Materials (USSR) (see: Izv.Akad.Nauk, Neorg.Mater.)","1978","14","","501","504","","","","","","","","","","","","","","","","","","","","","","has coordinates","176429","2020-10-21","18:00:00",""
+"9008719","5.97","","5.97","","5.97","","90","","90","","90","","212.776","","","","","","","","","","","","","2","F m -3 m","-F 4 2 3","225","","","","- S Sm -","- S Sm -","- S4 Sm4 -","4","0.0208333","","Wyckoff, R. W. G.","Second edition. Interscience Publishers, New York, New York rocksalt structure","Crystal Structures","1963","1","","85","237","","","","","","","","","","","","","","","","","","","","","","has coordinates","291735","2024-05-06","07:56:00",""

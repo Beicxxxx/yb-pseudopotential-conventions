@@ -1,0 +1,33 @@
+2026-11-09T05:39:36Z start
+2026-11-09T05:39:36Z $ nvidia-smi --query-gpu=name,memory.total,driver_version --format=csv,noheader > /kaggle/working/nvidia-smi.txt
+2026-11-09T05:39:36Z $ tar -xzf '/kaggle/input/datasets/<user>/mlip-edits-initial-eval/eval12.tgz' -C /tmp/mlip
+2026-11-09T05:39:38Z $ cd /tmp/mlip && sha256sum -c SHA256SUMS_eval | grep -vc ': OK$'
+2026-11-09T05:39:38Z exit 1: 
+2026-11-09T05:39:38Z sha256 lines not OK: 0
+2026-11-09T05:39:38Z $ pip install -q uv
+2026-11-09T05:39:47Z $ env -u UV_SYSTEM_PYTHON uv venv -q --python 3.12 /tmp/venv
+2026-11-09T05:39:48Z $ env -u UV_SYSTEM_PYTHON uv pip install --python /tmp/venv/bin/python -r /tmp/mlip/envs/mace/requirements.lock.txt --extra-index-url https://download.pytorch.org/whl/cu128 --index-strategy unsafe-best-match
+2026-11-09T05:40:39Z $ env | grep -E '^UV_' ; /tmp/venv/bin/python -V; /tmp/venv/bin/python -m pip --version; ls /tmp/venv/lib/python3.12/site-packages | head -5
+2026-11-09T05:40:39Z $ /tmp/venv/bin/python -c "import torch, mace; c=torch.cuda.get_device_capability(); print(torch.__version__, torch.cuda.device_count(), c, f'sm_{c[0]}{c[1]}' in torch.cuda.get_arch_list())"
+2026-11-09T05:40:45Z torch check: 2.11.0+cu128 2 (7, 5) True
+2026-11-09T05:40:45Z chain on GPU 0: [('relax', 'E_emb'), ('relax', 'E_elem')] (cap 39530 s)
+2026-11-09T05:40:45Z chain on GPU 0: [('relax', 'E_emb_F')] (cap 39530 s)
+2026-11-09T05:40:45Z chain on GPU 1: [('relax', 'E_ref')] (cap 39530 s)
+2026-11-09T05:40:45Z chain on GPU 1: [('forces', 'E_emb'), ('forces', 'E_elem'), ('forces', 'E_emb_F'), ('forces', 'E_ref')] (cap 39530 s)
+2026-11-09T05:52:31Z forces E_emb exit 0
+2026-11-09T06:04:44Z forces E_elem exit 0
+2026-11-09T06:10:01Z relax E_emb exit 0
+2026-11-09T06:10:46Z progress {'E_emb': 52, 'E_elem': 1, 'E_emb_F': 34, 'E_ref': 53}
+2026-11-09T06:17:51Z forces E_emb_F exit 0
+2026-11-09T06:33:29Z forces E_ref exit 0
+2026-11-09T06:40:48Z progress {'E_emb': 52, 'E_elem': 37, 'E_emb_F': 43, 'E_ref': 75}
+2026-11-09T07:10:49Z progress {'E_emb': 52, 'E_elem': 43, 'E_emb_F': 46, 'E_ref': 80}
+2026-11-09T07:40:50Z progress {'E_emb': 52, 'E_elem': 46, 'E_emb_F': 51, 'E_ref': 82}
+2026-11-09T08:10:51Z progress {'E_emb': 52, 'E_elem': 51, 'E_emb_F': 51, 'E_ref': 83}
+2026-11-09T08:11:12Z relax E_emb_F exit 0
+2026-11-09T08:33:52Z relax E_elem exit 0
+2026-11-09T08:40:52Z progress {'E_emb': 52, 'E_elem': 52, 'E_emb_F': 52, 'E_ref': 85}
+2026-11-09T09:10:53Z progress {'E_emb': 52, 'E_elem': 52, 'E_emb_F': 52, 'E_ref': 87}
+2026-11-09T09:40:54Z progress {'E_emb': 52, 'E_elem': 52, 'E_emb_F': 52, 'E_ref': 91}
+2026-11-09T09:52:43Z relax E_ref exit 0
+2026-11-09T09:52:54Z EVAL_DONE [0, 0, 0, 0]

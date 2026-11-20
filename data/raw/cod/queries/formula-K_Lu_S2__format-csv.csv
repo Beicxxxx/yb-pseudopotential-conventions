@@ -1,0 +1,12 @@
+# Search results of SQL query from the Crystallography Open Database
+# Date and time performed: 2026-11-11T19:16:10+02:00
+# Query:
+# SELECT data.*
+# FROM
+#  data 
+# WHERE
+#  (status is null or status != 'retracted') and
+#  (formula LIKE '- K Lu S2 -' AND duplicateof IS NULL AND (status is NULL OR status != 'errors') AND (method is NULL OR method != 'theoretical'))
+# ORDER BY file asc
+file,a,siga,b,sigb,c,sigc,alpha,sigalpha,beta,sigbeta,gamma,siggamma,vol,sigvol,celltemp,sigcelltemp,diffrtemp,sigdiffrtemp,cellpressure,sigcellpressure,diffrpressure,sigdiffrpressure,thermalhist,pressurehist,compoundsource,nel,sg,sgHall,sgNumber,commonname,chemname,mineral,formula,calcformula,cellformula,Z,Zprime,acce_code,authors,title,journal,year,volume,issue,firstpage,lastpage,doi,method,radiation,wavelength,radType,radSymbol,Rall,Robs,Rref,wRall,wRobs,wRref,RFsqd,RI,gofall,gofobs,gofgt,gofref,duplicateof,optimal,status,flags,svnrevision,date,time,onhold
+"2105802","3.949","0.0004","3.949","0.0004","21.871","0.003","90","","90","","120","","295.37","0.06","301","","301","","","","","","","","","3","R -3 m :H","-R 3 2""","166","","Potassium lutetium sulphide","","- K Lu S2 -","- K Lu S2 -","- K3 Lu3 S6 -","3","0.0833333","BP5060","Fábry, Jan; Havlák, Lubomír; Dušek, Michal; Vaněk, Přemysl; Drahokoupil, Jan; Jurek, Karel","Structure determination of KLaS~2~, KPrS~2~, KEuS~2~, KGdS~2~, KLuS~2~, KYS~2~, RbYS~2~, NaLaS~2~ and crystal-chemical analysis of the group 1 and thallium(I) rare-earth sulfide series","Acta Crystallographica Section B","2014","70","2","360","371","10.1107/S2052520613034574","","","0.7107","MoKα","","0.0236","0.0236","","","0.0555","0.0555","","","","","","1.85","","","","has coordinates,has Fobs","176435","2020-10-21","18:00:00",""

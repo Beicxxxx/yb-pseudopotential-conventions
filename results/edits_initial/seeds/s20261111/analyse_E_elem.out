@@ -1,0 +1,7 @@
+cond1 True mean Delta(Yb) M_MP 0.08552548870039052
+rho[E_elem] = 0.9676198442117813  CI [0.7516527960090562, 1.5359061167641677]  per family {'Ln2O3_C-type': 1.523, 'LnPO4_xenotime': 0.752, 'LnVO4_zircon': 0.881}
+HYPOTHESIS-9 {"rho_E_emb": null, "rho_E_elem": 0.9676198442117813, "verdict": "incomplete"}
+HYPOTHESIS-4 {"rho_E_emb": null, "rise_S_edit_test": null, "rise_S_val": null, "verdict": "incomplete"}
+identity check (max |dF| on Yb-free S_probe atoms vs M_MP) {}
+step4[E_elem] S=-0.03475239954814804 guard=True r_III=0.940582855415759 r_II=1.0214163343596172 flag_two_block=False
+E_emb_F cosine None

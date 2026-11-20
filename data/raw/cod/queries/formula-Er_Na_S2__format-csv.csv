@@ -1,0 +1,13 @@
+# Search results of SQL query from the Crystallography Open Database
+# Date and time performed: 2026-11-11T19:05:44+02:00
+# Query:
+# SELECT data.*
+# FROM
+#  data 
+# WHERE
+#  (status is null or status != 'retracted') and
+#  (formula LIKE '- Er Na S2 -' AND duplicateof IS NULL AND (status is NULL OR status != 'errors') AND (method is NULL OR method != 'theoretical'))
+# ORDER BY file asc
+file,a,siga,b,sigb,c,sigc,alpha,sigalpha,beta,sigbeta,gamma,siggamma,vol,sigvol,celltemp,sigcelltemp,diffrtemp,sigdiffrtemp,cellpressure,sigcellpressure,diffrpressure,sigdiffrpressure,thermalhist,pressurehist,compoundsource,nel,sg,sgHall,sgNumber,commonname,chemname,mineral,formula,calcformula,cellformula,Z,Zprime,acce_code,authors,title,journal,year,volume,issue,firstpage,lastpage,doi,method,radiation,wavelength,radType,radSymbol,Rall,Robs,Rref,wRall,wRobs,wRref,RFsqd,RI,gofall,gofobs,gofgt,gofref,duplicateof,optimal,status,flags,svnrevision,date,time,onhold
+"1008934","3.939","","3.939","","19.98","","90","","90","","120","","268.5","","","","","","","","","","","","","3","R -3 m :H","-R 3 2""","166","","Sodium erbium sulfide","","- Er Na S2 -","- Er Na S2 -","- Er3 Na3 S6 -","3","0.0833333","","Ballestracci, R; Bertaut, E F","Etude crystallographique de sulfures de terres rares et de sodium","Bulletin de la Societe Francaise de Mineralogie et de Cristallographie (72,1949-100,1977)","1964","87","","512","517","","","","","","","0.022","","","","","","","","","","","","","","","has coordinates","176729","2020-10-21","18:00:00",""
+"4030530","3.9331","0.0002","3.9331","0.0002","19.8003","0.0009","90","","90","","120","","265.26","0.02","","","293","","","","","","","","","3","R -3 m :H","-R 3 2""","166","","","","- Er Na S2 -","- Er Na S2 -","- Er3 Na3 S6 -","3","0.0833333","","Schleid, T.; Lissner, F.","Single crystals of NaMS2 (M = Ho-Lu) from reactions of the lanthanides with sulfur in the presence of NaCl","European Journal of Solid State and Inorganic Chemistry","1993","30","","829","836","","","x-ray","0.71073","MoKα","","","0.016","","","0.014","","","","","","","","","","","has coordinates","178484","2020-10-21","18:00:00",""

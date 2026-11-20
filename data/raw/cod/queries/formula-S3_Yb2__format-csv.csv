@@ -1,0 +1,13 @@
+# Search results of SQL query from the Crystallography Open Database
+# Date and time performed: 2026-11-06T18:31:59+02:00
+# Query:
+# SELECT data.*
+# FROM
+#  data 
+# WHERE
+#  (status is null or status != 'retracted') and
+#  (formula LIKE '- S3 Yb2 -' AND duplicateof IS NULL AND (status is NULL OR status != 'errors') AND (method is NULL OR method != 'theoretical'))
+# ORDER BY file asc
+file,a,siga,b,sigb,c,sigc,alpha,sigalpha,beta,sigbeta,gamma,siggamma,vol,sigvol,celltemp,sigcelltemp,diffrtemp,sigdiffrtemp,cellpressure,sigcellpressure,diffrpressure,sigdiffrpressure,thermalhist,pressurehist,compoundsource,nel,sg,sgHall,sgNumber,commonname,chemname,mineral,formula,calcformula,cellformula,Z,Zprime,acce_code,authors,title,journal,year,volume,issue,firstpage,lastpage,doi,method,radiation,wavelength,radType,radSymbol,Rall,Robs,Rref,wRall,wRobs,wRref,RFsqd,RI,gofall,gofobs,gofgt,gofref,duplicateof,optimal,status,flags,svnrevision,date,time,onhold
+"1537313","7.24","","7.24","","7.24","","55.77","","55.77","","55.77","","242.025","","","","","","","","","","","","","2","R -3 c :R","-P 3* 2n","167","","Yb2 S3","","- S3 Yb2 -","- S3 Yb2 -","- S6 Yb4 -","2","0.166667","","Flahaut, J.; Domange, L.; Pardo, M.P.","Structure cristalline des sulfures de lutecium et d'ytterbium Lu S3 et Yb2 S3","Comptes Rendus Hebdomadaires des Seances de l'Academie des Sciences (1884 - 1965)","1964","258","","594","596","","","","","","","","","","","","","","","","","","","","","","has coordinates","176428","2020-10-21","18:00:00",""
+"2009444","7.193","0.003","7.193","0.003","7.193","0.003","55.88","0.03","55.88","0.03","55.88","0.03","238","0.2","293","","","","","","","","","","","2","R -3 c :R","-P 3* 2n","167","","","","- S3 Yb2 -","- S3 Yb2 -","- S6 Yb4 -","2","0.166667","DU1006","El Fadli, Z.; Lemoine, P.; Guittard, M.; Tomas, A.","Structure du sulfur d'ytterbium, Yb~2~S~3~","Acta Crystallographica Section C","1994","50","2","166","168","10.1107/S0108270193006705","","","0.71069","MoKα","","","0.029","","","0.034","","","","","0.29","0.29","","","","","has coordinates","203910","2020-10-21","18:00:00",""

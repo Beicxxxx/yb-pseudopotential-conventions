@@ -1,0 +1,21 @@
+cuequivariance or cuequivariance_torch is not available. Cuequivariance acceleration will be disabled.
+mace_mpa 1533440    Yb2MoO6                n=  72 conv=True steps=937 fmax=0.0099 t=1756.5s
+mace_mpa 1537842    La2O3                  n=  80 conv=True steps=32 fmax=0.0083 t=64.0s
+mace_mpa 1537846    Nd2O3                  n=  80 conv=True steps=52 fmax=0.0092 t=102.6s
+mace_mpa 1537836    Sm2O3                  n=  80 conv=True steps=49 fmax=0.0087 t=123.6s
+mace_mpa 2300536    Eu2O3                  n=  80 conv=True steps=52 fmax=0.0092 t=102.1s
+mace_mpa 4004084    Gd2O3                  n=  80 conv=True steps=42 fmax=0.0098 t=89.7s
+mace_mpa 1537837    Tb2O3                  n=  80 conv=True steps=31 fmax=0.0080 t=55.9s
+mace_mpa 1539592    Dy2O3                  n=  80 conv=True steps=42 fmax=0.0083 t=62.4s
+mace_mpa 2101512    Ho2O3                  n=  80 conv=True steps=10 fmax=0.0096 t=20.4s
+mace_mpa 2300531    Er2O3                  n=  80 conv=True steps=50 fmax=0.0100 t=102.1s
+mace_mpa 1520870    Tm2O3                  n=  80 conv=True steps=51 fmax=0.0091 t=103.5s
+mace_mpa 2300542    Yb2O3                  n=  80 conv=True steps=34 fmax=0.0087 t=59.5s
+mace_mpa 1537844    Lu2O3                  n=  80 conv=True steps=51 fmax=0.0092 t=99.5s
+mace_mpa 9007953    Yb2Se3                 n=  80 conv=True steps=250 fmax=0.0090 t=373.3s
+mace_mpa 1549366    Yb2Ti2O7               n=  88 conv=True steps=35 fmax=0.0100 t=147.8s
+mace_mpa 2002883    BaYb2(MoO4)4           n=  92 conv=True steps=625 fmax=0.0097 t=2492.6s
+mace_mpa 2002747    YbCu(MoO4)2            n=  96 conv=True steps=1431 fmax=0.0100 t=3797.9s
+mace_mpa 1532946    K5Yb(MoO4)4            n= 104 conv=True steps=442 fmax=0.0099 t=1279.2s
+mace_mpa 7704458    Na5Yb(WO4)4            n= 104 conv=True steps=759 fmax=0.0099 t=3780.4s
+mace_mpa 7020658    KYbF4                  n= 108 conv=True steps=128 fmax=0.0091 t=301.3s

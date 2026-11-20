@@ -1,0 +1,13 @@
+# Search results of SQL query from the Crystallography Open Database
+# Date and time performed: 2026-11-11T19:41:22+02:00
+# Query:
+# SELECT data.*
+# FROM
+#  data 
+# WHERE
+#  (status is null or status != 'retracted') and
+#  (formula LIKE '- Ba Mo6 S8 -' AND duplicateof IS NULL AND (status is NULL OR status != 'errors') AND (method is NULL OR method != 'theoretical'))
+# ORDER BY file asc
+file,a,siga,b,sigb,c,sigc,alpha,sigalpha,beta,sigbeta,gamma,siggamma,vol,sigvol,celltemp,sigcelltemp,diffrtemp,sigdiffrtemp,cellpressure,sigcellpressure,diffrpressure,sigdiffrpressure,thermalhist,pressurehist,compoundsource,nel,sg,sgHall,sgNumber,commonname,chemname,mineral,formula,calcformula,cellformula,Z,Zprime,acce_code,authors,title,journal,year,volume,issue,firstpage,lastpage,doi,method,radiation,wavelength,radType,radSymbol,Rall,Robs,Rref,wRall,wRobs,wRref,RFsqd,RI,gofall,gofobs,gofgt,gofref,duplicateof,optimal,status,flags,svnrevision,date,time,onhold
+"9007736","6.6441","","6.6441","","6.6441","","88.562","","88.562","","88.562","","293.025","","","","177","","","","","","","","","3","R -3 :R","-P 3*","148","","","","- Ba Mo6 S8 -","- Ba Mo6 S8 -","- Ba Mo6 S8 -","1","0.166667","","Kubel, F.; Yvon, K.","Structural phase transitions in Chevrel phases containing divalent metal cations. II. Structure refinement of triclinic EuMo6S8 and BaMo6S8 at low temperature Sample: T = 177 K","Acta Crystallographica, Section C","1990","46","","181","186","10.1107/S0108270189005913","","","","","","","","","","","","","","","","","","","","","has coordinates","291455","2024-05-02","11:21:04",""
+"9007737","6.5896","","6.65","","6.6899","","88.731","","88.818","","88.059","","292.859","","","","173","","","","","","","","","3","P -1","-P 1","2","","","","- Ba Mo6 S8 -","- Ba Mo6 S8 -","- Ba Mo6 S8 -","1","0.5","","Kubel, F.; Yvon, K.","Structural phase transitions in Chevrel phases containing divalent metal cations. II. Structure refinement of triclinic EuMo6S8 and BaMo6S8 at low temperature Sample: T = 173 K","Acta Crystallographica, Section C","1990","46","","181","186","10.1107/S0108270189005913","","","","","","","","","","","","","","","","","","","","","has coordinates","291455","2024-05-02","11:21:04",""

@@ -1,0 +1,541 @@
+Families: {'Ln2O3_C-type': ['La', 'Nd', 'Sm', 'Eu', 'Gd', 'Tb', 'Dy', 'Ho', 'Er', 'Tm', 'Yb', 'Lu'], 'LnPO4_xenotime': ['Tb', 'Dy', 'Ho', 'Er', 'Tm', 'Yb', 'Lu'], 'LnVO4_zircon': ['Ce', 'Pr', 'Nd', 'Sm', 'Eu', 'Gd', 'Tb', 'Dy', 'Ho', 'Er', 'Tm', 'Yb', 'Lu']}
+
+=== HYPOTHESIS-1 per pair ===
+
+--- MACE (mace_mp vs mace_omat) ---
+  Ln2O3_C-type:La delta                            mine=     -0.0004  ref=     -0.0004  ok
+  Ln2O3_C-type:Nd delta                            mine=     -0.0021  ref=     -0.0021  ok
+  Ln2O3_C-type:Nd Delta                            mine=     -0.0020  ref=     -0.0020  ok
+  Ln2O3_C-type:Sm delta                            mine=      0.0000  ref=      0.0000  ok
+  Ln2O3_C-type:Sm Delta                            mine=      0.0010  ref=      0.0010  ok
+  Ln2O3_C-type:Eu delta                            mine=      0.0093  ref=      0.0093  ok
+  Ln2O3_C-type:Eu Delta                            mine=      0.0091  ref=      0.0091  ok
+  Ln2O3_C-type:Gd delta                            mine=      0.0021  ref=      0.0021  ok
+  Ln2O3_C-type:Gd Delta                            mine=      0.0017  ref=      0.0017  ok
+  Ln2O3_C-type:Tb delta                            mine=      0.0006  ref=      0.0006  ok
+  Ln2O3_C-type:Tb Delta                            mine=     -0.0023  ref=     -0.0023  ok
+  Ln2O3_C-type:Dy delta                            mine=      0.0039  ref=      0.0039  ok
+  Ln2O3_C-type:Dy Delta                            mine=      0.0035  ref=      0.0035  ok
+  Ln2O3_C-type:Ho delta                            mine=      0.0002  ref=      0.0002  ok
+  Ln2O3_C-type:Ho Delta                            mine=     -0.0027  ref=     -0.0027  ok
+  Ln2O3_C-type:Er delta                            mine=      0.0018  ref=      0.0018  ok
+  Ln2O3_C-type:Er Delta                            mine=      0.0016  ref=      0.0016  ok
+  Ln2O3_C-type:Tm delta                            mine=      0.0002  ref=      0.0002  ok
+  Ln2O3_C-type:Tm Delta                            mine=     -0.0017  ref=     -0.0017  ok
+  Ln2O3_C-type:Yb delta                            mine=      0.0578  ref=      0.0578  ok
+  Ln2O3_C-type:Yb Delta                            mine=      0.0567  ref=      0.0567  ok
+  Ln2O3_C-type:Lu delta                            mine=      0.0021  ref=      0.0021  ok
+  Ln2O3_C-type ranked-set size                     mine=      8.0000  ref=      8.0000  ok
+  Ln2O3_C-type rank_Yb                             mine=      1.0000  ref=      1.0000  ok
+  Ln2O3_C-type ties                                mine=      0.0000  ref=      0.0000  ok
+  Ln2O3_C-type cond3 Delta_Gd                      mine=      0.0017  ref=      0.0017  ok
+  Ln2O3_C-type cond3 holds                         mine=        True  ref=        True  ok
+  LnPO4_xenotime:Tb delta                          mine=      0.0049  ref=      0.0049  ok
+  LnPO4_xenotime:Dy delta                          mine=      0.0046  ref=      0.0046  ok
+  LnPO4_xenotime:Dy Delta                          mine=      0.0012  ref=      0.0012  ok
+  LnPO4_xenotime:Ho delta                          mine=      0.0019  ref=      0.0019  ok
+  LnPO4_xenotime:Ho Delta                          mine=     -0.0016  ref=     -0.0016  ok
+  LnPO4_xenotime:Er delta                          mine=      0.0024  ref=      0.0024  ok
+  LnPO4_xenotime:Er Delta                          mine=      0.0005  ref=      0.0005  ok
+  LnPO4_xenotime:Tm delta                          mine=      0.0018  ref=      0.0018  ok
+  LnPO4_xenotime:Tm Delta                          mine=     -0.0016  ref=     -0.0016  ok
+  LnPO4_xenotime:Yb delta                          mine=      0.1132  ref=      0.1132  ok
+  LnPO4_xenotime:Yb Delta                          mine=      0.1095  ref=      0.1095  ok
+  LnPO4_xenotime:Lu delta                          mine=      0.0054  ref=      0.0054  ok
+  LnPO4_xenotime ranked-set size                   mine=      5.0000  ref=      5.0000  ok
+  LnPO4_xenotime rank_Yb                           mine=      1.0000  ref=      1.0000  ok
+  LnPO4_xenotime ties                              mine=      0.0000  ref=      0.0000  ok
+  LnVO4_zircon:Ce delta                            mine=      0.0450  ref=      0.0450  ok
+  LnVO4_zircon:Pr delta                            mine=      0.0038  ref=      0.0038  ok
+  LnVO4_zircon:Nd delta                            mine=      0.0038  ref=      0.0038  ok
+  LnVO4_zircon:Nd Delta                            mine=     -0.0007  ref=     -0.0007  ok
+  LnVO4_zircon:Sm delta                            mine=      0.0057  ref=      0.0057  ok
+  LnVO4_zircon:Sm Delta                            mine=     -0.0002  ref=     -0.0002  ok
+  LnVO4_zircon:Eu delta                            mine=      0.0140  ref=      0.0140  ok
+  LnVO4_zircon:Eu Delta                            mine=      0.0072  ref=      0.0072  ok
+  LnVO4_zircon:Gd delta                            mine=      0.0105  ref=      0.0105  ok
+  LnVO4_zircon:Gd Delta                            mine=      0.0027  ref=      0.0027  ok
+  LnVO4_zircon:Tb delta                            mine=      0.0089  ref=      0.0089  ok
+  LnVO4_zircon:Tb Delta                            mine=      0.0026  ref=      0.0026  ok
+  LnVO4_zircon:Dy delta                            mine=      0.0065  ref=      0.0065  ok
+  LnVO4_zircon:Dy Delta                            mine=     -0.0004  ref=     -0.0004  ok
+  LnVO4_zircon:Ho delta                            mine=      0.0048  ref=      0.0048  ok
+  LnVO4_zircon:Ho Delta                            mine=     -0.0006  ref=     -0.0006  ok
+  LnVO4_zircon:Er delta                            mine=      0.0043  ref=      0.0043  ok
+  LnVO4_zircon:Er Delta                            mine=      0.0007  ref=      0.0007  ok
+  LnVO4_zircon:Tm delta                            mine=      0.0024  ref=      0.0024  ok
+  LnVO4_zircon:Tm Delta                            mine=     -0.0006  ref=     -0.0006  ok
+  LnVO4_zircon:Yb delta                            mine=      0.0918  ref=      0.0918  ok
+  LnVO4_zircon:Yb Delta                            mine=      0.0904  ref=      0.0904  ok
+  LnVO4_zircon:Lu delta                            mine=      0.0005  ref=      0.0005  ok
+  LnVO4_zircon ranked-set size                     mine=      8.0000  ref=      8.0000  ok
+  LnVO4_zircon rank_Yb                             mine=      1.0000  ref=      1.0000  ok
+  LnVO4_zircon ties                                mine=      0.0000  ref=      0.0000  ok
+  LnVO4_zircon cond3 Delta_Gd                      mine=      0.0027  ref=      0.0027  ok
+  LnVO4_zircon cond3 holds                         mine=        True  ref=        True  ok
+  dropped families                                 mine=          []  ref=          []  ok
+  mean Delta(Yb)                                   mine=      0.0855  ref=      0.0855  ok
+  T                                                mine=      1.0000  ref=      1.0000  ok
+  p_hits                                           mine=      1.0000  ref=      1.0000  ok
+  p_total                                          mine=    320.0000  ref=    320.0000  ok
+  p                                                mine=    0.003125  ref=    0.003125  ok
+  cond1                                            mine=        True  ref=        True  ok
+  cond2                                            mine=        True  ref=        True  ok
+  cond3                                            mine=        True  ref=        True  ok
+  verdict                                          mine=   supported  ref=   supported  ok
+
+--- eqV2-S (eqv2_mp vs eqv2_omat) ---
+  Ln2O3_C-type:La delta                            mine=      0.0029  ref=      0.0029  ok
+  Ln2O3_C-type:Nd delta                            mine=      0.0032  ref=      0.0032  ok
+  Ln2O3_C-type:Nd Delta                            mine=     -0.0003  ref=     -0.0003  ok
+  Ln2O3_C-type:Sm delta                            mine=      0.0039  ref=      0.0039  ok
+  Ln2O3_C-type:Sm Delta                            mine=      0.0008  ref=      0.0008  ok
+  Ln2O3_C-type:Eu delta                            mine=      0.0002  ref=      0.0002  ok
+  Ln2O3_C-type:Eu Delta                            mine=     -0.0034  ref=     -0.0034  ok
+  Ln2O3_C-type:Gd delta                            mine=      0.0026  ref=      0.0026  ok
+  Ln2O3_C-type:Gd Delta                            mine=     -0.0006  ref=     -0.0006  ok
+  Ln2O3_C-type:Tb delta                            mine=      0.0029  ref=      0.0029  ok
+  Ln2O3_C-type:Tb Delta                            mine=      0.0013  ref=      0.0013  ok
+  Ln2O3_C-type:Dy delta                            mine=      0.0008  ref=      0.0008  ok
+  Ln2O3_C-type:Dy Delta                            mine=     -0.0013  ref=     -0.0013  ok
+  Ln2O3_C-type:Ho delta                            mine=      0.0014  ref=      0.0014  ok
+  Ln2O3_C-type:Ho Delta                            mine=     -0.0001  ref=     -0.0001  ok
+  Ln2O3_C-type:Er delta                            mine=      0.0020  ref=      0.0020  ok
+  Ln2O3_C-type:Er Delta                            mine=     -0.0001  ref=     -0.0001  ok
+  Ln2O3_C-type:Tm delta                            mine=      0.0029  ref=      0.0029  ok
+  Ln2O3_C-type:Tm Delta                            mine=      0.0006  ref=      0.0006  ok
+  Ln2O3_C-type:Yb delta                            mine=      0.0528  ref=      0.0528  ok
+  Ln2O3_C-type:Yb Delta                            mine=      0.0498  ref=      0.0498  ok
+  Ln2O3_C-type:Lu delta                            mine=      0.0031  ref=      0.0031  ok
+  Ln2O3_C-type ranked-set size                     mine=      8.0000  ref=      8.0000  ok
+  Ln2O3_C-type rank_Yb                             mine=      1.0000  ref=      1.0000  ok
+  Ln2O3_C-type ties                                mine=      0.0000  ref=      0.0000  ok
+  Ln2O3_C-type cond3 Delta_Gd                      mine=     -0.0006  ref=     -0.0006  ok
+  Ln2O3_C-type cond3 holds                         mine=        True  ref=        True  ok
+  LnPO4_xenotime:Tb delta                          mine=      0.0020  ref=      0.0020  ok
+  LnPO4_xenotime:Dy delta                          mine=      0.0013  ref=      0.0013  ok
+  LnPO4_xenotime:Dy Delta                          mine=     -0.0004  ref=     -0.0004  ok
+  LnPO4_xenotime:Ho delta                          mine=      0.0014  ref=      0.0014  ok
+  LnPO4_xenotime:Ho Delta                          mine=     -0.0003  ref=     -0.0003  ok
+  LnPO4_xenotime:Er delta                          mine=      0.0021  ref=      0.0021  ok
+  LnPO4_xenotime:Er Delta                          mine=      0.0016  ref=      0.0016  ok
+  LnPO4_xenotime:Tm delta                          mine=     -0.0003  ref=     -0.0003  ok
+  LnPO4_xenotime:Tm Delta                          mine=     -0.0023  ref=     -0.0023  ok
+  LnPO4_xenotime:Yb delta                          mine=      0.0934  ref=      0.0934  ok
+  LnPO4_xenotime:Yb Delta                          mine=      0.0928  ref=      0.0928  ok
+  LnPO4_xenotime:Lu delta                          mine=      0.0015  ref=      0.0015  ok
+  LnPO4_xenotime ranked-set size                   mine=      5.0000  ref=      5.0000  ok
+  LnPO4_xenotime rank_Yb                           mine=      1.0000  ref=      1.0000  ok
+  LnPO4_xenotime ties                              mine=      0.0000  ref=      0.0000  ok
+  LnVO4_zircon:Ce delta                            mine=     -0.0458  ref=     -0.0458  ok
+  LnVO4_zircon:Pr delta                            mine=      0.0026  ref=      0.0026  ok
+  LnVO4_zircon:Nd delta                            mine=      0.0045  ref=      0.0045  ok
+  LnVO4_zircon:Nd Delta                            mine=      0.0011  ref=      0.0011  ok
+  LnVO4_zircon:Sm delta                            mine=      0.0048  ref=      0.0048  ok
+  LnVO4_zircon:Sm Delta                            mine=      0.0012  ref=      0.0012  ok
+  LnVO4_zircon:Eu delta                            mine=      0.0589  ref=      0.0589  ok
+  LnVO4_zircon:Eu Delta                            mine=      0.0550  ref=      0.0550  ok
+  LnVO4_zircon:Gd delta                            mine=      0.0013  ref=      0.0013  ok
+  LnVO4_zircon:Gd Delta                            mine=     -0.0018  ref=     -0.0018  ok
+  LnVO4_zircon:Tb delta                            mine=      0.0023  ref=      0.0023  ok
+  LnVO4_zircon:Tb Delta                            mine=     -0.0003  ref=     -0.0003  ok
+  LnVO4_zircon:Dy delta                            mine=      0.0019  ref=      0.0019  ok
+  LnVO4_zircon:Dy Delta                            mine=     -0.0004  ref=     -0.0004  ok
+  LnVO4_zircon:Ho delta                            mine=      0.0023  ref=      0.0023  ok
+  LnVO4_zircon:Ho Delta                            mine=     -0.0008  ref=     -0.0008  ok
+  LnVO4_zircon:Er delta                            mine=      0.0044  ref=      0.0044  ok
+  LnVO4_zircon:Er Delta                            mine=      0.0025  ref=      0.0025  ok
+  LnVO4_zircon:Tm delta                            mine=      0.0013  ref=      0.0013  ok
+  LnVO4_zircon:Tm Delta                            mine=     -0.0037  ref=     -0.0037  ok
+  LnVO4_zircon:Yb delta                            mine=      0.0904  ref=      0.0904  ok
+  LnVO4_zircon:Yb Delta                            mine=      0.0866  ref=      0.0866  ok
+  LnVO4_zircon:Lu delta                            mine=      0.0063  ref=      0.0063  ok
+  LnVO4_zircon ranked-set size                     mine=      8.0000  ref=      8.0000  ok
+  LnVO4_zircon rank_Yb                             mine=      1.0000  ref=      1.0000  ok
+  LnVO4_zircon ties                                mine=      0.0000  ref=      0.0000  ok
+  LnVO4_zircon cond3 Delta_Gd                      mine=     -0.0018  ref=     -0.0018  ok
+  LnVO4_zircon cond3 holds                         mine=        True  ref=        True  ok
+  dropped families                                 mine=          []  ref=          []  ok
+  mean Delta(Yb)                                   mine=      0.0764  ref=      0.0764  ok
+  T                                                mine=      1.0000  ref=      1.0000  ok
+  p_hits                                           mine=      1.0000  ref=      1.0000  ok
+  p_total                                          mine=    320.0000  ref=    320.0000  ok
+  p                                                mine=    0.003125  ref=    0.003125  ok
+  cond1                                            mine=        True  ref=        True  ok
+  cond2                                            mine=        True  ref=        True  ok
+  cond3                                            mine=        True  ref=        True  ok
+  verdict                                          mine=   supported  ref=   supported  ok
+
+--- Nequix (nequix_mp vs nequix_omat) ---
+  Ln2O3_C-type:La delta                            mine=     -0.0010  ref=     -0.0010  ok
+  Ln2O3_C-type:Nd delta                            mine=      0.0010  ref=      0.0010  ok
+  Ln2O3_C-type:Nd Delta                            mine=      0.0006  ref=      0.0006  ok
+  Ln2O3_C-type:Sm delta                            mine=      0.0012  ref=      0.0012  ok
+  Ln2O3_C-type:Sm Delta                            mine=      0.0004  ref=      0.0004  ok
+  Ln2O3_C-type:Eu delta                            mine=     -0.0018  ref=     -0.0018  ok
+  Ln2O3_C-type:Eu Delta                            mine=     -0.0027  ref=     -0.0027  ok
+  Ln2O3_C-type:Gd delta                            mine=     -0.0011  ref=     -0.0011  ok
+  Ln2O3_C-type:Gd Delta                            mine=     -0.0018  ref=     -0.0018  ok
+  Ln2O3_C-type:Tb delta                            mine=      0.0004  ref=      0.0004  ok
+  Ln2O3_C-type:Tb Delta                            mine=      0.0002  ref=      0.0002  ok
+  Ln2O3_C-type:Dy delta                            mine=     -0.0001  ref=     -0.0001  ok
+  Ln2O3_C-type:Dy Delta                            mine=     -0.0004  ref=     -0.0004  ok
+  Ln2O3_C-type:Ho delta                            mine=      0.0002  ref=      0.0002  ok
+  Ln2O3_C-type:Ho Delta                            mine=      0.0008  ref=      0.0008  ok
+  Ln2O3_C-type:Er delta                            mine=     -0.0010  ref=     -0.0010  ok
+  Ln2O3_C-type:Er Delta                            mine=     -0.0005  ref=     -0.0005  ok
+  Ln2O3_C-type:Tm delta                            mine=     -0.0013  ref=     -0.0013  ok
+  Ln2O3_C-type:Tm Delta                            mine=      0.0006  ref=      0.0006  ok
+  Ln2O3_C-type:Yb delta                            mine=      0.0560  ref=      0.0560  ok
+  Ln2O3_C-type:Yb Delta                            mine=      0.0584  ref=      0.0584  ok
+  Ln2O3_C-type:Lu delta                            mine=     -0.0036  ref=     -0.0036  ok
+  Ln2O3_C-type ranked-set size                     mine=      8.0000  ref=      8.0000  ok
+  Ln2O3_C-type rank_Yb                             mine=      1.0000  ref=      1.0000  ok
+  Ln2O3_C-type ties                                mine=      0.0000  ref=      0.0000  ok
+  Ln2O3_C-type cond3 Delta_Gd                      mine=     -0.0018  ref=     -0.0018  ok
+  Ln2O3_C-type cond3 holds                         mine=        True  ref=        True  ok
+  LnPO4_xenotime:Tb delta                          mine=      0.0009  ref=      0.0009  ok
+  LnPO4_xenotime:Dy delta                          mine=      0.0023  ref=      0.0023  ok
+  LnPO4_xenotime:Dy Delta                          mine=      0.0010  ref=      0.0010  ok
+  LnPO4_xenotime:Ho delta                          mine=      0.0016  ref=      0.0016  ok
+  LnPO4_xenotime:Ho Delta                          mine=      0.0003  ref=      0.0003  ok
+  LnPO4_xenotime:Er delta                          mine=      0.0003  ref=      0.0003  ok
+  LnPO4_xenotime:Er Delta                          mine=     -0.0001  ref=     -0.0001  ok
+  LnPO4_xenotime:Tm delta                          mine=     -0.0009  ref=     -0.0009  ok
+  LnPO4_xenotime:Tm Delta                          mine=     -0.0014  ref=     -0.0014  ok
+  LnPO4_xenotime:Yb delta                          mine=      0.0944  ref=      0.0944  ok
+  LnPO4_xenotime:Yb Delta                          mine=      0.0944  ref=      0.0944  ok
+  LnPO4_xenotime:Lu delta                          mine=      0.0010  ref=      0.0010  ok
+  LnPO4_xenotime ranked-set size                   mine=      5.0000  ref=      5.0000  ok
+  LnPO4_xenotime rank_Yb                           mine=      1.0000  ref=      1.0000  ok
+  LnPO4_xenotime ties                              mine=      0.0000  ref=      0.0000  ok
+  LnVO4_zircon:Ce delta                            mine=     -0.0320  ref=     -0.0320  ok
+  LnVO4_zircon:Pr delta                            mine=     -0.0011  ref=     -0.0011  ok
+  LnVO4_zircon:Nd delta                            mine=      0.0006  ref=      0.0006  ok
+  LnVO4_zircon:Nd Delta                            mine=      0.0010  ref=      0.0010  ok
+  LnVO4_zircon:Sm delta                            mine=      0.0010  ref=      0.0010  ok
+  LnVO4_zircon:Sm Delta                            mine=      0.0006  ref=      0.0006  ok
+  LnVO4_zircon:Eu delta                            mine=      0.0156  ref=      0.0156  ok
+  LnVO4_zircon:Eu Delta                            mine=      0.0149  ref=      0.0149  ok
+  LnVO4_zircon:Gd delta                            mine=      0.0046  ref=      0.0046  ok
+  LnVO4_zircon:Gd Delta                            mine=      0.0042  ref=      0.0042  ok
+  LnVO4_zircon:Tb delta                            mine=      0.0001  ref=      0.0001  ok
+  LnVO4_zircon:Tb Delta                            mine=     -0.0006  ref=     -0.0006  ok
+  LnVO4_zircon:Dy delta                            mine=      0.0005  ref=      0.0005  ok
+  LnVO4_zircon:Dy Delta                            mine=      0.0006  ref=      0.0006  ok
+  LnVO4_zircon:Ho delta                            mine=     -0.0002  ref=     -0.0002  ok
+  LnVO4_zircon:Ho Delta                            mine=     -0.0005  ref=     -0.0005  ok
+  LnVO4_zircon:Er delta                            mine=      0.0001  ref=      0.0001  ok
+  LnVO4_zircon:Er Delta                            mine=      0.0006  ref=      0.0006  ok
+  LnVO4_zircon:Tm delta                            mine=     -0.0009  ref=     -0.0009  ok
+  LnVO4_zircon:Tm Delta                            mine=     -0.0013  ref=     -0.0013  ok
+  LnVO4_zircon:Yb delta                            mine=      0.0937  ref=      0.0937  ok
+  LnVO4_zircon:Yb Delta                            mine=      0.0936  ref=      0.0936  ok
+  LnVO4_zircon:Lu delta                            mine=      0.0012  ref=      0.0012  ok
+  LnVO4_zircon ranked-set size                     mine=      8.0000  ref=      8.0000  ok
+  LnVO4_zircon rank_Yb                             mine=      1.0000  ref=      1.0000  ok
+  LnVO4_zircon ties                                mine=      0.0000  ref=      0.0000  ok
+  LnVO4_zircon cond3 Delta_Gd                      mine=      0.0042  ref=      0.0042  ok
+  LnVO4_zircon cond3 holds                         mine=        True  ref=        True  ok
+  dropped families                                 mine=          []  ref=          []  ok
+  mean Delta(Yb)                                   mine=      0.0821  ref=      0.0821  ok
+  T                                                mine=      1.0000  ref=      1.0000  ok
+  p_hits                                           mine=      1.0000  ref=      1.0000  ok
+  p_total                                          mine=    320.0000  ref=    320.0000  ok
+  p                                                mine=    0.003125  ref=    0.003125  ok
+  cond1                                            mine=        True  ref=        True  ok
+  cond2                                            mine=        True  ref=        True  ok
+  cond3                                            mine=        True  ref=        True  ok
+  verdict                                          mine=   supported  ref=   supported  ok
+
+--- SevenNet (sevennet_l3i5 vs sevennet_omat) ---
+  Ln2O3_C-type:La delta                            mine=      0.0007  ref=      0.0007  ok
+  Ln2O3_C-type:Nd delta                            mine=      0.0013  ref=      0.0013  ok
+  Ln2O3_C-type:Nd Delta                            mine=      0.0003  ref=      0.0003  ok
+  Ln2O3_C-type:Sm delta                            mine=      0.0012  ref=      0.0012  ok
+  Ln2O3_C-type:Sm Delta                            mine=     -0.0001  ref=     -0.0001  ok
+  Ln2O3_C-type:Eu delta                            mine=      0.0029  ref=      0.0029  ok
+  Ln2O3_C-type:Eu Delta                            mine=      0.0017  ref=      0.0017  ok
+  Ln2O3_C-type:Gd delta                            mine=      0.0015  ref=      0.0015  ok
+  Ln2O3_C-type:Gd Delta                            mine=      0.0003  ref=      0.0003  ok
+  Ln2O3_C-type:Tb delta                            mine=      0.0012  ref=      0.0012  ok
+  Ln2O3_C-type:Tb Delta                            mine=      0.0002  ref=      0.0002  ok
+  Ln2O3_C-type:Dy delta                            mine=      0.0010  ref=      0.0010  ok
+  Ln2O3_C-type:Dy Delta                            mine=      0.0001  ref=      0.0001  ok
+  Ln2O3_C-type:Ho delta                            mine=      0.0006  ref=      0.0006  ok
+  Ln2O3_C-type:Ho Delta                            mine=     -0.0000  ref=     -0.0000  ok
+  Ln2O3_C-type:Er delta                            mine=      0.0003  ref=      0.0003  ok
+  Ln2O3_C-type:Er Delta                            mine=      0.0005  ref=      0.0005  ok
+  Ln2O3_C-type:Tm delta                            mine=     -0.0010  ref=     -0.0010  ok
+  Ln2O3_C-type:Tm Delta                            mine=     -0.0017  ref=     -0.0017  ok
+  Ln2O3_C-type:Yb delta                            mine=      0.0538  ref=      0.0538  ok
+  Ln2O3_C-type:Yb Delta                            mine=      0.0535  ref=      0.0535  ok
+  Ln2O3_C-type:Lu delta                            mine=      0.0016  ref=      0.0016  ok
+  Ln2O3_C-type ranked-set size                     mine=      8.0000  ref=      8.0000  ok
+  Ln2O3_C-type rank_Yb                             mine=      1.0000  ref=      1.0000  ok
+  Ln2O3_C-type ties                                mine=      0.0000  ref=      0.0000  ok
+  Ln2O3_C-type cond3 Delta_Gd                      mine=      0.0003  ref=      0.0003  ok
+  Ln2O3_C-type cond3 holds                         mine=        True  ref=        True  ok
+  LnPO4_xenotime:Tb delta                          mine=     -0.0003  ref=     -0.0003  ok
+  LnPO4_xenotime:Dy delta                          mine=     -0.0002  ref=     -0.0002  ok
+  LnPO4_xenotime:Dy Delta                          mine=     -0.0002  ref=     -0.0002  ok
+  LnPO4_xenotime:Ho delta                          mine=      0.0004  ref=      0.0004  ok
+  LnPO4_xenotime:Ho Delta                          mine=     -0.0002  ref=     -0.0002  ok
+  LnPO4_xenotime:Er delta                          mine=      0.0013  ref=      0.0013  ok
+  LnPO4_xenotime:Er Delta                          mine=      0.0014  ref=      0.0014  ok
+  LnPO4_xenotime:Tm delta                          mine=     -0.0007  ref=     -0.0007  ok
+  LnPO4_xenotime:Tm Delta                          mine=     -0.0023  ref=     -0.0023  ok
+  LnPO4_xenotime:Yb delta                          mine=      0.0899  ref=      0.0899  ok
+  LnPO4_xenotime:Yb Delta                          mine=      0.0891  ref=      0.0891  ok
+  LnPO4_xenotime:Lu delta                          mine=      0.0022  ref=      0.0022  ok
+  LnPO4_xenotime ranked-set size                   mine=      5.0000  ref=      5.0000  ok
+  LnPO4_xenotime rank_Yb                           mine=      1.0000  ref=      1.0000  ok
+  LnPO4_xenotime ties                              mine=      0.0000  ref=      0.0000  ok
+  LnVO4_zircon:Ce delta                            mine=     -0.0125  ref=     -0.0125  ok
+  LnVO4_zircon:Pr delta                            mine=      0.0009  ref=      0.0009  ok
+  LnVO4_zircon:Nd delta                            mine=      0.0023  ref=      0.0023  ok
+  LnVO4_zircon:Nd Delta                            mine=      0.0010  ref=      0.0010  ok
+  LnVO4_zircon:Sm delta                            mine=      0.0021  ref=      0.0021  ok
+  LnVO4_zircon:Sm Delta                            mine=     -0.0002  ref=     -0.0002  ok
+  LnVO4_zircon:Eu delta                            mine=      0.0161  ref=      0.0161  ok
+  LnVO4_zircon:Eu Delta                            mine=      0.0139  ref=      0.0139  ok
+  LnVO4_zircon:Gd delta                            mine=      0.0012  ref=      0.0012  ok
+  LnVO4_zircon:Gd Delta                            mine=     -0.0010  ref=     -0.0010  ok
+  LnVO4_zircon:Tb delta                            mine=      0.0022  ref=      0.0022  ok
+  LnVO4_zircon:Tb Delta                            mine=      0.0005  ref=      0.0005  ok
+  LnVO4_zircon:Dy delta                            mine=      0.0016  ref=      0.0016  ok
+  LnVO4_zircon:Dy Delta                            mine=     -0.0003  ref=     -0.0003  ok
+  LnVO4_zircon:Ho delta                            mine=      0.0016  ref=      0.0016  ok
+  LnVO4_zircon:Ho Delta                            mine=     -0.0003  ref=     -0.0003  ok
+  LnVO4_zircon:Er delta                            mine=      0.0021  ref=      0.0021  ok
+  LnVO4_zircon:Er Delta                            mine=      0.0014  ref=      0.0014  ok
+  LnVO4_zircon:Tm delta                            mine=     -0.0001  ref=     -0.0001  ok
+  LnVO4_zircon:Tm Delta                            mine=     -0.0019  ref=     -0.0019  ok
+  LnVO4_zircon:Yb delta                            mine=      0.0913  ref=      0.0913  ok
+  LnVO4_zircon:Yb Delta                            mine=      0.0909  ref=      0.0909  ok
+  LnVO4_zircon:Lu delta                            mine=      0.0010  ref=      0.0010  ok
+  LnVO4_zircon ranked-set size                     mine=      8.0000  ref=      8.0000  ok
+  LnVO4_zircon rank_Yb                             mine=      1.0000  ref=      1.0000  ok
+  LnVO4_zircon ties                                mine=      0.0000  ref=      0.0000  ok
+  LnVO4_zircon cond3 Delta_Gd                      mine=     -0.0010  ref=     -0.0010  ok
+  LnVO4_zircon cond3 holds                         mine=        True  ref=        True  ok
+  dropped families                                 mine=          []  ref=          []  ok
+  mean Delta(Yb)                                   mine=      0.0778  ref=      0.0778  ok
+  T                                                mine=      1.0000  ref=      1.0000  ok
+  p_hits                                           mine=      1.0000  ref=      1.0000  ok
+  p_total                                          mine=    320.0000  ref=    320.0000  ok
+  p                                                mine=    0.003125  ref=    0.003125  ok
+  cond1                                            mine=        True  ref=        True  ok
+  cond2                                            mine=        True  ref=        True  ok
+  cond3                                            mine=        True  ref=        True  ok
+  verdict                                          mine=   supported  ref=   supported  ok
+
+=== HYPOTHESIS-6 per pair (S_pair) ===
+
+--- MACE ---
+  O:Yb(III) d_exp                                  mine=    2.247406  ref=    2.247406  ok
+  O:Yb(III) d_mace_mp                              mine=      2.3020  ref=      2.3020  ok
+  O:Yb(III) d_mace_omat                            mine=      2.2442  ref=      2.2442  ok
+  O:Yb(III) a_mace_mp                              mine=      0.0546  ref=      0.0546  ok
+  O:Yb(III) a_mace_omat                            mine=      0.0032  ref=      0.0032  ok
+  O:Yb(II) d_exp                                   mine=    2.430000  ref=    2.430000  ok
+  O:Yb(II) d_mace_mp                               mine=      2.3697  ref=      2.3697  ok
+  O:Yb(II) d_mace_omat                             mine=      2.3207  ref=      2.3207  ok
+  O:Yb(II) a_mace_mp                               mine=      0.0603  ref=      0.0603  ok
+  O:Yb(II) a_mace_omat                             mine=      0.1093  ref=      0.1093  ok
+  S:Yb(II) d_exp                                   mine=    2.838500  ref=    2.838500  ok
+  S:Yb(II) d_mace_mp                               mine=      2.8313  ref=      2.8313  ok
+  S:Yb(II) d_mace_omat                             mine=      2.7146  ref=      2.7146  ok
+  S:Yb(II) a_mace_mp                               mine=      0.0072  ref=      0.0072  ok
+  S:Yb(II) a_mace_omat                             mine=      0.1239  ref=      0.1239  ok
+  S:Yb(III) d_exp                                  mine=    2.689103  ref=    2.689103  ok
+  S:Yb(III) d_mace_mp                              mine=      2.7781  ref=      2.7781  ok
+  S:Yb(III) d_mace_omat                            mine=      2.7097  ref=      2.7097  ok
+  S:Yb(III) a_mace_mp                              mine=      0.0890  ref=      0.0890  ok
+  S:Yb(III) a_mace_omat                            mine=      0.0205  ref=      0.0205  ok
+  Se:Yb(II) d_exp                                  mine=    2.966000  ref=    2.966000  ok
+  Se:Yb(II) d_mace_mp                              mine=      2.9491  ref=      2.9491  ok
+  Se:Yb(II) d_mace_omat                            mine=      2.8257  ref=      2.8257  ok
+  Se:Yb(II) a_mace_mp                              mine=      0.0169  ref=      0.0169  ok
+  Se:Yb(II) a_mace_omat                            mine=      0.1403  ref=      0.1403  ok
+  Se:Yb(III) d_exp                                 mine=    2.807706  ref=    2.807706  ok
+  Se:Yb(III) d_mace_mp                             mine=      2.9532  ref=      2.9532  ok
+  Se:Yb(III) d_mace_omat                           mine=      2.8258  ref=      2.8258  ok
+  Se:Yb(III) a_mace_mp                             mine=      0.1455  ref=      0.1455  ok
+  Se:Yb(III) a_mace_omat                           mine=      0.0181  ref=      0.0181  ok
+  all_III_OMAT_closer                              mine=        True  ref=        True  ok
+  all_II_MP_closer                                 mine=        True  ref=        True  ok
+  margin_III                                       mine=      0.0825  ref=      0.0825  ok
+  margin_II                                        mine=      0.0964  ref=      0.0964  ok
+  pairs_same_model_closer                          mine=      0.0000  ref=      0.0000  ok
+  verdict                                          mine=   supported  ref=   supported  ok
+
+--- eqV2-S ---
+  O:Yb(III) d_exp                                  mine=    2.247406  ref=    2.247406  ok
+  O:Yb(III) d_eqv2_mp                              mine=      2.2958  ref=      2.2958  ok
+  O:Yb(III) d_eqv2_omat                            mine=      2.2431  ref=      2.2431  ok
+  O:Yb(III) a_eqv2_mp                              mine=      0.0484  ref=      0.0484  ok
+  O:Yb(III) a_eqv2_omat                            mine=      0.0043  ref=      0.0043  ok
+  O:Yb(II) d_exp                                   mine=    2.430000  ref=    2.430000  ok
+  O:Yb(II) d_eqv2_mp                               mine=      2.3686  ref=      2.3686  ok
+  O:Yb(II) d_eqv2_omat                             mine=      2.3562  ref=      2.3562  ok
+  O:Yb(II) a_eqv2_mp                               mine=      0.0614  ref=      0.0614  ok
+  O:Yb(II) a_eqv2_omat                             mine=      0.0738  ref=      0.0738  ok
+  S:Yb(II) d_exp                                   mine=    2.838500  ref=    2.838500  ok
+  S:Yb(II) d_eqv2_mp                               mine=      2.8339  ref=      2.8339  ok
+  S:Yb(II) d_eqv2_omat                             mine=      2.7018  ref=      2.7018  ok
+  S:Yb(II) a_eqv2_mp                               mine=      0.0046  ref=      0.0046  ok
+  S:Yb(II) a_eqv2_omat                             mine=      0.1367  ref=      0.1367  ok
+  S:Yb(III) d_exp                                  mine=    2.689103  ref=    2.689103  ok
+  S:Yb(III) d_eqv2_mp                              mine=      2.7891  ref=      2.7891  ok
+  S:Yb(III) d_eqv2_omat                            mine=      2.7023  ref=      2.7023  ok
+  S:Yb(III) a_eqv2_mp                              mine=      0.1000  ref=      0.1000  ok
+  S:Yb(III) a_eqv2_omat                            mine=      0.0132  ref=      0.0132  ok
+  Se:Yb(II) d_exp                                  mine=    2.966000  ref=    2.966000  ok
+  Se:Yb(II) d_eqv2_mp                              mine=      2.9617  ref=      2.9617  ok
+  Se:Yb(II) d_eqv2_omat                            mine=      2.8263  ref=      2.8263  ok
+  Se:Yb(II) a_eqv2_mp                              mine=      0.0043  ref=      0.0043  ok
+  Se:Yb(II) a_eqv2_omat                            mine=      0.1397  ref=      0.1397  ok
+  Se:Yb(III) d_exp                                 mine=    2.807706  ref=    2.807706  ok
+  Se:Yb(III) d_eqv2_mp                             mine=      2.9470  ref=      2.9470  ok
+  Se:Yb(III) d_eqv2_omat                           mine=      2.8257  ref=      2.8257  ok
+  Se:Yb(III) a_eqv2_mp                             mine=      0.1393  ref=      0.1393  ok
+  Se:Yb(III) a_eqv2_omat                           mine=      0.0180  ref=      0.0180  ok
+  all_III_OMAT_closer                              mine=        True  ref=        True  ok
+  all_II_MP_closer                                 mine=        True  ref=        True  ok
+  margin_III                                       mine=      0.0841  ref=      0.0841  ok
+  margin_II                                        mine=      0.0933  ref=      0.0933  ok
+  pairs_same_model_closer                          mine=      0.0000  ref=      0.0000  ok
+  verdict                                          mine=   supported  ref=   supported  ok
+
+--- Nequix ---
+  O:Yb(III) d_exp                                  mine=    2.247406  ref=    2.247406  ok
+  O:Yb(III) d_nequix_mp                            mine=      2.3037  ref=      2.3037  ok
+  O:Yb(III) d_nequix_omat                          mine=      2.2477  ref=      2.2477  ok
+  O:Yb(III) a_nequix_mp                            mine=      0.0563  ref=      0.0563  ok
+  O:Yb(III) a_nequix_omat                          mine=      0.0003  ref=      0.0003  ok
+  O:Yb(II) d_exp                                   mine=    2.430000  ref=    2.430000  ok
+  O:Yb(II) d_nequix_mp                             mine=      2.3740  ref=      2.3740  ok
+  O:Yb(II) d_nequix_omat                           mine=      2.3357  ref=      2.3357  ok
+  O:Yb(II) a_nequix_mp                             mine=      0.0560  ref=      0.0560  ok
+  O:Yb(II) a_nequix_omat                           mine=      0.0943  ref=      0.0943  ok
+  S:Yb(II) d_exp                                   mine=    2.838500  ref=    2.838500  ok
+  S:Yb(II) d_nequix_mp                             mine=      2.8394  ref=      2.8394  ok
+  S:Yb(II) d_nequix_omat                           mine=      2.7015  ref=      2.7015  ok
+  S:Yb(II) a_nequix_mp                             mine=      0.0009  ref=      0.0009  ok
+  S:Yb(II) a_nequix_omat                           mine=      0.1370  ref=      0.1370  ok
+  S:Yb(III) d_exp                                  mine=    2.689103  ref=    2.689103  ok
+  S:Yb(III) d_nequix_mp                            mine=      2.7923  ref=      2.7923  ok
+  S:Yb(III) d_nequix_omat                          mine=      2.7007  ref=      2.7007  ok
+  S:Yb(III) a_nequix_mp                            mine=      0.1032  ref=      0.1032  ok
+  S:Yb(III) a_nequix_omat                          mine=      0.0116  ref=      0.0116  ok
+  Se:Yb(II) d_exp                                  mine=    2.966000  ref=    2.966000  ok
+  Se:Yb(II) d_nequix_mp                            mine=      2.9609  ref=      2.9609  ok
+  Se:Yb(II) d_nequix_omat                          mine=      2.8235  ref=      2.8235  ok
+  Se:Yb(II) a_nequix_mp                            mine=      0.0051  ref=      0.0051  ok
+  Se:Yb(II) a_nequix_omat                          mine=      0.1425  ref=      0.1425  ok
+  Se:Yb(III) d_exp                                 mine=    2.807706  ref=    2.807706  ok
+  Se:Yb(III) d_nequix_mp                           mine=      2.9363  ref=      2.9363  ok
+  Se:Yb(III) d_nequix_omat                         mine=      2.8243  ref=      2.8243  ok
+  Se:Yb(III) a_nequix_mp                           mine=      0.1286  ref=      0.1286  ok
+  Se:Yb(III) a_nequix_omat                         mine=      0.0166  ref=      0.0166  ok
+  all_III_OMAT_closer                              mine=        True  ref=        True  ok
+  all_II_MP_closer                                 mine=        True  ref=        True  ok
+  margin_III                                       mine=      0.0865  ref=      0.0865  ok
+  margin_II                                        mine=      0.1040  ref=      0.1040  ok
+  pairs_same_model_closer                          mine=      0.0000  ref=      0.0000  ok
+  verdict                                          mine=   supported  ref=   supported  ok
+
+--- SevenNet ---
+  O:Yb(III) d_exp                                  mine=    2.247406  ref=    2.247406  ok
+  O:Yb(III) d_sevennet_l3i5                        mine=      2.2990  ref=      2.2990  ok
+  O:Yb(III) d_sevennet_omat                        mine=      2.2452  ref=      2.2452  ok
+  O:Yb(III) a_sevennet_l3i5                        mine=      0.0516  ref=      0.0516  ok
+  O:Yb(III) a_sevennet_omat                        mine=      0.0022  ref=      0.0022  ok
+  O:Yb(II) d_exp                                   mine=    2.430000  ref=    2.430000  ok
+  O:Yb(II) d_sevennet_l3i5                         mine=      2.3741  ref=      2.3741  ok
+  O:Yb(II) d_sevennet_omat                         mine=      2.3619  ref=      2.3619  ok
+  O:Yb(II) a_sevennet_l3i5                         mine=      0.0559  ref=      0.0559  ok
+  O:Yb(II) a_sevennet_omat                         mine=      0.0681  ref=      0.0681  ok
+  S:Yb(II) d_exp                                   mine=    2.838500  ref=    2.838500  ok
+  S:Yb(II) d_sevennet_l3i5                         mine=      2.8289  ref=      2.8289  ok
+  S:Yb(II) d_sevennet_omat                         mine=      2.6987  ref=      2.6987  ok
+  S:Yb(II) a_sevennet_l3i5                         mine=      0.0096  ref=      0.0096  ok
+  S:Yb(II) a_sevennet_omat                         mine=      0.1398  ref=      0.1398  ok
+  S:Yb(III) d_exp                                  mine=    2.689103  ref=    2.689103  ok
+  S:Yb(III) d_sevennet_l3i5                        mine=      2.7927  ref=      2.7927  ok
+  S:Yb(III) d_sevennet_omat                        mine=      2.7029  ref=      2.7029  ok
+  S:Yb(III) a_sevennet_l3i5                        mine=      0.1036  ref=      0.1036  ok
+  S:Yb(III) a_sevennet_omat                        mine=      0.0138  ref=      0.0138  ok
+  Se:Yb(II) d_exp                                  mine=    2.966000  ref=    2.966000  ok
+  Se:Yb(II) d_sevennet_l3i5                        mine=      2.9582  ref=      2.9582  ok
+  Se:Yb(II) d_sevennet_omat                        mine=      2.8273  ref=      2.8273  ok
+  Se:Yb(II) a_sevennet_l3i5                        mine=      0.0078  ref=      0.0078  ok
+  Se:Yb(II) a_sevennet_omat                        mine=      0.1387  ref=      0.1387  ok
+  Se:Yb(III) d_exp                                 mine=    2.807706  ref=    2.807706  ok
+  Se:Yb(III) d_sevennet_l3i5                       mine=      2.9477  ref=      2.9477  ok
+  Se:Yb(III) d_sevennet_omat                       mine=      2.8267  ref=      2.8267  ok
+  Se:Yb(III) a_sevennet_l3i5                       mine=      0.1400  ref=      0.1400  ok
+  Se:Yb(III) a_sevennet_omat                       mine=      0.0190  ref=      0.0190  ok
+  all_III_OMAT_closer                              mine=        True  ref=        True  ok
+  all_II_MP_closer                                 mine=        True  ref=        True  ok
+  margin_III                                       mine=      0.0868  ref=      0.0868  ok
+  margin_II                                        mine=      0.0911  ref=      0.0911  ok
+  pairs_same_model_closer                          mine=      0.0000  ref=      0.0000  ok
+  verdict                                          mine=   supported  ref=   supported  ok
+
+=== HYPOTHESIS-7 (MACE, S_valence) ===
+  S_valence compounds in shells.json: 52
+  n_total                                          mine=     52.0000  ref=     52.0000  ok
+  n_used                                           mine=     50.0000  ref=     50.0000  ok
+  not_converged                                    mine=['1536578', '2002883']  ref=['1536578', '2002883']  ok
+  !! FRAGILE H7 tracks-better cut: 9008772 YbO a_mpa-min-0.02=+0.0017
+  compounds compared one by one against analysis.json: 50 (all within 1e-4 unless flagged above)
+  class_II n                                       mine=      7.0000  ref=      7.0000  ok
+  class_II n_MP_closer                             mine=      7.0000  ref=      7.0000  ok
+  class_II n_OMAT_closer                           mine=      0.0000  ref=      0.0000  ok
+  class_II better                                  mine=     mace_mp  ref=     mace_mp  ok
+  class_II frac_MPA_tracks_better                  mine=    0.857143  ref=    0.857143  ok
+  class_III n                                      mine=     43.0000  ref=     43.0000  ok
+  class_III n_MP_closer                            mine=      2.0000  ref=      2.0000  ok
+  class_III n_OMAT_closer                          mine=     41.0000  ref=     41.0000  ok
+  class_III better                                 mine=   mace_omat  ref=   mace_omat  ok
+  class_III frac_MPA_tracks_better                 mine=    0.093023  ref=    0.093023  ok
+  crossing                                         mine=        True  ref=        True  ok
+  frac |d_MPA-d_MP|<=0.02                          mine=    0.800000  ref=    0.800000  ok
+  frac |d_MPA-d_OMAT|<=0.02                        mine=    0.020000  ref=    0.020000  ok
+  count |d_MPA-d_MP|<=0.02: 40/50 = 0.8000  (80 % threshold = 40.0 compounds)
+  S_valence compounds with |d_MPA-d_MP| within +-0.002 of the 0.02 cut: 1
+     9008772 YbO: |d_MPA-d_MP| = 0.0217  (outside)
+  S_valence compounds with |d_MPA-d_OMAT| within +-0.002 of the 0.02 cut: 0
+  |d_MPA-d_MP| values nearest the 0.02 cut (sorted):
+     4344179 LiYbF4: 0.0115
+     7221405 YbCoO3: 0.0118
+     2300542 Yb2O3: 0.0119
+     9007953 Yb2Se3: 0.0119
+     1533440 Yb2MoO6: 0.0131
+     1539487 YbSe: 0.0131
+     1532778 YbF3: 0.0149
+     7222342 YbVO3: 0.0158
+     7704458 Na5Yb(WO4)4: 0.0167
+     9008772 YbO: 0.0217
+     1008701 NaLiYb2F8: 0.0236
+     1527818 YbVO4: 0.0247
+     2009444 Yb2S3: 0.0254
+  verdict                                          mine=refuted (M_MPA follows mace_mp)  ref=refuted (M_MPA follows mace_mp)  ok
+  !! FRAGILE H7 refutation: frac |d_MPA-d_MP|<=0.02 is exactly 0.8000 = threshold (one compound flips it)
+
+=== Replication ratios ===
+  eqV2-S ratio_to_MACE                             mine=    0.893071  ref=    0.893071  ok
+  eqV2-S within_factor_2                           mine=        True  ref=        True  ok
+  eqV2-S replicated                                mine=        True  ref=        True  ok
+  Nequix ratio_to_MACE                             mine=    0.960400  ref=    0.960400  ok
+  Nequix within_factor_2                           mine=        True  ref=        True  ok
+  Nequix replicated                                mine=        True  ref=        True  ok
+  SevenNet ratio_to_MACE                           mine=    0.909794  ref=    0.909794  ok
+  SevenNet within_factor_2                         mine=        True  ref=        True  ok
+  SevenNet replicated                              mine=        True  ref=        True  ok
+
+=== Summary of flags ===
+  - FRAGILE H7 tracks-better cut: 9008772 YbO a_mpa-min-0.02=+0.0017
+  - FRAGILE H7 refutation: frac |d_MPA-d_MP|<=0.02 is exactly 0.8000 = threshold (one compound flips it)

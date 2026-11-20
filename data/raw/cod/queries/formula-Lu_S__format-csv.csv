@@ -1,0 +1,14 @@
+# Search results of SQL query from the Crystallography Open Database
+# Date and time performed: 2026-11-11T19:32:35+02:00
+# Query:
+# SELECT data.*
+# FROM
+#  data 
+# WHERE
+#  (status is null or status != 'retracted') and
+#  (formula LIKE '- Lu S -' AND duplicateof IS NULL AND (status is NULL OR status != 'errors') AND (method is NULL OR method != 'theoretical'))
+# ORDER BY file asc
+file,a,siga,b,sigb,c,sigc,alpha,sigalpha,beta,sigbeta,gamma,siggamma,vol,sigvol,celltemp,sigcelltemp,diffrtemp,sigdiffrtemp,cellpressure,sigcellpressure,diffrpressure,sigdiffrpressure,thermalhist,pressurehist,compoundsource,nel,sg,sgHall,sgNumber,commonname,chemname,mineral,formula,calcformula,cellformula,Z,Zprime,acce_code,authors,title,journal,year,volume,issue,firstpage,lastpage,doi,method,radiation,wavelength,radType,radSymbol,Rall,Robs,Rref,wRall,wRobs,wRref,RFsqd,RI,gofall,gofobs,gofgt,gofref,duplicateof,optimal,status,flags,svnrevision,date,time,onhold
+"1537658","5.348","","5.348","","5.348","","90","","90","","90","","152.959","","","","","","","","","","","","","2","F m -3 m","-F 4 2 3","225","","","","- Lu S -","- Lu S -","- Lu4 S4 -","4","0.0208333","","Andreev, O.V.; Parshukov, N.N.","Lu - Lu2 S3 system","Inorganic Materials (USSR) (see: Izv.Akad.Nauk, Neorg.Mater.)","1991","27","","2156","2159","","","","","","","","","","","","","","","","","","","","","","has coordinates","211196","2020-10-21","18:00:00",""
+"1537812","5.32","","5.32","","5.32","","90","","90","","90","","150.569","","","","","","","","","","","","","2","F m -3 m","-F 4 2 3","225","","","","- Lu S -","- Lu S -","- Lu4 S4 -","4","0.0208333","","Drafall, L.E.; McCarthy, G.J.; Sipe, C.A.; White, W.B.","On the preparation and X-ray powder data of rare earth sulfides and oxysulfides","Proc. Rare Earth Res. Conf., 11th","1974","2","","954","959","","","","","","","","","","","","","","","","","","","","","","has coordinates","211196","2020-10-21","18:00:00",""
+"1538174","5.323","","5.323","","5.323","","90","","90","","90","","150.824","","","","","","","","","","","","","2","F m -3 m","-F 4 2 3","225","","","","- Lu S -","- Lu S -","- Lu4 S4 -","4","0.0208333","","Iandelli, A.","Sui composti di formula MX formati dalle terre rare con P, As, Sb, Bi, S, Se, Te. Composti del tulio e del lutezio","Atti della Accademia Nazionale dei Lincei, Classe di Fisiche, Matematiche e Naturali, Rendiconti","1964","37","","160","164","","","","","","","","","","","","","","","","","","","","","","has coordinates","211196","2020-10-21","18:00:00",""

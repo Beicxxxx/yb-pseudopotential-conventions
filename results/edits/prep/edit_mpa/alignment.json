@@ -1,0 +1,384 @@
+{
+ "fit": "per-atom least squares on the training split, minimum norm",
+ "n_frames": 4597,
+ "elements": [
+  "Ac",
+  "Ag",
+  "Al",
+  "As",
+  "Au",
+  "B",
+  "Ba",
+  "Be",
+  "Bi",
+  "Br",
+  "C",
+  "Ca",
+  "Cd",
+  "Ce",
+  "Cl",
+  "Co",
+  "Cr",
+  "Cs",
+  "Cu",
+  "Dy",
+  "Er",
+  "Eu",
+  "F",
+  "Fe",
+  "Ga",
+  "Gd",
+  "Ge",
+  "H",
+  "Hg",
+  "Ho",
+  "I",
+  "In",
+  "Ir",
+  "K",
+  "La",
+  "Li",
+  "Lu",
+  "Mg",
+  "Mn",
+  "Mo",
+  "N",
+  "Na",
+  "Nb",
+  "Nd",
+  "Ni",
+  "O",
+  "P",
+  "Pa",
+  "Pb",
+  "Pd",
+  "Pm",
+  "Pr",
+  "Pt",
+  "Pu",
+  "Rb",
+  "Re",
+  "Rh",
+  "Ru",
+  "S",
+  "Sb",
+  "Sc",
+  "Se",
+  "Si",
+  "Sm",
+  "Sn",
+  "Sr",
+  "Ta",
+  "Tb",
+  "Tc",
+  "Te",
+  "Th",
+  "Ti",
+  "Tl",
+  "Tm",
+  "U",
+  "V",
+  "W",
+  "Y",
+  "Yb",
+  "Zn",
+  "Zr"
+ ],
+ "rank": 81,
+ "condition_number": 44.5122867535528,
+ "c_eV": {
+  "Ac": 0.09652819051303738,
+  "Ag": 0.09703877357367396,
+  "Al": -0.07568362187484357,
+  "As": -0.23921573199828305,
+  "Au": -0.06935640604560243,
+  "B": -0.0976863095832689,
+  "Ba": 0.2903009535948372,
+  "Be": -0.05412090005746907,
+  "Bi": 0.27144927792613216,
+  "Br": 0.09346110981588326,
+  "C": -0.04934416325325153,
+  "Ca": 0.4336707146811407,
+  "Cd": 0.3635369696280658,
+  "Ce": -0.10048747786032325,
+  "Cl": -0.1111880041854959,
+  "Co": -0.4807418033834734,
+  "Cr": 0.05358296690634923,
+  "Cs": 0.7832851577271034,
+  "Cu": 0.2819804442757059,
+  "Dy": 0.05499572396170316,
+  "Er": 0.2552451341281874,
+  "Eu": 0.09648506827149306,
+  "F": -0.32191850165672187,
+  "Fe": 0.07448603269722232,
+  "Ga": 0.236062125193018,
+  "Gd": 1.609848010674614,
+  "Ge": 0.033880735210021884,
+  "H": -0.18769573944068962,
+  "Hg": 0.24914146883221566,
+  "Ho": -0.25180246154480806,
+  "I": 0.22655288319258507,
+  "In": 0.300268215854557,
+  "Ir": -0.6912529180465764,
+  "K": 0.3875140917545076,
+  "La": 0.8810592141873353,
+  "Li": -0.3310161719270938,
+  "Lu": 0.5116156301637363,
+  "Mg": 0.16189267614830993,
+  "Mn": -0.024176271567161678,
+  "Mo": -0.8543790371785959,
+  "N": -0.056425421529243486,
+  "Na": 0.03787791384278341,
+  "Nb": -0.24982309822424603,
+  "Nd": -0.024754966158526695,
+  "Ni": -0.25386450836005753,
+  "O": -0.18878165416935172,
+  "P": 1.7102706552547735,
+  "Pa": -0.9936528268444005,
+  "Pb": 0.4691386583177068,
+  "Pd": -0.23955300249340047,
+  "Pm": -0.08786201393796386,
+  "Pr": 0.03300991489406681,
+  "Pt": -0.2702631955685015,
+  "Pu": -0.3018307339845494,
+  "Rb": 0.7029466237893801,
+  "Re": 0.062394392221363754,
+  "Rh": 0.08474384946333818,
+  "Ru": -0.22273620556645535,
+  "S": -0.4788157580695788,
+  "Sb": -0.036210143646051934,
+  "Sc": 0.47195606103236243,
+  "Se": -0.2769211118601717,
+  "Si": -0.20765508171460414,
+  "Sm": 0.28729508135708104,
+  "Sn": 0.20209450265864437,
+  "Sr": -0.13866543707847634,
+  "Ta": -0.3797744550159657,
+  "Tb": 0.25717302856362106,
+  "Tc": -0.5905013374088117,
+  "Te": -0.11834812554389802,
+  "Th": -0.18607327084532765,
+  "Ti": -2.2295953065302556,
+  "Tl": 0.32765820768396064,
+  "Tm": -0.26632726889119174,
+  "U": -0.019613174451737672,
+  "V": 0.1695074864834416,
+  "W": -0.7287340309356198,
+  "Y": 0.046240555346276246,
+  "Yb": -2.6261020630953866,
+  "Zn": -0.16554941897811537,
+  "Zr": -2.1873480957889857
+ },
+ "c_Yb_eV": -2.6261020630953866,
+ "rms_per_atom_residual_meV": 438.6456749408581,
+ "median_abs_per_atom_residual_meV": 93.58235022634176,
+ "setup": "edit_mpa",
+ "base_model": "weights/mace-mpa-0-medium.model",
+ "base_model_sha256": "75428afe3a1d7d8062e19bcaabd5c433623cabf308242ec9fb493e38604fb638",
+ "label_model": null,
+ "labels": "DFT labels of the input files",
+ "input_files": {
+  "S_edit_train": {
+   "path": "edits_data/omat24/sets/S_edit_train.extxyz",
+   "sha256": "82b5246ece6b9d5611eadc4a28012b87773b83d57b29eaa53403938f4b1419fa"
+  },
+  "S_edit_val": {
+   "path": "edits_data/omat24/sets/S_edit_val.extxyz",
+   "sha256": "7eb762ed0293a22485399674c78675870a3b192964cd54ff3eac2a4acfc3095a"
+  },
+  "S_edit_test": {
+   "path": "edits_data/omat24/sets/S_edit_test.extxyz",
+   "sha256": "d745cf537897a1418436639aa7cff9bebc8ece8937d8366a6bca58ab0890ddd2"
+  },
+  "S_val": {
+   "path": "edits_data/omat24/sets/S_val.extxyz",
+   "sha256": "839e257a54c1ddb1852e4ab100418ccae9688578f4a3b0aff4c413e6361f468f"
+  }
+ },
+ "limit": null,
+ "S_edit_train_frames": 4597,
+ "S_edit_train_excluded": [],
+ "S_edit_val_frames": 532,
+ "S_edit_val_excluded": [
+  {
+   "sid": "agm005406298_AB6_105_spg229_3_0_rattled-300-subsampled_xkbwp4",
+   "missing": [
+    "Hf"
+   ]
+  },
+  {
+   "sid": "agm005406298_AB6_105_spg229_4_0_rattled-300-subsampled_mv41km",
+   "missing": [
+    "Hf"
+   ]
+  },
+  {
+   "sid": "agm005406298_AB6_105_spg229_1_0_rattled-300-subsampled_0q7wtb",
+   "missing": [
+    "Hf"
+   ]
+  },
+  {
+   "sid": "agm005406298_AB6_105_spg229_0_0_rattled-300-subsampled_wrh2ks",
+   "missing": [
+    "Hf"
+   ]
+  },
+  {
+   "sid": "agm005406298_AB6_105_spg229_2_0_rattled-300-subsampled_ruy8i4",
+   "missing": [
+    "Hf"
+   ]
+  }
+ ],
+ "S_edit_test_frames": 634,
+ "S_edit_test_excluded": [
+  {
+   "sid": "agm003221137_AB4C12_14_spg204_4_0_rattled-300-subsampled_pyohlz",
+   "missing": [
+    "Os"
+   ]
+  },
+  {
+   "sid": "agm003221137_AB4C12_14_spg204_0_0_rattled-300-subsampled_wzw3s0",
+   "missing": [
+    "Os"
+   ]
+  },
+  {
+   "sid": "agm003221137_AB4C12_14_spg204_3_0_rattled-300-subsampled_jaql6h",
+   "missing": [
+    "Os"
+   ]
+  },
+  {
+   "sid": "agm003221137_AB4C12_14_spg204_2_0_rattled-300-subsampled_uaravy",
+   "missing": [
+    "Os"
+   ]
+  },
+  {
+   "sid": "agm003221137_AB4C12_14_spg204_1_0_rattled-300-subsampled_3bw3y6",
+   "missing": [
+    "Os"
+   ]
+  },
+  {
+   "sid": "agm003217664_ABC2_641_spg62_1_0_rattled-500-subsampled_2s4lhr",
+   "missing": [
+    "Os"
+   ]
+  },
+  {
+   "sid": "agm003217664_ABC2_641_spg62_2_0_rattled-500-subsampled_sedf1j",
+   "missing": [
+    "Os"
+   ]
+  },
+  {
+   "sid": "agm003217664_ABC2_641_spg62_3_0_rattled-500-subsampled_limdjl",
+   "missing": [
+    "Os"
+   ]
+  },
+  {
+   "sid": "agm003217664_ABC2_641_spg62_0_0_rattled-500-subsampled_to7ty9",
+   "missing": [
+    "Os"
+   ]
+  },
+  {
+   "sid": "agm003217664_ABC2_641_spg62_4_0_rattled-500-subsampled_mwjiga",
+   "missing": [
+    "Os"
+   ]
+  },
+  {
+   "sid": "agm003226891_ABC3_7_spg63_2_0_rattled-500-subsampled_1r9krt",
+   "missing": [
+    "Hf"
+   ]
+  },
+  {
+   "sid": "agm003226891_ABC3_7_spg63_0_0_rattled-500-subsampled_d934yg",
+   "missing": [
+    "Hf"
+   ]
+  },
+  {
+   "sid": "agm003226891_ABC3_7_spg63_4_0_rattled-500-subsampled_67dkek",
+   "missing": [
+    "Hf"
+   ]
+  },
+  {
+   "sid": "agm003226891_ABC3_7_spg63_1_0_rattled-500-subsampled_uip0zy",
+   "missing": [
+    "Hf"
+   ]
+  },
+  {
+   "sid": "agm003226891_ABC3_7_spg63_3_0_rattled-500-subsampled_kd8bau",
+   "missing": [
+    "Hf"
+   ]
+  }
+ ],
+ "S_val_frames": 241,
+ "S_val_excluded": [
+  {
+   "sid": "agm003226891_ABC3_7_spg63_0_aimd-from-PBE-1000-nvt_ptj9dd_44",
+   "missing": [
+    "Hf"
+   ]
+  },
+  {
+   "sid": "agm003226891_ABC3_7_spg63_0_aimd-from-PBE-1000-nvt_ptj9dd_19",
+   "missing": [
+    "Hf"
+   ]
+  },
+  {
+   "sid": "agm003226891_ABC3_7_spg63_0_aimd-from-PBE-1000-nvt_ptj9dd_2",
+   "missing": [
+    "Hf"
+   ]
+  },
+  {
+   "sid": "agm003226891_ABC3_7_spg63_0_aimd-from-PBE-1000-nvt_ptj9dd_6",
+   "missing": [
+    "Hf"
+   ]
+  },
+  {
+   "sid": "agm003234364_AB2C10_2_spg63_0_0_rattled-1000-subsampled_cuxr06",
+   "missing": [
+    "Os"
+   ]
+  }
+ ],
+ "Yb_E0_after_eV": -2.6904162030953866,
+ "E_E0_checkpoint": "results/edits/prep/edit_mpa/mace-mpa-0-medium-E_E0-edit_mpa.model",
+ "E_E0_checkpoint_sha256": "e69bade858c1914f37bf202b339074459bc96d4058a30e651fea10efc8f222fe",
+ "versions": {
+  "python": "3.12.9",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "torch": "2.11.0+cu128",
+  "mace-torch": "0.3.17",
+  "e3nn": "0.4.4",
+  "numpy": "2.5.4",
+  "ase": "3.29.0",
+  "ijson": "3.3.0",
+  "pymatgen": "2026.10.24",
+  "matscipy": "1.3.1",
+  "torch_cuda": "12.8",
+  "cudnn": 91900
+ },
+ "gpu": {
+  "device": "cuda",
+  "nvidia_smi": [
+   "NVIDIA GeForce RTX 4060 Laptop GPU, 8188 MiB, 621.14"
+  ],
+  "torch_device_name": "NVIDIA GeForce RTX 4060 Laptop GPU"
+ }
+}

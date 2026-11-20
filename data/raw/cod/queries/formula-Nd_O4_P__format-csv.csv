@@ -1,0 +1,12 @@
+# Search results of SQL query from the Crystallography Open Database
+# Date and time performed: 2026-11-06T18:16:14+02:00
+# Query:
+# SELECT data.*
+# FROM
+#  data 
+# WHERE
+#  (status is null or status != 'retracted') and
+#  (formula LIKE '- Nd O4 P -' AND duplicateof IS NULL AND (status is NULL OR status != 'errors') AND (method is NULL OR method != 'theoretical'))
+# ORDER BY file asc
+file,a,siga,b,sigb,c,sigc,alpha,sigalpha,beta,sigbeta,gamma,siggamma,vol,sigvol,celltemp,sigcelltemp,diffrtemp,sigdiffrtemp,cellpressure,sigcellpressure,diffrpressure,sigdiffrpressure,thermalhist,pressurehist,compoundsource,nel,sg,sgHall,sgNumber,commonname,chemname,mineral,formula,calcformula,cellformula,Z,Zprime,acce_code,authors,title,journal,year,volume,issue,firstpage,lastpage,doi,method,radiation,wavelength,radType,radSymbol,Rall,Robs,Rref,wRall,wRobs,wRref,RFsqd,RI,gofall,gofobs,gofgt,gofref,duplicateof,optimal,status,flags,svnrevision,date,time,onhold
+"9001650","6.7352","","6.95","","6.4049","","90","","103.68","","90","","291.306","","","","","","","","","","","","","3","P 1 21/n 1","-P 2yn","14","","","Monazite-(Nd)","- Nd O4 P -","- Nd O4 P -","- Nd4 O16 P4 -","4","1","","Ni, Y.; Hughes, J. M.; Mariano, A. N.","Crystal chemistry of the monazite and xenotime structures Nd(PO4)","American Mineralogist","1995","80","","21","26","","","","","","","","","","","","","","","","","","","","","","has coordinates","291269","2024-04-18","16:14:41",""

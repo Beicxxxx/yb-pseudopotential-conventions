@@ -1,0 +1,30 @@
+{
+ "train_file": "edits_data/edits_initial/S_edit_train_aligned.extxyz",
+ "train_file_sha256": "e39a25e15c52992c5f683e2c70bc19319f2a183719f101a536425287ede5a702",
+ "val_file": "edits_data/edits_initial/S_edit_val_aligned.extxyz",
+ "val_file_sha256": "ee9dd7171ecf671239aaff7c24ee435149d34e259cd06f80f71e90e7af60c1c6",
+ "n_train_file": 4597,
+ "n_val_file": 532,
+ "n_train_parents_file": 467,
+ "n_parents": {
+  "n": 10,
+  "subset_seed": 20261111,
+  "parents": [
+   "agm003194660_AB2C2_5_spg139",
+   "agm005228483_ABC2_3_spg225",
+   "agm003264076_ABC2_30_spg63",
+   "agm003234980_AB2C4_80_spg62",
+   "agm003216917_AB2C2D2E8_4_spg139",
+   "agm005406287_AB6_105_spg229",
+   "agm003185359_ABC2_3_spg225",
+   "agm003265070_A2B3C3D12_2_spg230",
+   "agm003188857_ABC2_3_spg225",
+   "agm005270086_AB6C6_7_spg71"
+  ],
+  "frames": 56
+ },
+ "n_train": 56,
+ "n_val": 532,
+ "n_train_parents": 10,
+ "limit": null
+}

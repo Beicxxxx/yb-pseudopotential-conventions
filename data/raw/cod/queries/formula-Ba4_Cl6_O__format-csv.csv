@@ -1,0 +1,12 @@
+# Search results of SQL query from the Crystallography Open Database
+# Date and time performed: 2026-11-11T19:35:45+02:00
+# Query:
+# SELECT data.*
+# FROM
+#  data 
+# WHERE
+#  (status is null or status != 'retracted') and
+#  (formula LIKE '- Ba4 Cl6 O -' AND duplicateof IS NULL AND (status is NULL OR status != 'errors') AND (method is NULL OR method != 'theoretical'))
+# ORDER BY file asc
+file,a,siga,b,sigb,c,sigc,alpha,sigalpha,beta,sigbeta,gamma,siggamma,vol,sigvol,celltemp,sigcelltemp,diffrtemp,sigdiffrtemp,cellpressure,sigcellpressure,diffrpressure,sigdiffrpressure,thermalhist,pressurehist,compoundsource,nel,sg,sgHall,sgNumber,commonname,chemname,mineral,formula,calcformula,cellformula,Z,Zprime,acce_code,authors,title,journal,year,volume,issue,firstpage,lastpage,doi,method,radiation,wavelength,radType,radSymbol,Rall,Robs,Rref,wRall,wRobs,wRref,RFsqd,RI,gofall,gofobs,gofgt,gofref,duplicateof,optimal,status,flags,svnrevision,date,time,onhold
+"2106314","9.97","","9.97","","7.49","","90","","90","","120","","644.767","","","","","","","","","","","","","3","P 63 m c","P 6c -2c","186","","Ba4 O Cl6","","- Ba4 Cl6 O -","- Ba4 Cl6 O -","- Ba8 Cl12 O2 -","2","0.166667","","Frit, B.; Holmberg, B.; Galy, J.","Structure cristalline de l'oxychlorure de barium, Ba4 O Cl6","Acta Crystallographica B (24,1968-38,1982)","1970","26","","16","19","","","","","","","","","","","","","","","","","","","","","","has coordinates","301802","2025-08-19","10:19:25",""

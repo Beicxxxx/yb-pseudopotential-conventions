@@ -1,0 +1,77 @@
+{
+ "task": "edits",
+ "block": "C",
+ "tool": "interpolate_row",
+ "base": "weights/mace-mp-0-medium-E_E0.model",
+ "base_sha256": "7fdddc6b7f63cb6a8c615655ccb7c62382623ebf6b43506c97a8a21a10fa8ec1",
+ "edited": "weights/edits_initial/E_emb.model",
+ "edited_sha256": "e247b9aa4ed6e03ecca4bb2f123dbba64e3d7074d8a1c8f7952933becd44198f",
+ "formula": "base + t * (edited - base), float64",
+ "models": {
+  "0.00": {
+   "file": "results/edits/dose_E_emb/s20261106/models/dose_t0.00.model",
+   "sha256": "0db7c733a2504962534907f258d63f58f1806489aa7f63621a42e2267e4448da",
+   "fraction": 0.0,
+   "update_norm": 0.0,
+   "outside_path_identical": true,
+   "n_entries_changed": 0
+  },
+  "0.25": {
+   "file": "results/edits/dose_E_emb/s20261106/models/dose_t0.25.model",
+   "sha256": "27b6ef9e9c4bd81fbfc72cde3d9a4b082b6454e883645162296700d338d5e408",
+   "fraction": 0.25,
+   "update_norm": 6.7849719038448475,
+   "outside_path_identical": true,
+   "n_entries_changed": 128
+  },
+  "0.50": {
+   "file": "results/edits/dose_E_emb/s20261106/models/dose_t0.50.model",
+   "sha256": "42a3d1b9fe113608bd84f2966bf1ca556a9c579f865e72402507d64af116ed4e",
+   "fraction": 0.5,
+   "update_norm": 13.569943807689695,
+   "outside_path_identical": true,
+   "n_entries_changed": 128
+  },
+  "0.75": {
+   "file": "results/edits/dose_E_emb/s20261106/models/dose_t0.75.model",
+   "sha256": "73e4872f5688763ef37b436797930e8fbbeecc1e5721b3a0fc7b2753bac01cac",
+   "fraction": 0.75,
+   "update_norm": 20.35491571153454,
+   "outside_path_identical": true,
+   "n_entries_changed": 128
+  },
+  "1.00": {
+   "file": "results/edits/dose_E_emb/s20261106/models/dose_t1.00.model",
+   "sha256": "dfe55aaf7e29386594774d45ef91d1e6a625ff84b5dcae3629766ba389117fda",
+   "fraction": 1.0,
+   "update_norm": 27.139887615379386,
+   "outside_path_identical": true,
+   "n_entries_changed": 128
+  },
+  "1.25": {
+   "file": "results/edits/dose_E_emb/s20261106/models/dose_t1.25.model",
+   "sha256": "77c5438aed34c0a53c22f61d8a22f0df56092d74a2775a86460401243315c51d",
+   "fraction": 1.25,
+   "update_norm": 33.924859519224235,
+   "outside_path_identical": true,
+   "n_entries_changed": 128
+  }
+ },
+ "versions": {
+  "python": "3.12.3",
+  "platform": "Linux-6.18.55+-x86_64-with-glibc2.39",
+  "torch": "2.11.0+cu128",
+  "mace-torch": "0.3.17",
+  "e3nn": "0.4.4",
+  "numpy": "2.5.4",
+  "ase": "3.29.0",
+  "pymatgen": "2026.10.24",
+  "matscipy": "1.3.1",
+  "torch_cuda": "12.8",
+  "cudnn": 91900
+ },
+ "path_entries": {
+  "node_embedding.linear.weight": 128
+ },
+ "n_path_entries": 128
+}

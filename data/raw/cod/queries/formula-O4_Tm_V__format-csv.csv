@@ -1,0 +1,13 @@
+# Search results of SQL query from the Crystallography Open Database
+# Date and time performed: 2026-11-06T18:30:56+02:00
+# Query:
+# SELECT data.*
+# FROM
+#  data 
+# WHERE
+#  (status is null or status != 'retracted') and
+#  (formula LIKE '- O4 Tm V -' AND duplicateof IS NULL AND (status is NULL OR status != 'errors') AND (method is NULL OR method != 'theoretical'))
+# ORDER BY file asc
+file,a,siga,b,sigb,c,sigc,alpha,sigalpha,beta,sigbeta,gamma,siggamma,vol,sigvol,celltemp,sigcelltemp,diffrtemp,sigdiffrtemp,cellpressure,sigcellpressure,diffrpressure,sigdiffrpressure,thermalhist,pressurehist,compoundsource,nel,sg,sgHall,sgNumber,commonname,chemname,mineral,formula,calcformula,cellformula,Z,Zprime,acce_code,authors,title,journal,year,volume,issue,firstpage,lastpage,doi,method,radiation,wavelength,radType,radSymbol,Rall,Robs,Rref,wRall,wRobs,wRref,RFsqd,RI,gofall,gofobs,gofgt,gofref,duplicateof,optimal,status,flags,svnrevision,date,time,onhold
+"1527819","7","","7","","6.2","","90","","90","","90","","303.8","","","","","","","","","","","","","3","I 41/a m d :1","I 4bw 2bw -1bw","141","","Tm (V O4)","","- O4 Tm V -","- O4 Tm V -","- O16 Tm4 V4 -","4","0.125","","Milligan, W.O.; Vernon, L.W.","Crystal structure of heavy metal orthovanadates","Journal of Physical Chemistry","1952","56","","145","148","","","","","","","","","","","","","","","","","","","","","","has coordinates","176429","2020-10-21","18:00:00",""
+"5910223","7.071","","7.071","","6.263","","90","","90","","90","","313.144","","","","","","","","","","","","","3","I 41/a m d :2","-I 4bd 2","141","","","","- O4 Tm V -","- O160 Tm48 V48 -","- O160 Tm48 V48 -","","","","Wyckoff, R. W. G.","Pages 15 & 17 from the Structure of Crystals, vol. 3 by Wyckoff R W G. published by Interscience Publishers, Inc. in 1951","The Structure of Crystals","1951","3","","15","17","","","","","","","","","","","","","","","","","","","","","","has coordinates","177123","2020-10-21","18:00:00",""

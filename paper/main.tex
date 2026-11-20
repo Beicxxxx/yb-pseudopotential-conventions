@@ -1,0 +1,171 @@
+% Ytterbium-specific edits largely remove the Yb(III) bond-length excess that foundation potentials inherit from pseudopotential conventions
+% Main file. Sections are in sections/, the supplementary information in si/si.tex.
+\documentclass[11pt,a4paper]{article}
+
+% Submission layout: set \submissiontrue for double line spacing and line numbers (the journal asks for both).
+\newif\ifsubmission \submissionfalse
+\ifsubmission
+  \usepackage{setspace}\doublespacing
+  \usepackage{lineno}\linenumbers
+\fi
+
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{amsmath}
+\usepackage{booktabs}
+\usepackage{graphicx}
+\usepackage{caption}
+% display-item legends: small type, bold label and bold title sentence (Nature Portfolio manuscript style)
+\DeclareCaptionLabelSeparator{bar}{\ \textbar\ }
+\captionsetup{font=small,labelfont=bf,labelsep=bar,justification=justified,singlelinecheck=false}
+\captionsetup[table]{position=top,skip=6pt}
+\captionsetup[figure]{position=bottom,skip=8pt}
+\usepackage[numbers,sort&compress]{natbib}
+\usepackage[colorlinks=true,allcolors=blue]{hyperref}
+\usepackage{xr-hyper}
+\externaldocument[S-]{si}
+\usepackage[section]{placeins}
+\renewcommand{\figurename}{Fig.}
+% float placement: no sparse float pages, floats stay inside their section
+\renewcommand{\topfraction}{0.85}
+\renewcommand{\bottomfraction}{0.7}
+\renewcommand{\textfraction}{0.1}
+\renewcommand{\floatpagefraction}{0.8}
+\setcounter{topnumber}{2}
+\setcounter{totalnumber}{3}
+
+% --- models, edits, sets -------------------------------------------------
+\newcommand{\MMP}{\ensuremath{M_{\mathrm{MP}}}}
+\newcommand{\MMPA}{\ensuremath{M_{\mathrm{MPA}}}}
+\newcommand{\MOMAT}{\ensuremath{M_{\mathrm{OMAT}}}}
+\newcommand{\EEzero}{\ensuremath{E_{\mathrm{E0}}}}
+\newcommand{\Eemb}{\ensuremath{E_{\mathrm{emb}}}}
+\newcommand{\Eelem}{\ensuremath{E_{\mathrm{elem}}}}
+\newcommand{\Eref}{\ensuremath{E_{\mathrm{ref}}}}
+\newcommand{\EembF}{\ensuremath{E_{\mathrm{emb,F}}}}
+\newcommand{\Sexp}{\ensuremath{S_{\mathrm{exp}}}}
+\newcommand{\Spair}{\ensuremath{S_{\mathrm{pair}}}}
+\newcommand{\SII}{\ensuremath{S_{\mathrm{II}}}}
+\newcommand{\Sheld}{\ensuremath{S_{\mathrm{held}}}}
+\newcommand{\Svalence}{\ensuremath{S_{\mathrm{valence}}}}
+\newcommand{\Scoord}{\ensuremath{S_{\mathrm{coord}}}}
+\newcommand{\SMOF}{\ensuremath{S_{\mathrm{MOF}}}}
+\newcommand{\Sedit}{\ensuremath{S_{\mathrm{edit}}}}
+\newcommand{\Sval}{\ensuremath{S_{\mathrm{val}}}}
+\newcommand{\Sprobe}{\ensuremath{S_{\mathrm{probe}}}}
+\newcommand{\Sanchor}{\ensuremath{S_{\mathrm{anchor}}}}
+% --- pseudopotential symbols ---------------------------------------------
+\newcommand{\Ybtwo}{\texttt{Yb\_2}}
+\newcommand{\Ybthree}{\texttt{Yb\_3}}
+\newcommand{\Ybplain}{\texttt{Yb}}
+% --- units ---------------------------------------------------------------
+\newcommand{\mevA}{meV\,\AA$^{-1}$}
+\newcommand{\evA}{eV\,\AA$^{-1}$}
+\newcommand{\mevatom}{meV\,atom$^{-1}$}
+% --- placeholders for results in progress ---------------------------------
+\newcommand{\pending}[1]{\par\medskip\noindent\fbox{\parbox{\dimexpr\linewidth-2\fboxsep-2\fboxrule\relax}{%
+  \small\textbf{In progress:} #1}}\par\medskip}
+\newcommand{\pendingfig}[2][5cm]{\noindent\fbox{\parbox[c][#1][c]{\dimexpr\linewidth-2\fboxsep-2\fboxrule\relax}{%
+  \centering\small\textbf{In progress.} #2}}}
+
+\title{Ytterbium-specific edits largely remove the Yb(III) bond-length excess that foundation potentials inherit from pseudopotential conventions}
+\author{Beichen Li\\[2pt] \small Faculty of Information Technology, Monash University, Clayton, VIC 3800, Australia}
+\date{Draft of 20 November 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+DFT databases behind foundation potentials treat ytterbium differently: MPtrj uses the divalent \Ybtwo{}
+pseudopotential and OMat24 the trivalent \Ybthree.
+In five model pairs, \Ybtwo-trained models make Yb(III) bonds about 0.08~\AA{} too long in 11 lanthanide
+series, whereas \Ybthree-trained models make most Yb(II) bonds too short; DFT relaxations with divalent and trivalent Yb
+cores reproduce this difference in six of seven compounds.
+Each convention is closer to experiment for one valence class.
+Training only ytterbium-specific weights on \Ybthree{} labels largely removes the Yb(III) excess in three models
+(128-weight Yb embedding row of MACE-MP-0: 96~\% on average) and leaves Yb-free predictions unchanged; fine-tuning
+fits Yb forces better but alters those predictions.
+The edits also move Yb(II) compounds: the row edit keeps eight of 16 within 0.02~\AA{}; edits of more weights or other
+models that remove most of the excess keep at most three.
+Datasets should record per-element pseudopotential conventions.
+\end{abstract}
+
+\input{sections/introduction}
+\input{sections/results}
+\input{sections/discussion}
+\input{sections/methods}
+
+\section*{Data availability}
+
+The repository \texttt{yb-pseudopotential-conventions} holds the structure selections, the result files (JSON) and their
+SHA-256 sums (\texttt{results/\allowbreak si/\allowbreak SHA256SUMS} for the post hoc read-outs and the
+read-outs of the edits listed in Supplementary Section~\ref{S-si:software}, and the \texttt{SHA256SUMS} files of \texttt{results/\allowbreak fingerprint},
+\texttt{results/\allowbreak edits\_initial} and \texttt{results/\allowbreak explore}; for the other result files of the edits, the
+Supplementary Information gives the first eight characters of their SHA-256 sums;
+\url{https://github.com/Beicxxxx/yb-pseudopotential-conventions}; archived at Zenodo, \textit{[DOI to
+be added at release]}). The data, the result files and the figures made in this work are under CC~BY~4.0.
+Third-party files keep the licences of their sources, which \texttt{data/raw/\allowbreak PROVENANCE.md} lists. Third-party
+model weights are not redistributed: MACE-OMAT-0 is under the Academic Software License and the eqV2 checkpoints
+are under the OMat24 License. A download script and checksums are provided, and Supplementary Section~\ref{S-si:software} records
+the licence text found for every checkpoint. The experimental structures of the lanthanide series, the
+anion-matched pairs and the other Yb and Eu compounds come from the Crystallography Open Database
+\cite{grazulis2012cod}, with every COD ID listed in the Supplementary Information. The eight framework
+structures of \SMOF{} are those of Guo et al.\ \cite{guo2013}, taken from the same database (COD 7211160 to
+7211167). The DFT frames come from OMat24 \cite{barrosoluque2024omat24} and from MPtrj, release 2022.9
+\cite{deng2023chgnet,mpdocs_mptrj}. The DFT anchor structures come from the Materials Project and from
+Alexandria \cite{schmidt2024alexandria}. The Quantum ESPRESSO inputs, outputs and generated potentials of the
+same-structure DFT test are in \texttt{results/\allowbreak edits/\allowbreak qe\_core/}.
+
+\emergencystretch=3em
+\section*{Code availability}
+
+The repository \texttt{yb-pseudopotential-conventions} holds the scripts and the analysis criteria
+(\url{https://github.com/Beicxxxx/yb-pseudopotential-conventions}; archived at Zenodo, \textit{[DOI to be added at
+release]}). The code is under the MIT License. The edited weights are not deposited, but the repository holds
+the scripts that make them, the training logs and the SHA-256 of each edited file
+(\texttt{results/si/\allowbreak EDITED\_WEIGHTS.sha256}). The data of Figs.~\ref{fig:fingerprint} and~\ref{fig:crossing} are
+in \texttt{results/fingerprint/\allowbreak analysis.json}. The data of Figs.~\ref{fig:ladder}, \ref{fig:transfer}
+and~\ref{fig:sites} are in \texttt{results/edits/\allowbreak analysis.json}, \texttt{compound\_\allowbreak readout.json},
+\texttt{confirm\_\allowbreak readout.json} and \texttt{transplant\_\allowbreak readout.json}, and, for three of the five runs of the row edit
+and of the edit of all Yb-indexed weights, in \texttt{results/edits\_initial/\allowbreak seeds/\allowbreak summary.json} and
+\texttt{results/edits\_initial/\allowbreak analysis.json}; \texttt{scripts/\allowbreak make\_\allowbreak figures\_\allowbreak edits.py} draws these
+figures. The read-outs on the non-oxide series are in \texttt{results/edits/\allowbreak eval/\allowbreak readout\_\allowbreak *.json},
+the read-outs of the divalent lanthanides and of the coordination compounds are in
+\texttt{results/\allowbreak edits/\allowbreak divalent\_\allowbreak ln\_\allowbreak readout.json} and
+\texttt{results/\allowbreak edits/\allowbreak coord\_\allowbreak readout.json}, and the parent-disjoint force read-out is in
+\texttt{results/edits/\allowbreak sval\_\allowbreak parent\_\allowbreak disjoint.json}.
+The read-out of the same-structure DFT test is made by \texttt{scripts/\allowbreak edits/\allowbreak qe\_core\_readout.py}
+from the files in \texttt{results/\allowbreak edits/\allowbreak qe\_core/}, which also holds the
+\texttt{pw.x} outputs, the inputs and the generated potentials; its result is in
+\texttt{results/\allowbreak edits/\allowbreak qe\_core\_readout.json}.
+The read-out of the checks of this test (spin polarisation, cutoff, restarts and pseudopotential tests) is made by
+\texttt{scripts/\allowbreak edits/\allowbreak qe\_checks\_readout.py} from the files in
+\texttt{results/\allowbreak edits/\allowbreak qe\_core/\allowbreak checks/}; its result is in
+\texttt{results/\allowbreak edits/\allowbreak qe\_checks\_readout.json}. The YbN pair with Gaussian smearing is in
+\texttt{results/\allowbreak edits/\allowbreak qe\_core/\allowbreak ybn\_gauss/}.
+The other read-out files of \texttt{results/edits/} are made by the scripts in
+\texttt{scripts/\allowbreak edits/} (for example \texttt{coord\_\allowbreak readout.py} and
+\texttt{divalent\_\allowbreak ln\_\allowbreak readout.py}). The read-out criteria of the edited models are recorded in
+\texttt{scripts/\allowbreak edits/\allowbreak compound\_\allowbreak readout.py}, and
+\texttt{scripts/\allowbreak edits/\allowbreak confirm\_\allowbreak readout.py} applies them to the nine further Yb(II)
+compounds.
+Supplementary Section~\ref{S-si:software} lists the keys.
+
+\section*{Acknowledgements}
+
+The author received no specific funding for this work.
+
+\section*{Author contributions}
+
+B.L. conceived and designed the study, directed the AI-assisted implementation and analysis, checked the results
+and wrote the manuscript.
+
+\section*{Competing interests}
+
+The author declares no financial or non-financial competing interests.
+
+\bibliographystyle{naturemag}
+\bibliography{refs}
+
+\end{document}

@@ -1,0 +1,13 @@
+# Search results of SQL query from the Crystallography Open Database
+# Date and time performed: 2026-11-11T19:21:26+02:00
+# Query:
+# SELECT data.*
+# FROM
+#  data 
+# WHERE
+#  (status is null or status != 'retracted') and
+#  (formula LIKE '- Cu La S2 -' AND duplicateof IS NULL AND (status is NULL OR status != 'errors') AND (method is NULL OR method != 'theoretical'))
+# ORDER BY file asc
+file,a,siga,b,sigb,c,sigc,alpha,sigalpha,beta,sigbeta,gamma,siggamma,vol,sigvol,celltemp,sigcelltemp,diffrtemp,sigdiffrtemp,cellpressure,sigcellpressure,diffrpressure,sigdiffrpressure,thermalhist,pressurehist,compoundsource,nel,sg,sgHall,sgNumber,commonname,chemname,mineral,formula,calcformula,cellformula,Z,Zprime,acce_code,authors,title,journal,year,volume,issue,firstpage,lastpage,doi,method,radiation,wavelength,radType,radSymbol,Rall,Robs,Rref,wRall,wRobs,wRref,RFsqd,RI,gofall,gofobs,gofgt,gofref,duplicateof,optimal,status,flags,svnrevision,date,time,onhold
+"2107253","8.849","","7.325","","6.938","","90","","132.07","","90","","333.835","","","","","","","","","","","","","3","P 1 21/c 1","-P 2ybc","14","","","","- Cu La S2 -","- Cu La S2 -","- Cu4 La4 S8 -","4","1","","Julien-Pouzol, M.; Jaulmes, S.; Guittard, M.; Mazurier, A.","Structure du disulfure de lanthane et de cuivre","Acta Crystallographica B (24,1968-38,1982)","1981","37","","1901","1903","","","","","","","","","","","","","","","","","","","","","","has coordinates","211196","2020-10-21","18:00:00",""
+"7222564","6.6186","","7.3104","","6.9257","","90","","98.736","","90","","331.21","","","","","","","","","","","","","3","P 1 21/c 1","-P 2ybc","14","","","","- Cu La S2 -","- Cu La S2 -","- Cu4 La4 S8 -","4","1","","Strobel, S.; Lauxmann, P.; Schleid, T.","Muenzmetall-Lanthanid-Chalkogenide:I. Kupfer(I)-Lanthanid(III)-Sulfide der Zusammensetzung Cu M S2(M = La - Nd, Sm, Gd, Tb) im monoklinen A-Typ","Zeitschrift fuer Naturforschung, Teil B. Anorganische Chemie, Organische Chemie (42,1987-)","2005","60","","917","923","","","","","","","","","","","","","","","","","","","","","","has coordinates","211196","2020-10-21","18:00:00",""

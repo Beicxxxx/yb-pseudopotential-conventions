@@ -1,0 +1,729 @@
+{
+ "task": "edits",
+ "block": "E",
+ "variant": "N_emb",
+ "label": "N_emb",
+ "seed": 20261110,
+ "model": "nequix-mp-1",
+ "start_checkpoint": "results/edits/prep/edit_nequix/nequix-mp-1-E_E0-edit_nequix.pt",
+ "start_checkpoint_sha256": "9b95480e980ea6e62e4cb07582fe7773243ae77e14595b295bfcea968262ec96",
+ "published_model": "weights/nequix/nequix-mp-1.pt",
+ "mask_rule": "Yb row of layers.0.linear_1.weight, layers.0.skip.weight",
+ "mask_size": 345,
+ "mask_per_parameter": {
+  "layers.0.linear_1.weight": 89,
+  "layers.0.skip.weight": 256
+ },
+ "relax_scope": "yb",
+ "hyperparameters": {
+  "dtype": "float32",
+  "optimiser": "Adam",
+  "lr": 0.001,
+  "weight_decay": 0.0,
+  "scheduler": "ReduceLROnPlateau(factor 0.5, patience 5)",
+  "micro_batch": 2,
+  "accumulate_frames": 8,
+  "loss": "huber",
+  "huber_delta": 0.01,
+  "w_E": 1.0,
+  "w_F": 100.0,
+  "max_epochs": 200,
+  "patience": 20,
+  "max_hours": 48.0
+ },
+ "changes_vs_frozen_runs": [
+  "second architecture (Nequix, torch backend without kernel); S_edit labels aligned against nequix-mp-1 (new c_el, new E_E0)",
+  "trainable = the Yb row of the two first-layer maps that read the element one-hot",
+  "saved model in the checkpoint's native float32 (Nequix inference is float32)"
+ ],
+ "data": {
+  "train_file": "results/edits/prep/edit_nequix/S_edit_train_aligned.extxyz",
+  "train_file_sha256": "e39762ae4e7ee4e76f3b63ad91627f4b054fdf4658a50951aa310d25ca01e737",
+  "val_file": "results/edits/prep/edit_nequix/S_edit_val_aligned.extxyz",
+  "val_file_sha256": "e77f12897870cdaf9628a72405d02fa1c14c7bcc85df915cb3fc8380d95e4516",
+  "n_train": 4597,
+  "n_val": 532,
+  "limit": null
+ },
+ "epochs_run": 70,
+ "n_optimiser_updates": 40180,
+ "best_epoch": 50,
+ "best_val_loss": 0.3296204673430945,
+ "start_val_loss": 0.4852048620035438,
+ "start_val_E_rmse_meV_atom": 331.21023646180015,
+ "start_val_F_rmse": 2.529899477359506,
+ "stop_reason": "early_stopping",
+ "validation_curve": [
+  {
+   "epoch": 1,
+   "val_loss": 0.36132720707306515,
+   "val_E_rmse_meV_atom": 243.8018415200427,
+   "val_F_rmse": 2.4896795405605596,
+   "lr": 0.001,
+   "hours": 0.09474565744400025,
+   "n_updates": 574
+  },
+  {
+   "epoch": 2,
+   "val_loss": 0.35210185084155854,
+   "val_E_rmse_meV_atom": 253.56154382610703,
+   "val_F_rmse": 2.490952324667645,
+   "lr": 0.001,
+   "hours": 0.18559387882550557,
+   "n_updates": 1148
+  },
+  {
+   "epoch": 3,
+   "val_loss": 0.3471563055208023,
+   "val_E_rmse_meV_atom": 264.2698141794346,
+   "val_F_rmse": 2.4892437934590985,
+   "lr": 0.001,
+   "hours": 0.2767711243364546,
+   "n_updates": 1722
+  },
+  {
+   "epoch": 4,
+   "val_loss": 0.3444895287275426,
+   "val_E_rmse_meV_atom": 270.58862197710545,
+   "val_F_rmse": 2.4880013687624136,
+   "lr": 0.001,
+   "hours": 0.36767202854156494,
+   "n_updates": 2296
+  },
+  {
+   "epoch": 5,
+   "val_loss": 0.3420266006982192,
+   "val_E_rmse_meV_atom": 276.56063707366366,
+   "val_F_rmse": 2.485327988328478,
+   "lr": 0.001,
+   "hours": 0.4578046256966061,
+   "n_updates": 2870
+  },
+  {
+   "epoch": 6,
+   "val_loss": 0.3402410057772483,
+   "val_E_rmse_meV_atom": 279.97720453842703,
+   "val_F_rmse": 2.484146192398074,
+   "lr": 0.001,
+   "hours": 0.5477787201272116,
+   "n_updates": 3444
+  },
+  {
+   "epoch": 7,
+   "val_loss": 0.3387925937015535,
+   "val_E_rmse_meV_atom": 280.9640151352363,
+   "val_F_rmse": 2.482200595506943,
+   "lr": 0.001,
+   "hours": 0.6384400743246078,
+   "n_updates": 4018
+  },
+  {
+   "epoch": 8,
+   "val_loss": 0.33761811205991227,
+   "val_E_rmse_meV_atom": 282.6511059361905,
+   "val_F_rmse": 2.4816011538600513,
+   "lr": 0.001,
+   "hours": 0.7302655450503032,
+   "n_updates": 4592
+  },
+  {
+   "epoch": 9,
+   "val_loss": 0.33647485902967084,
+   "val_E_rmse_meV_atom": 283.95307648860904,
+   "val_F_rmse": 2.480268514130726,
+   "lr": 0.001,
+   "hours": 0.8215797022316191,
+   "n_updates": 5166
+  },
+  {
+   "epoch": 10,
+   "val_loss": 0.3355575968402865,
+   "val_E_rmse_meV_atom": 286.9193699896655,
+   "val_F_rmse": 2.479019897275627,
+   "lr": 0.001,
+   "hours": 0.9126127468215095,
+   "n_updates": 5740
+  },
+  {
+   "epoch": 11,
+   "val_loss": 0.33519381851122426,
+   "val_E_rmse_meV_atom": 288.61913220148574,
+   "val_F_rmse": 2.479551048573533,
+   "lr": 0.001,
+   "hours": 1.0031737230221431,
+   "n_updates": 6314
+  },
+  {
+   "epoch": 12,
+   "val_loss": 0.3342282815076607,
+   "val_E_rmse_meV_atom": 289.2399171478889,
+   "val_F_rmse": 2.4779296153398302,
+   "lr": 0.001,
+   "hours": 1.094275565346082,
+   "n_updates": 6888
+  },
+  {
+   "epoch": 13,
+   "val_loss": 0.3339466918329883,
+   "val_E_rmse_meV_atom": 292.29227984564244,
+   "val_F_rmse": 2.4782760363376215,
+   "lr": 0.001,
+   "hours": 1.186114338570171,
+   "n_updates": 7462
+  },
+  {
+   "epoch": 14,
+   "val_loss": 0.3336121620946473,
+   "val_E_rmse_meV_atom": 292.44988233112093,
+   "val_F_rmse": 2.478190368627471,
+   "lr": 0.001,
+   "hours": 1.2778723910782073,
+   "n_updates": 8036
+  },
+  {
+   "epoch": 15,
+   "val_loss": 0.3326591475099969,
+   "val_E_rmse_meV_atom": 293.5061222797221,
+   "val_F_rmse": 2.4768292006015704,
+   "lr": 0.001,
+   "hours": 1.3704198956489564,
+   "n_updates": 8610
+  },
+  {
+   "epoch": 16,
+   "val_loss": 0.33227976915580604,
+   "val_E_rmse_meV_atom": 292.5734312708338,
+   "val_F_rmse": 2.4766282165129834,
+   "lr": 0.001,
+   "hours": 1.4621202727821139,
+   "n_updates": 9184
+  },
+  {
+   "epoch": 17,
+   "val_loss": 0.33277796512063507,
+   "val_E_rmse_meV_atom": 295.4968315817737,
+   "val_F_rmse": 2.4778179264757934,
+   "lr": 0.001,
+   "hours": 1.5541524300310348,
+   "n_updates": 9758
+  },
+  {
+   "epoch": 18,
+   "val_loss": 0.3319962034982286,
+   "val_E_rmse_meV_atom": 295.0507348184457,
+   "val_F_rmse": 2.4768141120551252,
+   "lr": 0.001,
+   "hours": 1.64638941652245,
+   "n_updates": 10332
+  },
+  {
+   "epoch": 19,
+   "val_loss": 0.33160491296111194,
+   "val_E_rmse_meV_atom": 294.4612209600322,
+   "val_F_rmse": 2.4761503951575916,
+   "lr": 0.001,
+   "hours": 1.7385112322039074,
+   "n_updates": 10906
+  },
+  {
+   "epoch": 20,
+   "val_loss": 0.3314943287724671,
+   "val_E_rmse_meV_atom": 293.7031731318472,
+   "val_F_rmse": 2.476127169110354,
+   "lr": 0.001,
+   "hours": 1.8303709333472782,
+   "n_updates": 11480
+  },
+  {
+   "epoch": 21,
+   "val_loss": 0.3315777073166144,
+   "val_E_rmse_meV_atom": 298.97150029584833,
+   "val_F_rmse": 2.4767557147612176,
+   "lr": 0.001,
+   "hours": 1.9224064989884695,
+   "n_updates": 12054
+  },
+  {
+   "epoch": 22,
+   "val_loss": 0.33137673375904,
+   "val_E_rmse_meV_atom": 298.34038339515945,
+   "val_F_rmse": 2.4767149500444865,
+   "lr": 0.001,
+   "hours": 2.0140202679899004,
+   "n_updates": 12628
+  },
+  {
+   "epoch": 23,
+   "val_loss": 0.33110041560647185,
+   "val_E_rmse_meV_atom": 297.3716354982222,
+   "val_F_rmse": 2.476169057946792,
+   "lr": 0.001,
+   "hours": 2.1053847797049414,
+   "n_updates": 13202
+  },
+  {
+   "epoch": 24,
+   "val_loss": 0.33099609835395466,
+   "val_E_rmse_meV_atom": 294.47819663712113,
+   "val_F_rmse": 2.4760610515937462,
+   "lr": 0.001,
+   "hours": 2.19632370531559,
+   "n_updates": 13776
+  },
+  {
+   "epoch": 25,
+   "val_loss": 0.3316653410666027,
+   "val_E_rmse_meV_atom": 298.39869317749987,
+   "val_F_rmse": 2.4772876412281337,
+   "lr": 0.001,
+   "hours": 2.2871279470125834,
+   "n_updates": 14350
+  },
+  {
+   "epoch": 26,
+   "val_loss": 0.33054202472566996,
+   "val_E_rmse_meV_atom": 297.19662641178684,
+   "val_F_rmse": 2.476110393331764,
+   "lr": 0.001,
+   "hours": 2.3781026847494973,
+   "n_updates": 14924
+  },
+  {
+   "epoch": 27,
+   "val_loss": 0.33118374389771343,
+   "val_E_rmse_meV_atom": 299.8666301938625,
+   "val_F_rmse": 2.4769737988495533,
+   "lr": 0.001,
+   "hours": 2.469314245978991,
+   "n_updates": 15498
+  },
+  {
+   "epoch": 28,
+   "val_loss": 0.3304408745581102,
+   "val_E_rmse_meV_atom": 297.2970910646836,
+   "val_F_rmse": 2.476493616645807,
+   "lr": 0.001,
+   "hours": 2.560796495874723,
+   "n_updates": 16072
+  },
+  {
+   "epoch": 29,
+   "val_loss": 0.3306751492296703,
+   "val_E_rmse_meV_atom": 295.7223624305723,
+   "val_F_rmse": 2.4766771352855943,
+   "lr": 0.001,
+   "hours": 2.652917571001583,
+   "n_updates": 16646
+  },
+  {
+   "epoch": 30,
+   "val_loss": 0.3304602203127417,
+   "val_E_rmse_meV_atom": 294.4521714937075,
+   "val_F_rmse": 2.4759685360443617,
+   "lr": 0.001,
+   "hours": 2.744418820871247,
+   "n_updates": 17220
+  },
+  {
+   "epoch": 31,
+   "val_loss": 0.33039838060932725,
+   "val_E_rmse_meV_atom": 292.5357947517106,
+   "val_F_rmse": 2.4759516455011097,
+   "lr": 0.001,
+   "hours": 2.8352168123589623,
+   "n_updates": 17794
+  },
+  {
+   "epoch": 32,
+   "val_loss": 0.3305181712945013,
+   "val_E_rmse_meV_atom": 291.53641988485015,
+   "val_F_rmse": 2.476000859144664,
+   "lr": 0.001,
+   "hours": 2.927239322066307,
+   "n_updates": 18368
+  },
+  {
+   "epoch": 33,
+   "val_loss": 0.33031907467227567,
+   "val_E_rmse_meV_atom": 293.0653576425069,
+   "val_F_rmse": 2.4761169580836486,
+   "lr": 0.001,
+   "hours": 3.018453567226728,
+   "n_updates": 18942
+  },
+  {
+   "epoch": 34,
+   "val_loss": 0.33034006831467266,
+   "val_E_rmse_meV_atom": 294.33432978760044,
+   "val_F_rmse": 2.476715419297716,
+   "lr": 0.001,
+   "hours": 3.109602888226509,
+   "n_updates": 19516
+  },
+  {
+   "epoch": 35,
+   "val_loss": 0.33031041607526795,
+   "val_E_rmse_meV_atom": 291.6052212613682,
+   "val_F_rmse": 2.4764422900345284,
+   "lr": 0.001,
+   "hours": 3.2002521314885883,
+   "n_updates": 20090
+  },
+  {
+   "epoch": 36,
+   "val_loss": 0.3301103490446799,
+   "val_E_rmse_meV_atom": 289.687330701598,
+   "val_F_rmse": 2.4762286370310047,
+   "lr": 0.001,
+   "hours": 3.29195369972123,
+   "n_updates": 20664
+  },
+  {
+   "epoch": 37,
+   "val_loss": 0.32986275631675316,
+   "val_E_rmse_meV_atom": 288.01012139587203,
+   "val_F_rmse": 2.475773811942781,
+   "lr": 0.001,
+   "hours": 3.3827736601564617,
+   "n_updates": 21238
+  },
+  {
+   "epoch": 38,
+   "val_loss": 0.3299599743878847,
+   "val_E_rmse_meV_atom": 290.0467432286405,
+   "val_F_rmse": 2.476185946090723,
+   "lr": 0.001,
+   "hours": 3.474104227092531,
+   "n_updates": 21812
+  },
+  {
+   "epoch": 39,
+   "val_loss": 0.32999973719995607,
+   "val_E_rmse_meV_atom": 289.0969181436337,
+   "val_F_rmse": 2.4768007394638656,
+   "lr": 0.001,
+   "hours": 3.56449703335762,
+   "n_updates": 22386
+  },
+  {
+   "epoch": 40,
+   "val_loss": 0.33003544608915325,
+   "val_E_rmse_meV_atom": 284.8461494996115,
+   "val_F_rmse": 2.476384150479341,
+   "lr": 0.001,
+   "hours": 3.6550384669833713,
+   "n_updates": 22960
+  },
+  {
+   "epoch": 41,
+   "val_loss": 0.3300599162816945,
+   "val_E_rmse_meV_atom": 287.11269884086363,
+   "val_F_rmse": 2.4764344690260343,
+   "lr": 0.001,
+   "hours": 3.7457972560988533,
+   "n_updates": 23534
+  },
+  {
+   "epoch": 42,
+   "val_loss": 0.32975022988288866,
+   "val_E_rmse_meV_atom": 286.35913346223884,
+   "val_F_rmse": 2.4757349916810747,
+   "lr": 0.001,
+   "hours": 3.8364022615883084,
+   "n_updates": 24108
+  },
+  {
+   "epoch": 43,
+   "val_loss": 0.3299294857595368,
+   "val_E_rmse_meV_atom": 287.60452595051396,
+   "val_F_rmse": 2.476504369248531,
+   "lr": 0.001,
+   "hours": 3.9275273083315954,
+   "n_updates": 24682
+  },
+  {
+   "epoch": 44,
+   "val_loss": 0.33000869844178843,
+   "val_E_rmse_meV_atom": 284.5435173993451,
+   "val_F_rmse": 2.4766784711259784,
+   "lr": 0.001,
+   "hours": 4.017789106965065,
+   "n_updates": 25256
+  },
+  {
+   "epoch": 45,
+   "val_loss": 0.3305243878551808,
+   "val_E_rmse_meV_atom": 285.40219997440533,
+   "val_F_rmse": 2.477404960740099,
+   "lr": 0.001,
+   "hours": 4.1083068552944395,
+   "n_updates": 25830
+  },
+  {
+   "epoch": 46,
+   "val_loss": 0.32963647352027375,
+   "val_E_rmse_meV_atom": 283.7149264142413,
+   "val_F_rmse": 2.4760085809701327,
+   "lr": 0.001,
+   "hours": 4.198930946058697,
+   "n_updates": 26404
+  },
+  {
+   "epoch": 47,
+   "val_loss": 0.3297919511315378,
+   "val_E_rmse_meV_atom": 285.2700753550758,
+   "val_F_rmse": 2.4765698347266576,
+   "lr": 0.001,
+   "hours": 4.289375528030925,
+   "n_updates": 26978
+  },
+  {
+   "epoch": 48,
+   "val_loss": 0.3302510434313488,
+   "val_E_rmse_meV_atom": 282.72787235194556,
+   "val_F_rmse": 2.4775036937338353,
+   "lr": 0.001,
+   "hours": 4.380306874050034,
+   "n_updates": 27552
+  },
+  {
+   "epoch": 49,
+   "val_loss": 0.3299093994091412,
+   "val_E_rmse_meV_atom": 278.67893913691125,
+   "val_F_rmse": 2.4772078643032898,
+   "lr": 0.001,
+   "hours": 4.4715071931150225,
+   "n_updates": 28126
+  },
+  {
+   "epoch": 50,
+   "val_loss": 0.3296204673430945,
+   "val_E_rmse_meV_atom": 278.97807317603156,
+   "val_F_rmse": 2.4763983061648203,
+   "lr": 0.001,
+   "hours": 4.562100470066071,
+   "n_updates": 28700
+  },
+  {
+   "epoch": 51,
+   "val_loss": 0.33012009249418917,
+   "val_E_rmse_meV_atom": 279.0906216723517,
+   "val_F_rmse": 2.4772698518607204,
+   "lr": 0.001,
+   "hours": 4.653169143597285,
+   "n_updates": 29274
+  },
+  {
+   "epoch": 52,
+   "val_loss": 0.3300419173245423,
+   "val_E_rmse_meV_atom": 278.95168882731474,
+   "val_F_rmse": 2.4771659164135986,
+   "lr": 0.0005,
+   "hours": 4.744144201742278,
+   "n_updates": 29848
+  },
+  {
+   "epoch": 53,
+   "val_loss": 0.3299083239608969,
+   "val_E_rmse_meV_atom": 279.4076901128531,
+   "val_F_rmse": 2.4770270054417365,
+   "lr": 0.0005,
+   "hours": 4.834112346635925,
+   "n_updates": 30422
+  },
+  {
+   "epoch": 54,
+   "val_loss": 0.32982223691012624,
+   "val_E_rmse_meV_atom": 278.6954228132121,
+   "val_F_rmse": 2.4768094430236296,
+   "lr": 0.0005,
+   "hours": 4.925087009006076,
+   "n_updates": 30996
+  },
+  {
+   "epoch": 55,
+   "val_loss": 0.3298400146326512,
+   "val_E_rmse_meV_atom": 278.1028773617471,
+   "val_F_rmse": 2.476771047432676,
+   "lr": 0.0005,
+   "hours": 5.0155113209618465,
+   "n_updates": 31570
+  },
+  {
+   "epoch": 56,
+   "val_loss": 0.32988798316161994,
+   "val_E_rmse_meV_atom": 276.23827550340394,
+   "val_F_rmse": 2.4768933238175705,
+   "lr": 0.0005,
+   "hours": 5.106667651401626,
+   "n_updates": 32144
+  },
+  {
+   "epoch": 57,
+   "val_loss": 0.32991253876624477,
+   "val_E_rmse_meV_atom": 277.9713513979779,
+   "val_F_rmse": 2.477172745904918,
+   "lr": 0.0005,
+   "hours": 5.1971746072504255,
+   "n_updates": 32718
+  },
+  {
+   "epoch": 58,
+   "val_loss": 0.3299938727247256,
+   "val_E_rmse_meV_atom": 279.5920385247836,
+   "val_F_rmse": 2.4774117474891,
+   "lr": 0.00025,
+   "hours": 5.288120601243443,
+   "n_updates": 33292
+  },
+  {
+   "epoch": 59,
+   "val_loss": 0.3299694612895356,
+   "val_E_rmse_meV_atom": 278.431957088096,
+   "val_F_rmse": 2.47740269510207,
+   "lr": 0.00025,
+   "hours": 5.378195236987538,
+   "n_updates": 33866
+  },
+  {
+   "epoch": 60,
+   "val_loss": 0.32984685962774646,
+   "val_E_rmse_meV_atom": 277.37647757504044,
+   "val_F_rmse": 2.4771599345349764,
+   "lr": 0.00025,
+   "hours": 5.468884711265564,
+   "n_updates": 34440
+  },
+  {
+   "epoch": 61,
+   "val_loss": 0.3297775769711269,
+   "val_E_rmse_meV_atom": 277.14223141683107,
+   "val_F_rmse": 2.477115088302627,
+   "lr": 0.00025,
+   "hours": 5.552320473326577,
+   "n_updates": 35014
+  },
+  {
+   "epoch": 62,
+   "val_loss": 0.3298244531672532,
+   "val_E_rmse_meV_atom": 276.17691493513104,
+   "val_F_rmse": 2.4770061845820783,
+   "lr": 0.00025,
+   "hours": 5.6265372774336075,
+   "n_updates": 35588
+  },
+  {
+   "epoch": 63,
+   "val_loss": 0.32989009013889653,
+   "val_E_rmse_meV_atom": 277.1943868667,
+   "val_F_rmse": 2.4773753816394053,
+   "lr": 0.00025,
+   "hours": 5.704501743978924,
+   "n_updates": 36162
+  },
+  {
+   "epoch": 64,
+   "val_loss": 0.3297560036416985,
+   "val_E_rmse_meV_atom": 276.9799451576351,
+   "val_F_rmse": 2.4769627227879605,
+   "lr": 0.000125,
+   "hours": 5.791628280679385,
+   "n_updates": 36736
+  },
+  {
+   "epoch": 65,
+   "val_loss": 0.3298213733850341,
+   "val_E_rmse_meV_atom": 277.33497217647476,
+   "val_F_rmse": 2.477074672726548,
+   "lr": 0.000125,
+   "hours": 5.88379613717397,
+   "n_updates": 37310
+  },
+  {
+   "epoch": 66,
+   "val_loss": 0.32985089331011014,
+   "val_E_rmse_meV_atom": 277.13884663688526,
+   "val_F_rmse": 2.477142364549885,
+   "lr": 0.000125,
+   "hours": 5.985476873450809,
+   "n_updates": 37884
+  },
+  {
+   "epoch": 67,
+   "val_loss": 0.32982255405697386,
+   "val_E_rmse_meV_atom": 276.76931011531644,
+   "val_F_rmse": 2.4771738904584057,
+   "lr": 0.000125,
+   "hours": 6.061295009652773,
+   "n_updates": 38458
+  },
+  {
+   "epoch": 68,
+   "val_loss": 0.3298487216636847,
+   "val_E_rmse_meV_atom": 276.9108163673725,
+   "val_F_rmse": 2.4772388355706494,
+   "lr": 0.000125,
+   "hours": 6.134998340209325,
+   "n_updates": 39032
+  },
+  {
+   "epoch": 69,
+   "val_loss": 0.3298129116402085,
+   "val_E_rmse_meV_atom": 276.4547216565292,
+   "val_F_rmse": 2.477104216025356,
+   "lr": 0.000125,
+   "hours": 6.208831325173378,
+   "n_updates": 39606
+  },
+  {
+   "epoch": 70,
+   "val_loss": 0.32981985415283005,
+   "val_E_rmse_meV_atom": 276.4016942482497,
+   "val_F_rmse": 2.477163789338543,
+   "lr": 6.25e-05,
+   "hours": 6.283652228646808,
+   "n_updates": 40180
+  }
+ ],
+ "wall_time_hours": 6.284089529646767,
+ "update_norms": {
+  "layers.0.linear_1.weight": 6.578906536102295,
+  "layers.0.skip.weight": 9.909854888916016
+ },
+ "peak_vram_gb": 1.9680519104003906,
+ "gpu": {
+  "device": "cuda",
+  "nvidia_smi": [
+   "NVIDIA A10, 23028 MiB, 580.178.04"
+  ],
+  "torch_device_name": "NVIDIA A10"
+ },
+ "versions": {
+  "python": "3.12.3",
+  "platform": "Linux-6.8.0-137-generic-x86_64-with-glibc2.39",
+  "torch": "2.11.0+cu128",
+  "e3nn": "0.6.0",
+  "numpy": "2.5.4",
+  "ase": "3.29.0",
+  "torch-geometric": "2.8.1",
+  "nequix": "0.4.5",
+  "pymatgen": "2026.10.24",
+  "matscipy": "1.3.1",
+  "torch_cuda": "12.8",
+  "cudnn": 91900
+ },
+ "host": "mlip-queue-202611120512",
+ "os": "Linux",
+ "git_commit": null,
+ "command": "scripts/edits/nequix_edit.py train --seed 20261110 --out results/edits/N_emb/s20261110/train --prep-dir results/edits/prep/edit_nequix --resume",
+ "smoke": false,
+ "model_file": "results/edits/N_emb/s20261110/train/N_emb.pt",
+ "model_sha256": "d447a32f0477093c2b9e2af67116553ce73ac2cd28d0693e40e3c66969566435",
+ "mask_check": {
+  "what": "every state-dict entry of the saved model outside the mask is bit-identical to the start checkpoint",
+  "ok": true,
+  "n_tensors": 107,
+  "n_entries_changed_inside": 345,
+  "violations": []
+ }
+}

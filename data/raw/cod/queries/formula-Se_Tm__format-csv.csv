@@ -1,0 +1,13 @@
+# Search results of SQL query from the Crystallography Open Database
+# Date and time performed: 2026-11-11T19:34:25+02:00
+# Query:
+# SELECT data.*
+# FROM
+#  data 
+# WHERE
+#  (status is null or status != 'retracted') and
+#  (formula LIKE '- Se Tm -' AND duplicateof IS NULL AND (status is NULL OR status != 'errors') AND (method is NULL OR method != 'theoretical'))
+# ORDER BY file asc
+file,a,siga,b,sigb,c,sigc,alpha,sigalpha,beta,sigbeta,gamma,siggamma,vol,sigvol,celltemp,sigcelltemp,diffrtemp,sigdiffrtemp,cellpressure,sigcellpressure,diffrpressure,sigdiffrpressure,thermalhist,pressurehist,compoundsource,nel,sg,sgHall,sgNumber,commonname,chemname,mineral,formula,calcformula,cellformula,Z,Zprime,acce_code,authors,title,journal,year,volume,issue,firstpage,lastpage,doi,method,radiation,wavelength,radType,radSymbol,Rall,Robs,Rref,wRall,wRobs,wRref,RFsqd,RI,gofall,gofobs,gofgt,gofref,duplicateof,optimal,status,flags,svnrevision,date,time,onhold
+"1538049","5.706","","5.706","","5.706","","90","","90","","90","","185.778","","","","","","","","","","","","","2","F m -3 m","-F 4 2 3","225","","Tm Se","","- Se Tm -","- Se Tm -","- Se4 Tm4 -","4","0.0208333","","Haen, P.; Mignot, J.M.; Lapierre, F.; Tournier, R.","Magnetoresistance and Hall effect of Tm Se as a function of stoichiometry","Journal of Magnetism and Magnetic Materials","1980","15","","989","990","","","","","","","","","","","","","","","","","","","","","","has coordinates","176429","2020-10-21","18:00:00",""
+"1538171","5.64","","5.64","","5.64","","90","","90","","90","","179.406","","","","","","","","","","","","","2","F m -3 m","-F 4 2 3","225","","Tm Se","","- Se Tm -","- Se Tm -","- Se4 Tm4 -","4","0.0208333","","Iandelli, A.","Sui composti di formula M X formati della terre rare con P, As, Sb, Bi, S, Se, Te del tulio e del lutezio","Atti della Accademia Nazionale dei Lincei, Classe di Fisiche, Matematiche e Naturali, Rendiconti","1964","37","","160","164","","","","","","","","","","","","","","","","","","","","","","has coordinates","176429","2020-10-21","18:00:00",""

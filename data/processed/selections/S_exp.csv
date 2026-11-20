@@ -1,0 +1,33 @@
+set,label,cod_id,formula,sg,sgNumber,R,T,year,doi,family,ln,family_qualifies
+S_exp,Ln2O3_C-type:La,1537842,La2 O3,I a -3,206,,,1939,,Ln2O3_C-type,La,True
+S_exp,Ln2O3_C-type:Nd,1537846,Nd2 O3,I a -3,206,,,1939,,Ln2O3_C-type,Nd,True
+S_exp,Ln2O3_C-type:Sm,1537836,O3 Sm2,I a -3,206,,,1939,,Ln2O3_C-type,Sm,True
+S_exp,Ln2O3_C-type:Eu,2300536,Eu2 O3,I a -3,206,,,2003,,Ln2O3_C-type,Eu,True
+S_exp,Ln2O3_C-type:Gd,4004084,Gd2 O3,I a -3,206,,293,2022,10.1021/acs.chemmater.1c04105,Ln2O3_C-type,Gd,True
+S_exp,Ln2O3_C-type:Tb,1537837,O3 Tb2,I a -3,206,,,1939,,Ln2O3_C-type,Tb,True
+S_exp,Ln2O3_C-type:Dy,1539592,Dy2 O3,I a -3,206,,,1993,,Ln2O3_C-type,Dy,True
+S_exp,Ln2O3_C-type:Ho,2101512,Ho2 O3,I a -3,206,,,1996,10.1107/S0108768195013371,Ln2O3_C-type,Ho,True
+S_exp,Ln2O3_C-type:Er,2300531,Er2 O3,I a -3,206,,,2002,,Ln2O3_C-type,Er,True
+S_exp,Ln2O3_C-type:Tm,1520870,O3 Tm2,I a -3,206,,,2000,,Ln2O3_C-type,Tm,True
+S_exp,Ln2O3_C-type:Yb,2300542,O3 Yb2,I a -3,206,,,2003,,Ln2O3_C-type,Yb,True
+S_exp,Ln2O3_C-type:Lu,1537844,Lu2 O3,I a -3,206,,,1939,,Ln2O3_C-type,Lu,True
+S_exp,LnPO4_xenotime:Tb,1008933,O4 P Tb,I 41/a m d :1,141,0.029,,1975,10.1051/jphys:0197500360110116500,LnPO4_xenotime,Tb,True
+S_exp,LnPO4_xenotime:Dy,9001656,Dy O4 P,I 41/a m d :2,141,,,1995,,LnPO4_xenotime,Dy,True
+S_exp,LnPO4_xenotime:Ho,9001657,Ho O4 P,I 41/a m d :2,141,,,1995,,LnPO4_xenotime,Ho,True
+S_exp,LnPO4_xenotime:Er,9001658,Er O4 P,I 41/a m d :2,141,,,1995,,LnPO4_xenotime,Er,True
+S_exp,LnPO4_xenotime:Tm,9001659,O4 P Tm,I 41/a m d :2,141,,,1995,,LnPO4_xenotime,Tm,True
+S_exp,LnPO4_xenotime:Yb,1529049,O4 P Yb,I 41/a m d :2,141,,,2008,,LnPO4_xenotime,Yb,True
+S_exp,LnPO4_xenotime:Lu,9013507,Lu O4 P,I 41/a m d :2,141,,298.15,2009,10.2138/am.2009.2899,LnPO4_xenotime,Lu,True
+S_exp,LnVO4_zircon:Ce,9016426,Ce O4 V,I 41/a m d :2,141,,,1994,10.1006/jssc.1994.1091,LnVO4_zircon,Ce,True
+S_exp,LnVO4_zircon:Pr,1527828,O4 Pr V,I 41/a m d :1,141,,,1952,,LnVO4_zircon,Pr,True
+S_exp,LnVO4_zircon:Nd,1527827,Nd O4 V,I 41/a m d :1,141,,,1952,,LnVO4_zircon,Nd,True
+S_exp,LnVO4_zircon:Sm,1527826,O4 Sm V,I 41/a m d :1,141,,,1952,,LnVO4_zircon,Sm,True
+S_exp,LnVO4_zircon:Eu,1527825,Eu O4 V,I 41/a m d :1,141,,,1952,,LnVO4_zircon,Eu,True
+S_exp,LnVO4_zircon:Gd,4341676,Gd O4 V,I 41/a m d :1,141,,293,2014,10.1021/ic500354t,LnVO4_zircon,Gd,True
+S_exp,LnVO4_zircon:Tb,1526059,O4 Tb V,I 41/a m d :1,141,,,1972,,LnVO4_zircon,Tb,True
+S_exp,LnVO4_zircon:Dy,1526060,Dy O4 V,I 41/a m d :1,141,,,1972,,LnVO4_zircon,Dy,True
+S_exp,LnVO4_zircon:Ho,1526061,Ho O4 V,I 41/a m d :1,141,,,1972,,LnVO4_zircon,Ho,True
+S_exp,LnVO4_zircon:Er,1527109,Er O4 V,I 41/a m d :1,141,,,1971,,LnVO4_zircon,Er,True
+S_exp,LnVO4_zircon:Tm,1527819,O4 Tm V,I 41/a m d :1,141,,,1952,,LnVO4_zircon,Tm,True
+S_exp,LnVO4_zircon:Yb,1527818,O4 V Yb,I 41/a m d :1,141,,,1952,,LnVO4_zircon,Yb,True
+S_exp,LnVO4_zircon:Lu,9013518,Lu O4 V,I 41/a m d :2,141,,298.15,2009,10.2138/am.2009.2899,LnVO4_zircon,Lu,True

@@ -1,0 +1,9 @@
+cond1 True mean Delta(Yb) M_MP 0.08552548870039052
+rho[E_emb] = 0.9470964210599216  CI [0.8192975325050732, 1.066581806187227]  per family {'Ln2O3_C-type': 1.057, 'LnPO4_xenotime': 0.819, 'LnVO4_zircon': 1.033}
+rho[E_elem] = 0.9676198442117813  CI [0.7516527960090562, 1.5359061167641677]  per family {'Ln2O3_C-type': 1.523, 'LnPO4_xenotime': 0.752, 'LnVO4_zircon': 0.881}
+HYPOTHESIS-9 {"rho_E_emb": 0.9470964210599216, "rho_E_elem": 0.9676198442117813, "ratio": 0.9787897868417758, "families": ["Ln2O3_C-type", "LnPO4_xenotime", "LnVO4_zircon"], "ratio_ci95": [0.6944316417166768, 1.1718882866947342], "verdict": "supported"}
+HYPOTHESIS-4 {"rho_E_emb": 0.9470964210599216, "rise_S_edit_test": 13.05171159293377, "rise_S_val": -179.45168267146084, "verdict": "inconclusive"}
+identity check (max |dF| on Yb-free S_probe atoms vs M_MP) {}
+step4[E_emb] S=-0.033830556962873105 guard=True r_III=1.0903880251957014 r_II=0.10776778296668135 flag_two_block=True
+step4[E_elem] S=-0.03475239954814804 guard=True r_III=0.940582855415759 r_II=1.0214163343596172 flag_two_block=False
+E_emb_F cosine None

@@ -1,0 +1,45 @@
+{
+  "seed": 20261106,
+  "train_subsets": [
+    "rattled-relax",
+    "rattled-300",
+    "rattled-300-subsampled",
+    "rattled-500",
+    "rattled-500-subsampled"
+  ],
+  "frames_after_filter": 5783,
+  "frames_removed_by_composition": {
+    "BaSrYb4O8": 31,
+    "BaYb2(MoO4)4": 4,
+    "BaYb2CuO5": 3,
+    "CaYb2O4": 15,
+    "CsK2Yb(PO4)2": 10,
+    "K3YbV2O8": 14,
+    "K5Yb(MoO4)4": 9,
+    "KYb(WO4)2": 9,
+    "KYbP2O7": 8,
+    "LiYb(WO4)2": 30,
+    "Yb2S3": 5,
+    "YbCl2": 35,
+    "YbCoO3": 5,
+    "YbCu(WO4)2": 93,
+    "YbFe4(CuO4)3": 4,
+    "YbI2": 23,
+    "YbMnO3": 8,
+    "YbSe": 5,
+    "YbVO3": 4
+  },
+  "parents": {
+    "total": 584,
+    "train": 467,
+    "val": 58,
+    "test": 59
+  },
+  "frames": {
+    "train": 4597,
+    "val": 537,
+    "test": 649
+  },
+  "S_val_frames": 246,
+  "S_val_parents_also_in_S_edit": 44
+}

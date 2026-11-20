@@ -1,0 +1,63 @@
+{
+ "rule": "source rule in the docstring of scripts/edits_initial_assemble.py (amended 2026-11-09 18:15 AEDT)",
+ "relax": {
+  "E_emb": {
+   "source": "kaggle",
+   "structures": 52,
+   "sha256_jsonl": "42509d7cdae550ac2b272074928d3eff7d3c8eb3312458a2d32f2f961ac66ea9"
+  },
+  "E_elem": {
+   "source": "laptop",
+   "structures": 52,
+   "sha256_jsonl": "f6c71be42967706ff91e47300b3dee77ffcd8071616b76c194d0a4197afbfb62"
+  },
+  "E_emb_F": {
+   "source": "kaggle",
+   "structures": 52,
+   "sha256_jsonl": "f919177be4a4c794555c4392912b8679b76168e96fe3b731669b95dcba250b5c"
+  },
+  "E_ref": {
+   "source": "kaggle",
+   "structures": 92,
+   "sha256_jsonl": "977d48fcf6027221cd77fc67254feb37b8eaeb3c9df136a392e875297bbf623a"
+  }
+ },
+ "sp": {
+  "E_emb": {
+   "source": "kaggle",
+   "files": {
+    "S_edit_test.npz": "5b7ee5bce053d188a5e1e88ca90d22539465bf17f7e92febbf5d455f3d91f09d",
+    "S_MOF.npz": "acc31f98a0b7f222f5651f7cde310a9ca1ff39d2bc32db924cfe26244c2b8ab8",
+    "S_probe.npz": "6ddc03e861e9732a093e0fe72f91943dbd25d6360e400a7852627b40c15100ec",
+    "S_val.npz": "8f75aec802b1489cb86e7b4e92bb8a552a02a76c609aaa42fabcceec299d72b5"
+   }
+  },
+  "E_elem": {
+   "source": "kaggle",
+   "files": {
+    "S_edit_test.npz": "81f75b6d7bb428f7f0c3bafcc5052022b374a1d5f4e78d4c7a71de7d76b392a5",
+    "S_MOF.npz": "e90024d5024d884e5b1eb1047d2986fd18c302987eed2813af439c5ca5a1f85f",
+    "S_probe.npz": "2ee6c6099e9fc668cbcfe8c7131e30345af3084fa1405706b15e79754fa3b816",
+    "S_val.npz": "9266cac0017230b17ccd5c6738c4ca37ac1c9fc4d135fd38c1cae6c29a5637b2"
+   }
+  },
+  "E_emb_F": {
+   "source": "kaggle",
+   "files": {
+    "S_edit_test.npz": "daa95023cb33d47c9b303511d121282e5539cb50b849b0307177994b0b49be94",
+    "S_MOF.npz": "f47a9b090d53328414c35a2b6362c186d66d138c9a12b45b59da4e0bfc644255",
+    "S_probe.npz": "5a83465d05f0de6dc8742749d50cc685ad68005038656152b30d2363f4f2d7e6",
+    "S_val.npz": "b3ef8fbff51fc0f3c6a1d3ce8b31e9528b082ea33786205a1bff7c8268b53f93"
+   }
+  },
+  "E_ref": {
+   "source": "kaggle",
+   "files": {
+    "S_edit_test.npz": "9a5cfed917225e5d4654de97312e6ca0713b1d93ae909db52dbe3d89f8475c43",
+    "S_MOF.npz": "afebe05e5299df2307d07f7d41b9000171a4cd55e0c120de69f936c503544724",
+    "S_probe.npz": "0b05724ed1ca074ef992ef61d6a9f5635a25c9338dadfcb5ff035d8d14c8c1a4",
+    "S_val.npz": "05529e2131d98c761fc8a0169689bd30df68dbb76e0a1fd3e85a92cc6d8b4145"
+   }
+  }
+ }
+}

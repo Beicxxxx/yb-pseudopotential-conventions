@@ -1,0 +1,458 @@
+[
+  {
+    "label": "Ln2O3_C-type:Tm",
+    "set": "S_exp",
+    "cod_id": "1520870",
+    "formula": "Tm2O3",
+    "MP": {
+      "n_candidates": 21,
+      "n_matched": 15,
+      "id": "aaahjjrr",
+      "run_type": "GGA",
+      "potcar": [
+        "PAW_PBE Tm_3 20Jan2003",
+        "PAW_PBE O 08Apr2002"
+      ],
+      "completed_at": "2023-05-22 16:05:11+00:00",
+      "cif": "Ln2O3_C-type__Tm__MP.cif"
+    },
+    "Alexandria": {
+      "n_candidates": 7,
+      "n_matched": 1,
+      "id": "agm003247426",
+      "energy_per_atom": -8.4386962765,
+      "xc": "gga_x_pbe + gga_c_pbe",
+      "cif": "Ln2O3_C-type__Tm__Alexandria.cif"
+    },
+    "OMat24": {
+      "n_candidates": 0,
+      "n_matched": 0
+    }
+  },
+  {
+    "label": "Ln2O3_C-type:Yb",
+    "set": "S_exp",
+    "cod_id": "2300542",
+    "formula": "Yb2O3",
+    "MP": {
+      "n_candidates": 12,
+      "n_matched": 12,
+      "id": "aaahxykw",
+      "run_type": "GGA",
+      "potcar": [
+        "PAW_PBE Yb_2 06Sep2000",
+        "PAW_PBE O 08Apr2002"
+      ],
+      "completed_at": "2023-05-22 15:57:04+00:00",
+      "cif": "Ln2O3_C-type__Yb__MP.cif"
+    },
+    "Alexandria": {
+      "n_candidates": 4,
+      "n_matched": 1,
+      "id": "agm005238430",
+      "energy_per_atom": -6.3785661345,
+      "xc": "gga_x_pbe + gga_c_pbe",
+      "cif": "Ln2O3_C-type__Yb__Alexandria.cif"
+    },
+    "OMat24": {
+      "n_candidates": 0,
+      "n_matched": 0
+    }
+  },
+  {
+    "label": "Ln2O3_C-type:Lu",
+    "set": "S_exp",
+    "cod_id": "1537844",
+    "formula": "Lu2O3",
+    "MP": {
+      "n_candidates": 21,
+      "n_matched": 15,
+      "id": "aaahvzxn",
+      "run_type": "GGA",
+      "potcar": [
+        "PAW_PBE Lu_3 06Sep2000",
+        "PAW_PBE O 08Apr2002"
+      ],
+      "completed_at": "2023-05-22 16:15:01+00:00",
+      "cif": "Ln2O3_C-type__Lu__MP.cif"
+    },
+    "Alexandria": {
+      "n_candidates": 5,
+      "n_matched": 1,
+      "id": "agm003247494",
+      "energy_per_atom": -8.4883573965,
+      "xc": "gga_x_pbe + gga_c_pbe",
+      "cif": "Ln2O3_C-type__Lu__Alexandria.cif"
+    },
+    "OMat24": {
+      "n_candidates": 26,
+      "n_matched": 0
+    }
+  },
+  {
+    "label": "LnPO4_xenotime:Tm",
+    "set": "S_exp",
+    "cod_id": "9001659",
+    "formula": "TmPO4",
+    "MP": {
+      "n_candidates": 4,
+      "n_matched": 4,
+      "id": "aaahtcks",
+      "run_type": "GGA",
+      "potcar": [
+        "PAW_PBE Tm_3 20Jan2003",
+        "PAW_PBE P 17Jan2003",
+        "PAW_PBE O 08Apr2002"
+      ],
+      "completed_at": "2018-04-28 10:40:02.595000+00:00",
+      "cif": "LnPO4_xenotime__Tm__MP.cif"
+    },
+    "Alexandria": {
+      "n_candidates": 4,
+      "n_matched": 1,
+      "id": "agm002301448",
+      "energy_per_atom": -8.008383965833334,
+      "xc": "gga_x_pbe + gga_c_pbe",
+      "cif": "LnPO4_xenotime__Tm__Alexandria.cif"
+    },
+    "OMat24": {
+      "n_candidates": 0,
+      "n_matched": 0
+    }
+  },
+  {
+    "label": "LnPO4_xenotime:Yb",
+    "set": "S_exp",
+    "cod_id": "1529049",
+    "formula": "YbPO4",
+    "MP": {
+      "n_candidates": 8,
+      "n_matched": 3,
+      "id": "aaahvqgv",
+      "run_type": "GGA",
+      "potcar": [
+        "PAW_PBE Yb_2 06Sep2000",
+        "PAW_PBE P 06Sep2000",
+        "PAW_PBE O 08Apr2002"
+      ],
+      "completed_at": "2020-01-31 11:08:55+00:00",
+      "cif": "LnPO4_xenotime__Yb__MP.cif"
+    },
+    "Alexandria": {
+      "n_candidates": 3,
+      "n_matched": 1,
+      "id": "agm002304480",
+      "energy_per_atom": -6.979020238333334,
+      "xc": "gga_x_pbe + gga_c_pbe",
+      "cif": "LnPO4_xenotime__Yb__Alexandria.cif"
+    },
+    "OMat24": {
+      "n_candidates": 0,
+      "n_matched": 0
+    }
+  },
+  {
+    "label": "LnPO4_xenotime:Lu",
+    "set": "S_exp",
+    "cod_id": "9013507",
+    "formula": "LuPO4",
+    "MP": {
+      "n_candidates": 4,
+      "n_matched": 2,
+      "id": "aaaiaddm",
+      "run_type": "GGA",
+      "potcar": [
+        "PAW_PBE O 08Apr2002",
+        "PAW_PBE P 17Jan2003",
+        "PAW_PBE Lu_3 06Sep2000"
+      ],
+      "completed_at": "2011-05-13 20:17:45+00:00",
+      "cif": "LnPO4_xenotime__Lu__MP.cif"
+    },
+    "Alexandria": {
+      "n_candidates": 2,
+      "n_matched": 1,
+      "id": "agm003211752",
+      "energy_per_atom": -8.0146073825,
+      "xc": "gga_x_pbe + gga_c_pbe",
+      "cif": "LnPO4_xenotime__Lu__Alexandria.cif"
+    },
+    "OMat24": {
+      "n_candidates": 0,
+      "n_matched": 0
+    }
+  },
+  {
+    "label": "LnVO4_zircon:Tm",
+    "set": "S_exp",
+    "cod_id": "1527819",
+    "formula": "TmVO4",
+    "MP": {
+      "n_candidates": 8,
+      "n_matched": 8,
+      "id": "aaahycab",
+      "run_type": "GGA+U",
+      "potcar": [
+        "PAW_PBE Tm_3 20Jan2003",
+        "PAW_PBE V_pv 07Sep2000",
+        "PAW_PBE O 08Apr2002"
+      ],
+      "completed_at": "2019-05-03 16:25:11+00:00",
+      "cif": "LnVO4_zircon__Tm__MP.cif"
+    },
+    "Alexandria": {
+      "n_candidates": 3,
+      "n_matched": 1,
+      "id": "agm003211775",
+      "energy_per_atom": -8.04403059,
+      "xc": "gga_x_pbe + gga_c_pbe",
+      "cif": "LnVO4_zircon__Tm__Alexandria.cif"
+    },
+    "OMat24": {
+      "n_candidates": 0,
+      "n_matched": 0
+    }
+  },
+  {
+    "label": "LnVO4_zircon:Yb",
+    "set": "S_exp",
+    "cod_id": "1527818",
+    "formula": "YbVO4",
+    "MP": {
+      "n_candidates": 8,
+      "n_matched": 8,
+      "id": "aaahykdm",
+      "run_type": "GGA+U",
+      "potcar": [
+        "PAW_PBE Yb_2 06Sep2000",
+        "PAW_PBE V_pv 07Sep2000",
+        "PAW_PBE O 08Apr2002"
+      ],
+      "completed_at": "2020-10-21 20:31:13+00:00",
+      "cif": "LnVO4_zircon__Yb__MP.cif"
+    },
+    "Alexandria": {
+      "n_candidates": 3,
+      "n_matched": 1,
+      "id": "agm003209359",
+      "energy_per_atom": -7.1441836216666665,
+      "xc": "gga_x_pbe + gga_c_pbe",
+      "cif": "LnVO4_zircon__Yb__Alexandria.cif"
+    },
+    "OMat24": {
+      "n_candidates": 0,
+      "n_matched": 0
+    }
+  },
+  {
+    "label": "LnVO4_zircon:Lu",
+    "set": "S_exp",
+    "cod_id": "9013518",
+    "formula": "LuVO4",
+    "MP": {
+      "n_candidates": 28,
+      "n_matched": 13,
+      "id": "aaahzazp",
+      "run_type": "GGA+U",
+      "potcar": [
+        "PAW_PBE Lu_3 06Sep2000",
+        "PAW_PBE V_pv 07Sep2000",
+        "PAW_PBE O 08Apr2002"
+      ],
+      "completed_at": "2023-05-22 16:35:55+00:00",
+      "cif": "LnVO4_zircon__Lu__MP.cif"
+    },
+    "Alexandria": {
+      "n_candidates": 2,
+      "n_matched": 1,
+      "id": "agm003211572",
+      "energy_per_atom": -8.045746440833334,
+      "xc": "gga_x_pbe + gga_c_pbe",
+      "cif": "LnVO4_zircon__Lu__Alexandria.cif"
+    },
+    "OMat24": {
+      "n_candidates": 0,
+      "n_matched": 0
+    }
+  },
+  {
+    "label": "O:Yb(II)",
+    "set": "S_pair",
+    "cod_id": "9008772",
+    "formula": "YbO",
+    "MP": {
+      "n_candidates": 5,
+      "n_matched": 5,
+      "id": "aaahyhai",
+      "run_type": "GGA",
+      "potcar": [
+        "PAW_PBE Yb_2 06Sep2000",
+        "PAW_PBE O 08Apr2002"
+      ],
+      "completed_at": "2022-05-20 17:26:14+00:00",
+      "cif": "O__YbII__MP.cif"
+    },
+    "Alexandria": {
+      "n_candidates": 3,
+      "n_matched": 1,
+      "id": "agm003157679",
+      "energy_per_atom": -6.129600265,
+      "xc": "gga_x_pbe + gga_c_pbe",
+      "cif": "O__YbII__Alexandria.cif"
+    },
+    "OMat24": {
+      "n_candidates": 0,
+      "n_matched": 0
+    }
+  },
+  {
+    "label": "O:Yb(III)",
+    "set": "S_pair",
+    "cod_id": "2300542",
+    "formula": "Yb2O3",
+    "MP": {
+      "n_candidates": 12,
+      "n_matched": 12,
+      "id": "aaahxykw",
+      "run_type": "GGA",
+      "potcar": [
+        "PAW_PBE Yb_2 06Sep2000",
+        "PAW_PBE O 08Apr2002"
+      ],
+      "completed_at": "2023-05-22 15:57:04+00:00",
+      "cif": "O__YbIII__MP.cif"
+    },
+    "Alexandria": {
+      "n_candidates": 4,
+      "n_matched": 1,
+      "id": "agm005238430",
+      "energy_per_atom": -6.3785661345,
+      "xc": "gga_x_pbe + gga_c_pbe",
+      "cif": "O__YbIII__Alexandria.cif"
+    },
+    "OMat24": {
+      "n_candidates": 0,
+      "n_matched": 0
+    }
+  },
+  {
+    "label": "S:Yb(II)",
+    "set": "S_pair",
+    "cod_id": "1538573",
+    "formula": "YbS",
+    "MP": {
+      "n_candidates": 5,
+      "n_matched": 5,
+      "id": "aaahtuwa",
+      "run_type": "GGA",
+      "potcar": [
+        "PAW_PBE Yb_2 06Sep2000",
+        "PAW_PBE S 17Jan2003"
+      ],
+      "completed_at": "2022-05-20 17:24:00+00:00",
+      "cif": "S__YbII__MP.cif"
+    },
+    "Alexandria": {
+      "n_candidates": 3,
+      "n_matched": 1,
+      "id": "agm003157691",
+      "energy_per_atom": -4.98546544,
+      "xc": "gga_x_pbe + gga_c_pbe",
+      "cif": "S__YbII__Alexandria.cif"
+    },
+    "OMat24": {
+      "n_candidates": 0,
+      "n_matched": 0
+    }
+  },
+  {
+    "label": "S:Yb(III)",
+    "set": "S_pair",
+    "cod_id": "2009444",
+    "formula": "Yb2S3",
+    "MP": {
+      "n_candidates": 30,
+      "n_matched": 4,
+      "id": "aaahupcm",
+      "run_type": "GGA",
+      "potcar": [
+        "PAW_PBE Yb_2 06Sep2000",
+        "PAW_PBE S 17Jan2003"
+      ],
+      "completed_at": "2023-05-22 15:32:36+00:00",
+      "cif": "S__YbIII__MP.cif"
+    },
+    "Alexandria": {
+      "n_candidates": 7,
+      "n_matched": 1,
+      "id": "agm005505420",
+      "energy_per_atom": -4.644277039,
+      "xc": "gga_x_pbe + gga_c_pbe",
+      "cif": "S__YbIII__Alexandria.cif"
+    },
+    "OMat24": {
+      "n_candidates": 0,
+      "n_matched": 0
+    }
+  },
+  {
+    "label": "Se:Yb(II)",
+    "set": "S_pair",
+    "cod_id": "1539487",
+    "formula": "YbSe",
+    "MP": {
+      "n_candidates": 9,
+      "n_matched": 5,
+      "id": "aaahrwat",
+      "run_type": "GGA",
+      "potcar": [
+        "PAW_PBE Yb_2 06Sep2000",
+        "PAW_PBE Se 06Sep2000"
+      ],
+      "completed_at": "2022-05-20 13:38:32+00:00",
+      "cif": "Se__YbII__MP.cif"
+    },
+    "Alexandria": {
+      "n_candidates": 5,
+      "n_matched": 1,
+      "id": "agm003157639",
+      "energy_per_atom": -4.49874834,
+      "xc": "gga_x_pbe + gga_c_pbe",
+      "cif": "Se__YbII__Alexandria.cif"
+    },
+    "OMat24": {
+      "n_candidates": 0,
+      "n_matched": 0
+    }
+  },
+  {
+    "label": "Se:Yb(III)",
+    "set": "S_pair",
+    "cod_id": "9007953",
+    "formula": "Yb2Se3",
+    "MP": {
+      "n_candidates": 10,
+      "n_matched": 2,
+      "id": "aaahkjox",
+      "run_type": "GGA",
+      "potcar": [
+        "PAW_PBE Yb_2 06Sep2000",
+        "PAW_PBE Se 06Sep2000"
+      ],
+      "completed_at": "2018-07-19 12:36:23.447000+00:00",
+      "cif": "Se__YbIII__MP.cif"
+    },
+    "Alexandria": {
+      "n_candidates": 5,
+      "n_matched": 1,
+      "id": "agm005264616",
+      "energy_per_atom": -4.1764180765,
+      "xc": "gga_x_pbe + gga_c_pbe",
+      "cif": "Se__YbIII__Alexandria.cif"
+    },
+    "OMat24": {
+      "n_candidates": 0,
+      "n_matched": 0
+    }
+  }
+]

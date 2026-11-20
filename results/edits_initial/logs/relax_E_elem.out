@@ -1,0 +1,56 @@
+STOP_LOCAL found; stopping before envs/mace/.venv/Scripts/python.exe -I -W ignore scripts/edits_initial_relax.py --edit E_elem --device cuda
+cuequivariance or cuequivariance_torch is not available. Cuequivariance acceleration will be disabled.
+mace_E_elem: 52 structures, 0 already done
+mace_E_elem 1534245    YbBr2                  n=   6 conv=True steps=53 fmax=0.0088 t=5.0s
+mace_E_elem 9008772    YbO                    n=   8 conv=True steps=21 fmax=0.0099 t=1.3s
+mace_E_elem 1539725    YbTe                   n=   8 conv=True steps=8 fmax=0.0067 t=0.4s
+mace_E_elem 1539487    YbSe                   n=   8 conv=True steps=19 fmax=0.0023 t=1.0s
+mace_E_elem 1538573    YbS                    n=   8 conv=True steps=19 fmax=0.0093 t=1.0s
+mace_E_elem 2009444    Yb2S3                  n=  10 conv=True steps=29 fmax=0.0059 t=1.5s
+mace_E_elem 1538847    YbH2                   n=  12 conv=True steps=25 fmax=0.0051 t=1.9s
+mace_E_elem 2012800    CsK2Yb(PO4)2           n=  14 conv=True steps=99 fmax=0.0100 t=6.6s
+mace_E_elem 4331326    K3YbV2O8               n=  14 conv=True steps=77 fmax=0.0092 t=5.0s
+mace_E_elem 1532778    YbF3                   n=  16 conv=True steps=56 fmax=0.0073 t=4.4s
+mace_E_elem 7221405    YbCoO3                 n=  20 conv=True steps=60 fmax=0.0083 t=5.7s
+mace_E_elem 2107089    YbFeO3                 n=  20 conv=True steps=31 fmax=0.0085 t=2.9s
+mace_E_elem 4003583    NaYbNiWO6              n=  20 conv=True steps=72 fmax=0.0092 t=6.6s
+mace_E_elem 2002289    LaYbO3                 n=  20 conv=True steps=63 fmax=0.0095 t=5.3s
+mace_E_elem 7222342    YbVO3                  n=  20 conv=True steps=63 fmax=0.0096 t=5.9s
+mace_E_elem 1527650    LiYb(WO4)2             n=  24 conv=True steps=101 fmax=0.0098 t=10.4s
+mace_E_elem 4344179    LiYbF4                 n=  24 conv=True steps=37 fmax=0.0092 t=3.9s
+mace_E_elem 2002528    YbCu(WO4)2             n=  24 conv=True steps=98 fmax=0.0096 t=10.1s
+mace_E_elem 1527818    YbVO4                  n=  24 conv=True steps=63 fmax=0.0097 t=6.5s
+mace_E_elem 1529049    YbPO4                  n=  24 conv=True steps=62 fmax=0.0092 t=6.6s
+mace_E_elem 1534244    YbCl2                  n=  24 conv=True steps=64 fmax=0.0094 t=5.6s
+mace_E_elem 2002244    SrYb2O4                n=  28 conv=True steps=53 fmax=0.0100 t=6.0s
+mace_E_elem 2002245    CaYb2O4                n=  28 conv=True steps=88 fmax=0.0098 t=10.2s
+mace_E_elem 2300163    YbMnO3                 n=  30 conv=True steps=46 fmax=0.0100 t=5.7s
+mace_E_elem 1536578    Yb(ReO4)3              n=  32 conv=True steps=501 fmax=0.0099 t=58.4s
+mace_E_elem 1531549    YbMn2O5                n=  32 conv=True steps=51 fmax=0.0096 t=7.1s
+mace_E_elem 2002671    YbCu2(MoO4)3           n=  36 conv=True steps=406 fmax=0.0096 t=57.4s
+mace_E_elem 1006163    BaYb2CoO5              n=  36 conv=True steps=46 fmax=0.0097 t=6.6s
+mace_E_elem 1006056    BaYb2CuO5              n=  36 conv=True steps=63 fmax=0.0099 t=9.0s
+mace_E_elem 1006087    Yb2Cu2O5               n=  36 conv=True steps=59 fmax=0.0088 t=8.6s
+mace_E_elem 4336933    YbFe4(CuO4)3           n=  40 conv=True steps=40 fmax=0.0050 t=7.0s
+mace_E_elem 2212297    KYbP2O7                n=  44 conv=True steps=216 fmax=0.0095 t=35.1s
+mace_E_elem 8104441    CsYbP2O7               n=  44 conv=True steps=162 fmax=0.0096 t=25.5s
+mace_E_elem 8100233    NaYbP2O7               n=  44 conv=True steps=212 fmax=0.0100 t=35.8s
+mace_E_elem 1008701    NaLiYb2F8              n=  48 conv=True steps=56 fmax=0.0098 t=10.8s
+mace_E_elem 2300099    KYb(WO4)2              n=  48 conv=True steps=234 fmax=0.0100 t=43.0s
+mace_E_elem 1008349    CsYb3F10               n=  56 conv=True steps=67 fmax=0.0097 t=13.3s
+mace_E_elem 2237250    RbYb(PO3)4             n=  72 conv=True steps=435 fmax=0.0100 t=116.0s
+mace_E_elem 1533440    Yb2MoO6                n=  72 conv=True steps=172 fmax=0.0100 t=47.8s
+mace_E_elem 1541077    KYb(PO3)4              n=  72 conv=True steps=707 fmax=0.0099 t=183.2s
+mace_E_elem 2300542    Yb2O3                  n=  80 conv=True steps=26 fmax=0.0070 t=8.0s
+mace_E_elem 9007953    Yb2Se3                 n=  80 conv=True steps=29 fmax=0.0100 t=7.0s
+mace_E_elem 1549366    Yb2Ti2O7               n=  88 conv=True steps=27 fmax=0.0041 t=9.8s
+mace_E_elem 2002883    BaYb2(MoO4)4           n=  92 conv=True steps=1504 fmax=0.0098 t=470.5s
+mace_E_elem 2002747    YbCu(MoO4)2            n=  96 conv=True steps=470 fmax=0.0100 t=157.6s
+mace_E_elem 7704458    Na5Yb(WO4)4            n= 104 conv=True steps=617 fmax=0.0099 t=229.7s
+mace_E_elem 1532946    K5Yb(MoO4)4            n= 104 conv=True steps=867 fmax=0.0098 t=303.5s
+mace_E_elem 7020658    KYbF4                  n= 108 conv=True steps=81 fmax=0.0095 t=30.5s
+mace_E_elem 1510409    YbAu2F9                n= 144 conv=True steps=584 fmax=0.0097 t=289.2s
+mace_E_elem 4312145    Yb3Al5O12              n= 160 conv=True steps=15 fmax=0.0083 t=10.4s
+mace_E_elem 2002745    Ba17Yb16Zn8Pt4O57      n= 204 conv=True steps=158 fmax=0.0100 t=111.8s
+mace_E_elem 1534594    Yb(PO3)3               n= 312 conv=True steps=1354 fmax=0.0099 t=1744.2s
+2026-11-09T08:22:01Z envs/mace/.venv/Scripts/python.exe -I -W ignore scripts/edits_initial_relax.py --edit E_elem --device cuda exit 0

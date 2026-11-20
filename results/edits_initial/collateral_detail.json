@@ -1,0 +1,112 @@
+{
+ "note": "descriptive only; the HYPOTHESIS-4 verdict uses results/edits_initial/analysis.json",
+ "big_force_eV_A": 50.0,
+ "S_edit_test": {
+  "n_frames": 649,
+  "n_frames_with_Yb": 649,
+  "n_frames_big_force": 13,
+  "E_emb": {
+   "rise_all_meV_A": 10.71364154432149,
+   "median_frame_rmse_change_meV_A": -59.368441518414016,
+   "frac_frames_worse": 0.22496147919876733,
+   "largest_frame_sse_increase_over_net_sse_change": 3.54270525069809,
+   "largest_frame_id": "agm005290768_A4B6C43_0_spg193_1_0_rattled-300-subsampled_gafd2e",
+   "rise_without_big_force_frames_meV_A": -3.848620644132552
+  },
+  "E_elem": {
+   "rise_all_meV_A": -276.6042166238294,
+   "median_frame_rmse_change_meV_A": -120.32541362593406,
+   "frac_frames_worse": 0.13559322033898305,
+   "largest_frame_sse_increase_over_net_sse_change": -0.023964511777555656,
+   "largest_frame_id": "agm003250521_AB2C5D15_1_spg127_3_0_rattled-500-subsampled_5jw5yj",
+   "rise_without_big_force_frames_meV_A": -282.5258959536095
+  },
+  "E_emb_F": {
+   "rise_all_meV_A": 10.01458395959844,
+   "median_frame_rmse_change_meV_A": -57.39040834818972,
+   "frac_frames_worse": 0.23112480739599384,
+   "largest_frame_sse_increase_over_net_sse_change": 3.7008357405536763,
+   "largest_frame_id": "agm005290768_A4B6C43_0_spg193_1_0_rattled-300-subsampled_gafd2e",
+   "rise_without_big_force_frames_meV_A": -4.116170018627372
+  },
+  "E_ref": {
+   "rise_all_meV_A": -1264.6485070232561,
+   "median_frame_rmse_change_meV_A": -197.02360531271052,
+   "frac_frames_worse": 0.05084745762711865,
+   "largest_frame_sse_increase_over_net_sse_change": -0.002801254303018716,
+   "largest_frame_id": "agm003227477_A2B7C12_1_spg174_3_0_rattled-500-subsampled_gkrbc4",
+   "rise_without_big_force_frames_meV_A": -1141.0178283148641
+  }
+ },
+ "S_val": {
+  "n_frames": 246,
+  "n_frames_with_Yb": 246,
+  "n_frames_big_force": 4,
+  "E_emb": {
+   "rise_all_meV_A": -182.6178000834351,
+   "median_frame_rmse_change_meV_A": -77.53207435057993,
+   "frac_frames_worse": 0.18775510204081633,
+   "largest_frame_sse_increase_over_net_sse_change": -0.09612798608935985,
+   "largest_frame_id": "agm003230721_ABC4_302_spg55_1_0_rattled-300-subsampled_hd5e36",
+   "rise_without_big_force_frames_meV_A": -184.53747167811662
+  },
+  "E_elem": {
+   "rise_all_meV_A": -228.1764353781124,
+   "median_frame_rmse_change_meV_A": -135.32148885497736,
+   "frac_frames_worse": 0.07755102040816327,
+   "largest_frame_sse_increase_over_net_sse_change": -0.05854567642133924,
+   "largest_frame_id": "agm006140730_AB3C3_138_spg223_3_0_rattled-500-subsampled_rrkt1f",
+   "rise_without_big_force_frames_meV_A": -239.7624647534093
+  },
+  "E_emb_F": {
+   "rise_all_meV_A": -182.06681626644183,
+   "median_frame_rmse_change_meV_A": -81.89685189559953,
+   "frac_frames_worse": 0.17959183673469387,
+   "largest_frame_sse_increase_over_net_sse_change": -0.10067798450279643,
+   "largest_frame_id": "agm003230721_ABC4_302_spg55_1_0_rattled-300-subsampled_hd5e36",
+   "rise_without_big_force_frames_meV_A": -184.14636587482835
+  },
+  "E_ref": {
+   "rise_all_meV_A": -379.87466319756373,
+   "median_frame_rmse_change_meV_A": -207.38262728283493,
+   "frac_frames_worse": 0.05714285714285714,
+   "largest_frame_sse_increase_over_net_sse_change": -0.0010459790483306477,
+   "largest_frame_id": "agm003240606_ABC2_203_spg135_0_aimd-from-PBE-1000-nvt_79h0qu_12",
+   "rise_without_big_force_frames_meV_A": -380.57358974787576
+  }
+ },
+ "E_ref_S_probe_Ybfree_split": {
+  "pt_train": {
+   "n_frames": 2316,
+   "M_MP_meV_A": 116.69479505655049,
+   "E_ref_meV_A": 155.36289874652988,
+   "rise_meV_A": 38.66810368997939
+  },
+  "pt_valid": {
+   "n_frames": 257,
+   "M_MP_meV_A": 107.08626771282637,
+   "E_ref_meV_A": 174.46078117092668,
+   "rise_meV_A": 67.37451345810031
+  },
+  "all": {
+   "n_frames": 2573,
+   "M_MP_meV_A": 115.72451862683539,
+   "E_ref_meV_A": 157.47461593374663,
+   "rise_meV_A": 41.75009730691124
+  }
+ },
+ "YbCl2_1534244_volume_A3": {
+  "mace_mp": 583.6007957397844,
+  "mace_omat": 626.2025281836197,
+  "E_emb": 640.1861122710644,
+  "E_elem": 510.1389668123114,
+  "E_ref": 874.3263869727829
+ },
+ "Yb_row_edit_size": {
+  "M_MP_Yb_row_norm": 26.419837632302592,
+  "E_emb_update_norm": 27.1398868560791,
+  "E_emb_update_over_row_norm": 1.0272541123756238,
+  "E_emb_F_update_norm": 24.152263641357422,
+  "E_emb_F_update_over_row_norm": 0.914171539488468
+ }
+}

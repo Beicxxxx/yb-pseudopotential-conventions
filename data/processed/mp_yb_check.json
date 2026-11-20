@@ -1,0 +1,34 @@
+{
+  "summary_yb_non_deprecated": 1073,
+  "summary_yb_deprecated": 1114,
+  "yb_tasks_total": 33690,
+  "yb_task_completed_range": {
+    "PAW_PBE Yb_2 06Sep2000": {
+      "min": "2011-05-12",
+      "max": "2023-05-22",
+      "n_dated": 26683,
+      "n_before_2022-10-01": 26444
+    },
+    "PAW_PBE Yb_3 08Jul2013": {
+      "min": "2024-01-24",
+      "max": "2024-07-26",
+      "n_dated": 6730,
+      "n_before_2022-10-01": 0
+    },
+    "PAW_PBE Yb_h 29Jun2022": {
+      "min": "2025-12-11",
+      "max": "2026-03-27",
+      "n_dated": 277,
+      "n_before_2022-10-01": 0
+    }
+  },
+  "yb_task_potcar_counts": {
+    "PAW_PBE Yb_2 06Sep2000": 26683,
+    "PAW_PBE Yb_3 08Jul2013": 6730,
+    "PAW_PBE Yb_h 29Jun2022": 277
+  },
+  "live_material_energy_task_potcar": {
+    "PAW_PBE Yb_3 08Jul2013": 1073
+  },
+  "live_material_origin_task_not_in_yb_tasks": 0
+}

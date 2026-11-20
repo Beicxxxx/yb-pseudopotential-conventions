@@ -1,0 +1,13 @@
+# Search results of SQL query from the Crystallography Open Database
+# Date and time performed: 2026-11-11T19:18:38+02:00
+# Query:
+# SELECT data.*
+# FROM
+#  data 
+# WHERE
+#  (status is null or status != 'retracted') and
+#  (formula LIKE '- Gd Rb S2 -' AND duplicateof IS NULL AND (status is NULL OR status != 'errors') AND (method is NULL OR method != 'theoretical'))
+# ORDER BY file asc
+file,a,siga,b,sigb,c,sigc,alpha,sigalpha,beta,sigbeta,gamma,siggamma,vol,sigvol,celltemp,sigcelltemp,diffrtemp,sigdiffrtemp,cellpressure,sigcellpressure,diffrpressure,sigdiffrpressure,thermalhist,pressurehist,compoundsource,nel,sg,sgHall,sgNumber,commonname,chemname,mineral,formula,calcformula,cellformula,Z,Zprime,acce_code,authors,title,journal,year,volume,issue,firstpage,lastpage,doi,method,radiation,wavelength,radType,radSymbol,Rall,Robs,Rref,wRall,wRobs,wRref,RFsqd,RI,gofall,gofobs,gofgt,gofref,duplicateof,optimal,status,flags,svnrevision,date,time,onhold
+"4004090","4.09729","0.00009","4.09729","0.00009","22.874","0.0007","90","","90","","120","","332.557","0.015","293","2","293","3","","","","","","","","3","R -3 m :H","-R 3 2""","166","","","","- Gd Rb S2 -","- Gd Rb S2.00012 -","- Gd3 Rb3 S6.00036 -","3","0.0833333","","Delacotte, C.; Pomelova, T.A.; Stephant, T.; Guizouarn, T.; Cordier, S.; Naumov, N.G.; Lemoine, P.","'NaGdS2: a promising sulfide for cryogenic magnetic cooling'","Chemistry of Materials","2022","34","4","1829","1837","10.1021/acs.chemmater.1c04105","powder diffraction","","","X-ray","","","","","","","","","17.7168","","","","","","","","has coordinates","281160","2023-02-27","11:04:20",""
+"4030796","4.11","0.001","4.11","0.001","22.9","0.007","90","","90","","120","","335","0.15","","","293","","","","","","","","","3","R -3 m :H","-R 3 2""","166","","","","- Gd Rb S2 -","- Gd Rb S2 -","- Gd3 Rb3 S6 -","3","0.0833333","","Bronger, W.; Eyck, J.; Kruse, K.; Schmitz, D.","Ternary rubidium rare-earth sulphides; synthesis and structure","European Journal of Solid State and Inorganic Chemistry","1996","33","","213","216","","","x-ray","0.71073","MoKα","","","0.028","","","","","","","","","","","","","","has coordinates","178486","2020-10-21","18:00:00",""

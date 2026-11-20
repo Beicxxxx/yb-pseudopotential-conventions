@@ -1,0 +1,38 @@
+\begin{tabular}{lcccc}
+\toprule
+Variant & Runs & $T$ stable & $T \ge 0.75$ & MAE, parent $\to$ edit \\
+\midrule
+\texttt{E\_emb} & 5 & 37 & 36--37 & 0.085 $\to$ 0.021 \\
+\texttt{E\_emb\_boot} & 3 & 37 & 35--37 & 0.085 $\to$ 0.021 \\
+\texttt{E\_emb\_cap20} & 3 & 37 & 35--36 & 0.085 $\to$ 0.019 \\
+\texttt{E\_emb\_cap10} & 3 & 37 & 36 & 0.085 $\to$ 0.019 \\
+\texttt{E\_emb\_distill} & 3 & 37 & 35--36 & 0.085 $\to$ 0.020 \\
+\texttt{E\_emb\_n1} & 3 & 37 & 0--34 & 0.085 $\to$ 0.064 \\
+\texttt{E\_emb\_n10} & 3 & 37 & 0--37 & 0.085 $\to$ 0.037 \\
+\texttt{E\_emb\_n100} & 3 & 37 & 34--35 & 0.085 $\to$ 0.021 \\
+\addlinespace
+\texttt{E\_elem} & 5 & 37 & 26--27 & 0.085 $\to$ 0.029 \\
+\texttt{site\_int0} & 3 & 37 & 18 & 0.085 $\to$ 0.034 \\
+\texttt{site\_int1} & 3 & 37 & 34--35 & 0.085 $\to$ 0.027 \\
+\texttt{site\_prod0} & 3 & 37 & 28 & 0.085 $\to$ 0.031 \\
+\texttt{site\_prod1} & 3 & 37 & 13--17 & 0.085 $\to$ 0.036 \\
+\addlinespace
+\texttt{FT\_naive} & 3 & 37 & 34--35 & 0.085 $\to$ 0.023 \\
+\texttt{FT\_naive\_lr1e-04} & 1 & 37 & 26 & 0.085 $\to$ 0.026 \\
+\texttt{FT\_readout} & 3 & 37 & 17--22 & 0.085 $\to$ 0.031 \\
+\texttt{FT\_naive\_n1} & 3 & 37 & 0--4 & 0.085 $\to$ 0.071 \\
+\texttt{FT\_naive\_n10} & 3 & 37 & 17--35 & 0.085 $\to$ 0.025 \\
+\texttt{FT\_naive\_n100} & 3 & 37 & 32--36 & 0.085 $\to$ 0.020 \\
+\addlinespace
+\texttt{R\_emb}$^{\dagger}$ & 3 & 39 & 21--22 & 0.016 $\to$ 0.069 \\
+\texttt{R\_elem}$^{\dagger}$ & 3 & 39 & 24--27 & 0.016 $\to$ 0.071 \\
+\addlinespace
+\texttt{E\_emb\_mpa} & 3 & 40 & 38 & 0.088 $\to$ 0.022 \\
+\texttt{E\_emb\_mpa\_ext} & 1 & 40 & 38 & 0.088 $\to$ 0.022 \\
+\texttt{N\_emb} & 3 & 39 & 38 & 0.089 $\to$ 0.020 \\
+\texttt{N\_emb\_skip} & 3 & 39 & 38 & 0.089 $\to$ 0.018 \\
+\texttt{N\_emb\_nbr} & 3 & 39 & 31--32 & 0.089 $\to$ 0.030 \\
+\texttt{N\_emb\_part\_skip} & 3 & 39 & 13--14 & 0.089 $\to$ 0.035 \\
+\texttt{N\_emb\_part\_nbr} & 3 & 39 & 4 & 0.089 $\to$ 0.054 \\
+\bottomrule
+\end{tabular}

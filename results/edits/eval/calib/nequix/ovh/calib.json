@@ -1,0 +1,108 @@
+{
+ "model": "nequix_mp",
+ "dtype": "float32",
+ "host": "mlip-queue-202611120512",
+ "os": "Linux",
+ "gpu": "NVIDIA A10",
+ "tolerance_A": 0.002,
+ "passed": true,
+ "flagged": [],
+ "rows": [
+  {
+   "key": "9008772",
+   "formula": "YbO",
+   "d": 2.374037500165477,
+   "d_ref": 2.374037447709274,
+   "diff": 5.2456202936923546e-08,
+   "converged": true,
+   "converged_ref": true,
+   "steps": 19,
+   "steps_ref": 19,
+   "flag": false
+  },
+  {
+   "key": "1538573",
+   "formula": "YbS",
+   "d": 2.8393751389461754,
+   "d_ref": 2.839375145142362,
+   "diff": -6.196186674856108e-09,
+   "converged": true,
+   "converged_ref": true,
+   "steps": 5,
+   "steps_ref": 5,
+   "flag": false
+  },
+  {
+   "key": "1539487",
+   "formula": "YbSe",
+   "d": 2.9609394663135347,
+   "d_ref": 2.960939491667512,
+   "diff": -2.5353977139985773e-08,
+   "converged": true,
+   "converged_ref": true,
+   "steps": 8,
+   "steps_ref": 8,
+   "flag": false
+  },
+  {
+   "key": "2009444",
+   "formula": "Yb2S3",
+   "d": 2.792329025250678,
+   "d_ref": 2.7923300499798187,
+   "diff": -1.0247291406528802e-06,
+   "converged": true,
+   "converged_ref": true,
+   "steps": 64,
+   "steps_ref": 64,
+   "flag": false
+  },
+  {
+   "key": "1520870",
+   "formula": "Tm2O3",
+   "d": 2.2575883505049883,
+   "d_ref": 2.257588357448206,
+   "diff": -6.943217556454329e-09,
+   "converged": true,
+   "converged_ref": true,
+   "steps": 52,
+   "steps_ref": 52,
+   "flag": false
+  },
+  {
+   "key": "2300542",
+   "formula": "Yb2O3",
+   "d": 2.303739020270402,
+   "d_ref": 2.3037390164235916,
+   "diff": 3.846810425756075e-09,
+   "converged": true,
+   "converged_ref": true,
+   "steps": 34,
+   "steps_ref": 34,
+   "flag": false
+  },
+  {
+   "key": "1537844",
+   "formula": "Lu2O3",
+   "d": 2.2316247712206665,
+   "d_ref": 2.23162474790225,
+   "diff": 2.3318416531026287e-08,
+   "converged": true,
+   "converged_ref": true,
+   "steps": 49,
+   "steps_ref": 49,
+   "flag": false
+  },
+  {
+   "key": "9007953",
+   "formula": "Yb2Se3",
+   "d": 2.936302697525532,
+   "d_ref": 2.9362980553159144,
+   "diff": 4.6422096176002015e-06,
+   "converged": true,
+   "converged_ref": true,
+   "steps": 227,
+   "steps_ref": 227,
+   "flag": false
+  }
+ ]
+}

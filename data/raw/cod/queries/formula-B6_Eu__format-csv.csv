@@ -1,0 +1,12 @@
+# Search results of SQL query from the Crystallography Open Database
+# Date and time performed: 2026-11-11T19:36:04+02:00
+# Query:
+# SELECT data.*
+# FROM
+#  data 
+# WHERE
+#  (status is null or status != 'retracted') and
+#  (formula LIKE '- B6 Eu -' AND duplicateof IS NULL AND (status is NULL OR status != 'errors') AND (method is NULL OR method != 'theoretical'))
+# ORDER BY file asc
+file,a,siga,b,sigb,c,sigc,alpha,sigalpha,beta,sigbeta,gamma,siggamma,vol,sigvol,celltemp,sigcelltemp,diffrtemp,sigdiffrtemp,cellpressure,sigcellpressure,diffrpressure,sigdiffrpressure,thermalhist,pressurehist,compoundsource,nel,sg,sgHall,sgNumber,commonname,chemname,mineral,formula,calcformula,cellformula,Z,Zprime,acce_code,authors,title,journal,year,volume,issue,firstpage,lastpage,doi,method,radiation,wavelength,radType,radSymbol,Rall,Robs,Rref,wRall,wRobs,wRref,RFsqd,RI,gofall,gofobs,gofgt,gofref,duplicateof,optimal,status,flags,svnrevision,date,time,onhold
+"1008905","4.19","0.01","4.19","0.01","4.19","0.01","90","","90","","90","","73.6","","","","","","","","","","","","","2","P m -3 m","-P 4 2 3","221","","Europium boride (1/6)","","- B6 Eu -","- B6 Eu -","- B6 Eu -","1","0.0208333","","Tarascon, J M; Soubeyroux, J L; Etourneau, J; Georges, R; Coey, J M D; Massenet, O","Magnetic structures determined by neutron diffraction in the Eu B6-x Cx system","Solid State Communications","1981","37","","133","137","10.1016/0038-1098(81)90728-6","","","","","","0.038","","","","","","","","","","","","","","","has coordinates","130149","2020-10-21","18:00:00",""

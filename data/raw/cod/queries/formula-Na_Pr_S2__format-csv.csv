@@ -1,0 +1,13 @@
+# Search results of SQL query from the Crystallography Open Database
+# Date and time performed: 2026-11-11T19:05:24+02:00
+# Query:
+# SELECT data.*
+# FROM
+#  data 
+# WHERE
+#  (status is null or status != 'retracted') and
+#  (formula LIKE '- Na Pr S2 -' AND duplicateof IS NULL AND (status is NULL OR status != 'errors') AND (method is NULL OR method != 'theoretical'))
+# ORDER BY file asc
+file,a,siga,b,sigb,c,sigc,alpha,sigalpha,beta,sigbeta,gamma,siggamma,vol,sigvol,celltemp,sigcelltemp,diffrtemp,sigdiffrtemp,cellpressure,sigcellpressure,diffrpressure,sigdiffrpressure,thermalhist,pressurehist,compoundsource,nel,sg,sgHall,sgNumber,commonname,chemname,mineral,formula,calcformula,cellformula,Z,Zprime,acce_code,authors,title,journal,year,volume,issue,firstpage,lastpage,doi,method,radiation,wavelength,radType,radSymbol,Rall,Robs,Rref,wRall,wRobs,wRref,RFsqd,RI,gofall,gofobs,gofgt,gofref,duplicateof,optimal,status,flags,svnrevision,date,time,onhold
+"1008970","5.777","","5.777","","5.777","","90","","90","","90","","192.8","","","","","","","","","","","","","3","F m -3 m","-F 4 2 3","225","","Sodium praseodymium sulfide","","- Na Pr S2 -","- Na Pr S2 -","- Na2 Pr2 S4 -","2","0.0104167","","Ballestracci, R; Bertaut, E F","Etude crystallographique de sulfures de terres rares et de sodium","Bulletin de la Societe Francaise de Mineralogie et de Cristallographie (72,1949-100,1977)","1964","87","","512","517","","","","","","","","","","","","","","","","","","","","","","has coordinates","130149","2020-10-21","18:00:00",""
+"1539169","5.798","","5.798","","5.798","","90","","90","","90","","194.91","","","","","","","","","","","","","3","F m -3 m","-F 4 2 3","225","","","","- Na Pr S2 -","- Na Pr S2 -","- Na2 Pr2 S4 -","2","0.0104167","","Sato, M.; Adachi, G.; Shiokawa, J.","Preparation and structure of sodium rare-earth sulfides, Na Ln S2 (Ln; rare earth elements)","Materials Research Bulletin","1984","19","","1215","1220","","","","","","","","","","","","","","","","","","","","","","has coordinates","211196","2020-10-21","18:00:00",""

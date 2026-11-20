@@ -1,0 +1,4 @@
+# working files of training runs (weights are ignored by the root .gitignore)
+*.tmp
+# smoke and probe runs are tests, not results
+smoke/

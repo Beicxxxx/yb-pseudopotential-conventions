@@ -1,0 +1,53 @@
+cod_id,formula,valence,from,ordered,n_sites
+2300542,O3 Yb2,III,S_exp,True,80
+1529049,O4 P Yb,III,S_exp,True,24
+1527818,O4 V Yb,III,S_exp,True,24
+9008772,O Yb,II,S_pair,True,8
+1538573,S Yb,II,S_pair,True,8
+2009444,S3 Yb2,III,S_pair,True,10
+1539487,Se Yb,II,S_pair,True,8
+9007953,Se3 Yb2,III,S_pair,True,80
+1539725,Te Yb,II,S_II,True,8
+1534244,Cl2 Yb,II,S_II,True,24
+1534245,Br2 Yb,II,S_II,True,6
+1538847,H2 Yb,II,S_II,True,12
+1532778,F3 Yb,III,S_II,True,16
+2002745,Ba17 O57 Pt4 Yb16 Zn8,III,S_held,True,204
+2002883,Ba Mo4 O16 Yb2,III,S_held,True,92
+1006163,Ba Co O5 Yb2,III,S_held,True,36
+1006056,Ba Cu O5 Yb2,III,S_held,True,36
+2002245,Ca O4 Yb2,III,S_held,True,28
+2012800,Cs K2 O8 P2 Yb,III,S_held,True,14
+1008349,Cs F10 Yb3,III,S_held,True,56
+8104441,Cs O7 P2 Yb,III,S_held,True,44
+4331326,K3 O8 V2 Yb,III,S_held,True,14
+1532946,K5 Mo4 O16 Yb,III,S_held,True,104
+1541077,K O12 P4 Yb,III,S_held,True,72
+2300099,K O8 W2 Yb,III,S_held,True,48
+7020658,F4 K Yb,III,S_held,True,108
+2212297,K O7 P2 Yb,III,S_held,True,44
+2002289,La O3 Yb,III,S_held,True,20
+1527650,Li O8 W2 Yb,III,S_held,True,24
+4344179,F4 Li Yb,III,S_held,True,24
+7704458,Na5 O16 W4 Yb,III,S_held,True,104
+1008701,F8 Li Na Yb2,III,S_held,True,48
+4003583,Na Ni O6 W Yb,III,S_held,True,20
+8100233,Na O7 P2 Yb,III,S_held,True,44
+2237250,O12 P4 Rb Yb,III,S_held,True,72
+2002244,O4 Sr Yb2,III,S_held,True,28
+1534594,O36 P12 Yb4,III,S_held,True,312
+1536578,O12 Re3 Yb,III,S_held,True,32
+1006087,Cu2 O5 Yb2,III,S_held,True,36
+1533440,Mo O6 Yb2,III,S_held,True,72
+1549366,O7 Ti2 Yb2,III,S_held,True,88
+4312145,Al5 O12 Yb3,III,S_held,True,160
+1510409,Au2 F9 Yb,III,S_held,True,144
+7221405,Co O3 Yb,III,S_held,True,20
+2002747,Cu Mo2 O8 Yb,III,S_held,True,96
+2002528,Cu O8 W2 Yb,III,S_held,True,24
+2002671,Cu2 Mo3 O12 Yb,III,S_held,True,36
+4336933,Cu3 Fe4 O12 Yb,III,S_held,True,40
+2107089,Fe O3 Yb,III,S_held,True,20
+1531549,Mn2 O5 Yb,III,S_held,True,32
+2300163,Mn O3 Yb,III,S_held,True,30
+7222342,O3 V Yb,III,S_held,True,20

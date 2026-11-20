@@ -1,0 +1,649 @@
+{
+ "_meta": {
+  "audit": "pre-submission statistics audit of 2026-11-11, findings STAT-1, STAT-5, STAT-11",
+  "inputs": {
+   "results/edits_initial/analysis.json": {
+    "recorded_in": "results/edits_initial/SHA256SUMS",
+    "sha256": "737b94c97f67bdd2c3f3d78e686ac39f5e5fc0041e125d79074b916e8f7a4b03"
+   },
+   "results/edits_initial/sp/E_E0/S_edit_test.npz": {
+    "recorded_in": "results/edits_initial/SHA256SUMS",
+    "sha256": "411e0fb176d2b21b32832bb22978e9c4b5b401f35086361814baf6c937dd3690"
+   },
+   "results/edits_initial/sp/E_emb/S_edit_test.npz": {
+    "recorded_in": "results/edits_initial/SHA256SUMS",
+    "sha256": "5b7ee5bce053d188a5e1e88ca90d22539465bf17f7e92febbf5d455f3d91f09d"
+   },
+   "results/edits_initial/sp/E_emb_F/S_edit_test.npz": {
+    "recorded_in": "results/edits_initial/SHA256SUMS",
+    "sha256": "daa95023cb33d47c9b303511d121282e5539cb50b849b0307177994b0b49be94"
+   },
+   "results/edits_initial/sp/labels/S_edit_test.npz": {
+    "recorded_in": "results/edits_initial/SHA256SUMS",
+    "sha256": "273246b30a31a716d3dc509d750720cda6b4bf086c094b34f3eb7010d1d6aba3"
+   },
+   "results/edits_initial/sp/mace_mp/S_edit_test.npz": {
+    "recorded_in": "results/edits_initial/SHA256SUMS",
+    "sha256": "7a0cc735ef6fd611c28eea75d871380f87201171ff3cb26f6d0727cf01c9d035"
+   },
+   "results/fingerprint/analysis.json": {
+    "recorded_in": "results/fingerprint/SHA256SUMS",
+    "sha256": "79d6f9eb99f5b2933cbe128c01a51105f80d28b18504ad2c2dfe6205a3014295"
+   },
+   "results/fingerprint/h2/energies.csv": {
+    "recorded_in": "results/fingerprint/SHA256SUMS",
+    "sha256": "f1c1c072916c93680c803599c9d91f9a3655832db49a2d284709f6b9e36cca7b"
+   },
+   "results/fingerprint/inputs/shells.json": {
+    "recorded_in": "results/fingerprint/SHA256SUMS",
+    "sha256": "d2016afb420b76251a38b3350710581041f5af70dcd2b9a8bf24e9e07b124d82"
+   }
+  },
+  "label": "post hoc, descriptive, enters no verdict",
+  "note": "No model is loaded or run. Every item enters no verdict and no frozen rule.",
+  "script": "scripts/si_stat_readouts.py"
+ },
+ "h4_parent_bootstrap": {
+  "baseline": "E_E0 (as in scripts/edits_initial_analyse.py collateral(); it has the forces of M_MP)",
+  "bootstrap": {
+   "generator": "numpy.random.default_rng(seed), started anew for each bootstrap and each model; indices = rng.integers(0, n_units, size=(n_resamples, n_units))",
+   "interval": "percentile, numpy.percentile with linear interpolation",
+   "n_resamples": 10000,
+   "numpy_version": "2.5.4",
+   "parent_unit": "a drawn parent carries all its frames",
+   "percentiles": [
+    2.5,
+    97.5
+   ],
+   "seed": 20261106
+  },
+  "frames_per_parent": {
+   "max": 57,
+   "median": 5.0,
+   "min": 2
+  },
+  "label": "post hoc, descriptive, enters no verdict",
+  "max_abs_force_diff_M_MP_vs_E_E0_eV_A": 8.304468224196171e-14,
+  "missing_data": "none: the per-atom DFT and model forces of all 649 frames and the parent of every frame are stored in tracked files, so the per-frame squared errors are recomputed here",
+  "models": {
+   "E_emb": {
+    "F_rmse_nonYb_E_E0_meV_A": 2222.53463976988,
+    "F_rmse_nonYb_edit_meV_A": 2233.2482813142014,
+    "analysis_json_rise_meV_A": 10.713641544321945,
+    "frame_bootstrap": {
+     "ci95_meV_A": [
+      -84.72274305059598,
+      81.15377042758743
+     ],
+     "frac_resamples_above_0": 0.5401,
+     "frac_resamples_above_10_meV_A": 0.461,
+     "frac_resamples_above_30_meV_A": 0.2773,
+     "median_meV_A": 5.022620423403623,
+     "n_resamples": 10000,
+     "n_units": 649
+    },
+    "frame_bootstrap_against_si_text": {
+     "ci95_reproduced_to_1_decimal": true,
+     "pct_reproduced": true,
+     "si_quoted_ci95_meV_A": [
+      -84.7,
+      81.2
+     ],
+     "si_quoted_pct_above_10_and_30": [
+      46,
+      28
+     ]
+    },
+    "parent_bootstrap": {
+     "ci95_meV_A": [
+      -118.37636512012601,
+      73.91960264081268
+     ],
+     "frac_resamples_above_0": 0.559,
+     "frac_resamples_above_10_meV_A": 0.4708,
+     "frac_resamples_above_30_meV_A": 0.2785,
+     "median_meV_A": 6.335597710641849,
+     "n_resamples": 10000,
+     "n_units": 59
+    },
+    "parent_interval_contains_10_and_30_meV_A": true,
+    "rise_meV_A": 10.71364154432149,
+    "width_ratio_parent_over_frame": 1.159271820517436
+   },
+   "E_emb_F": {
+    "F_rmse_nonYb_E_E0_meV_A": 2222.53463976988,
+    "F_rmse_nonYb_edit_meV_A": 2232.5492237294784,
+    "analysis_json_rise_meV_A": 10.014583959598895,
+    "frame_bootstrap": {
+     "ci95_meV_A": [
+      -86.5236211991513,
+      81.77719372544955
+     ],
+     "frac_resamples_above_0": 0.5366,
+     "frac_resamples_above_10_meV_A": 0.4569,
+     "frac_resamples_above_30_meV_A": 0.2745,
+     "median_meV_A": 4.859856856049172,
+     "n_resamples": 10000,
+     "n_units": 649
+    },
+    "frame_bootstrap_against_si_text": {
+     "ci95_reproduced_to_1_decimal": true,
+     "si_quoted_ci95_meV_A": [
+      -86.5,
+      81.8
+     ]
+    },
+    "parent_bootstrap": {
+     "ci95_meV_A": [
+      -117.4450309284825,
+      75.57033486108537
+     ],
+     "frac_resamples_above_0": 0.553,
+     "frac_resamples_above_10_meV_A": 0.4673,
+     "frac_resamples_above_30_meV_A": 0.2714,
+     "median_meV_A": 6.042553502979553,
+     "n_resamples": 10000,
+     "n_units": 59
+    },
+    "parent_interval_contains_10_and_30_meV_A": true,
+    "rise_meV_A": 10.01458395959844,
+    "width_ratio_parent_over_frame": 1.1468474818499197
+   }
+  },
+  "n_frames": 649,
+  "n_non_Yb_atoms": 7903,
+  "n_parents": 59,
+  "source": "DFT forces and frames: results/edits_initial/sp/labels/S_edit_test.npz; model forces: results/edits_initial/sp/<model>/S_edit_test.npz (stored single points); parent of each frame: column parent_id of results/fingerprint/h2/energies.csv (OMat24 parent_id, the unit of the frozen HYPOTHESIS-2 bootstrap)",
+  "statistic": "rise = RMSE(edit) - RMSE(E_E0) in meV/A; RMSE = sqrt(sum of squared force-component errors of the non-Yb atoms (Z != 70) / number of those components), pooled over the resampled units; the same resample for both models",
+  "thresholds_meV_A": [
+   10.0,
+   30.0
+  ]
+ },
+ "rank_test_dependence_bound": {
+  "definitions": {
+   "T_obs": "product of the observed ranks of Yb over the families of the pair",
+   "bound_arbitrary_dependence": "upper bound of P(T <= T_obs) over every joint law of the ranks whose marginals are uniform (each rank of Yb equally probable in each family); no independence between families is assumed",
+   "p_independent_families": "fraction of all rank combinations with product <= T_obs; equals P(T <= T_obs) if each rank is uniform and the families are independent (the frozen p-value)",
+   "rank": "r_f = rank of Delta(Yb, f) in the ranked set of family f; rank 1 = largest; a tie takes the worse rank",
+   "threshold": 0.02
+  },
+  "derivation": {
+   "T_obs_above_1": "For integer thresholds t_f >= 0 with prod_f (t_f + 1) > T_obs, the event is a subset of the union over f of 'r_f <= t_f'; Boole's inequality gives sum_f t_f / n_f, minimised over the thresholds and capped at 1. Valid for any dependence; not sharp in general. Not used: T_obs = 1 in every stored pair.",
+   "T_obs_equal_1": "The event is 'rank 1 in every family'. It is a subset of 'rank 1 in family g' for each g, so its probability is at most min_g 1/n_g = 1/max_g n_g. The bound is sharp: a joint law with uniform marginals reaches it (mass 1/max n on the cell of all ranks 1, the rest a product law; built and checked in exact arithmetic, see coupling_check)."
+  },
+  "label": "post hoc, descriptive, enters no verdict",
+  "pairs": {
+   "MACE": {
+    "T_obs": 1,
+    "T_stored": 1,
+    "bound_arbitrary_dependence": {
+     "binding_families": [
+      "Ln2O3_C-type",
+      "LnVO4_zircon"
+     ],
+     "binding_family_size": 8,
+     "coupling_check": {
+      "P_all_ranks_1": {
+       "fraction": "1/8",
+       "value": 0.125
+      },
+      "all_marginals_uniform": true,
+      "all_masses_nonnegative": true,
+      "reaches_bound": true,
+      "total_mass_is_1": true,
+      "union_bound_gives_same_value": true
+     },
+     "fraction": "1/8",
+     "kind": "sharp",
+     "le_threshold": false,
+     "rule": "min over families of 1/n_f = 1/max n_f",
+     "value": 0.125
+    },
+    "dropped_families": [],
+    "families": [
+     "Ln2O3_C-type",
+     "LnPO4_xenotime",
+     "LnVO4_zircon"
+    ],
+    "family_sizes": {
+     "Ln2O3_C-type": 8,
+     "LnPO4_xenotime": 5,
+     "LnVO4_zircon": 8
+    },
+    "p_independent_families": {
+     "fraction": "1/320",
+     "hits": 1,
+     "le_threshold": true,
+     "matches_stored": true,
+     "stored": {
+      "p": 0.003125,
+      "p_hits": 1,
+      "p_total": 320
+     },
+     "total": 320,
+     "value": 0.003125
+    },
+    "range_of_p": {
+     "arbitrary_dependence_upper_bound": 0.125,
+     "independent_families": 0.003125
+    },
+    "ranks_Yb": {
+     "Ln2O3_C-type": 1,
+     "LnPO4_xenotime": 1,
+     "LnVO4_zircon": 1
+    },
+    "ties_with_Yb": {
+     "Ln2O3_C-type": 0,
+     "LnPO4_xenotime": 0,
+     "LnVO4_zircon": 0
+    },
+    "verdict_of_pair_for_reference": "supported"
+   },
+   "Nequix": {
+    "T_obs": 1,
+    "T_stored": 1,
+    "bound_arbitrary_dependence": {
+     "binding_families": [
+      "Ln2O3_C-type",
+      "LnVO4_zircon"
+     ],
+     "binding_family_size": 8,
+     "coupling_check": {
+      "P_all_ranks_1": {
+       "fraction": "1/8",
+       "value": 0.125
+      },
+      "all_marginals_uniform": true,
+      "all_masses_nonnegative": true,
+      "reaches_bound": true,
+      "total_mass_is_1": true,
+      "union_bound_gives_same_value": true
+     },
+     "fraction": "1/8",
+     "kind": "sharp",
+     "le_threshold": false,
+     "rule": "min over families of 1/n_f = 1/max n_f",
+     "value": 0.125
+    },
+    "dropped_families": [],
+    "families": [
+     "Ln2O3_C-type",
+     "LnPO4_xenotime",
+     "LnVO4_zircon"
+    ],
+    "family_sizes": {
+     "Ln2O3_C-type": 8,
+     "LnPO4_xenotime": 5,
+     "LnVO4_zircon": 8
+    },
+    "p_independent_families": {
+     "fraction": "1/320",
+     "hits": 1,
+     "le_threshold": true,
+     "matches_stored": true,
+     "stored": {
+      "p": 0.003125,
+      "p_hits": 1,
+      "p_total": 320
+     },
+     "total": 320,
+     "value": 0.003125
+    },
+    "range_of_p": {
+     "arbitrary_dependence_upper_bound": 0.125,
+     "independent_families": 0.003125
+    },
+    "ranks_Yb": {
+     "Ln2O3_C-type": 1,
+     "LnPO4_xenotime": 1,
+     "LnVO4_zircon": 1
+    },
+    "ties_with_Yb": {
+     "Ln2O3_C-type": 0,
+     "LnPO4_xenotime": 0,
+     "LnVO4_zircon": 0
+    },
+    "verdict_of_pair_for_reference": "supported"
+   },
+   "SevenNet": {
+    "T_obs": 1,
+    "T_stored": 1,
+    "bound_arbitrary_dependence": {
+     "binding_families": [
+      "Ln2O3_C-type",
+      "LnVO4_zircon"
+     ],
+     "binding_family_size": 8,
+     "coupling_check": {
+      "P_all_ranks_1": {
+       "fraction": "1/8",
+       "value": 0.125
+      },
+      "all_marginals_uniform": true,
+      "all_masses_nonnegative": true,
+      "reaches_bound": true,
+      "total_mass_is_1": true,
+      "union_bound_gives_same_value": true
+     },
+     "fraction": "1/8",
+     "kind": "sharp",
+     "le_threshold": false,
+     "rule": "min over families of 1/n_f = 1/max n_f",
+     "value": 0.125
+    },
+    "dropped_families": [],
+    "families": [
+     "Ln2O3_C-type",
+     "LnPO4_xenotime",
+     "LnVO4_zircon"
+    ],
+    "family_sizes": {
+     "Ln2O3_C-type": 8,
+     "LnPO4_xenotime": 5,
+     "LnVO4_zircon": 8
+    },
+    "p_independent_families": {
+     "fraction": "1/320",
+     "hits": 1,
+     "le_threshold": true,
+     "matches_stored": true,
+     "stored": {
+      "p": 0.003125,
+      "p_hits": 1,
+      "p_total": 320
+     },
+     "total": 320,
+     "value": 0.003125
+    },
+    "range_of_p": {
+     "arbitrary_dependence_upper_bound": 0.125,
+     "independent_families": 0.003125
+    },
+    "ranks_Yb": {
+     "Ln2O3_C-type": 1,
+     "LnPO4_xenotime": 1,
+     "LnVO4_zircon": 1
+    },
+    "ties_with_Yb": {
+     "Ln2O3_C-type": 0,
+     "LnPO4_xenotime": 0,
+     "LnVO4_zircon": 0
+    },
+    "verdict_of_pair_for_reference": "supported"
+   },
+   "eqV2-S": {
+    "T_obs": 1,
+    "T_stored": 1,
+    "bound_arbitrary_dependence": {
+     "binding_families": [
+      "Ln2O3_C-type",
+      "LnVO4_zircon"
+     ],
+     "binding_family_size": 8,
+     "coupling_check": {
+      "P_all_ranks_1": {
+       "fraction": "1/8",
+       "value": 0.125
+      },
+      "all_marginals_uniform": true,
+      "all_masses_nonnegative": true,
+      "reaches_bound": true,
+      "total_mass_is_1": true,
+      "union_bound_gives_same_value": true
+     },
+     "fraction": "1/8",
+     "kind": "sharp",
+     "le_threshold": false,
+     "rule": "min over families of 1/n_f = 1/max n_f",
+     "value": 0.125
+    },
+    "dropped_families": [],
+    "families": [
+     "Ln2O3_C-type",
+     "LnPO4_xenotime",
+     "LnVO4_zircon"
+    ],
+    "family_sizes": {
+     "Ln2O3_C-type": 8,
+     "LnPO4_xenotime": 5,
+     "LnVO4_zircon": 8
+    },
+    "p_independent_families": {
+     "fraction": "1/320",
+     "hits": 1,
+     "le_threshold": true,
+     "matches_stored": true,
+     "stored": {
+      "p": 0.003125,
+      "p_hits": 1,
+      "p_total": 320
+     },
+     "total": 320,
+     "value": 0.003125
+    },
+    "range_of_p": {
+     "arbitrary_dependence_upper_bound": 0.125,
+     "independent_families": 0.003125
+    },
+    "ranks_Yb": {
+     "Ln2O3_C-type": 1,
+     "LnPO4_xenotime": 1,
+     "LnVO4_zircon": 1
+    },
+    "ties_with_Yb": {
+     "Ln2O3_C-type": 0,
+     "LnPO4_xenotime": 0,
+     "LnVO4_zircon": 0
+    },
+    "verdict_of_pair_for_reference": "supported"
+   }
+  },
+  "source": "results/fingerprint/analysis.json, H1.<pair>.families.<family>.size / rank_Yb / ties_with_Yb and H1.<pair>.T / p_hits / p_total / p (MACE = M_MP vs M_OMAT, the pair of the HYPOTHESIS-1 verdict; eqV2-S, Nequix = replication pairs; SevenNet = supporting pair, outside the verdict)",
+  "statement": "HYPOTHESIS-1, MACE pair: p = 1/320 if the families are independent; at most 1/8 under arbitrary dependence between the families (sharp). The bound is > 0.02, so condition 2 of HYPOTHESIS-1 rests on the independence assumption."
+ },
+ "table9_ranges": {
+  "all_printed_means_reproduced": true,
+  "classes": {
+   "Yb(II)": {
+    "columns": {
+     "E_elem": {
+      "abs_diff_mean_vs_printed": 4.7304818318480435e-05,
+      "max": 0.19336578434666185,
+      "max_at": "YbCl2 [1534244]",
+      "mean": 0.11495269518168152,
+      "min": 0.051602753012720104,
+      "min_at": "YbO [9008772]",
+      "n": 7,
+      "printed_mean_in_table": 0.115,
+      "range_3dp": "0.052-0.193",
+      "reproduces_printed_mean": true,
+      "sd_sample": 0.0463730968803621
+     },
+     "E_emb": {
+      "abs_diff_mean_vs_printed": 0.000265269630149452,
+      "max": 0.09028430768086393,
+      "max_at": "YbH2 [1538847]",
+      "mean": 0.03126526963014945,
+      "min": 0.007951957023155654,
+      "min_at": "YbBr2 [1534245]",
+      "n": 7,
+      "printed_mean_in_table": 0.031,
+      "range_3dp": "0.008-0.090",
+      "reproduces_printed_mean": true,
+      "sd_sample": 0.029697740433231083
+     },
+     "E_ref": {
+      "abs_diff_mean_vs_printed": 3.973736937909478e-05,
+      "max": 0.6844266368542606,
+      "max_at": "YbCl2 [1534244]",
+      "mean": 0.16596026263062091,
+      "min": 0.006211180779874148,
+      "min_at": "YbO [9008772]",
+      "n": 7,
+      "printed_mean_in_table": 0.166,
+      "range_3dp": "0.006-0.684",
+      "reproduces_printed_mean": true,
+      "sd_sample": 0.2340047808326785
+     },
+     "M_MP": {
+      "abs_diff_mean_vs_printed": 0.0003931111960723127,
+      "max": 0.06034460417361398,
+      "max_at": "YbO [9008772]",
+      "mean": 0.03160688880392769,
+      "min": 0.001597237135242846,
+      "min_at": "YbTe [1539725]",
+      "n": 7,
+      "printed_mean_in_table": 0.032,
+      "range_3dp": "0.002-0.060",
+      "reproduces_printed_mean": true,
+      "sd_sample": 0.02489864253659679
+     },
+     "M_MPA": {
+      "abs_diff_mean_vs_printed": 5.708753380301301e-05,
+      "max": 0.08199905791049256,
+      "max_at": "YbO [9008772]",
+      "mean": 0.027942912466196988,
+      "min": 0.0037314972057558293,
+      "min_at": "YbSe [1539487]",
+      "n": 7,
+      "printed_mean_in_table": 0.028,
+      "range_3dp": "0.004-0.082",
+      "reproduces_printed_mean": true,
+      "sd_sample": 0.03030705842697699
+     },
+     "M_OMAT": {
+      "abs_diff_mean_vs_printed": 0.00035897427112649427,
+      "max": 0.18567119828330902,
+      "max_at": "YbCl2 [1534244]",
+      "mean": 0.1246410257288735,
+      "min": 0.04327316159687955,
+      "min_at": "YbBr2 [1534245]",
+      "n": 7,
+      "printed_mean_in_table": 0.125,
+      "range_3dp": "0.043-0.186",
+      "reproduces_printed_mean": true,
+      "sd_sample": 0.04681035649101741
+     }
+    },
+    "compounds": [
+     "YbO [9008772]",
+     "YbS [1538573]",
+     "YbSe [1539487]",
+     "YbTe [1539725]",
+     "YbCl2 [1534244]",
+     "YbBr2 [1534245]",
+     "YbH2 [1538847]"
+    ],
+    "n": 7
+   },
+   "Yb(III)": {
+    "columns": {
+     "E_elem": {
+      "abs_diff_mean_vs_printed": 0.0003507328049062973,
+      "max": 0.05782738952179711,
+      "max_at": "YbVO4 [1527818]",
+      "mean": 0.027350732804906297,
+      "min": 0.009366941748214508,
+      "min_at": "Yb2S3 [2009444]",
+      "n": 6,
+      "printed_mean_in_table": 0.027,
+      "range_3dp": "0.009-0.058",
+      "reproduces_printed_mean": true,
+      "sd_sample": 0.017957179186931856
+     },
+     "E_emb": {
+      "abs_diff_mean_vs_printed": 3.629326861376986e-05,
+      "max": 0.07156119945184702,
+      "max_at": "YbVO4 [1527818]",
+      "mean": 0.03296370673138623,
+      "min": 0.012450035756068623,
+      "min_at": "Yb2O3 [2300542]",
+      "n": 6,
+      "printed_mean_in_table": 0.033,
+      "range_3dp": "0.012-0.072",
+      "reproduces_printed_mean": true,
+      "sd_sample": 0.02228330343560718
+     },
+     "E_ref": {
+      "abs_diff_mean_vs_printed": 0.0003534900919759873,
+      "max": 0.08251173108385901,
+      "max_at": "YbF3 [1532778]",
+      "mean": 0.03164650990802401,
+      "min": 0.00987904910683124,
+      "min_at": "Yb2S3 [2009444]",
+      "n": 6,
+      "printed_mean_in_table": 0.032,
+      "range_3dp": "0.010-0.083",
+      "reproduces_printed_mean": true,
+      "sd_sample": 0.02789250738508258
+     },
+     "M_MP": {
+      "abs_diff_mean_vs_printed": 0.0003240108619370491,
+      "max": 0.14553234424118777,
+      "max_at": "Yb2Se3 [9007953]",
+      "mean": 0.07767598913806295,
+      "min": 0.02131003855790281,
+      "min_at": "YbVO4 [1527818]",
+      "n": 6,
+      "printed_mean_in_table": 0.078,
+      "range_3dp": "0.021-0.146",
+      "reproduces_printed_mean": true,
+      "sd_sample": 0.049332767106907406
+     },
+     "M_MPA": {
+      "abs_diff_mean_vs_printed": 0.00039453726037627646,
+      "max": 0.13362034517515653,
+      "max_at": "Yb2Se3 [9007953]",
+      "mean": 0.08160546273962373,
+      "min": 0.003394448139149908,
+      "min_at": "YbVO4 [1527818]",
+      "n": 6,
+      "printed_mean_in_table": 0.082,
+      "range_3dp": "0.003-0.134",
+      "reproduces_printed_mean": true,
+      "sd_sample": 0.05058859865265033
+     },
+     "M_OMAT": {
+      "abs_diff_mean_vs_printed": 0.0003969628478624407,
+      "max": 0.07046629725115583,
+      "max_at": "YbVO4 [1527818]",
+      "mean": 0.025603037152137558,
+      "min": 0.0031692047794757983,
+      "min_at": "Yb2O3 [2300542]",
+      "n": 6,
+      "printed_mean_in_table": 0.026,
+      "range_3dp": "0.003-0.070",
+      "reproduces_printed_mean": true,
+      "sd_sample": 0.024409037854738427
+     }
+    },
+    "compounds": [
+     "Yb2O3 [2300542]",
+     "YbPO4 [1529049]",
+     "YbVO4 [1527818]",
+     "Yb2S3 [2009444]",
+     "Yb2Se3 [9007953]",
+     "YbF3 [1532778]"
+    ],
+    "n": 6
+   }
+  },
+  "discussion_sentence_M_MP_signed_error_Yb_III": {
+   "max": 0.20288632404004492,
+   "max_at": "KYb(WO4)2 [2300099]",
+   "mean": 0.08189491047573051,
+   "min": -0.039967939390270324,
+   "min_at": "NaYbNiWO6 [4003583]",
+   "n": 43,
+   "quantity": "signed d(M_MP) - d_exp in A; mean, min, max and sample standard deviation (ddof = 1)",
+   "sd_sample": 0.04010393826655846,
+   "source": "results/fingerprint/analysis.json, H7.compounds with converged_all and valence III"
+  },
+  "label": "post hoc, descriptive, enters no verdict",
+  "max_abs_diff_mean_vs_printed": 0.0003969628478624407,
+  "quantity": "|d - d_exp| in A per compound; mean, min, max and sample standard deviation (ddof = 1) over the compounds of the class",
+  "source": "results/edits_initial/analysis.json, central_table_signed_d_minus_exp (signed d - d_exp in A, 13 compounds); valence class of each compound: field 'valence' of results/fingerprint/inputs/shells.json",
+  "table": "Table 9, label tab:mae, paper/sections/editing.tex, subsection 'The edited models against experiment' (mean absolute error |d - d_exp| of the mean Yb-X distance by valence class)"
+ }
+}

@@ -1,0 +1,6 @@
+2026-11-08T16:26:36Z start; deadline 2026-11-10T12:00:00Z; watchdog armed
+2026-11-08T16:26:40Z E_emb start (cap 153200s)
+2026-11-08T18:12:44Z E_ref script ended
+2026-11-08T18:12:44Z E_emb_F start (cap 146836s)
+2026-11-08T19:31:11Z E_emb exit 0
+2026-11-09T01:00:03Z E_emb_F exit 0

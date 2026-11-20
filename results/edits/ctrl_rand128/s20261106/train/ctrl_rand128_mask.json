@@ -1,0 +1,811 @@
+{
+ "variant": "ctrl_rand128",
+ "rule": "rand:128:nonyb",
+ "n_trainable_entries": 128,
+ "parameters": {
+  "interactions.1.skip_tp.weight": {
+   "shape": [
+    1458176
+   ],
+   "n": 30,
+   "sha256": "6c0c18c1209b9d4096ced6fed046a357a19222df110d2b41e0104de0db0d3976",
+   "flat_indices": [
+    298366,
+    299215,
+    366070,
+    522752,
+    584316,
+    588700,
+    622273,
+    679640,
+    686214,
+    713935,
+    758012,
+    839645,
+    919548,
+    921953,
+    945625,
+    970295,
+    1010350,
+    1033262,
+    1052649,
+    1080170,
+    1108157,
+    1141247,
+    1144066,
+    1241069,
+    1254650,
+    1288416,
+    1290952,
+    1348901,
+    1397607,
+    1440744
+   ]
+  },
+  "interactions.0.skip_tp.weight": {
+   "shape": [
+    1458176
+   ],
+   "n": 43,
+   "sha256": "74fbaa35c59d302546b0c41c3544084d0ee449d3c12632d0fa52f1ec82c6624a",
+   "flat_indices": [
+    39222,
+    46089,
+    81101,
+    83434,
+    97932,
+    114732,
+    143500,
+    171607,
+    227212,
+    235036,
+    264396,
+    267859,
+    289396,
+    293109,
+    439561,
+    444504,
+    489338,
+    503692,
+    504590,
+    518333,
+    618504,
+    674023,
+    719392,
+    823331,
+    858178,
+    883952,
+    936538,
+    1019829,
+    1032304,
+    1034570,
+    1046936,
+    1079125,
+    1089276,
+    1120157,
+    1158840,
+    1165080,
+    1171837,
+    1180069,
+    1323960,
+    1326679,
+    1341257,
+    1365027,
+    1439844
+   ]
+  },
+  "products.0.symmetric_contractions.contractions.1.weights_max": {
+   "shape": [
+    89,
+    51,
+    128
+   ],
+   "n": 14,
+   "sha256": "34e871f56f1e1282acf26c07dead74bddde4a275741f09033854040c893021a1",
+   "flat_indices": [
+    33574,
+    54095,
+    63821,
+    99156,
+    106317,
+    213626,
+    252197,
+    258466,
+    261341,
+    266337,
+    321908,
+    352066,
+    481865,
+    503849
+   ]
+  },
+  "interactions.1.linear.weight": {
+   "shape": [
+    163840
+   ],
+   "n": 9,
+   "sha256": "3a21811c602ebc04b29cf6c488f1e9e0534fe0b932ff541464fe5200f4459aad",
+   "flat_indices": [
+    734,
+    49256,
+    52211,
+    56018,
+    60356,
+    88590,
+    114103,
+    136583,
+    152256
+   ]
+  },
+  "products.0.symmetric_contractions.contractions.1.weights.0": {
+   "shape": [
+    89,
+    6,
+    128
+   ],
+   "n": 1,
+   "sha256": "8f9ac426c42e89e6383952060e2b3a9c0758238367b369841c73e116998293cc",
+   "flat_indices": [
+    27573
+   ]
+  },
+  "products.1.symmetric_contractions.contractions.0.weights.0": {
+   "shape": [
+    89,
+    4,
+    128
+   ],
+   "n": 4,
+   "sha256": "c5535723aba0436c7661f4b7f09eb42d629bb80ada73efd27f4afdede1f2edaf",
+   "flat_indices": [
+    20658,
+    24768,
+    38635,
+    41954
+   ]
+  },
+  "interactions.1.linear_up.weight": {
+   "shape": [
+    32768
+   ],
+   "n": 1,
+   "sha256": "3f2f4ee7dc50a511178a3d13deb2381815e882afa50ab8f45d08809b4df2c8c6",
+   "flat_indices": [
+    29900
+   ]
+  },
+  "products.0.symmetric_contractions.contractions.0.weights_max": {
+   "shape": [
+    89,
+    23,
+    128
+   ],
+   "n": 8,
+   "sha256": "1366040096d04a8c2f5212a28c9350af8d08f12f5d862180f4289d0a73bed993",
+   "flat_indices": [
+    11027,
+    84747,
+    98597,
+    127555,
+    164046,
+    213011,
+    214123,
+    235427
+   ]
+  },
+  "products.1.symmetric_contractions.contractions.0.weights_max": {
+   "shape": [
+    89,
+    23,
+    128
+   ],
+   "n": 8,
+   "sha256": "1a4eb7916cea52bf1a75b5bbd370e2d851651a4dcac5e012120c725cf8ab29ad",
+   "flat_indices": [
+    27824,
+    30965,
+    42120,
+    68047,
+    124675,
+    197270,
+    201714,
+    252206
+   ]
+  },
+  "interactions.0.linear.weight": {
+   "shape": [
+    65536
+   ],
+   "n": 1,
+   "sha256": "8f4bc9e796e9f0481773dec90e438c3cd97a661124f14137e2b1ac5afd44a76b",
+   "flat_indices": [
+    13708
+   ]
+  },
+  "interactions.1.conv_tp_weights.layer3.weight": {
+   "shape": [
+    64,
+    1280
+   ],
+   "n": 2,
+   "sha256": "9405c98d14a756119760e7545b9fd7f08c7be27a9aa13b754430c4295fb391ec",
+   "flat_indices": [
+    8732,
+    30208
+   ]
+  },
+  "products.0.symmetric_contractions.contractions.0.weights.1": {
+   "shape": [
+    89,
+    1,
+    128
+   ],
+   "n": 1,
+   "sha256": "b57f2a033a2c289f9d335da0e4fbea689b24c81e13308be90cba63c20c223e10",
+   "flat_indices": [
+    580
+   ]
+  },
+  "products.0.symmetric_contractions.contractions.0.weights.0": {
+   "shape": [
+    89,
+    4,
+    128
+   ],
+   "n": 3,
+   "sha256": "447602f86bc9c4301b7c50d775824df8068de4cd8a76b02deb153f95e1ee2f95",
+   "flat_indices": [
+    22023,
+    30821,
+    42374
+   ]
+  },
+  "interactions.0.linear_up.weight": {
+   "shape": [
+    16384
+   ],
+   "n": 1,
+   "sha256": "0a03f0f73ffb83b08d4bf5c05c5724145232e82ec5bc42386dbff2438896ce9b",
+   "flat_indices": [
+    13249
+   ]
+  },
+  "products.1.linear.weight": {
+   "shape": [
+    16384
+   ],
+   "n": 1,
+   "sha256": "d643ff1a5b6bc0989ddccd8f073f6cdb528004fdd403219b04477a77022bf803",
+   "flat_indices": [
+    15475
+   ]
+  },
+  "readouts.1.linear_1.weight": {
+   "shape": [
+    2048
+   ],
+   "n": 1,
+   "sha256": "b8f1c7bb17f93ae649d2ae19cb906eb8afdfb0b4aa47d2bd2ee4a60aaa819da9",
+   "flat_indices": [
+    1950
+   ]
+  }
+ },
+ "pool": "nonyb",
+ "pool_size": 4641168,
+ "seed": 20261106,
+ "picks": [
+  [
+   "interactions.1.skip_tp.weight",
+   1254650
+  ],
+  [
+   "interactions.1.skip_tp.weight",
+   1348901
+  ],
+  [
+   "interactions.0.skip_tp.weight",
+   1165080
+  ],
+  [
+   "products.0.symmetric_contractions.contractions.1.weights_max",
+   261341
+  ],
+  [
+   "products.0.symmetric_contractions.contractions.1.weights_max",
+   63821
+  ],
+  [
+   "interactions.0.skip_tp.weight",
+   39222
+  ],
+  [
+   "interactions.1.skip_tp.weight",
+   679640
+  ],
+  [
+   "interactions.1.skip_tp.weight",
+   1440744
+  ],
+  [
+   "interactions.0.skip_tp.weight",
+   1046936
+  ],
+  [
+   "products.0.symmetric_contractions.contractions.1.weights_max",
+   213626
+  ],
+  [
+   "interactions.1.skip_tp.weight",
+   298366
+  ],
+  [
+   "interactions.1.linear.weight",
+   52211
+  ],
+  [
+   "interactions.1.linear.weight",
+   114103
+  ],
+  [
+   "products.0.symmetric_contractions.contractions.1.weights.0",
+   27573
+  ],
+  [
+   "interactions.1.skip_tp.weight",
+   839645
+  ],
+  [
+   "products.1.symmetric_contractions.contractions.0.weights.0",
+   20658
+  ],
+  [
+   "interactions.0.skip_tp.weight",
+   293109
+  ],
+  [
+   "interactions.0.skip_tp.weight",
+   1180069
+  ],
+  [
+   "interactions.1.linear_up.weight",
+   29900
+  ],
+  [
+   "products.0.symmetric_contractions.contractions.1.weights_max",
+   252197
+  ],
+  [
+   "products.0.symmetric_contractions.contractions.0.weights_max",
+   235427
+  ],
+  [
+   "products.1.symmetric_contractions.contractions.0.weights_max",
+   27824
+  ],
+  [
+   "interactions.1.skip_tp.weight",
+   622273
+  ],
+  [
+   "interactions.0.linear.weight",
+   13708
+  ],
+  [
+   "interactions.0.skip_tp.weight",
+   1034570
+  ],
+  [
+   "interactions.1.linear.weight",
+   60356
+  ],
+  [
+   "interactions.1.skip_tp.weight",
+   1108157
+  ],
+  [
+   "interactions.0.skip_tp.weight",
+   503692
+  ],
+  [
+   "products.1.symmetric_contractions.contractions.0.weights.0",
+   41954
+  ],
+  [
+   "interactions.1.skip_tp.weight",
+   713935
+  ],
+  [
+   "products.0.symmetric_contractions.contractions.0.weights_max",
+   98597
+  ],
+  [
+   "interactions.1.linear.weight",
+   49256
+  ],
+  [
+   "products.1.symmetric_contractions.contractions.0.weights_max",
+   252206
+  ],
+  [
+   "interactions.0.skip_tp.weight",
+   1439844
+  ],
+  [
+   "interactions.0.skip_tp.weight",
+   1323960
+  ],
+  [
+   "interactions.1.skip_tp.weight",
+   686214
+  ],
+  [
+   "interactions.1.skip_tp.weight",
+   758012
+  ],
+  [
+   "interactions.1.conv_tp_weights.layer3.weight",
+   30208
+  ],
+  [
+   "interactions.0.skip_tp.weight",
+   1365027
+  ],
+  [
+   "interactions.0.skip_tp.weight",
+   97932
+  ],
+  [
+   "interactions.1.skip_tp.weight",
+   921953
+  ],
+  [
+   "interactions.0.skip_tp.weight",
+   1158840
+  ],
+  [
+   "products.0.symmetric_contractions.contractions.1.weights_max",
+   503849
+  ],
+  [
+   "interactions.1.linear.weight",
+   136583
+  ],
+  [
+   "interactions.1.skip_tp.weight",
+   1033262
+  ],
+  [
+   "interactions.1.skip_tp.weight",
+   1397607
+  ],
+  [
+   "interactions.0.skip_tp.weight",
+   143500
+  ],
+  [
+   "interactions.1.conv_tp_weights.layer3.weight",
+   8732
+  ],
+  [
+   "interactions.0.skip_tp.weight",
+   1019829
+  ],
+  [
+   "interactions.0.skip_tp.weight",
+   489338
+  ],
+  [
+   "products.0.symmetric_contractions.contractions.1.weights_max",
+   99156
+  ],
+  [
+   "products.0.symmetric_contractions.contractions.1.weights_max",
+   481865
+  ],
+  [
+   "interactions.0.skip_tp.weight",
+   1341257
+  ],
+  [
+   "products.1.symmetric_contractions.contractions.0.weights_max",
+   124675
+  ],
+  [
+   "products.0.symmetric_contractions.contractions.0.weights_max",
+   213011
+  ],
+  [
+   "interactions.0.skip_tp.weight",
+   264396
+  ],
+  [
+   "interactions.0.skip_tp.weight",
+   289396
+  ],
+  [
+   "products.0.symmetric_contractions.contractions.0.weights_max",
+   127555
+  ],
+  [
+   "products.0.symmetric_contractions.contractions.1.weights_max",
+   352066
+  ],
+  [
+   "products.0.symmetric_contractions.contractions.0.weights.1",
+   580
+  ],
+  [
+   "interactions.0.skip_tp.weight",
+   674023
+  ],
+  [
+   "interactions.1.skip_tp.weight",
+   1241069
+  ],
+  [
+   "interactions.1.skip_tp.weight",
+   522752
+  ],
+  [
+   "interactions.0.skip_tp.weight",
+   235036
+  ],
+  [
+   "interactions.1.linear.weight",
+   88590
+  ],
+  [
+   "interactions.1.skip_tp.weight",
+   1010350
+  ],
+  [
+   "interactions.1.skip_tp.weight",
+   1052649
+  ],
+  [
+   "products.0.symmetric_contractions.contractions.0.weights.0",
+   42374
+  ],
+  [
+   "products.0.symmetric_contractions.contractions.0.weights_max",
+   84747
+  ],
+  [
+   "interactions.0.skip_tp.weight",
+   439561
+  ],
+  [
+   "products.0.symmetric_contractions.contractions.1.weights_max",
+   266337
+  ],
+  [
+   "products.1.symmetric_contractions.contractions.0.weights.0",
+   24768
+  ],
+  [
+   "interactions.1.linear.weight",
+   152256
+  ],
+  [
+   "interactions.0.skip_tp.weight",
+   267859
+  ],
+  [
+   "interactions.0.linear_up.weight",
+   13249
+  ],
+  [
+   "interactions.0.skip_tp.weight",
+   883952
+  ],
+  [
+   "products.0.symmetric_contractions.contractions.1.weights_max",
+   106317
+  ],
+  [
+   "interactions.0.skip_tp.weight",
+   858178
+  ],
+  [
+   "interactions.1.linear.weight",
+   734
+  ],
+  [
+   "interactions.1.skip_tp.weight",
+   919548
+  ],
+  [
+   "interactions.1.skip_tp.weight",
+   1080170
+  ],
+  [
+   "interactions.1.skip_tp.weight",
+   366070
+  ],
+  [
+   "products.0.symmetric_contractions.contractions.0.weights.0",
+   22023
+  ],
+  [
+   "interactions.1.skip_tp.weight",
+   1288416
+  ],
+  [
+   "interactions.0.skip_tp.weight",
+   618504
+  ],
+  [
+   "products.0.symmetric_contractions.contractions.1.weights_max",
+   54095
+  ],
+  [
+   "interactions.0.skip_tp.weight",
+   171607
+  ],
+  [
+   "interactions.0.skip_tp.weight",
+   1089276
+  ],
+  [
+   "interactions.0.skip_tp.weight",
+   504590
+  ],
+  [
+   "interactions.0.skip_tp.weight",
+   114732
+  ],
+  [
+   "products.0.symmetric_contractions.contractions.1.weights_max",
+   33574
+  ],
+  [
+   "interactions.0.skip_tp.weight",
+   719392
+  ],
+  [
+   "interactions.0.skip_tp.weight",
+   227212
+  ],
+  [
+   "products.0.symmetric_contractions.contractions.1.weights_max",
+   258466
+  ],
+  [
+   "interactions.0.skip_tp.weight",
+   1079125
+  ],
+  [
+   "interactions.1.skip_tp.weight",
+   1141247
+  ],
+  [
+   "interactions.0.skip_tp.weight",
+   823331
+  ],
+  [
+   "products.0.symmetric_contractions.contractions.0.weights_max",
+   11027
+  ],
+  [
+   "interactions.1.skip_tp.weight",
+   1290952
+  ],
+  [
+   "interactions.1.skip_tp.weight",
+   588700
+  ],
+  [
+   "products.1.symmetric_contractions.contractions.0.weights_max",
+   42120
+  ],
+  [
+   "interactions.0.skip_tp.weight",
+   936538
+  ],
+  [
+   "interactions.1.skip_tp.weight",
+   1144066
+  ],
+  [
+   "products.0.symmetric_contractions.contractions.0.weights_max",
+   164046
+  ],
+  [
+   "interactions.0.skip_tp.weight",
+   444504
+  ],
+  [
+   "interactions.0.skip_tp.weight",
+   1032304
+  ],
+  [
+   "interactions.0.skip_tp.weight",
+   1171837
+  ],
+  [
+   "products.0.symmetric_contractions.contractions.1.weights_max",
+   321908
+  ],
+  [
+   "products.1.linear.weight",
+   15475
+  ],
+  [
+   "interactions.0.skip_tp.weight",
+   1120157
+  ],
+  [
+   "products.1.symmetric_contractions.contractions.0.weights_max",
+   68047
+  ],
+  [
+   "interactions.1.skip_tp.weight",
+   970295
+  ],
+  [
+   "products.1.symmetric_contractions.contractions.0.weights_max",
+   201714
+  ],
+  [
+   "interactions.0.skip_tp.weight",
+   81101
+  ],
+  [
+   "products.1.symmetric_contractions.contractions.0.weights_max",
+   30965
+  ],
+  [
+   "interactions.0.skip_tp.weight",
+   1326679
+  ],
+  [
+   "products.1.symmetric_contractions.contractions.0.weights.0",
+   38635
+  ],
+  [
+   "interactions.0.skip_tp.weight",
+   83434
+  ],
+  [
+   "interactions.1.skip_tp.weight",
+   299215
+  ],
+  [
+   "interactions.1.skip_tp.weight",
+   584316
+  ],
+  [
+   "products.0.symmetric_contractions.contractions.0.weights.0",
+   30821
+  ],
+  [
+   "products.0.symmetric_contractions.contractions.0.weights_max",
+   214123
+  ],
+  [
+   "interactions.0.skip_tp.weight",
+   518333
+  ],
+  [
+   "products.1.symmetric_contractions.contractions.0.weights_max",
+   197270
+  ],
+  [
+   "interactions.1.skip_tp.weight",
+   945625
+  ],
+  [
+   "interactions.0.skip_tp.weight",
+   46089
+  ],
+  [
+   "interactions.1.linear.weight",
+   56018
+  ],
+  [
+   "readouts.1.linear_1.weight",
+   1950
+  ]
+ ]
+}

@@ -1,0 +1,12 @@
+# Search results of SQL query from the Crystallography Open Database
+# Date and time performed: 2026-11-11T19:35:51+02:00
+# Query:
+# SELECT data.*
+# FROM
+#  data 
+# WHERE
+#  (status is null or status != 'retracted') and
+#  (formula LIKE '- H4 N2 Sr -' AND duplicateof IS NULL AND (status is NULL OR status != 'errors') AND (method is NULL OR method != 'theoretical'))
+# ORDER BY file asc
+file,a,siga,b,sigb,c,sigc,alpha,sigalpha,beta,sigbeta,gamma,siggamma,vol,sigvol,celltemp,sigcelltemp,diffrtemp,sigdiffrtemp,cellpressure,sigcellpressure,diffrpressure,sigdiffrpressure,thermalhist,pressurehist,compoundsource,nel,sg,sgHall,sgNumber,commonname,chemname,mineral,formula,calcformula,cellformula,Z,Zprime,acce_code,authors,title,journal,year,volume,issue,firstpage,lastpage,doi,method,radiation,wavelength,radType,radSymbol,Rall,Robs,Rref,wRall,wRobs,wRref,RFsqd,RI,gofall,gofobs,gofgt,gofref,duplicateof,optimal,status,flags,svnrevision,date,time,onhold
+"1535852","5.451","","5.451","","10.91","","90","","90","","90","","324.173","","","","","","","","","","","","","3","I 41/a m d :2","-I 4bd 2","141","","Sr (N H2)2","","- H4 N2 Sr -","- H4 N2 Sr -","- H16 N8 Sr4 -","4","0.125","","Nagib, M.; Kistrup, H.; Jacobs, H.","Neutronenbeugung am Strontiumdeuteroamid, Sr N D2, bei Temperaturen von 31 bis 570 K","Atomkernenergie","1979","33","","38","42","","","","","","","","","","","","","","","","","","","","","","has coordinates","301778","2025-08-18","15:17:10",""

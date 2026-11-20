@@ -1,0 +1,10 @@
+set,label,cod_id,formula,sg,sgNumber,R,T,year,doi,valence
+S_II,Te Yb,1539725,Te Yb,F m -3 m,225,,,1972,,II
+S_II,Cl2 Yb,1534244,Cl2 Yb,P b c a,61,,,1971,,II
+S_II,Br2 Yb,1534245,Br2 Yb,P n n m,58,,,1971,,II
+S_II,I2 Yb,1010545,I2 Yb,P -3 m 1,164,,,1939,10.1002/zaac.19392410211,II
+S_II,H2 Yb,1538847,H2 Yb,F m -3 m,225,,,1968,,II
+S_II,Eu O,9008633,Eu O,F m -3 m,225,,,1963,,II
+S_II,Eu S,1520921,Eu S,F m 2 m,42,,,1999,,II
+S_II,Eu F2,9009013,Eu F2,F m -3 m,225,,,1963,,II
+S_II,F3 Yb,1532778,F3 Yb,P n m a,62,,,1977,,III

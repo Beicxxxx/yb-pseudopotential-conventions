@@ -1,0 +1,14 @@
+# Search results of SQL query from the Crystallography Open Database
+# Date and time performed: 2026-11-11T19:32:39+02:00
+# Query:
+# SELECT data.*
+# FROM
+#  data 
+# WHERE
+#  (status is null or status != 'retracted') and
+#  (formula LIKE '- La S -' AND duplicateof IS NULL AND (status is NULL OR status != 'errors') AND (method is NULL OR method != 'theoretical'))
+# ORDER BY file asc
+file,a,siga,b,sigb,c,sigc,alpha,sigalpha,beta,sigbeta,gamma,siggamma,vol,sigvol,celltemp,sigcelltemp,diffrtemp,sigdiffrtemp,cellpressure,sigcellpressure,diffrpressure,sigdiffrpressure,thermalhist,pressurehist,compoundsource,nel,sg,sgHall,sgNumber,commonname,chemname,mineral,formula,calcformula,cellformula,Z,Zprime,acce_code,authors,title,journal,year,volume,issue,firstpage,lastpage,doi,method,radiation,wavelength,radType,radSymbol,Rall,Robs,Rref,wRall,wRobs,wRref,RFsqd,RI,gofall,gofobs,gofgt,gofref,duplicateof,optimal,status,flags,svnrevision,date,time,onhold
+"1538732","5.788","","5.788","","5.788","","90","","90","","90","","193.903","","","","","","","","","","","","","2","F m -3 m","-F 4 2 3","225","","","","- La S -","- La S -","- La4 S4 -","4","0.0208333","","Marchenko, V.I.; Samsonov, G.V.","Thermal properties of the sulphides of certain lanthanides","Physics of Metals and Metallography","1963","15","","131","132","","","","","","","","","","","","","","","","","","","","","","has coordinates","211196","2020-10-21","18:00:00",""
+"1539531","5.854","","5.854","","5.854","","90","","90","","90","","200.613","","","","","","","","","","","","","2","F m -3 m","-F 4 2 3","225","","","","- La S -","- La S -","- La4 S4 -","4","0.0208333","","Steiger, R.P.; Cater, E.D.","The preparation and identification of the Zr S phase in the zirconium-sulfur system","High Temperature Science","1970","2","","398","401","","","","","","","","","","","","","","","","","","","","","","has coordinates","211196","2020-10-21","18:00:00",""
+"9008660","5.842","","5.842","","5.842","","90","","90","","90","","199.381","","","","","","","","","","","","","2","F m -3 m","-F 4 2 3","225","","","","- La S -","- La S -","- La4 S4 -","4","0.0208333","","Wyckoff, R. W. G.","Second edition. Interscience Publishers, New York, New York rocksalt structure","Crystal Structures","1963","1","","85","237","","","","","","","","","","","","","","","","","","","","","","has coordinates","291735","2024-05-06","07:55:59",""

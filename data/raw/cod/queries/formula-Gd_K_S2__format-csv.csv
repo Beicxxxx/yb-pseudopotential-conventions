@@ -1,0 +1,13 @@
+# Search results of SQL query from the Crystallography Open Database
+# Date and time performed: 2026-11-11T19:12:52+02:00
+# Query:
+# SELECT data.*
+# FROM
+#  data 
+# WHERE
+#  (status is null or status != 'retracted') and
+#  (formula LIKE '- Gd K S2 -' AND duplicateof IS NULL AND (status is NULL OR status != 'errors') AND (method is NULL OR method != 'theoretical'))
+# ORDER BY file asc
+file,a,siga,b,sigb,c,sigc,alpha,sigalpha,beta,sigbeta,gamma,siggamma,vol,sigvol,celltemp,sigcelltemp,diffrtemp,sigdiffrtemp,cellpressure,sigcellpressure,diffrpressure,sigdiffrpressure,thermalhist,pressurehist,compoundsource,nel,sg,sgHall,sgNumber,commonname,chemname,mineral,formula,calcformula,cellformula,Z,Zprime,acce_code,authors,title,journal,year,volume,issue,firstpage,lastpage,doi,method,radiation,wavelength,radType,radSymbol,Rall,Robs,Rref,wRall,wRobs,wRref,RFsqd,RI,gofall,gofobs,gofgt,gofref,duplicateof,optimal,status,flags,svnrevision,date,time,onhold
+"2105801","4.0715","0.0007","4.0715","0.0007","21.901","0.004","90","","90","","120","","314.42","0.1","302.58","","302.58","","","","","","","","","3","R -3 m :H","-R 3 2""","166","","Potassium gadolinium sulfide","","- Gd K S2 -","- Gd K S2 -","- Gd3 K3 S6 -","3","0.0833333","BP5060","Fábry, Jan; Havlák, Lubomír; Dušek, Michal; Vaněk, Přemysl; Drahokoupil, Jan; Jurek, Karel","Structure determination of KLaS~2~, KPrS~2~, KEuS~2~, KGdS~2~, KLuS~2~, KYS~2~, RbYS~2~, NaLaS~2~ and crystal-chemical analysis of the group 1 and thallium(I) rare-earth sulfide series","Acta Crystallographica Section B","2014","70","2","360","371","10.1107/S2052520613034574","","","0.7107","MoKα","","0.0353","0.0346","","","0.0924","0.0926","","","","","","2.88","","","","has coordinates,has Fobs","176432","2020-10-21","18:00:00",""
+"4004087","4.07711","0.00013","4.07711","0.00013","21.917","0.0008","90","","90","","120","","315.513","0.018","293","2","293","3","","","","","","","","3","R -3 m :H","-R 3 2""","166","","","","- Gd K S2 -","- Gd K S2.00012 -","- Gd3 K3 S6.00036 -","3","0.0833333","","Delacotte, C.; Pomelova, T.A.; Stephant, T.; Guizouarn, T.; Cordier, S.; Naumov, N.G.; Lemoine, P.","'NaGdS2: a promising sulfide for cryogenic magnetic cooling'","Chemistry of Materials","2022","34","4","1829","1837","10.1021/acs.chemmater.1c04105","powder diffraction","","","X-ray","","","","","","","","","21.5299","","","","","","","","has coordinates","281157","2023-02-27","11:01:51",""

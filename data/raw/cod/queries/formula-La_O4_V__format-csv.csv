@@ -1,0 +1,13 @@
+# Search results of SQL query from the Crystallography Open Database
+# Date and time performed: 2026-11-06T18:26:08+02:00
+# Query:
+# SELECT data.*
+# FROM
+#  data 
+# WHERE
+#  (status is null or status != 'retracted') and
+#  (formula LIKE '- La O4 V -' AND duplicateof IS NULL AND (status is NULL OR status != 'errors') AND (method is NULL OR method != 'theoretical'))
+# ORDER BY file asc
+file,a,siga,b,sigb,c,sigc,alpha,sigalpha,beta,sigbeta,gamma,siggamma,vol,sigvol,celltemp,sigcelltemp,diffrtemp,sigdiffrtemp,cellpressure,sigcellpressure,diffrpressure,sigdiffrpressure,thermalhist,pressurehist,compoundsource,nel,sg,sgHall,sgNumber,commonname,chemname,mineral,formula,calcformula,cellformula,Z,Zprime,acce_code,authors,title,journal,year,volume,issue,firstpage,lastpage,doi,method,radiation,wavelength,radType,radSymbol,Rall,Robs,Rref,wRall,wRobs,wRref,RFsqd,RI,gofall,gofobs,gofgt,gofref,duplicateof,optimal,status,flags,svnrevision,date,time,onhold
+"2106941","7.047","","7.286","","6.725","","90","","104.85","","90","","333.759","","","","","","","","","","","","","3","P 1 21/n 1","-P 2yn","14","","La (V O4)","","- La O4 V -","- La O4 V -","- La4 O16 V4 -","4","1","","Rice, C.E.; Robinson, W.R.","Lanthanum orthovanadate","Acta Crystallographica B (24,1968-38,1982)","1976","32","","2232","2233","","","","","","","","","","","","","","","","","","","","","","has coordinates","176429","2020-10-21","18:00:00",""
+"2300278","7.0492","0.0003","7.2827","0.0003","6.725","0.0003","90","","104.901","0.002","90","","333.63","0.02","293","2","293","2","","","","","","","","3","P 1 21/n 1","-P 2yn","14","","","","- La O4 V -","- La O4 V -","- La4 O16 V4 -","4","1","WF5051","Cong, Hengjiang; Zhang, Huaijin; Sun, Shangqian; Yu, Yonggui; Yu, Wentao; Yu, Haohai; Zhang, Jian; Wang, Jiyang; Boughton, Robert I.","Morphological study of Czochralski-grown lanthanide orthovanadate single crystals and implications on the mechanism of bulk spiral formation","Journal of Applied Crystallography","2010","43","2","308","319","10.1107/S0021889809052339","","","0.71073","MoKα","","0.018","0.0157","","","0.0326","0.0336","","","","","","1.059","","","","has coordinates","176809","2020-10-21","18:00:00",""

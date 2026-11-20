@@ -1,0 +1,14 @@
+# Search results of SQL query from the Crystallography Open Database
+# Date and time performed: 2026-11-11T19:25:18+02:00
+# Query:
+# SELECT data.*
+# FROM
+#  data 
+# WHERE
+#  (status is null or status != 'retracted') and
+#  (formula LIKE '- F10 K Yb3 -' AND duplicateof IS NULL AND (status is NULL OR status != 'errors') AND (method is NULL OR method != 'theoretical'))
+# ORDER BY file asc
+file,a,siga,b,sigb,c,sigc,alpha,sigalpha,beta,sigbeta,gamma,siggamma,vol,sigvol,celltemp,sigcelltemp,diffrtemp,sigdiffrtemp,cellpressure,sigcellpressure,diffrpressure,sigdiffrpressure,thermalhist,pressurehist,compoundsource,nel,sg,sgHall,sgNumber,commonname,chemname,mineral,formula,calcformula,cellformula,Z,Zprime,acce_code,authors,title,journal,year,volume,issue,firstpage,lastpage,doi,method,radiation,wavelength,radType,radSymbol,Rall,Robs,Rref,wRall,wRobs,wRref,RFsqd,RI,gofall,gofobs,gofgt,gofref,duplicateof,optimal,status,flags,svnrevision,date,time,onhold
+"1008043","8.07","","8.07","","13.2","","90","","90","","120","","744.5","","","","","","","","","","","","","3","P 63 m c","P 6c -2c","186","","Potassium triytterbium fluoride - $-beta","","- F10 K Yb3 -","","","4","0.333333","","Aleonard, S; le Fur, Y; Pontonnier, L; Gorius, M F; Roux, M T","Quelques Fluorures Mixtes Terre Rare - Metal Alcalin de Structures derivees de celle de la Fluorine","Annales de Chimie (Paris) (Vol=Year)","1978","1978","","417","427","","","","","","","","","","","","","","","","","","","","","","","130149","2020-10-21","18:00:00",""
+"1541627","11.431","","11.431","","11.431","","90","","90","","90","","1493.66","","","","","","","","","","","","","3","F m -3 m","-F 4 2 3","225","","K Yb3 F10","","- F10 K Yb3 -","- F10 K Yb3 -","- F80 K8 Yb24 -","8","0.0416667","","Labeau, M.; Cousseins, J.C.; Aleonard, S.; Boutonnet, R.; Vedrine, A.","Etude du systeme K F - Yb F3","Materials Research Bulletin","1974","9","","615","624","","","","","","","","","","","","","","","","","","","","","","has coordinates","176429","2020-10-21","18:00:00",""
+"2107060","8.067","","8.067","","13.203","","90","","90","","120","","744.093","","","","","","","","","","","","","3","P 63 m c","P 6c -2c","186","","K Yb3 F10","","- F10 K Yb3 -","- F10 K Yb3 -","- F40 K4 Yb12 -","4","0.333333","","Aleonard, S.; le Fur, Y.; Guitel, J.C.; Roux, M.T.","Structure cristalline de la phase beta - K Yb3 F10","Acta Crystallographica B (24,1968-38,1982)","1976","32","","3227","3235","","","","","","","","","","","","","","","","","","","","","","has coordinates","176429","2020-10-21","18:00:00",""

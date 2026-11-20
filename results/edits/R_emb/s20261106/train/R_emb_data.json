@@ -1,0 +1,13 @@
+{
+ "train_file": "results/edits/prep/rev_omat/S_rev_train_aligned.extxyz",
+ "train_file_sha256": "9932a4c524500b7a8a7116ad71fe24a43d9b670c04e1d6475a763f43a252f4b4",
+ "val_file": "results/edits/prep/rev_omat/S_rev_val_aligned.extxyz",
+ "val_file_sha256": "4364bd5efc88abb24733a78e3b457ee2a8c50e889b7424dce94941d4e2631890",
+ "n_train_file": 4422,
+ "n_val_file": 556,
+ "n_train_parents_file": 1602,
+ "n_train": 4422,
+ "n_val": 556,
+ "n_train_parents": 1602,
+ "limit": null
+}

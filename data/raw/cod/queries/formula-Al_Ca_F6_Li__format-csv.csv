@@ -1,0 +1,14 @@
+# Search results of SQL query from the Crystallography Open Database
+# Date and time performed: 2026-11-11T19:35:29+02:00
+# Query:
+# SELECT data.*
+# FROM
+#  data 
+# WHERE
+#  (status is null or status != 'retracted') and
+#  (formula LIKE '- Al Ca F6 Li -' AND duplicateof IS NULL AND (status is NULL OR status != 'errors') AND (method is NULL OR method != 'theoretical'))
+# ORDER BY file asc
+file,a,siga,b,sigb,c,sigc,alpha,sigalpha,beta,sigbeta,gamma,siggamma,vol,sigvol,celltemp,sigcelltemp,diffrtemp,sigdiffrtemp,cellpressure,sigcellpressure,diffrpressure,sigdiffrpressure,thermalhist,pressurehist,compoundsource,nel,sg,sgHall,sgNumber,commonname,chemname,mineral,formula,calcformula,cellformula,Z,Zprime,acce_code,authors,title,journal,year,volume,issue,firstpage,lastpage,doi,method,radiation,wavelength,radType,radSymbol,Rall,Robs,Rref,wRall,wRobs,wRref,RFsqd,RI,gofall,gofobs,gofgt,gofref,duplicateof,optimal,status,flags,svnrevision,date,time,onhold
+"9012332","4.996","","4.996","","9.636","","90","","90","","120","","208.292","","","","","","","","","","","","","4","P -3 1 c","-P 3 2c","163","","","Colquiriite","- Al Ca F6 Li -","- Al Ca F6 Li -","- Al2 Ca2 F12 Li2 -","2","0.166667","","Viebahn, W.","Untersuchungen an quaternaren fluoriden LiMeIIMeIIIF6 die struktur von LiCaAlF6","Zeitschrift fur Anorganische und Allgemeine Chemie","1971","386","","335","339","10.1002/zaac.19713860311","","","","","","","","","","","","","","","","","","","","","has coordinates","291877","2024-05-16","06:53:47",""
+"9012618","5.007","","5.007","","9.642","","90","","90","","120","","209.34","","","","","","","","","","","","Synthetic","4","P -3 1 c","-P 3 2c","163","","","Colquiriite","- Al Ca F6 Li -","- Al Ca F6 Li -","- Al2 Ca2 F12 Li2 -","2","0.166667","","Bolotina, N. B.; Maksimov, B. A.; Simonov, V. I.; Derzhavin, S. I.; Uvarova, T. V.; Apollonov, V. V.","Atomic structure and spectral properties of LiCaAlF6:Cr3+ single crystals","Crystallography Reports","1993","38","","446","450","","","","","","","","","","","","","","","","","","","","","","has coordinates","291877","2024-05-16","06:53:47",""
+"9012619","5.008","","5.008","","9.642","","90","","90","","120","","209.424","","","","","","","","","","","","Synthetic","4","P -3 1 c","-P 3 2c","163","","","Colquiriite","- Al Ca F6 Li -","- Al Ca F6 Li -","- Al2 Ca2 F12 Li2 -","2","0.166667","","Bolotina, N. B.; Maksimov, B. A.; Simonov, V. I.; Derzhavin, S. I.; Uvarova, T. V.; Apollonov, V. V.","Atomic structure and spectral properties of LiCaAlF6:Cr3+ single crystals Sample: LiCaAlF6:Cr3+","Crystallography Reports","1993","38","","446","450","","","","","","","","","","","","","","","","","","","","","","has coordinates","291877","2024-05-16","06:53:47",""

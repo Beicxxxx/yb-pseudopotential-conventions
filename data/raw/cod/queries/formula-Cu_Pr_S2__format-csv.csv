@@ -1,0 +1,12 @@
+# Search results of SQL query from the Crystallography Open Database
+# Date and time performed: 2026-11-11T19:21:51+02:00
+# Query:
+# SELECT data.*
+# FROM
+#  data 
+# WHERE
+#  (status is null or status != 'retracted') and
+#  (formula LIKE '- Cu Pr S2 -' AND duplicateof IS NULL AND (status is NULL OR status != 'errors') AND (method is NULL OR method != 'theoretical'))
+# ORDER BY file asc
+file,a,siga,b,sigb,c,sigc,alpha,sigalpha,beta,sigbeta,gamma,siggamma,vol,sigvol,celltemp,sigcelltemp,diffrtemp,sigdiffrtemp,cellpressure,sigcellpressure,diffrpressure,sigdiffrpressure,thermalhist,pressurehist,compoundsource,nel,sg,sgHall,sgNumber,commonname,chemname,mineral,formula,calcformula,cellformula,Z,Zprime,acce_code,authors,title,journal,year,volume,issue,firstpage,lastpage,doi,method,radiation,wavelength,radType,radSymbol,Rall,Robs,Rref,wRall,wRobs,wRref,RFsqd,RI,gofall,gofobs,gofgt,gofref,duplicateof,optimal,status,flags,svnrevision,date,time,onhold
+"1531685","6.5572","","7.2249","","6.8681","","90","","98.686","","90","","321.645","","","","","","","","","","","","","3","P 1 21/c 1","-P 2ybc","14","","","","- Cu Pr S2 -","- Cu Pr S2 -","- Cu4 Pr4 S8 -","4","1","","Lauxmann, P.; Schleid, T.; Strobel, S.","Einkristalle von Cu Pr S2 im A- und Pr2 S3 im C-Typ bei Versuchen zur Synthese ternaerer Kupfer(I) - Praseodym(III) - Sulfide","Zeitschrift fuer Anorganische und Allgemeine Chemie","2002","628","","2403","2408","","","","","","","","","","","","","","","","","","","","","","has coordinates","211196","2020-10-21","18:00:00",""

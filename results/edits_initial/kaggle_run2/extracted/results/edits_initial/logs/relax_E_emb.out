@@ -1,0 +1,3 @@
+cuequivariance or cuequivariance_torch is not available. Cuequivariance acceleration will be disabled.
+mace_E_emb: 52 structures, 51 already done
+mace_E_emb 1534594    Yb(PO3)3               n= 312 conv=True steps=897 fmax=0.0100 t=1729.8s

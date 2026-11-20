@@ -1,0 +1,1260 @@
+{
+  "n_structures": 112,
+  "n_atoms_total": 1876,
+  "n_atoms_max": 144,
+  "sets": {
+    "S28_series": 103,
+    "S28_YbII": 9
+  },
+  "also_in_task10": [
+    "1510409",
+    "1538573",
+    "1539487",
+    "1539725",
+    "2009444"
+  ],
+  "series": {
+    "NaLnS2_R-3m": {
+      "tier": "strict",
+      "anion": "S",
+      "anion_class": "chalcogenide",
+      "series_yb_valence": "III",
+      "members": {
+        "Gd": {
+          "key": "4004089",
+          "formula": "NaGdS2",
+          "n_atoms": 12,
+          "cn_mean": 6.0,
+          "d_exp": 2.7904431618753924,
+          "x": [
+            "S"
+          ]
+        },
+        "Ho": {
+          "key": "4030529",
+          "formula": "NaHoS2",
+          "n_atoms": 12,
+          "cn_mean": 6.0,
+          "d_exp": 2.7342242359691866,
+          "x": [
+            "S"
+          ]
+        },
+        "Er": {
+          "key": "4030530",
+          "formula": "NaErS2",
+          "n_atoms": 12,
+          "cn_mean": 6.0,
+          "d_exp": 2.7232977170857304,
+          "x": [
+            "S"
+          ]
+        },
+        "Tm": {
+          "key": "4030531",
+          "formula": "NaTmS2",
+          "n_atoms": 12,
+          "cn_mean": 6.0,
+          "d_exp": 2.7147344136485874,
+          "x": [
+            "S"
+          ]
+        },
+        "Yb": {
+          "key": "4030532",
+          "formula": "NaYbS2",
+          "n_atoms": 12,
+          "cn_mean": 6.0,
+          "d_exp": 2.7072219233288726,
+          "x": [
+            "S"
+          ]
+        },
+        "Lu": {
+          "key": "2019541",
+          "formula": "NaLuS2",
+          "n_atoms": 12,
+          "cn_mean": 6.0,
+          "d_exp": 2.6926838465558083,
+          "x": [
+            "S"
+          ]
+        }
+      },
+      "n_members": 6,
+      "cn_uniform": true
+    },
+    "KLnS2_R-3m": {
+      "tier": "strict",
+      "anion": "S",
+      "anion_class": "chalcogenide",
+      "series_yb_valence": "III",
+      "members": {
+        "La": {
+          "key": "2105798",
+          "formula": "KLaS2",
+          "n_atoms": 12,
+          "cn_mean": 6.0,
+          "d_exp": 2.9076959617394005,
+          "x": [
+            "S"
+          ]
+        },
+        "Pr": {
+          "key": "2105799",
+          "formula": "KPrS2",
+          "n_atoms": 12,
+          "cn_mean": 6.0,
+          "d_exp": 2.8591696443524466,
+          "x": [
+            "S"
+          ]
+        },
+        "Nd": {
+          "key": "2020009",
+          "formula": "KNdS2",
+          "n_atoms": 12,
+          "cn_mean": 6.0,
+          "d_exp": 2.842160554579209,
+          "x": [
+            "S"
+          ]
+        },
+        "Sm": {
+          "key": "2020010",
+          "formula": "KSmS2",
+          "n_atoms": 12,
+          "cn_mean": 6.0,
+          "d_exp": 2.810901466912201,
+          "x": [
+            "S"
+          ]
+        },
+        "Eu": {
+          "key": "2105800",
+          "formula": "KEuS2",
+          "n_atoms": 12,
+          "cn_mean": 6.0,
+          "d_exp": 2.8009025613690013,
+          "x": [
+            "S"
+          ]
+        },
+        "Gd": {
+          "key": "2105801",
+          "formula": "KGdS2",
+          "n_atoms": 12,
+          "cn_mean": 6.0,
+          "d_exp": 2.786768098449189,
+          "x": [
+            "S"
+          ]
+        },
+        "Tb": {
+          "key": "2020011",
+          "formula": "KTbS2",
+          "n_atoms": 12,
+          "cn_mean": 6.0,
+          "d_exp": 2.7723642869607223,
+          "x": [
+            "S"
+          ]
+        },
+        "Dy": {
+          "key": "2020012",
+          "formula": "KDyS2",
+          "n_atoms": 12,
+          "cn_mean": 6.0,
+          "d_exp": 2.760888978180872,
+          "x": [
+            "S"
+          ]
+        },
+        "Er": {
+          "key": "2020014",
+          "formula": "KErS2",
+          "n_atoms": 12,
+          "cn_mean": 6.0,
+          "d_exp": 2.7364616243708415,
+          "x": [
+            "S"
+          ]
+        },
+        "Tm": {
+          "key": "2020015",
+          "formula": "KTmS2",
+          "n_atoms": 12,
+          "cn_mean": 6.0,
+          "d_exp": 2.723443600929303,
+          "x": [
+            "S"
+          ]
+        },
+        "Yb": {
+          "key": "2020016",
+          "formula": "KYbS2",
+          "n_atoms": 12,
+          "cn_mean": 6.0,
+          "d_exp": 2.7117002088719833,
+          "x": [
+            "S"
+          ]
+        },
+        "Lu": {
+          "key": "2105802",
+          "formula": "KLuS2",
+          "n_atoms": 12,
+          "cn_mean": 6.0,
+          "d_exp": 2.7105289784444975,
+          "x": [
+            "S"
+          ]
+        }
+      },
+      "n_members": 12,
+      "cn_uniform": true
+    },
+    "RbLnS2_R-3m": {
+      "tier": "strict",
+      "anion": "S",
+      "anion_class": "chalcogenide",
+      "series_yb_valence": "III",
+      "members": {
+        "La": {
+          "key": "4030785",
+          "formula": "RbLaS2",
+          "n_atoms": 12,
+          "cn_mean": 6.0,
+          "d_exp": 2.91795639209912,
+          "x": [
+            "S"
+          ]
+        },
+        "Ce": {
+          "key": "4030791",
+          "formula": "RbCeS2",
+          "n_atoms": 12,
+          "cn_mean": 6.0,
+          "d_exp": 2.8884929823700265,
+          "x": [
+            "S"
+          ]
+        },
+        "Pr": {
+          "key": "4030792",
+          "formula": "RbPrS2",
+          "n_atoms": 12,
+          "cn_mean": 6.0,
+          "d_exp": 2.870340506785238,
+          "x": [
+            "S"
+          ]
+        },
+        "Nd": {
+          "key": "4030793",
+          "formula": "RbNdS2",
+          "n_atoms": 12,
+          "cn_mean": 6.0,
+          "d_exp": 2.854584359486838,
+          "x": [
+            "S"
+          ]
+        },
+        "Sm": {
+          "key": "4030794",
+          "formula": "RbSmS2",
+          "n_atoms": 12,
+          "cn_mean": 6.0,
+          "d_exp": 2.82184962837293,
+          "x": [
+            "S"
+          ]
+        },
+        "Eu": {
+          "key": "4030795",
+          "formula": "RbEuS2",
+          "n_atoms": 12,
+          "cn_mean": 6.0,
+          "d_exp": 2.811448860608055,
+          "x": [
+            "S"
+          ]
+        },
+        "Gd": {
+          "key": "4030796",
+          "formula": "RbGdS2",
+          "n_atoms": 12,
+          "cn_mean": 6.0,
+          "d_exp": 2.805194280457436,
+          "x": [
+            "S"
+          ]
+        },
+        "Tb": {
+          "key": "4030797",
+          "formula": "RbTbS2",
+          "n_atoms": 12,
+          "cn_mean": 6.0,
+          "d_exp": 2.78353769138102,
+          "x": [
+            "S"
+          ]
+        },
+        "Dy": {
+          "key": "4030798",
+          "formula": "RbDyS2",
+          "n_atoms": 12,
+          "cn_mean": 6.0,
+          "d_exp": 2.770488309291663,
+          "x": [
+            "S"
+          ]
+        },
+        "Ho": {
+          "key": "4030786",
+          "formula": "RbHoS2",
+          "n_atoms": 12,
+          "cn_mean": 6.0,
+          "d_exp": 2.7541897900533177,
+          "x": [
+            "S"
+          ]
+        },
+        "Er": {
+          "key": "4030787",
+          "formula": "RbErS2",
+          "n_atoms": 12,
+          "cn_mean": 6.0,
+          "d_exp": 2.749812119744175,
+          "x": [
+            "S"
+          ]
+        },
+        "Tm": {
+          "key": "4030788",
+          "formula": "RbTmS2",
+          "n_atoms": 12,
+          "cn_mean": 6.0,
+          "d_exp": 2.7408129586661167,
+          "x": [
+            "S"
+          ]
+        },
+        "Yb": {
+          "key": "4030789",
+          "formula": "RbYbS2",
+          "n_atoms": 12,
+          "cn_mean": 6.0,
+          "d_exp": 2.7261634734488576,
+          "x": [
+            "S"
+          ]
+        },
+        "Lu": {
+          "key": "4030790",
+          "formula": "RbLuS2",
+          "n_atoms": 12,
+          "cn_mean": 6.0,
+          "d_exp": 2.7242098563923216,
+          "x": [
+            "S"
+          ]
+        }
+      },
+      "n_members": 14,
+      "cn_uniform": true
+    },
+    "CuLnS2_Pnma": {
+      "tier": "strict",
+      "anion": "S",
+      "anion_class": "chalcogenide",
+      "series_yb_valence": "III",
+      "members": {
+        "Dy": {
+          "key": "7221516",
+          "formula": "DyCuS2",
+          "n_atoms": 16,
+          "cn_mean": 6.0,
+          "d_exp": 2.7342836623373272,
+          "x": [
+            "S"
+          ]
+        },
+        "Ho": {
+          "key": "7221517",
+          "formula": "HoCuS2",
+          "n_atoms": 16,
+          "cn_mean": 6.0,
+          "d_exp": 2.7244604044781062,
+          "x": [
+            "S"
+          ]
+        },
+        "Er": {
+          "key": "7221518",
+          "formula": "ErCuS2",
+          "n_atoms": 16,
+          "cn_mean": 6.0,
+          "d_exp": 2.7136029674152886,
+          "x": [
+            "S"
+          ]
+        },
+        "Tm": {
+          "key": "7221519",
+          "formula": "TmCuS2",
+          "n_atoms": 16,
+          "cn_mean": 6.0,
+          "d_exp": 2.7054108055226016,
+          "x": [
+            "S"
+          ]
+        },
+        "Yb": {
+          "key": "7221520",
+          "formula": "YbCuS2",
+          "n_atoms": 16,
+          "cn_mean": 6.0,
+          "d_exp": 2.6924932214888138,
+          "x": [
+            "S"
+          ]
+        },
+        "Lu": {
+          "key": "7221521",
+          "formula": "LuCuS2",
+          "n_atoms": 16,
+          "cn_mean": 6.0,
+          "d_exp": 2.685707503293107,
+          "x": [
+            "S"
+          ]
+        }
+      },
+      "n_members": 6,
+      "cn_uniform": true
+    },
+    "CsCu3Ln2Se5_Cmcm": {
+      "tier": "strict",
+      "anion": "Se",
+      "anion_class": "chalcogenide",
+      "series_yb_valence": "III",
+      "members": {
+        "Sm": {
+          "key": "1535232",
+          "formula": "CsSm2Cu3Se5",
+          "n_atoms": 44,
+          "cn_mean": 6.0,
+          "d_exp": 2.9058536796066146,
+          "x": [
+            "Se"
+          ]
+        },
+        "Gd": {
+          "key": "1535225",
+          "formula": "CsGd2Cu3Se5",
+          "n_atoms": 44,
+          "cn_mean": 6.0,
+          "d_exp": 2.884652796613802,
+          "x": [
+            "Se"
+          ]
+        },
+        "Tb": {
+          "key": "1535236",
+          "formula": "CsTb2Cu3Se5",
+          "n_atoms": 44,
+          "cn_mean": 6.0,
+          "d_exp": 2.8712187831864866,
+          "x": [
+            "Se"
+          ]
+        },
+        "Dy": {
+          "key": "1535220",
+          "formula": "CsDy2Cu3Se5",
+          "n_atoms": 44,
+          "cn_mean": 6.0,
+          "d_exp": 2.8602697568795215,
+          "x": [
+            "Se"
+          ]
+        },
+        "Ho": {
+          "key": "1535226",
+          "formula": "CsHo2Cu3Se5",
+          "n_atoms": 44,
+          "cn_mean": 6.0,
+          "d_exp": 2.8507891365390834,
+          "x": [
+            "Se"
+          ]
+        },
+        "Er": {
+          "key": "1535223",
+          "formula": "CsEr2Cu3Se5",
+          "n_atoms": 44,
+          "cn_mean": 6.0,
+          "d_exp": 2.8421047413837144,
+          "x": [
+            "Se"
+          ]
+        },
+        "Tm": {
+          "key": "1535238",
+          "formula": "CsTm2Cu3Se5",
+          "n_atoms": 44,
+          "cn_mean": 6.0,
+          "d_exp": 2.831461216607567,
+          "x": [
+            "Se"
+          ]
+        },
+        "Yb": {
+          "key": "1535239",
+          "formula": "CsYb2Cu3Se5",
+          "n_atoms": 44,
+          "cn_mean": 6.0,
+          "d_exp": 2.82232976344068,
+          "x": [
+            "Se"
+          ]
+        },
+        "Lu": {
+          "key": "1535228",
+          "formula": "CsLu2Cu3Se5",
+          "n_atoms": 44,
+          "cn_mean": 6.0,
+          "d_exp": 2.814508386640449,
+          "x": [
+            "Se"
+          ]
+        }
+      },
+      "n_members": 9,
+      "cn_uniform": true
+    },
+    "Ln2S3_corundum": {
+      "tier": "minimal",
+      "anion": "S",
+      "anion_class": "chalcogenide",
+      "series_yb_valence": "III",
+      "members": {
+        "Tm": {
+          "key": "9007753",
+          "formula": "Tm2S3",
+          "n_atoms": 30,
+          "cn_mean": 6.0,
+          "d_exp": 2.7016659250843356,
+          "x": [
+            "S"
+          ]
+        },
+        "Yb": {
+          "key": "2009444",
+          "formula": "Yb2S3",
+          "n_atoms": 10,
+          "cn_mean": 6.0,
+          "d_exp": 2.6891034562024445,
+          "x": [
+            "S"
+          ]
+        },
+        "Lu": {
+          "key": "1537314",
+          "formula": "Lu2S3",
+          "n_atoms": 10,
+          "cn_mean": 6.0,
+          "d_exp": 2.6880146194429506,
+          "x": [
+            "S"
+          ]
+        }
+      },
+      "n_members": 3,
+      "cn_uniform": true
+    },
+    "LnN_rocksalt": {
+      "tier": "strict",
+      "anion": "N",
+      "anion_class": "pnictide",
+      "series_yb_valence": "III",
+      "members": {
+        "La": {
+          "key": "1537959",
+          "formula": "LaN",
+          "n_atoms": 8,
+          "cn_mean": 6.0,
+          "d_exp": 2.645,
+          "x": [
+            "N"
+          ]
+        },
+        "Ce": {
+          "key": "9008612",
+          "formula": "CeN",
+          "n_atoms": 8,
+          "cn_mean": 6.0,
+          "d_exp": 2.5055,
+          "x": [
+            "N"
+          ]
+        },
+        "Pr": {
+          "key": "1538278",
+          "formula": "PrN",
+          "n_atoms": 8,
+          "cn_mean": 6.0,
+          "d_exp": 2.575,
+          "x": [
+            "N"
+          ]
+        },
+        "Nd": {
+          "key": "1538276",
+          "formula": "NdN",
+          "n_atoms": 8,
+          "cn_mean": 6.0,
+          "d_exp": 2.5805,
+          "x": [
+            "N"
+          ]
+        },
+        "Sm": {
+          "key": "1537955",
+          "formula": "SmN",
+          "n_atoms": 8,
+          "cn_mean": 6.0,
+          "d_exp": 2.514,
+          "x": [
+            "N"
+          ]
+        },
+        "Eu": {
+          "key": "9008631",
+          "formula": "EuN",
+          "n_atoms": 8,
+          "cn_mean": 6.0,
+          "d_exp": 2.507,
+          "x": [
+            "N"
+          ]
+        },
+        "Gd": {
+          "key": "9008638",
+          "formula": "GdN",
+          "n_atoms": 8,
+          "cn_mean": 6.0,
+          "d_exp": 2.4995,
+          "x": [
+            "N"
+          ]
+        },
+        "Tb": {
+          "key": "9008735",
+          "formula": "TbN",
+          "n_atoms": 8,
+          "cn_mean": 6.0,
+          "d_exp": 2.4665,
+          "x": [
+            "N"
+          ]
+        },
+        "Dy": {
+          "key": "9008624",
+          "formula": "DyN",
+          "n_atoms": 8,
+          "cn_mean": 6.0,
+          "d_exp": 2.4525,
+          "x": [
+            "N"
+          ]
+        },
+        "Ho": {
+          "key": "9008644",
+          "formula": "HoN",
+          "n_atoms": 8,
+          "cn_mean": 6.0,
+          "d_exp": 2.437,
+          "x": [
+            "N"
+          ]
+        },
+        "Er": {
+          "key": "1527646",
+          "formula": "ErN",
+          "n_atoms": 8,
+          "cn_mean": 6.0,
+          "d_exp": 2.42405,
+          "x": [
+            "N"
+          ]
+        },
+        "Tm": {
+          "key": "9008751",
+          "formula": "TmN",
+          "n_atoms": 8,
+          "cn_mean": 6.0,
+          "d_exp": 2.4045,
+          "x": [
+            "N"
+          ]
+        },
+        "Yb": {
+          "key": "9008771",
+          "formula": "YbN",
+          "n_atoms": 8,
+          "cn_mean": 6.0,
+          "d_exp": 2.3926,
+          "x": [
+            "N"
+          ]
+        },
+        "Lu": {
+          "key": "9008670",
+          "formula": "LuN",
+          "n_atoms": 8,
+          "cn_mean": 6.0,
+          "d_exp": 2.383,
+          "x": [
+            "N"
+          ]
+        }
+      },
+      "n_members": 14,
+      "cn_uniform": true
+    },
+    "LnF(AuF4)2_Pbcn": {
+      "tier": "minimal",
+      "anion": "F",
+      "anion_class": "halide",
+      "series_yb_valence": "III",
+      "members": {
+        "Tm": {
+          "key": "1510408",
+          "formula": "TmAu2F9",
+          "n_atoms": 144,
+          "cn_mean": 8.0,
+          "d_exp": 2.253937115371337,
+          "x": [
+            "F"
+          ]
+        },
+        "Yb": {
+          "key": "1510409",
+          "formula": "YbAu2F9",
+          "n_atoms": 144,
+          "cn_mean": 8.0,
+          "d_exp": 2.245873085492717,
+          "x": [
+            "F"
+          ]
+        },
+        "Lu": {
+          "key": "1510407",
+          "formula": "LuAu2F9",
+          "n_atoms": 144,
+          "cn_mean": 8.0,
+          "d_exp": 2.2315152827828992,
+          "x": [
+            "F"
+          ]
+        }
+      },
+      "n_members": 3,
+      "cn_uniform": true
+    },
+    "LnS_rocksalt": {
+      "tier": "relaxed",
+      "anion": "S",
+      "anion_class": "chalcogenide",
+      "series_yb_valence": "II",
+      "members": {
+        "La": {
+          "key": "1539531",
+          "formula": "LaS",
+          "n_atoms": 8,
+          "cn_mean": 6.0,
+          "d_exp": 2.927,
+          "x": [
+            "S"
+          ]
+        },
+        "Ce": {
+          "key": "1525425",
+          "formula": "CeS",
+          "n_atoms": 8,
+          "cn_mean": 6.0,
+          "d_exp": 2.8830000000000005,
+          "x": [
+            "S"
+          ]
+        },
+        "Pr": {
+          "key": "1538167",
+          "formula": "PrS",
+          "n_atoms": 8,
+          "cn_mean": 6.0,
+          "d_exp": 2.8666,
+          "x": [
+            "S"
+          ]
+        },
+        "Nd": {
+          "key": "1538687",
+          "formula": "NdS",
+          "n_atoms": 8,
+          "cn_mean": 6.0,
+          "d_exp": 2.735,
+          "x": [
+            "S"
+          ]
+        },
+        "Sm": {
+          "key": "1538008",
+          "formula": "SmS",
+          "n_atoms": 8,
+          "cn_mean": 6.0,
+          "d_exp": 2.9825,
+          "x": [
+            "S"
+          ]
+        },
+        "Eu": {
+          "key": "9008632",
+          "formula": "EuS",
+          "n_atoms": 8,
+          "cn_mean": 6.0,
+          "d_exp": 2.9785,
+          "x": [
+            "S"
+          ]
+        },
+        "Tb": {
+          "key": "9008737",
+          "formula": "TbS",
+          "n_atoms": 8,
+          "cn_mean": 6.0,
+          "d_exp": 2.7580000000000005,
+          "x": [
+            "S"
+          ]
+        },
+        "Ho": {
+          "key": "1538010",
+          "formula": "HoS",
+          "n_atoms": 8,
+          "cn_mean": 6.0,
+          "d_exp": 2.7305000000000006,
+          "x": [
+            "S"
+          ]
+        },
+        "Er": {
+          "key": "1527342",
+          "formula": "ErS",
+          "n_atoms": 8,
+          "cn_mean": 6.0,
+          "d_exp": 2.721,
+          "x": [
+            "S"
+          ]
+        },
+        "Yb": {
+          "key": "1538573",
+          "formula": "YbS",
+          "n_atoms": 8,
+          "cn_mean": 6.0,
+          "d_exp": 2.8385,
+          "x": [
+            "S"
+          ]
+        },
+        "Lu": {
+          "key": "1537658",
+          "formula": "LuS",
+          "n_atoms": 8,
+          "cn_mean": 6.0,
+          "d_exp": 2.674,
+          "x": [
+            "S"
+          ]
+        }
+      },
+      "n_members": 11,
+      "cn_uniform": true
+    },
+    "LnSe_rocksalt": {
+      "tier": "strict",
+      "anion": "Se",
+      "anion_class": "chalcogenide",
+      "series_yb_valence": "II",
+      "members": {
+        "La": {
+          "key": "1539378",
+          "formula": "LaSe",
+          "n_atoms": 8,
+          "cn_mean": 6.0,
+          "d_exp": 3.022,
+          "x": [
+            "Se"
+          ]
+        },
+        "Ce": {
+          "key": "9008616",
+          "formula": "CeSe",
+          "n_atoms": 8,
+          "cn_mean": 6.0,
+          "d_exp": 2.991,
+          "x": [
+            "Se"
+          ]
+        },
+        "Pr": {
+          "key": "1538158",
+          "formula": "PrSe",
+          "n_atoms": 8,
+          "cn_mean": 6.0,
+          "d_exp": 2.972,
+          "x": [
+            "Se"
+          ]
+        },
+        "Nd": {
+          "key": "1539309",
+          "formula": "NdSe",
+          "n_atoms": 8,
+          "cn_mean": 6.0,
+          "d_exp": 2.955,
+          "x": [
+            "Se"
+          ]
+        },
+        "Sm": {
+          "key": "9008721",
+          "formula": "SmSe",
+          "n_atoms": 8,
+          "cn_mean": 6.0,
+          "d_exp": 3.1,
+          "x": [
+            "Se"
+          ]
+        },
+        "Eu": {
+          "key": "9008634",
+          "formula": "EuSe",
+          "n_atoms": 8,
+          "cn_mean": 6.0,
+          "d_exp": 3.0955,
+          "x": [
+            "Se"
+          ]
+        },
+        "Gd": {
+          "key": "9008640",
+          "formula": "GdSe",
+          "n_atoms": 8,
+          "cn_mean": 6.0,
+          "d_exp": 2.8855,
+          "x": [
+            "Se"
+          ]
+        },
+        "Tb": {
+          "key": "9008739",
+          "formula": "TbSe",
+          "n_atoms": 8,
+          "cn_mean": 6.0,
+          "d_exp": 2.8705,
+          "x": [
+            "Se"
+          ]
+        },
+        "Ho": {
+          "key": "1538304",
+          "formula": "HoSe",
+          "n_atoms": 8,
+          "cn_mean": 6.0,
+          "d_exp": 2.833,
+          "x": [
+            "Se"
+          ]
+        },
+        "Tm": {
+          "key": "1538049",
+          "formula": "TmSe",
+          "n_atoms": 8,
+          "cn_mean": 6.0,
+          "d_exp": 2.853,
+          "x": [
+            "Se"
+          ]
+        },
+        "Yb": {
+          "key": "1539487",
+          "formula": "YbSe",
+          "n_atoms": 8,
+          "cn_mean": 6.0,
+          "d_exp": 2.9659999999999997,
+          "x": [
+            "Se"
+          ]
+        },
+        "Lu": {
+          "key": "1538176",
+          "formula": "LuSe",
+          "n_atoms": 8,
+          "cn_mean": 6.0,
+          "d_exp": 2.788,
+          "x": [
+            "Se"
+          ]
+        }
+      },
+      "n_members": 12,
+      "cn_uniform": true
+    },
+    "LnTe_rocksalt": {
+      "tier": "strict",
+      "anion": "Te",
+      "anion_class": "chalcogenide",
+      "series_yb_valence": "II",
+      "members": {
+        "La": {
+          "key": "1538161",
+          "formula": "LaTe",
+          "n_atoms": 8,
+          "cn_mean": 6.0,
+          "d_exp": 3.2144999999999997,
+          "x": [
+            "Te"
+          ]
+        },
+        "Ce": {
+          "key": "9008617",
+          "formula": "CeTe",
+          "n_atoms": 8,
+          "cn_mean": 6.0,
+          "d_exp": 3.173,
+          "x": [
+            "Te"
+          ]
+        },
+        "Pr": {
+          "key": "1538170",
+          "formula": "PrTe",
+          "n_atoms": 8,
+          "cn_mean": 6.0,
+          "d_exp": 3.1586,
+          "x": [
+            "Te"
+          ]
+        },
+        "Nd": {
+          "key": "1539503",
+          "formula": "NdTe",
+          "n_atoms": 8,
+          "cn_mean": 6.0,
+          "d_exp": 3.131,
+          "x": [
+            "Te"
+          ]
+        },
+        "Sm": {
+          "key": "1541182",
+          "formula": "SmTe",
+          "n_atoms": 8,
+          "cn_mean": 6.0,
+          "d_exp": 3.295,
+          "x": [
+            "Te"
+          ]
+        },
+        "Eu": {
+          "key": "9008635",
+          "formula": "EuTe",
+          "n_atoms": 8,
+          "cn_mean": 6.0,
+          "d_exp": 3.292,
+          "x": [
+            "Te"
+          ]
+        },
+        "Tb": {
+          "key": "1539731",
+          "formula": "TbTe",
+          "n_atoms": 8,
+          "cn_mean": 6.0,
+          "d_exp": 3.055,
+          "x": [
+            "Te"
+          ]
+        },
+        "Dy": {
+          "key": "9008626",
+          "formula": "DyTe",
+          "n_atoms": 8,
+          "cn_mean": 6.0,
+          "d_exp": 3.046,
+          "x": [
+            "Te"
+          ]
+        },
+        "Ho": {
+          "key": "1539383",
+          "formula": "HoTe",
+          "n_atoms": 8,
+          "cn_mean": 6.0,
+          "d_exp": 3.045,
+          "x": [
+            "Te"
+          ]
+        },
+        "Er": {
+          "key": "9008630",
+          "formula": "ErTe",
+          "n_atoms": 8,
+          "cn_mean": 6.0,
+          "d_exp": 3.0315,
+          "x": [
+            "Te"
+          ]
+        },
+        "Tm": {
+          "key": "1539394",
+          "formula": "TmTe",
+          "n_atoms": 8,
+          "cn_mean": 6.0,
+          "d_exp": 3.169,
+          "x": [
+            "Te"
+          ]
+        },
+        "Yb": {
+          "key": "1539725",
+          "formula": "YbTe",
+          "n_atoms": 8,
+          "cn_mean": 6.0,
+          "d_exp": 3.1805,
+          "x": [
+            "Te"
+          ]
+        },
+        "Lu": {
+          "key": "1538178",
+          "formula": "LuTe",
+          "n_atoms": 8,
+          "cn_mean": 6.0,
+          "d_exp": 2.9805000000000006,
+          "x": [
+            "Te"
+          ]
+        }
+      },
+      "n_members": 13,
+      "cn_uniform": true
+    }
+  },
+  "S28_YbII": {
+    "1530721": {
+      "formula": "Yb4Cl6O",
+      "class": "oxychloride",
+      "n_atoms": 22,
+      "cn_mean": 6.25,
+      "d_exp": 2.8549889683990535,
+      "x": [
+        "Cl",
+        "O"
+      ],
+      "x_rule": "fingerprint x_elements"
+    },
+    "4347867": {
+      "formula": "Yb(H2N)2",
+      "class": "amide",
+      "n_atoms": 28,
+      "cn_mean": 6.0,
+      "d_exp": 2.5931903843581896,
+      "x": [
+        "N"
+      ],
+      "x_rule": "fingerprint x_elements"
+    },
+    "2311005": {
+      "formula": "YbB6",
+      "class": "boride",
+      "n_atoms": 7,
+      "cn_mean": 24.0,
+      "d_exp": 3.0535229333877028,
+      "x": [
+        "B"
+      ],
+      "x_rule": "edit-stage extension: boron"
+    },
+    "7222677": {
+      "formula": "Yb(MgSb)2",
+      "class": "Zintl pnictide",
+      "n_atoms": 5,
+      "cn_mean": 6.0,
+      "d_exp": 3.260076791055628,
+      "x": [
+        "Sb"
+      ],
+      "x_rule": "edit-stage extension: pnictogen"
+    },
+    "8103564": {
+      "formula": "Yb(ZnP)2",
+      "class": "Zintl pnictide",
+      "n_atoms": 5,
+      "cn_mean": 6.0,
+      "d_exp": 2.911299783201064,
+      "x": [
+        "P"
+      ],
+      "x_rule": "edit-stage extension: pnictogen"
+    },
+    "1525186": {
+      "formula": "Yb(MnAs)2",
+      "class": "Zintl pnictide",
+      "n_atoms": 5,
+      "cn_mean": 6.0,
+      "d_exp": 3.038328906312372,
+      "x": [
+        "As"
+      ],
+      "x_rule": "edit-stage extension: pnictogen"
+    },
+    "1525187": {
+      "formula": "Yb(MnSb)2",
+      "class": "Zintl pnictide",
+      "n_atoms": 5,
+      "cn_mean": 6.0,
+      "d_exp": 3.249162795695737,
+      "x": [
+        "Sb"
+      ],
+      "x_rule": "edit-stage extension: pnictogen"
+    },
+    "8103017": {
+      "formula": "Yb5(AlSb3)2",
+      "class": "Zintl pnictide",
+      "n_atoms": 26,
+      "cn_mean": 6.4,
+      "d_exp": 3.2258843693430594,
+      "x": [
+        "Sb"
+      ],
+      "x_rule": "edit-stage extension: pnictogen"
+    },
+    "1530563": {
+      "formula": "Yb(Mo3S4)2",
+      "class": "cluster chalcogenide",
+      "n_atoms": 15,
+      "cn_mean": 8.0,
+      "d_exp": 2.9749434480664783,
+      "x": [
+        "S"
+      ],
+      "x_rule": "fingerprint x_elements"
+    }
+  }
+}

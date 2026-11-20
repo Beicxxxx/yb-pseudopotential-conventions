@@ -1,0 +1,394 @@
+{
+ "variant": "FT_naive",
+ "rule": "all",
+ "n_trainable_entries": 4688657,
+ "parameters": {
+  "node_embedding.linear.weight": {
+   "shape": [
+    11392
+   ],
+   "n": 11392,
+   "sha256": "3ea53a7067f1b6152cb86b372430cb53b263cfdf8dce7cd6ab131f549046d15e"
+  },
+  "interactions.0.linear_up.weight": {
+   "shape": [
+    16384
+   ],
+   "n": 16384,
+   "sha256": "111ce3c2a38d83a2e4706bde4abddd509d7f8248116c6832b06745bdc349e09f"
+  },
+  "interactions.0.conv_tp_weights.layer0.weight": {
+   "shape": [
+    10,
+    64
+   ],
+   "n": 640,
+   "sha256": "7f3bb4091ffedda2b27e40b327bf63dee55b4baa318ac4d1252e764286e0c82a"
+  },
+  "interactions.0.conv_tp_weights.layer1.weight": {
+   "shape": [
+    64,
+    64
+   ],
+   "n": 4096,
+   "sha256": "3431383721510cf1c211de027cf958c183e16db5fabb6b230eb284c85e196aa9"
+  },
+  "interactions.0.conv_tp_weights.layer2.weight": {
+   "shape": [
+    64,
+    64
+   ],
+   "n": 4096,
+   "sha256": "3431383721510cf1c211de027cf958c183e16db5fabb6b230eb284c85e196aa9"
+  },
+  "interactions.0.conv_tp_weights.layer3.weight": {
+   "shape": [
+    64,
+    512
+   ],
+   "n": 32768,
+   "sha256": "bfa5a24faa8ddf576edcc46f4f05e2459ee4a383b8dc14ff7dba0056b9c59ed0"
+  },
+  "interactions.0.linear.weight": {
+   "shape": [
+    65536
+   ],
+   "n": 65536,
+   "sha256": "916b144867c340614f515c7b0e5415c74832d899c05264ded2a277a6e81d81ff"
+  },
+  "interactions.0.skip_tp.weight": {
+   "shape": [
+    1458176
+   ],
+   "n": 1458176,
+   "sha256": "472c0c69ed8434a1e631b3e87315fcacc6ec427bdfb3c3770004794f1c39b999"
+  },
+  "interactions.1.linear_up.weight": {
+   "shape": [
+    32768
+   ],
+   "n": 32768,
+   "sha256": "bfa5a24faa8ddf576edcc46f4f05e2459ee4a383b8dc14ff7dba0056b9c59ed0"
+  },
+  "interactions.1.conv_tp_weights.layer0.weight": {
+   "shape": [
+    10,
+    64
+   ],
+   "n": 640,
+   "sha256": "7f3bb4091ffedda2b27e40b327bf63dee55b4baa318ac4d1252e764286e0c82a"
+  },
+  "interactions.1.conv_tp_weights.layer1.weight": {
+   "shape": [
+    64,
+    64
+   ],
+   "n": 4096,
+   "sha256": "3431383721510cf1c211de027cf958c183e16db5fabb6b230eb284c85e196aa9"
+  },
+  "interactions.1.conv_tp_weights.layer2.weight": {
+   "shape": [
+    64,
+    64
+   ],
+   "n": 4096,
+   "sha256": "3431383721510cf1c211de027cf958c183e16db5fabb6b230eb284c85e196aa9"
+  },
+  "interactions.1.conv_tp_weights.layer3.weight": {
+   "shape": [
+    64,
+    1280
+   ],
+   "n": 81920,
+   "sha256": "970f993064d6564f10f2721c996383b0b120fddeae8a9f4362afac2f4c123a99"
+  },
+  "interactions.1.linear.weight": {
+   "shape": [
+    163840
+   ],
+   "n": 163840,
+   "sha256": "f155007747dc88cf142094df15009272ff07342763b1e3fb0db2f7d7a9aac81d"
+  },
+  "interactions.1.skip_tp.weight": {
+   "shape": [
+    1458176
+   ],
+   "n": 1458176,
+   "sha256": "472c0c69ed8434a1e631b3e87315fcacc6ec427bdfb3c3770004794f1c39b999"
+  },
+  "products.0.symmetric_contractions.contractions.0.weights_max": {
+   "shape": [
+    89,
+    23,
+    128
+   ],
+   "n": 262016,
+   "sha256": "02bde47b29fe84743e2799ecfeab44ea8830648d161ea72c6d6d7b95700d0ae8"
+  },
+  "products.0.symmetric_contractions.contractions.0.weights.0": {
+   "shape": [
+    89,
+    4,
+    128
+   ],
+   "n": 45568,
+   "sha256": "49e17bdfaae37de3a169503dda1415986070a9d991bad1d95bf5968178fd872c"
+  },
+  "products.0.symmetric_contractions.contractions.0.weights.1": {
+   "shape": [
+    89,
+    1,
+    128
+   ],
+   "n": 11392,
+   "sha256": "3ea53a7067f1b6152cb86b372430cb53b263cfdf8dce7cd6ab131f549046d15e"
+  },
+  "products.0.symmetric_contractions.contractions.1.weights_max": {
+   "shape": [
+    89,
+    51,
+    128
+   ],
+   "n": 580992,
+   "sha256": "c547e031822f304646c70c4114e9944d76524f27f20d2c76102baea8a590a17e"
+  },
+  "products.0.symmetric_contractions.contractions.1.weights.0": {
+   "shape": [
+    89,
+    6,
+    128
+   ],
+   "n": 68352,
+   "sha256": "1ed4c44702191ab675bd17ff6f168006cebb097d36db5a74c65859346faf10a6"
+  },
+  "products.0.symmetric_contractions.contractions.1.weights.1": {
+   "shape": [
+    89,
+    1,
+    128
+   ],
+   "n": 11392,
+   "sha256": "3ea53a7067f1b6152cb86b372430cb53b263cfdf8dce7cd6ab131f549046d15e"
+  },
+  "products.0.linear.weight": {
+   "shape": [
+    32768
+   ],
+   "n": 32768,
+   "sha256": "bfa5a24faa8ddf576edcc46f4f05e2459ee4a383b8dc14ff7dba0056b9c59ed0"
+  },
+  "products.1.symmetric_contractions.contractions.0.weights_max": {
+   "shape": [
+    89,
+    23,
+    128
+   ],
+   "n": 262016,
+   "sha256": "02bde47b29fe84743e2799ecfeab44ea8830648d161ea72c6d6d7b95700d0ae8"
+  },
+  "products.1.symmetric_contractions.contractions.0.weights.0": {
+   "shape": [
+    89,
+    4,
+    128
+   ],
+   "n": 45568,
+   "sha256": "49e17bdfaae37de3a169503dda1415986070a9d991bad1d95bf5968178fd872c"
+  },
+  "products.1.symmetric_contractions.contractions.0.weights.1": {
+   "shape": [
+    89,
+    1,
+    128
+   ],
+   "n": 11392,
+   "sha256": "3ea53a7067f1b6152cb86b372430cb53b263cfdf8dce7cd6ab131f549046d15e"
+  },
+  "products.1.linear.weight": {
+   "shape": [
+    16384
+   ],
+   "n": 16384,
+   "sha256": "111ce3c2a38d83a2e4706bde4abddd509d7f8248116c6832b06745bdc349e09f"
+  },
+  "readouts.0.linear.weight": {
+   "shape": [
+    128
+   ],
+   "n": 128,
+   "sha256": "7eb24a18990ee4c958c89773da6cc9fbc5c278357762d02ec6ab947eb28726ff",
+   "flat_indices": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112,
+    113,
+    114,
+    115,
+    116,
+    117,
+    118,
+    119,
+    120,
+    121,
+    122,
+    123,
+    124,
+    125,
+    126,
+    127
+   ]
+  },
+  "readouts.1.linear_1.weight": {
+   "shape": [
+    2048
+   ],
+   "n": 2048,
+   "sha256": "7c7d2eb358671b401d2a5e59bf56e7163e16994a170d4788faad9be5d82363b2"
+  },
+  "readouts.1.linear_2.weight": {
+   "shape": [
+    16
+   ],
+   "n": 16,
+   "sha256": "cc8cd41cef907c4d216069122c4b89936211361f9050a717a1e37ad1862e952f",
+   "flat_indices": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+   ]
+  },
+  "atomic_energies_fn.atomic_energies": {
+   "shape": [
+    89
+   ],
+   "n": 1,
+   "sha256": "d7648fe4ab03bf4e6e865b4b0f06ba50721a62bdb5aafc297c1083225af2bf1d",
+   "flat_indices": [
+    69
+   ]
+  }
+ }
+}

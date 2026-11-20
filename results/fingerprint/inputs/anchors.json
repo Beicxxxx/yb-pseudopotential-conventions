@@ -1,0 +1,435 @@
+[
+ {
+  "label": "Ln2O3_C-type:Tm",
+  "set": "S_exp",
+  "cod_id": "1520870",
+  "source": "MP",
+  "status": "ok",
+  "d_dft": 2.2549419574087377,
+  "vol_per_atom_dft": 14.3527281568087,
+  "d_dft_crystalnn": 2.2549419574087377,
+  "id": "aaahjjrr"
+ },
+ {
+  "label": "Ln2O3_C-type:Tm",
+  "set": "S_exp",
+  "cod_id": "1520870",
+  "source": "Alexandria",
+  "status": "ok",
+  "d_dft": 2.255361166352111,
+  "vol_per_atom_dft": 14.360445150015769,
+  "d_dft_crystalnn": 2.2553611663521105,
+  "id": "agm003247426"
+ },
+ {
+  "label": "Ln2O3_C-type:Tm",
+  "set": "S_exp",
+  "cod_id": "1520870",
+  "source": "OMat24",
+  "status": "no anchor"
+ },
+ {
+  "label": "Ln2O3_C-type:Yb",
+  "set": "S_exp",
+  "cod_id": "2300542",
+  "source": "MP",
+  "status": "ok",
+  "d_dft": 2.2987647629455945,
+  "vol_per_atom_dft": 15.316436557213166,
+  "d_dft_crystalnn": 2.2987647629455945,
+  "id": "aaahxykw"
+ },
+ {
+  "label": "Ln2O3_C-type:Yb",
+  "set": "S_exp",
+  "cod_id": "2300542",
+  "source": "Alexandria",
+  "status": "ok",
+  "d_dft": 2.2856278350645662,
+  "vol_per_atom_dft": 14.974216552023782,
+  "d_dft_crystalnn": 2.2856278350645662,
+  "id": "agm005238430"
+ },
+ {
+  "label": "Ln2O3_C-type:Yb",
+  "set": "S_exp",
+  "cod_id": "2300542",
+  "source": "OMat24",
+  "status": "no anchor"
+ },
+ {
+  "label": "Ln2O3_C-type:Lu",
+  "set": "S_exp",
+  "cod_id": "1537844",
+  "source": "MP",
+  "status": "ok",
+  "d_dft": 2.2314941556609256,
+  "vol_per_atom_dft": 13.903033399075497,
+  "d_dft_crystalnn": 2.2314941556609256,
+  "id": "aaahvzxn"
+ },
+ {
+  "label": "Ln2O3_C-type:Lu",
+  "set": "S_exp",
+  "cod_id": "1537844",
+  "source": "Alexandria",
+  "status": "ok",
+  "d_dft": 2.2320168737327877,
+  "vol_per_atom_dft": 13.91268130489495,
+  "d_dft_crystalnn": 2.2320168737327877,
+  "id": "agm003247494"
+ },
+ {
+  "label": "Ln2O3_C-type:Lu",
+  "set": "S_exp",
+  "cod_id": "1537844",
+  "source": "OMat24",
+  "status": "no anchor"
+ },
+ {
+  "label": "LnPO4_xenotime:Tm",
+  "set": "S_exp",
+  "cod_id": "9001659",
+  "source": "MP",
+  "status": "ok",
+  "d_dft": 2.3218543184650167,
+  "vol_per_atom_dft": 11.820448424454034,
+  "d_dft_crystalnn": 2.321854318465016,
+  "id": "aaahtcks"
+ },
+ {
+  "label": "LnPO4_xenotime:Tm",
+  "set": "S_exp",
+  "cod_id": "9001659",
+  "source": "Alexandria",
+  "status": "ok",
+  "d_dft": 2.323166315913029,
+  "vol_per_atom_dft": 11.814846113042435,
+  "d_dft_crystalnn": 2.323166315913029,
+  "id": "agm002301448"
+ },
+ {
+  "label": "LnPO4_xenotime:Tm",
+  "set": "S_exp",
+  "cod_id": "9001659",
+  "source": "OMat24",
+  "status": "no anchor"
+ },
+ {
+  "label": "LnPO4_xenotime:Yb",
+  "set": "S_exp",
+  "cod_id": "1529049",
+  "source": "MP",
+  "status": "ok",
+  "d_dft": 2.39991912562821,
+  "vol_per_atom_dft": 12.467089865801697,
+  "d_dft_crystalnn": 2.3999191256282097,
+  "id": "aaahvqgv"
+ },
+ {
+  "label": "LnPO4_xenotime:Yb",
+  "set": "S_exp",
+  "cod_id": "1529049",
+  "source": "Alexandria",
+  "status": "ok",
+  "d_dft": 2.40643770061603,
+  "vol_per_atom_dft": 12.563655458293992,
+  "d_dft_crystalnn": 2.40643770061603,
+  "id": "agm002304480"
+ },
+ {
+  "label": "LnPO4_xenotime:Yb",
+  "set": "S_exp",
+  "cod_id": "1529049",
+  "source": "OMat24",
+  "status": "no anchor"
+ },
+ {
+  "label": "LnPO4_xenotime:Lu",
+  "set": "S_exp",
+  "cod_id": "9013507",
+  "source": "MP",
+  "status": "ok",
+  "d_dft": 2.303327375478358,
+  "vol_per_atom_dft": 11.592176417953624,
+  "d_dft_crystalnn": 2.303327375478358,
+  "id": "aaaiaddm"
+ },
+ {
+  "label": "LnPO4_xenotime:Lu",
+  "set": "S_exp",
+  "cod_id": "9013507",
+  "source": "Alexandria",
+  "status": "ok",
+  "d_dft": 2.302935433390474,
+  "vol_per_atom_dft": 11.588214796237166,
+  "d_dft_crystalnn": 2.3029354333904735,
+  "id": "agm003211752"
+ },
+ {
+  "label": "LnPO4_xenotime:Lu",
+  "set": "S_exp",
+  "cod_id": "9013507",
+  "source": "OMat24",
+  "status": "no anchor"
+ },
+ {
+  "label": "LnVO4_zircon:Tm",
+  "set": "S_exp",
+  "cod_id": "1527819",
+  "source": "MP",
+  "status": "ok",
+  "d_dft": 2.3519142209454804,
+  "vol_per_atom_dft": 13.314898808253496,
+  "d_dft_crystalnn": 2.3519142209454804,
+  "id": "aaahycab"
+ },
+ {
+  "label": "LnVO4_zircon:Tm",
+  "set": "S_exp",
+  "cod_id": "1527819",
+  "source": "Alexandria",
+  "status": "ok",
+  "d_dft": 2.3514657210179672,
+  "vol_per_atom_dft": 13.303943831842647,
+  "d_dft_crystalnn": 2.3514657210179672,
+  "id": "agm003211775"
+ },
+ {
+  "label": "LnVO4_zircon:Tm",
+  "set": "S_exp",
+  "cod_id": "1527819",
+  "source": "OMat24",
+  "status": "no anchor"
+ },
+ {
+  "label": "LnVO4_zircon:Yb",
+  "set": "S_exp",
+  "cod_id": "1527818",
+  "source": "MP",
+  "status": "ok",
+  "d_dft": 2.4329791927422235,
+  "vol_per_atom_dft": 14.183240975532785,
+  "d_dft_crystalnn": 2.4329791927422235,
+  "id": "aaahykdm"
+ },
+ {
+  "label": "LnVO4_zircon:Yb",
+  "set": "S_exp",
+  "cod_id": "1527818",
+  "source": "Alexandria",
+  "status": "ok",
+  "d_dft": 2.402445887164773,
+  "vol_per_atom_dft": 13.882841302806392,
+  "d_dft_crystalnn": 2.402445887164773,
+  "id": "agm003209359"
+ },
+ {
+  "label": "LnVO4_zircon:Yb",
+  "set": "S_exp",
+  "cod_id": "1527818",
+  "source": "OMat24",
+  "status": "no anchor"
+ },
+ {
+  "label": "LnVO4_zircon:Lu",
+  "set": "S_exp",
+  "cod_id": "9013518",
+  "source": "MP",
+  "status": "ok",
+  "d_dft": 2.3325468659268687,
+  "vol_per_atom_dft": 13.05150680623449,
+  "d_dft_crystalnn": 2.3325468659268687,
+  "id": "aaahzazp"
+ },
+ {
+  "label": "LnVO4_zircon:Lu",
+  "set": "S_exp",
+  "cod_id": "9013518",
+  "source": "Alexandria",
+  "status": "ok",
+  "d_dft": 2.3338366012998635,
+  "vol_per_atom_dft": 13.06472349573408,
+  "d_dft_crystalnn": 2.3338366012998635,
+  "id": "agm003211572"
+ },
+ {
+  "label": "LnVO4_zircon:Lu",
+  "set": "S_exp",
+  "cod_id": "9013518",
+  "source": "OMat24",
+  "status": "no anchor"
+ },
+ {
+  "label": "O:Yb(II)",
+  "set": "S_pair",
+  "cod_id": "9008772",
+  "source": "MP",
+  "status": "ok",
+  "d_dft": 2.3733418695036654,
+  "vol_per_atom_dft": 13.36844528290027,
+  "d_dft_crystalnn": 2.3733418695036654,
+  "id": "aaahyhai"
+ },
+ {
+  "label": "O:Yb(II)",
+  "set": "S_pair",
+  "cod_id": "9008772",
+  "source": "Alexandria",
+  "status": "ok",
+  "d_dft": 2.4250187775945764,
+  "vol_per_atom_dft": 14.260846899541479,
+  "d_dft_crystalnn": 2.4250187775945764,
+  "id": "agm003157679"
+ },
+ {
+  "label": "O:Yb(II)",
+  "set": "S_pair",
+  "cod_id": "9008772",
+  "source": "OMat24",
+  "status": "no anchor"
+ },
+ {
+  "label": "O:Yb(III)",
+  "set": "S_pair",
+  "cod_id": "2300542",
+  "source": "MP",
+  "status": "ok",
+  "d_dft": 2.2987647629455945,
+  "vol_per_atom_dft": 15.316436557213166,
+  "d_dft_crystalnn": 2.2987647629455945,
+  "id": "aaahxykw"
+ },
+ {
+  "label": "O:Yb(III)",
+  "set": "S_pair",
+  "cod_id": "2300542",
+  "source": "Alexandria",
+  "status": "ok",
+  "d_dft": 2.2856278350645662,
+  "vol_per_atom_dft": 14.974216552023782,
+  "d_dft_crystalnn": 2.2856278350645662,
+  "id": "agm005238430"
+ },
+ {
+  "label": "O:Yb(III)",
+  "set": "S_pair",
+  "cod_id": "2300542",
+  "source": "OMat24",
+  "status": "no anchor"
+ },
+ {
+  "label": "S:Yb(II)",
+  "set": "S_pair",
+  "cod_id": "1538573",
+  "source": "MP",
+  "status": "ok",
+  "d_dft": 2.832126311445561,
+  "vol_per_atom_dft": 22.716313641813617,
+  "d_dft_crystalnn": 2.83212631144556,
+  "id": "aaahtuwa"
+ },
+ {
+  "label": "S:Yb(II)",
+  "set": "S_pair",
+  "cod_id": "1538573",
+  "source": "Alexandria",
+  "status": "ok",
+  "d_dft": 2.8047760206355754,
+  "vol_per_atom_dft": 22.064523721425694,
+  "d_dft_crystalnn": 2.804776020635576,
+  "id": "agm003157691"
+ },
+ {
+  "label": "S:Yb(II)",
+  "set": "S_pair",
+  "cod_id": "1538573",
+  "source": "OMat24",
+  "status": "no anchor"
+ },
+ {
+  "label": "S:Yb(III)",
+  "set": "S_pair",
+  "cod_id": "2009444",
+  "source": "MP",
+  "status": "mapping failed",
+  "d_dft_crystalnn": 2.797536682946389,
+  "id": "aaahupcm"
+ },
+ {
+  "label": "S:Yb(III)",
+  "set": "S_pair",
+  "cod_id": "2009444",
+  "source": "Alexandria",
+  "status": "ok",
+  "d_dft": 2.7375966704723944,
+  "vol_per_atom_dft": 25.19558109504177,
+  "d_dft_crystalnn": 2.7375966704723957,
+  "id": "agm005505420"
+ },
+ {
+  "label": "S:Yb(III)",
+  "set": "S_pair",
+  "cod_id": "2009444",
+  "source": "OMat24",
+  "status": "no anchor"
+ },
+ {
+  "label": "Se:Yb(II)",
+  "set": "S_pair",
+  "cod_id": "1539487",
+  "source": "MP",
+  "status": "ok",
+  "d_dft": 2.9584051810247267,
+  "vol_per_atom_dft": 25.892439083956763,
+  "d_dft_crystalnn": 2.9584051810247267,
+  "id": "aaahrwat"
+ },
+ {
+  "label": "Se:Yb(II)",
+  "set": "S_pair",
+  "cod_id": "1539487",
+  "source": "Alexandria",
+  "status": "ok",
+  "d_dft": 2.939467850335904,
+  "vol_per_atom_dft": 25.398387431015966,
+  "d_dft_crystalnn": 2.939467850335904,
+  "id": "agm003157639"
+ },
+ {
+  "label": "Se:Yb(II)",
+  "set": "S_pair",
+  "cod_id": "1539487",
+  "source": "OMat24",
+  "status": "no anchor"
+ },
+ {
+  "label": "Se:Yb(III)",
+  "set": "S_pair",
+  "cod_id": "9007953",
+  "source": "MP",
+  "status": "ok",
+  "d_dft": 2.910123384993215,
+  "vol_per_atom_dft": 29.95483500202704,
+  "d_dft_crystalnn": 2.910123384993215,
+  "id": "aaahkjox"
+ },
+ {
+  "label": "Se:Yb(III)",
+  "set": "S_pair",
+  "cod_id": "9007953",
+  "source": "Alexandria",
+  "status": "ok",
+  "d_dft": 2.8619410037130684,
+  "vol_per_atom_dft": 29.02997068560516,
+  "d_dft_crystalnn": 2.8619410037130684,
+  "id": "agm005264616"
+ },
+ {
+  "label": "Se:Yb(III)",
+  "set": "S_pair",
+  "cod_id": "9007953",
+  "source": "OMat24",
+  "status": "no anchor"
+ }
+]

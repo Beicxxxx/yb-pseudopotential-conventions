@@ -1,0 +1,13 @@
+{
+ "train_file": "results/edits/prep/distill_mp/S_distill_train_aligned.extxyz",
+ "train_file_sha256": "06abd8fcd9c6e3fcebeef7384f717b32f26b8414c4a1ba5d28915e2143ca4ae1",
+ "val_file": "results/edits/prep/distill_mp/S_distill_val_aligned.extxyz",
+ "val_file_sha256": "816cccb7d362737649461fa152d4af4a0eea0a532f368dd762e7c76039c6b90b",
+ "n_train_file": 4422,
+ "n_val_file": 556,
+ "n_train_parents_file": 1602,
+ "n_train": 4422,
+ "n_val": 556,
+ "n_train_parents": 1602,
+ "limit": null
+}

@@ -1,0 +1,420 @@
+{
+ "compounds": {
+  "YbN": {
+   "yb2": {
+    "production_d": 2.4421031469999996,
+    "spin": {
+     "converged": true,
+     "last_pressure_kbar": 0.61,
+     "d": 2.4523969820000002,
+     "total_magnetization_bohr_mag_per_cell": 1.0,
+     "absolute_magnetization_bohr_mag_per_cell": 1.01,
+     "final_energy_ry": -669.11001849
+    },
+    "spin_minus_production": 0.010293835000000584,
+    "cut90": {
+     "converged": true,
+     "last_pressure_kbar": 0.01,
+     "d": 2.4435877279999993,
+     "final_energy_ry": -669.10660439
+    },
+    "cut90_minus_production": 0.0014845809999997073,
+    "rst": {
+     "converged": true,
+     "last_pressure_kbar": -0.02,
+     "d": 2.442551929,
+     "final_energy_ry": -669.1061639
+    },
+    "rst_minus_production": 0.000448782000000314
+   },
+   "yb3": {
+    "production_d": 2.383362392216612,
+    "spin": {
+     "converged": false,
+     "last_pressure_kbar": -2.88,
+     "d": null,
+     "total_magnetization_bohr_mag_per_cell": -0.0,
+     "absolute_magnetization_bohr_mag_per_cell": 0.0,
+     "final_energy_ry": -679.385683
+    },
+    "cut90": {
+     "converged": false,
+     "last_pressure_kbar": -2.82,
+     "d": null,
+     "final_energy_ry": -679.38616575
+    },
+    "eos90": {
+     "d_fit": 2.3833667820105573,
+     "d_zero_stress": 2.380008775519876,
+     "n_points": 7
+    },
+    "eos90_minus_production": 4.38979394523642e-06
+   }
+  },
+  "NaYbS2": {
+   "yb2": {
+    "production_d": 2.7817488771895094,
+    "spin": {
+     "converged": true,
+     "last_pressure_kbar": 0.25,
+     "d": 2.781749236461968,
+     "total_magnetization_bohr_mag_per_cell": -0.0,
+     "absolute_magnetization_bohr_mag_per_cell": 0.0,
+     "final_energy_ry": -883.03548199
+    },
+    "spin_minus_production": 3.5927245845002176e-07,
+    "rst": {
+     "converged": true,
+     "last_pressure_kbar": 0.13,
+     "d": 2.781991817501039,
+     "final_energy_ry": -883.03552174
+    },
+    "rst_minus_production": 0.0002429403115296047
+   },
+   "yb3": {
+    "production_d": 2.6978021504353893,
+    "spinscf": {
+     "converged": true,
+     "last_pressure_kbar": -0.02,
+     "d": 2.6978016343765625,
+     "total_magnetization_bohr_mag_per_cell": 0.0,
+     "absolute_magnetization_bohr_mag_per_cell": 0.0,
+     "final_energy_ry": -893.27609401
+    },
+    "spinscf_minus_production": -5.160588267827393e-07
+   }
+  },
+  "YbS": {
+   "yb2": {
+    "production_d": 2.825212254,
+    "spin": {
+     "converged": true,
+     "last_pressure_kbar": -0.02,
+     "d": 2.825209464,
+     "total_magnetization_bohr_mag_per_cell": -0.0,
+     "absolute_magnetization_bohr_mag_per_cell": 0.0,
+     "final_energy_ry": -707.44003151
+    },
+    "spin_minus_production": -2.790000000363335e-06
+   },
+   "yb3": {
+    "production_d": 2.6919989579999997,
+    "spin": {
+     "converged": true,
+     "last_pressure_kbar": 0.06,
+     "d": 2.691998921,
+     "total_magnetization_bohr_mag_per_cell": -0.0,
+     "absolute_magnetization_bohr_mag_per_cell": 0.0,
+     "final_energy_ry": -717.46261277
+    },
+    "spin_minus_production": -3.699999950868005e-08
+   },
+   "spin_yb2_minus_yb3": 0.13321054299999968
+  },
+  "YbSe": {
+   "yb2": {
+    "production_d": 2.952524381,
+    "spin": {
+     "converged": true,
+     "last_pressure_kbar": -0.03,
+     "d": 2.952524226,
+     "total_magnetization_bohr_mag_per_cell": -0.0,
+     "absolute_magnetization_bohr_mag_per_cell": 0.0,
+     "final_energy_ry": -830.44679007
+    },
+    "spin_minus_production": -1.5499999994617042e-07
+   },
+   "yb3": {
+    "production_d": 2.8189224109999995,
+    "spin": {
+     "converged": true,
+     "last_pressure_kbar": 0.01,
+     "d": 2.8189222189999996,
+     "total_magnetization_bohr_mag_per_cell": -0.0,
+     "absolute_magnetization_bohr_mag_per_cell": 0.0,
+     "final_energy_ry": -840.44981418
+    },
+    "spin_minus_production": -1.9199999989893968e-07
+   },
+   "spin_yb2_minus_yb3": 0.13360200700000036
+  },
+  "YbTe": {
+   "yb2": {
+    "production_d": 3.155591783,
+    "spin": {
+     "converged": true,
+     "last_pressure_kbar": 0.01,
+     "d": 3.155473703,
+     "total_magnetization_bohr_mag_per_cell": 0.0,
+     "absolute_magnetization_bohr_mag_per_cell": 0.0,
+     "final_energy_ry": -1153.2721016
+    },
+    "spin_minus_production": -0.00011808000000002039,
+    "cut90": {
+     "converged": true,
+     "last_pressure_kbar": -0.26,
+     "d": 3.158626166,
+     "final_energy_ry": -1153.27417258
+    },
+    "cut90_minus_production": 0.0030343829999996963
+   },
+   "yb3": {
+    "production_d": 3.02032417,
+    "spin": {
+     "converged": true,
+     "last_pressure_kbar": -2.04,
+     "d": 3.020358221,
+     "total_magnetization_bohr_mag_per_cell": -0.0,
+     "absolute_magnetization_bohr_mag_per_cell": 0.0,
+     "final_energy_ry": -1163.25949313
+    },
+    "spin_minus_production": 3.4051000000090426e-05,
+    "cut90": {
+     "converged": true,
+     "last_pressure_kbar": -2.03,
+     "d": 3.023899262,
+     "final_energy_ry": -1163.26160051
+    },
+    "cut90_minus_production": 0.0035750920000001685,
+    "rst": {
+     "converged": true,
+     "last_pressure_kbar": 0.14,
+     "d": 3.017106218,
+     "final_energy_ry": -1163.25950963
+    },
+    "rst_minus_production": -0.0032179519999999684
+   },
+   "spin_yb2_minus_yb3": 0.13511548200000023,
+   "cut90_yb2_minus_yb3": 0.13472690399999987
+  },
+  "YbO": {
+   "yb2": {
+    "production_d": 2.3576184999999996,
+    "spin": {
+     "converged": true,
+     "last_pressure_kbar": -0.2,
+     "d": 2.357618275,
+     "total_magnetization_bohr_mag_per_cell": 0.0,
+     "absolute_magnetization_bohr_mag_per_cell": 0.0,
+     "final_energy_ry": -682.81977764
+    },
+    "spin_minus_production": -2.2499999952074745e-07,
+    "cut90": {
+     "converged": true,
+     "last_pressure_kbar": -0.06,
+     "d": 2.3592118009999994,
+     "final_energy_ry": -682.82101291
+    },
+    "cut90_minus_production": 0.0015933009999997694
+   },
+   "yb3": {
+    "production_d": 2.338517136,
+    "spin": {
+     "converged": true,
+     "last_pressure_kbar": 0.24,
+     "d": 2.338516704,
+     "total_magnetization_bohr_mag_per_cell": -0.0,
+     "absolute_magnetization_bohr_mag_per_cell": 0.0,
+     "final_energy_ry": -692.82102534
+    },
+    "spin_minus_production": -4.320000002167035e-07,
+    "cut90": {
+     "converged": true,
+     "last_pressure_kbar": 0.01,
+     "d": 2.339995452,
+     "final_energy_ry": -692.82226805
+    },
+    "cut90_minus_production": 0.001478316000000035,
+    "rst": {
+     "converged": true,
+     "last_pressure_kbar": 0.04,
+     "d": 2.338646311,
+     "final_energy_ry": -692.82105516
+    },
+    "rst_minus_production": 0.0001291750000000924
+   },
+   "spin_yb2_minus_yb3": 0.019101571000000206,
+   "cut90_yb2_minus_yb3": 0.019216348999999244
+  },
+  "YbPO4": {
+   "yb2": {
+    "production_d": 2.3880937175058126,
+    "spin": {
+     "converged": true,
+     "last_pressure_kbar": -0.6,
+     "d": 2.3930484080116328,
+     "total_magnetization_bohr_mag_per_cell": 2.05,
+     "absolute_magnetization_bohr_mag_per_cell": 2.22,
+     "final_energy_ry": -1727.09825548
+    },
+    "spin_minus_production": 0.004954690505820203,
+    "rst": {
+     "converged": true,
+     "last_pressure_kbar": -0.05,
+     "d": 2.3877080369873447,
+     "final_energy_ry": -1727.08967725
+    },
+    "rst_minus_production": -0.0003856805184678791
+   },
+   "yb3": {
+    "production_d": 2.298609707025562,
+    "spin": {
+     "converged": true,
+     "last_pressure_kbar": 0.02,
+     "d": 2.2986097000037864,
+     "total_magnetization_bohr_mag_per_cell": -0.0,
+     "absolute_magnetization_bohr_mag_per_cell": 0.0,
+     "final_energy_ry": -1747.73970742
+    },
+    "spin_minus_production": -7.021775605409175e-09
+   },
+   "spin_yb2_minus_yb3": 0.09443870800784637
+  }
+ },
+ "ld1": {
+  "yb2": {
+   "transferability": [
+    {
+     "config": "5s2 5p6 5d0 6s2 6p0",
+     "dEtot_ae_ry": -0.105277,
+     "dEtot_ps_ry": -0.105201,
+     "ps_minus_ae_mry": 0.07599999999999274
+    },
+    {
+     "config": "5s2 5p6 5d1 6s1 6p0",
+     "dEtot_ae_ry": 0.134217,
+     "dEtot_ps_ry": 0.134979,
+     "ps_minus_ae_mry": 0.7619999999999849
+    },
+    {
+     "config": "5s2 5p6 5d0 6s1 6p0",
+     "dEtot_ae_ry": 0.374767,
+     "dEtot_ps_ry": 0.375789,
+     "ps_minus_ae_mry": 1.0219999999999674
+    },
+    {
+     "config": "5s2 5p6 5d0 6s0 6p0",
+     "dEtot_ae_ry": 1.274792,
+     "dEtot_ps_ry": 1.282426,
+     "ps_minus_ae_mry": 7.634000000000141
+    }
+   ],
+   "max_abs_error_mry": 7.634000000000141,
+   "logder": {
+    "r_bohr": 2.8,
+    "energy_window_ry": [
+     -5.0,
+     2.0
+    ],
+    "channels": {
+     "l0": {
+      "poles_ae_ry": [
+       -4.06
+      ],
+      "poles_ps_ry": [
+       -4.06
+      ],
+      "max_abs_datan": 0.004699508292135279
+     },
+     "l1": {
+      "poles_ae_ry": [
+       -1.935
+      ],
+      "poles_ps_ry": [
+       -1.935
+      ],
+      "max_abs_datan": 0.0012168764750208894
+     },
+     "l2": {
+      "poles_ae_ry": [
+       0.805
+      ],
+      "poles_ps_ry": [
+       0.805
+      ],
+      "max_abs_datan": 0.00013142105038421725
+     },
+     "l3": {
+      "poles_ae_ry": [
+       -0.255
+      ],
+      "poles_ps_ry": [],
+      "max_abs_datan": 1.5614198570033977
+     }
+    }
+   }
+  },
+  "yb3": {
+   "transferability": [
+    {
+     "config": "5s2 5p6 5d1 6s2 6p0",
+     "dEtot_ae_ry": -0.120664,
+     "dEtot_ps_ry": -0.120686,
+     "ps_minus_ae_mry": -0.022000000000008124
+    },
+    {
+     "config": "5s2 5p6 5d2 6s1 6p0",
+     "dEtot_ae_ry": 0.086746,
+     "dEtot_ps_ry": 0.087392,
+     "ps_minus_ae_mry": 0.6459999999999938
+    },
+    {
+     "config": "5s2 5p6 5d1 6s1 6p0",
+     "dEtot_ae_ry": 0.412586,
+     "dEtot_ps_ry": 0.412821,
+     "ps_minus_ae_mry": 0.23499999999998522
+    },
+    {
+     "config": "5s2 5p6 5d0 6s0 6p0",
+     "dEtot_ae_ry": 2.843047,
+     "dEtot_ps_ry": 2.854496,
+     "ps_minus_ae_mry": 11.449000000000265
+    }
+   ],
+   "max_abs_error_mry": 11.449000000000265,
+   "logder": {
+    "r_bohr": 2.8,
+    "energy_window_ry": [
+     -5.0,
+     2.0
+    ],
+    "channels": {
+     "l0": {
+      "poles_ae_ry": [
+       -4.38
+      ],
+      "poles_ps_ry": [
+       -4.38
+      ],
+      "max_abs_datan": 0.005853105639207046
+     },
+     "l1": {
+      "poles_ae_ry": [
+       -2.2
+      ],
+      "poles_ps_ry": [
+       -2.2
+      ],
+      "max_abs_datan": 0.005422275139971178
+     },
+     "l2": {
+      "poles_ae_ry": [
+       0.6
+      ],
+      "poles_ps_ry": [
+       0.6
+      ],
+      "max_abs_datan": 0.00024630233238198684
+     },
+     "l3": {
+      "poles_ae_ry": [
+       -0.74
+      ],
+      "poles_ps_ry": [],
+      "max_abs_datan": 1.4169514204721638
+     }
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_YbPO4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.84837488
+_cell_length_b   5.84836453
+_cell_length_c   5.80922972
+_cell_angle_alpha   106.13797343
+_cell_angle_beta   106.13808920
+_cell_angle_gamma   116.60501898
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   YbPO4
+_chemical_formula_sum   'Yb2 P2 O8'
+_cell_volume   150.76386538
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  P  P0  1  0.62500512  0.37499607  0.25000002  1
+  P  P1  1  0.37499513  0.62500417  0.75000015  1
+  Yb  Yb2  1  0.87500512  0.12499356  0.75000009  1
+  Yb  Yb3  1  0.12499403  0.87500565  0.25000001  1
+  O  O4  1  0.22122545  0.29671845  0.57359126  1
+  O  O5  1  0.29671999  0.22122742  0.07359069  1
+  O  O6  1  0.64768671  0.22316726  0.42644267  1
+  O  O7  1  0.22316607  0.64768535  0.92644322  1
+  O  O8  1  0.70327944  0.77877238  0.92640884  1
+  O  O9  1  0.77877485  0.70328202  0.42640906  1
+  O  O10  1  0.77683442  0.35231505  0.07355695  1
+  O  O11  1  0.35231367  0.77683261  0.57355804  1

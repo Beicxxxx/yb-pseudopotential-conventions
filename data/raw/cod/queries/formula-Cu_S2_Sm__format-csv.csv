@@ -1,0 +1,13 @@
+# Search results of SQL query from the Crystallography Open Database
+# Date and time performed: 2026-11-11T19:22:06+02:00
+# Query:
+# SELECT data.*
+# FROM
+#  data 
+# WHERE
+#  (status is null or status != 'retracted') and
+#  (formula LIKE '- Cu S2 Sm -' AND duplicateof IS NULL AND (status is NULL OR status != 'errors') AND (method is NULL OR method != 'theoretical'))
+# ORDER BY file asc
+file,a,siga,b,sigb,c,sigc,alpha,sigalpha,beta,sigbeta,gamma,siggamma,vol,sigvol,celltemp,sigcelltemp,diffrtemp,sigdiffrtemp,cellpressure,sigcellpressure,diffrpressure,sigdiffrpressure,thermalhist,pressurehist,compoundsource,nel,sg,sgHall,sgNumber,commonname,chemname,mineral,formula,calcformula,cellformula,Z,Zprime,acce_code,authors,title,journal,year,volume,issue,firstpage,lastpage,doi,method,radiation,wavelength,radType,radSymbol,Rall,Robs,Rref,wRall,wRobs,wRref,RFsqd,RI,gofall,gofobs,gofgt,gofref,duplicateof,optimal,status,flags,svnrevision,date,time,onhold
+"1534063","6.4715","","7.1082","","6.7796","","90","","98.353","","90","","308.558","","","","","","","","","","","","","3","P 1 21/c 1","-P 2ybc","14","","Sm (Cu S2)","","- Cu S2 Sm -","- Cu S2 Sm -","- Cu4 S8 Sm4 -","4","1","","Llanos, J.; Mujica, C.; Sanchez, V.; Schnelle, W.; Cardoso-Gil, R.","Sm Cu S2: crystal structure refinement, electrical, optical and magnetic properties","Journal of Solid State Chemistry","2004","177","","1388","1392","","","","","","","","","","","","","","","","","","","","","","has coordinates","176429","2020-10-21","18:00:00",""
+"7222566","6.4724","","7.1085","","6.7809","","90","","98.403","","90","","308.634","","","","","","","","","","","","","3","P 1 21/c 1","-P 2ybc","14","","Cu Sm S2","","- Cu S2 Sm -","- Cu S2 Sm -","- Cu4 S8 Sm4 -","4","1","","Strobel, S.; Schleid, T.; Lauxmann, P.","Muenzmetall-Lanthanid-Chalkogenide:I. Kupfer(I)-Lanthanid(III)-Sulfide der Zusammensetzung Cu M S2(M = La - Nd, Sm, Gd, Tb) im monoklinen A-Typ","Zeitschrift fuer Naturforschung, Teil B. Anorganische Chemie, Organische Chemie (42,1987-)","2005","60","","917","923","","","","","","","","","","","","","","","","","","","","","","has coordinates","176429","2020-10-21","18:00:00",""

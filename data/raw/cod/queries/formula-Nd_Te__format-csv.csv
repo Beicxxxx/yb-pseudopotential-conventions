@@ -1,0 +1,15 @@
+# Search results of SQL query from the Crystallography Open Database
+# Date and time performed: 2026-11-11T19:34:44+02:00
+# Query:
+# SELECT data.*
+# FROM
+#  data 
+# WHERE
+#  (status is null or status != 'retracted') and
+#  (formula LIKE '- Nd Te -' AND duplicateof IS NULL AND (status is NULL OR status != 'errors') AND (method is NULL OR method != 'theoretical'))
+# ORDER BY file asc
+file,a,siga,b,sigb,c,sigc,alpha,sigalpha,beta,sigbeta,gamma,siggamma,vol,sigvol,celltemp,sigcelltemp,diffrtemp,sigdiffrtemp,cellpressure,sigcellpressure,diffrpressure,sigdiffrpressure,thermalhist,pressurehist,compoundsource,nel,sg,sgHall,sgNumber,commonname,chemname,mineral,formula,calcformula,cellformula,Z,Zprime,acce_code,authors,title,journal,year,volume,issue,firstpage,lastpage,doi,method,radiation,wavelength,radType,radSymbol,Rall,Robs,Rref,wRall,wRobs,wRref,RFsqd,RI,gofall,gofobs,gofgt,gofref,duplicateof,optimal,status,flags,svnrevision,date,time,onhold
+"1538164","6.282","","6.282","","6.282","","90","","90","","90","","247.91","","","","","","","","","","","","","2","F m -3 m","-F 4 2 3","225","","","","- Nd Te -","- Nd Te -","- Nd4 Te4 -","4","0.0208333","","Golubkov, A.V.; Zhukova, T.B.; Sergeeva, V.M.","Synthesis of chalcogenides of rare-earth elements","Inorganic Materials (USSR) (see: Izv.Akad.Nauk, Neorg.Mater.)","1966","2","","66","69","","","","","","","","","","","","","","","","","","","","","","has coordinates","211196","2020-10-21","18:00:00",""
+"1538862","6.3","","6.3","","6.3","","90","","90","","90","","250.047","","","","","","","","","","","","","2","F m -3 m","-F 4 2 3","225","","","","- Nd Te -","- Nd Te -","- Nd4 Te4 -","4","0.0208333","","Miller, J.F.; Himes, R.C.; Matson, L.K.","Studies on the selenides and tellurides of selected rare-earth metals","Proceedings of the Conference of Rare Earth Research, 2nd, Colorado","1962","1962","","233","248","","","","","","","","","","","","","","","","","","","","","","has coordinates","211196","2020-10-21","18:00:00",""
+"1539503","6.262","","6.262","","6.262","","90","","90","","90","","245.55","","","","","","","","","","","","","2","F m -3 m","-F 4 2 3","225","","","","- Nd Te -","- Nd Te -","- Nd4 Te4 -","4","0.0208333","","Zinchenko, K.A.; Eliseev, A.A.; Yarembash, E.I.; Luzhnaya, N.P.","Phase diagram of the Nd-Te system and the properties of the phases","Inorganic Materials (USSR) (see: Izv.Akad.Nauk, Neorg.Mater.)","1966","2","","1506","1514","","","","","","","","","","","","","","","","","","","","","","has coordinates","211196","2020-10-21","18:00:00",""
+"9008692","6.249","","6.249","","6.249","","90","","90","","90","","244.023","","","","","","","","","","","","","2","F m -3 m","-F 4 2 3","225","","","","- Nd Te -","- Nd Te -","- Nd4 Te4 -","4","0.0208333","","Wyckoff, R. W. G.","Second edition. Interscience Publishers, New York, New York rocksalt structure","Crystal Structures","1963","1","","85","237","","","","","","","","","","","","","","","","","","","","","","has coordinates","291735","2024-05-06","07:56:00",""

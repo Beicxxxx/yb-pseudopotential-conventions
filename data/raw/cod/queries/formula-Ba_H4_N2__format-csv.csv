@@ -1,0 +1,12 @@
+# Search results of SQL query from the Crystallography Open Database
+# Date and time performed: 2026-11-11T19:35:55+02:00
+# Query:
+# SELECT data.*
+# FROM
+#  data 
+# WHERE
+#  (status is null or status != 'retracted') and
+#  (formula LIKE '- Ba H4 N2 -' AND duplicateof IS NULL AND (status is NULL OR status != 'errors') AND (method is NULL OR method != 'theoretical'))
+# ORDER BY file asc
+file,a,siga,b,sigb,c,sigc,alpha,sigalpha,beta,sigbeta,gamma,siggamma,vol,sigvol,celltemp,sigcelltemp,diffrtemp,sigdiffrtemp,cellpressure,sigcellpressure,diffrpressure,sigdiffrpressure,thermalhist,pressurehist,compoundsource,nel,sg,sgHall,sgNumber,commonname,chemname,mineral,formula,calcformula,cellformula,Z,Zprime,acce_code,authors,title,journal,year,volume,issue,firstpage,lastpage,doi,method,radiation,wavelength,radType,radSymbol,Rall,Robs,Rref,wRall,wRobs,wRref,RFsqd,RI,gofall,gofobs,gofgt,gofref,duplicateof,optimal,status,flags,svnrevision,date,time,onhold
+"1535959","8.951","","12.67","","7.037","","90","","123.5","","90","","665.491","","","","","","","","","","","","","3","C 1 c 1","C -2yc","9","","Ba (N H2)2","","- Ba H4 N2 -","- Ba H4 N2 -","- Ba8 H32 N16 -","8","2","","Jacobs, H.; Hadenfeldt, C.","Die Kristallstruktur von Bariumamid, Ba (N H2)2","Zeitschrift fuer Anorganische und Allgemeine Chemie","1975","418","","132","140","","","","","","","","","","","","","","","","","","","","","","has coordinates","301778","2025-08-18","15:17:10",""

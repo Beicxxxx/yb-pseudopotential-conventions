@@ -1,0 +1,12 @@
+cuequivariance or cuequivariance_torch is not available. Cuequivariance acceleration will be disabled.
+mace_omat 2300536    Eu2O3                  n=  80 conv=True steps=47 fmax=0.0099 t=56.0s
+mace_omat 4004084    Gd2O3                  n=  80 conv=True steps=42 fmax=0.0093 t=50.4s
+mace_omat 1537837    Tb2O3                  n=  80 conv=True steps=31 fmax=0.0063 t=37.3s
+mace_omat 1539592    Dy2O3                  n=  80 conv=True steps=42 fmax=0.0081 t=50.6s
+mace_omat 2101512    Ho2O3                  n=  80 conv=True steps=24 fmax=0.0098 t=29.7s
+mace_omat 2300531    Er2O3                  n=  80 conv=True steps=40 fmax=0.0099 t=73.0s
+mace_omat 1520870    Tm2O3                  n=  80 conv=True steps=48 fmax=0.0099 t=130.5s
+mace_omat 2300542    Yb2O3                  n=  80 conv=True steps=38 fmax=0.0086 t=84.3s
+mace_omat 1537844    Lu2O3                  n=  80 conv=True steps=50 fmax=0.0090 t=125.8s
+mace_omat 9007953    Yb2Se3                 n=  80 conv=True steps=43 fmax=0.0087 t=133.5s
+mace_omat 1549366    Yb2Ti2O7               n=  88 conv=True steps=37 fmax=0.0091 t=626.5s

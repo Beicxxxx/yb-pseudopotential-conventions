@@ -1,0 +1,30 @@
+{
+ "task_counts_by_potcar_and_calc_type": {
+  "Yb_2 | GGA DFPT Dielectric": 45,
+  "Yb_2 | GGA Deformation": 2900,
+  "Yb_2 | GGA NMR Electric Field Gradient": 56,
+  "Yb_2 | GGA NMR Nuclear Shielding": 53,
+  "Yb_2 | GGA NSCF Line": 4991,
+  "Yb_2 | GGA NSCF Uniform": 1626,
+  "Yb_2 | GGA Static": 5848,
+  "Yb_2 | GGA Structure Optimization": 5855,
+  "Yb_2 | GGA+U Deformation": 96,
+  "Yb_2 | GGA+U NMR Electric Field Gradient": 1,
+  "Yb_2 | GGA+U NMR Nuclear Shielding": 1,
+  "Yb_2 | GGA+U NSCF Line": 162,
+  "Yb_2 | GGA+U NSCF Uniform": 64,
+  "Yb_2 | GGA+U Static": 285,
+  "Yb_2 | GGA+U Structure Optimization": 390,
+  "Yb_2 | HSE06 Static": 316,
+  "Yb_2 | PBE Optic": 15,
+  "Yb_2 | PBEsol Static": 26,
+  "Yb_2 | PBEsol Structure Optimization": 1082,
+  "Yb_2 | SCAN Structure Optimization": 1909,
+  "Yb_2 | r2SCAN Structure Optimization": 962,
+  "Yb_3 | r2SCAN Static": 6730,
+  "Yb_h | r2SCAN Static": 134,
+  "Yb_h | r2SCAN Structure Optimization": 143
+ },
+ "n_pairs": 0,
+ "pairs": []
+}

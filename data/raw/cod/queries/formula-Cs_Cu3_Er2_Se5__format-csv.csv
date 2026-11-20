@@ -1,0 +1,12 @@
+# Search results of SQL query from the Crystallography Open Database
+# Date and time performed: 2026-11-11T19:23:47+02:00
+# Query:
+# SELECT data.*
+# FROM
+#  data 
+# WHERE
+#  (status is null or status != 'retracted') and
+#  (formula LIKE '- Cs Cu3 Er2 Se5 -' AND duplicateof IS NULL AND (status is NULL OR status != 'errors') AND (method is NULL OR method != 'theoretical'))
+# ORDER BY file asc
+file,a,siga,b,sigb,c,sigc,alpha,sigalpha,beta,sigbeta,gamma,siggamma,vol,sigvol,celltemp,sigcelltemp,diffrtemp,sigdiffrtemp,cellpressure,sigcellpressure,diffrpressure,sigdiffrpressure,thermalhist,pressurehist,compoundsource,nel,sg,sgHall,sgNumber,commonname,chemname,mineral,formula,calcformula,cellformula,Z,Zprime,acce_code,authors,title,journal,year,volume,issue,firstpage,lastpage,doi,method,radiation,wavelength,radType,radSymbol,Rall,Robs,Rref,wRall,wRobs,wRref,RFsqd,RI,gofall,gofobs,gofgt,gofref,duplicateof,optimal,status,flags,svnrevision,date,time,onhold
+"1535223","4.1031","","14.6678","","17.2317","","90","","90","","90","","1037.06","","","","","","","","","","","","","4","C m c m","-C 2c 2","63","","","","- Cs Cu3 Er2 Se5 -","- Cs Cu3 Er2 Se5 -","- Cs4 Cu12 Er8 Se20 -","4","0.25","","Strobel, S.; Schleid, T.","Quaternaere Caesium - Kupfer(I) - Lanthanoid(III) - Selenide vom Typ Cs Cu3 M2 Se5 (M = Sm, Gd - Lu)","Zeitschrift fuer Anorganische und Allgemeine Chemie","2004","630","","706","711","","","","","","","","","","","","","","","","","","","","","","has coordinates","211196","2020-10-21","18:00:00",""

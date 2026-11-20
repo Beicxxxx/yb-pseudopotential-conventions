@@ -1,0 +1,72 @@
+{
+ "YbN": {
+  "key": "9008771",
+  "n_atoms": 2,
+  "spacegroup": "Fm-3m",
+  "kpts": [
+   16,
+   16,
+   16
+  ]
+ },
+ "NaYbS2": {
+  "key": "4030532",
+  "n_atoms": 4,
+  "spacegroup": "R-3m",
+  "kpts": [
+   13,
+   13,
+   13
+  ]
+ },
+ "YbS": {
+  "key": "1538573",
+  "n_atoms": 2,
+  "spacegroup": "Fm-3m",
+  "kpts": [
+   13,
+   13,
+   13
+  ]
+ },
+ "YbSe": {
+  "key": "1539487",
+  "n_atoms": 2,
+  "spacegroup": "Fm-3m",
+  "kpts": [
+   13,
+   13,
+   13
+  ]
+ },
+ "YbTe": {
+  "key": "1539725",
+  "n_atoms": 2,
+  "spacegroup": "Fm-3m",
+  "kpts": [
+   12,
+   12,
+   12
+  ]
+ },
+ "YbO": {
+  "key": "9008772",
+  "n_atoms": 2,
+  "spacegroup": "Fm-3m",
+  "kpts": [
+   15,
+   15,
+   15
+  ]
+ },
+ "YbPO4": {
+  "key": "1529049",
+  "n_atoms": 12,
+  "spacegroup": "I4_1/amd",
+  "kpts": [
+   10,
+   10,
+   9
+  ]
+ }
+}

@@ -1,0 +1,12 @@
+# Search results of SQL query from the Crystallography Open Database
+# Date and time performed: 2026-11-11T22:44:48+02:00
+# Query:
+# SELECT data.*
+# FROM
+#  data 
+# WHERE
+#  (status is null or status != 'retracted') and
+#  (formula LIKE '- Au2 F9 Tm -' AND duplicateof IS NULL AND (status is NULL OR status != 'errors') AND (method is NULL OR method != 'theoretical'))
+# ORDER BY file asc
+file,a,siga,b,sigb,c,sigc,alpha,sigalpha,beta,sigbeta,gamma,siggamma,vol,sigvol,celltemp,sigcelltemp,diffrtemp,sigdiffrtemp,cellpressure,sigcellpressure,diffrpressure,sigdiffrpressure,thermalhist,pressurehist,compoundsource,nel,sg,sgHall,sgNumber,commonname,chemname,mineral,formula,calcformula,cellformula,Z,Zprime,acce_code,authors,title,journal,year,volume,issue,firstpage,lastpage,doi,method,radiation,wavelength,radType,radSymbol,Rall,Robs,Rref,wRall,wRobs,wRref,RFsqd,RI,gofall,gofobs,gofgt,gofref,duplicateof,optimal,status,flags,svnrevision,date,time,onhold
+"1510408","11.0292","","9.0438","","21.6446","","90","","90","","90","","2158.96","","","","","","","","","","","","","3","P b c n","-P 2n 2ab","60","","Tm F (Au F4)2","","- Au2 F9 Tm -","- Au2 F9 Tm -","- Au24 F108 Tm12 -","12","1.5","","Mueller, B.G.; Engelmann, U.","Tetrafluoroaurate(III) der Lanthaniden M F (Au F4)2 (M= Tm, Yb, Lu)","Zeitschrift fuer Anorganische und Allgemeine Chemie","1993","619","","1661","1668","10.1002/zaac.19936191004","","","","","","","","","","","","","","","","","","","","","has coordinates","176435","2020-10-21","18:00:00",""

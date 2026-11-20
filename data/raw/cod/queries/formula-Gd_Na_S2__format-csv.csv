@@ -1,0 +1,14 @@
+# Search results of SQL query from the Crystallography Open Database
+# Date and time performed: 2026-11-11T19:05:32+02:00
+# Query:
+# SELECT data.*
+# FROM
+#  data 
+# WHERE
+#  (status is null or status != 'retracted') and
+#  (formula LIKE '- Gd Na S2 -' AND duplicateof IS NULL AND (status is NULL OR status != 'errors') AND (method is NULL OR method != 'theoretical'))
+# ORDER BY file asc
+file,a,siga,b,sigb,c,sigc,alpha,sigalpha,beta,sigbeta,gamma,siggamma,vol,sigvol,celltemp,sigcelltemp,diffrtemp,sigdiffrtemp,cellpressure,sigcellpressure,diffrpressure,sigdiffrpressure,thermalhist,pressurehist,compoundsource,nel,sg,sgHall,sgNumber,commonname,chemname,mineral,formula,calcformula,cellformula,Z,Zprime,acce_code,authors,title,journal,year,volume,issue,firstpage,lastpage,doi,method,radiation,wavelength,radType,radSymbol,Rall,Robs,Rref,wRall,wRobs,wRref,RFsqd,RI,gofall,gofobs,gofgt,gofref,duplicateof,optimal,status,flags,svnrevision,date,time,onhold
+"1534534","4.019","","4.019","","19.958","","90","","90","","120","","279.18","","","","","","","","","","","","","3","R -3 m :H","-R 3 2""","166","","Na Gd S2","","- Gd Na S2 -","- Gd Na S2 -","- Gd3 Na3 S6 -","3","0.0833333","","Sato, M.; Adachi, G.Y.; Shiokawa, J.","Preparation and Structure of sodium Rare-earth sulfides, Na Ln S2 (Ln; Rare Earth elements)","Materials Research Bulletin","1984","19","","1215","1220","","","","","","","","","","","","","","","","","","","","","","has coordinates","176429","2020-10-21","18:00:00",""
+"2019540","4.0138","0.0004","4.0138","0.0004","19.878","0.002","90","","90","","120","","277.34","0.05","304","","304","","","","","","","","","3","R -3 m :H","-R 3 2""","166","Na Gd S2","Sodium gadolinium sulfide","","- Gd Na S2 -","- Gd Na S2 -","- Gd3 Na3 S6 -","3","0.0833333","FA3334","Fábry, Jan; Havlák, Lubomír; Kučeráková, Monika; Dušek, Michal","Redetermination of NaGdS~2~, NaLuS~2~ and NaYS~2~","Acta Crystallographica Section C","2014","70","6","533","535","10.1107/S2053229614009607","","","0.7107","MoKα","","0.0208","0.0201","","","0.0472","0.048","","","","","","1.35","","","","has coordinates,has Fobs","176760","2020-10-21","18:00:00",""
+"4004089","4.01349","0.00005","4.01349","0.00005","19.9189","0.0004","90","","90","","120","","277.869","0.007","293","2","293","3","","","","","","","","3","R -3 m :H","-R 3 2""","166","","","","- Gd Na S2 -","- Gd Na S2.00012 -","- Gd3 Na3 S6.00036 -","3","0.0833333","","Delacotte, C.; Pomelova, T.A.; Stephant, T.; Guizouarn, T.; Cordier, S.; Naumov, N.G.; Lemoine, P.","'NaGdS2: a promising sulfide for cryogenic magnetic cooling'","Chemistry of Materials","2022","34","4","1829","1837","10.1021/acs.chemmater.1c04105","powder diffraction","","","X-ray","","","","","","","","","7.2699","","","","","","","","has coordinates","281159","2023-02-27","11:03:32",""

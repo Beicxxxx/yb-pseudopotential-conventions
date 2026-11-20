@@ -1,0 +1,14 @@
+# Search results of SQL query from the Crystallography Open Database
+# Date and time performed: 2026-11-11T19:34:40+02:00
+# Query:
+# SELECT data.*
+# FROM
+#  data 
+# WHERE
+#  (status is null or status != 'retracted') and
+#  (formula LIKE '- Pr Te -' AND duplicateof IS NULL AND (status is NULL OR status != 'errors') AND (method is NULL OR method != 'theoretical'))
+# ORDER BY file asc
+file,a,siga,b,sigb,c,sigc,alpha,sigalpha,beta,sigbeta,gamma,siggamma,vol,sigvol,celltemp,sigcelltemp,diffrtemp,sigdiffrtemp,cellpressure,sigcellpressure,diffrpressure,sigdiffrpressure,thermalhist,pressurehist,compoundsource,nel,sg,sgHall,sgNumber,commonname,chemname,mineral,formula,calcformula,cellformula,Z,Zprime,acce_code,authors,title,journal,year,volume,issue,firstpage,lastpage,doi,method,radiation,wavelength,radType,radSymbol,Rall,Robs,Rref,wRall,wRobs,wRref,RFsqd,RI,gofall,gofobs,gofgt,gofref,duplicateof,optimal,status,flags,svnrevision,date,time,onhold
+"1538170","6.3172","","6.3172","","6.3172","","90","","90","","90","","252.101","","","","","","","","","","","","","2","F m -3 m","-F 4 2 3","225","","","","- Pr Te -","- Pr Te -","- Pr4 Te4 -","4","0.0208333","","Golubkov, A.V.; Prokof'ev, A.V.; Sergeeva, V.M.","Growth and properties of single crystals of metal-like praseodymium chalcogenides","Inorganic Materials (USSR) (see: Izv.Akad.Nauk, Neorg.Mater.)","1988","24","","1779","1781","","","","","","","","","","","","","","","","","","","","","","has coordinates","211196","2020-10-21","18:00:00",""
+"1541614","6.322","","6.322","","6.322","","90","","90","","90","","252.676","","","","","","","","","","","","","2","F m -3 m","-F 4 2 3","225","","","","- Pr Te -","- Pr Te -","- Pr4 Te4 -","4","0.0208333","","Iandelli, A.","Sui monocalcogenuri del lantanio, cerio, praseodimio e neodimio","Gazzetta Chimica Italiana","1955","85","","881","887","","","","","","","","","","","","","","","","","","","","","","has coordinates","211196","2020-10-21","18:00:00",""
+"9008705","6.309","","6.309","","6.309","","90","","90","","90","","251.12","","","","","","","","","","","","","2","F m -3 m","-F 4 2 3","225","","","","- Pr Te -","- Pr Te -","- Pr4 Te4 -","4","0.0208333","","Wyckoff, R. W. G.","Second edition. Interscience Publishers, New York, New York rocksalt structure","Crystal Structures","1963","1","","85","237","","","","","","","","","","","","","","","","","","","","","","has coordinates","291735","2024-05-06","07:56:00",""

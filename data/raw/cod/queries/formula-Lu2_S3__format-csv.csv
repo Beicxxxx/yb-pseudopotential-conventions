@@ -1,0 +1,13 @@
+# Search results of SQL query from the Crystallography Open Database
+# Date and time performed: 2026-11-11T19:23:55+02:00
+# Query:
+# SELECT data.*
+# FROM
+#  data 
+# WHERE
+#  (status is null or status != 'retracted') and
+#  (formula LIKE '- Lu2 S3 -' AND duplicateof IS NULL AND (status is NULL OR status != 'errors') AND (method is NULL OR method != 'theoretical'))
+# ORDER BY file asc
+file,a,siga,b,sigb,c,sigc,alpha,sigalpha,beta,sigbeta,gamma,siggamma,vol,sigvol,celltemp,sigcelltemp,diffrtemp,sigdiffrtemp,cellpressure,sigcellpressure,diffrpressure,sigdiffrpressure,thermalhist,pressurehist,compoundsource,nel,sg,sgHall,sgNumber,commonname,chemname,mineral,formula,calcformula,cellformula,Z,Zprime,acce_code,authors,title,journal,year,volume,issue,firstpage,lastpage,doi,method,radiation,wavelength,radType,radSymbol,Rall,Robs,Rref,wRall,wRobs,wRref,RFsqd,RI,gofall,gofobs,gofgt,gofref,duplicateof,optimal,status,flags,svnrevision,date,time,onhold
+"1536626","10.7735","","7.7053","","22.837","","90","","90","","90","","1895.77","","","","","","","","","","","","","2","F d d d :2","-F 2uv 2vw","70","","","","- Lu2 S3 -","- Lu2.007 S3 -","- Lu32.112 S48 -","16","0.5","","Kim, S.-J.; Anderegg, J.W.; Franzen, H.F.","Structure of a new intermediate Lu2-x S3","Journal of the Less-Common Metals","1990","157","","133","138","","","","","","","","","","","","","","","","","","","","","","has coordinates","211196","2020-10-21","18:00:00",""
+"1537314","7.207","","7.207","","7.207","","55.67","","55.67","","55.67","","238.105","","","","","","","","","","","","","2","R -3 c :R","-P 3* 2n","167","","","","- Lu2 S3 -","- Lu2 S3 -","- Lu4 S6 -","2","0.166667","","Flahaut, J.; Domange, L.; Pardo, M.P.","Structure cristalline des sulfures de lutetium et d'ytterbium Lu2 S3 et Yb2 S3","Comptes Rendus Hebdomadaires des Seances de l'Academie des Sciences (1884 - 1965)","1964","258","","594","596","","","","","","","","","","","","","","","","","","","","","","has coordinates","211196","2020-10-21","18:00:00",""

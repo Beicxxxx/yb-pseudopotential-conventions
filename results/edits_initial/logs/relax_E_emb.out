@@ -1,0 +1,56 @@
+cuequivariance or cuequivariance_torch is not available. Cuequivariance acceleration will be disabled.
+mace_E_emb: 52 structures, 0 already done
+mace_E_emb 1534245    YbBr2                  n=   6 conv=True steps=15 fmax=0.0094 t=2.2s
+mace_E_emb 1539487    YbSe                   n=   8 conv=True steps=8 fmax=0.0062 t=1.0s
+mace_E_emb 1539725    YbTe                   n=   8 conv=True steps=8 fmax=0.0013 t=0.4s
+mace_E_emb 1538573    YbS                    n=   8 conv=True steps=8 fmax=0.0048 t=0.4s
+mace_E_emb 9008772    YbO                    n=   8 conv=True steps=26 fmax=0.0051 t=1.5s
+mace_E_emb 2009444    Yb2S3                  n=  10 conv=True steps=8 fmax=0.0094 t=0.4s
+mace_E_emb 1538847    YbH2                   n=  12 conv=True steps=23 fmax=0.0082 t=1.7s
+mace_E_emb 4331326    K3YbV2O8               n=  14 conv=True steps=64 fmax=0.0095 t=4.3s
+mace_E_emb 2012800    CsK2Yb(PO4)2           n=  14 conv=True steps=40 fmax=0.0063 t=2.7s
+mace_E_emb 1532778    YbF3                   n=  16 conv=True steps=39 fmax=0.0094 t=3.1s
+mace_E_emb 2002289    LaYbO3                 n=  20 conv=True steps=59 fmax=0.0068 t=5.2s
+mace_E_emb 2107089    YbFeO3                 n=  20 conv=True steps=51 fmax=0.0085 t=5.0s
+mace_E_emb 7222342    YbVO3                  n=  20 conv=True steps=46 fmax=0.0073 t=4.5s
+mace_E_emb 4003583    NaYbNiWO6              n=  20 conv=True steps=60 fmax=0.0095 t=6.1s
+mace_E_emb 7221405    YbCoO3                 n=  20 conv=True steps=58 fmax=0.0085 t=6.4s
+mace_E_emb 1529049    YbPO4                  n=  24 conv=True steps=71 fmax=0.0086 t=8.0s
+mace_E_emb 1527650    LiYb(WO4)2             n=  24 conv=True steps=150 fmax=0.0096 t=16.2s
+mace_E_emb 4344179    LiYbF4                 n=  24 conv=True steps=40 fmax=0.0098 t=4.4s
+mace_E_emb 1534244    YbCl2                  n=  24 conv=True steps=42 fmax=0.0086 t=3.8s
+mace_E_emb 1527818    YbVO4                  n=  24 conv=True steps=69 fmax=0.0085 t=7.4s
+mace_E_emb 2002528    YbCu(WO4)2             n=  24 conv=True steps=148 fmax=0.0094 t=15.8s
+mace_E_emb 2002245    CaYb2O4                n=  28 conv=True steps=76 fmax=0.0040 t=9.2s
+mace_E_emb 2002244    SrYb2O4                n=  28 conv=True steps=55 fmax=0.0092 t=6.5s
+mace_E_emb 2300163    YbMnO3                 n=  30 conv=True steps=58 fmax=0.0098 t=7.4s
+mace_E_emb 1531549    YbMn2O5                n=  32 conv=True steps=83 fmax=0.0090 t=11.8s
+mace_E_emb 1536578    Yb(ReO4)3              n=  32 conv=True steps=614 fmax=0.0100 t=75.5s
+mace_E_emb 1006087    Yb2Cu2O5               n=  36 conv=True steps=59 fmax=0.0092 t=8.8s
+mace_E_emb 1006056    BaYb2CuO5              n=  36 conv=True steps=60 fmax=0.0076 t=8.7s
+mace_E_emb 1006163    BaYb2CoO5              n=  36 conv=True steps=51 fmax=0.0084 t=7.4s
+mace_E_emb 2002671    YbCu2(MoO4)3           n=  36 conv=True steps=317 fmax=0.0097 t=45.4s
+mace_E_emb 4336933    YbFe4(CuO4)3           n=  40 conv=True steps=42 fmax=0.0088 t=7.5s
+mace_E_emb 8100233    NaYbP2O7               n=  44 conv=True steps=167 fmax=0.0091 t=28.8s
+mace_E_emb 8104441    CsYbP2O7               n=  44 conv=True steps=245 fmax=0.0099 t=39.2s
+mace_E_emb 2212297    KYbP2O7                n=  44 conv=True steps=300 fmax=0.0092 t=49.3s
+mace_E_emb 2300099    KYb(WO4)2              n=  48 conv=True steps=335 fmax=0.0099 t=62.4s
+mace_E_emb 1008701    NaLiYb2F8              n=  48 conv=True steps=62 fmax=0.0097 t=12.0s
+mace_E_emb 1008349    CsYb3F10               n=  56 conv=True steps=61 fmax=0.0097 t=12.2s
+mace_E_emb 1541077    KYb(PO3)4              n=  72 conv=True steps=706 fmax=0.0098 t=246.0s
+mace_E_emb 1533440    Yb2MoO6                n=  72 conv=True steps=121 fmax=0.0097 t=63.9s
+mace_E_emb 2237250    RbYb(PO3)4             n=  72 conv=True steps=382 fmax=0.0100 t=165.7s
+mace_E_emb 9007953    Yb2Se3                 n=  80 conv=True steps=56 fmax=0.0085 t=13.9s
+mace_E_emb 2300542    Yb2O3                  n=  80 conv=True steps=33 fmax=0.0066 t=10.4s
+mace_E_emb 1549366    Yb2Ti2O7               n=  88 conv=True steps=26 fmax=0.0041 t=9.8s
+mace_E_emb 2002883    BaYb2(MoO4)4           n=  92 conv=False steps=2000 fmax=0.0145 t=636.9s
+mace_E_emb 2002747    YbCu(MoO4)2            n=  96 conv=True steps=390 fmax=0.0099 t=131.9s
+mace_E_emb 1532946    K5Yb(MoO4)4            n= 104 conv=True steps=1013 fmax=0.0100 t=353.1s
+mace_E_emb 7704458    Na5Yb(WO4)4            n= 104 conv=True steps=862 fmax=0.0097 t=321.3s
+mace_E_emb 7020658    KYbF4                  n= 108 conv=True steps=64 fmax=0.0100 t=23.8s
+mace_E_emb 1510409    YbAu2F9                n= 144 conv=True steps=328 fmax=0.0099 t=164.1s
+mace_E_emb 4312145    Yb3Al5O12              n= 160 conv=True steps=40 fmax=0.0085 t=26.6s
+mace_E_emb 2002745    Ba17Yb16Zn8Pt4O57      n= 204 conv=True steps=169 fmax=0.0092 t=119.6s
+cuequivariance or cuequivariance_torch is not available. Cuequivariance acceleration will be disabled.
+mace_E_emb: 52 structures, 51 already done
+envs/mace/.venv/Scripts/python.exe -I -W ignore scripts/edits_initial_relax.py --edit E_emb --device cuda exit 143

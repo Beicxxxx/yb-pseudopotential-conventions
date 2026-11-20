@@ -1,0 +1,11 @@
+sevennet_l3i5 1538573    YbS                    n=   8 conv=True steps=8 fmax=0.0010 t=3.7s
+sevennet_l3i5 1539487    YbSe                   n=   8 conv=True steps=8 fmax=0.0019 t=3.3s
+sevennet_l3i5 2009444    Yb2S3                  n=  10 conv=True steps=95 fmax=0.0089 t=58.4s
+sevennet_l3i5 1008933    TbPO4                  n=  24 conv=True steps=54 fmax=0.0093 t=21.3s
+sevennet_l3i5 9001656    DyPO4                  n=  24 conv=True steps=66 fmax=0.0096 t=58.3s
+sevennet_l3i5 9001657    HoPO4                  n=  24 conv=True steps=46 fmax=0.0096 t=38.2s
+sevennet_l3i5 9001658    ErPO4                  n=  24 conv=True steps=57 fmax=0.0099 t=45.3s
+sevennet_l3i5 9001659    TmPO4                  n=  24 conv=True steps=37 fmax=0.0081 t=23.6s
+sevennet_l3i5 1529049    YbPO4                  n=  24 conv=True steps=49 fmax=0.0093 t=37.7s
+sevennet_l3i5 9013507    LuPO4                  n=  24 conv=True steps=49 fmax=0.0085 t=34.8s
+sevennet_l3i5 9016426    CeVO4                  n=  24 conv=True steps=74 fmax=0.0098 t=53.8s

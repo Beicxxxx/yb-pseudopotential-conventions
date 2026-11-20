@@ -1,0 +1,5 @@
+cuequivariance or cuequivariance_torch is not available. Cuequivariance acceleration will be disabled.
+E_emb S_edit_test: 649 frames, 87 s
+E_emb S_val: 246 frames, 41 s
+E_emb S_probe: 2623 frames, 540 s
+E_emb S_MOF: 8 frames, 6 s

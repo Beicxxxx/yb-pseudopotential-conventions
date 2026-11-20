@@ -1,0 +1,13 @@
+# Search results of SQL query from the Crystallography Open Database
+# Date and time performed: 2026-11-06T18:32:12+02:00
+# Query:
+# SELECT data.*
+# FROM
+#  data 
+# WHERE
+#  (status is null or status != 'retracted') and
+#  (formula LIKE '- Se3 Yb2 -' AND duplicateof IS NULL AND (status is NULL OR status != 'errors') AND (method is NULL OR method != 'theoretical'))
+# ORDER BY file asc
+file,a,siga,b,sigb,c,sigc,alpha,sigalpha,beta,sigbeta,gamma,siggamma,vol,sigvol,celltemp,sigcelltemp,diffrtemp,sigdiffrtemp,cellpressure,sigcellpressure,diffrpressure,sigdiffrpressure,thermalhist,pressurehist,compoundsource,nel,sg,sgHall,sgNumber,commonname,chemname,mineral,formula,calcformula,cellformula,Z,Zprime,acce_code,authors,title,journal,year,volume,issue,firstpage,lastpage,doi,method,radiation,wavelength,radType,radSymbol,Rall,Robs,Rref,wRall,wRobs,wRref,RFsqd,RI,gofall,gofobs,gofgt,gofref,duplicateof,optimal,status,flags,svnrevision,date,time,onhold
+"2202290","8.0183","0.0007","11.272","0.001","23.961","0.002","90","","90","","90","","2165.7","0.3","298","2","298","2","","","","","","","","2","F d d d :2","-F 2uv 2vw","70","","","","- Se3 Yb2 -","- Se3 Yb2 -","- Se48 Yb32 -","16","0.5","","Assoud, Abdeljalil; Kleinke, Holger","The sesquiselenide Yb~2~Se~3~","Acta Crystallographica, Section E","2003","59","","i103","i104","10.1107/S1600536803013242","","","","","","","","","","","","","","","","","","","","","has coordinates","176774","2020-10-21","18:00:00",""
+"9007953","8.0183","","11.272","","23.961","","90","","90","","90","","2165.65","","","","","","","","","","","","","2","F d d d :2","-F 2uv 2vw","70","","","","- Se3 Yb2 -","- Se3 Yb2 -","- Se48 Yb32 -","16","0.5","","Assoud, A.; Kleinke, H.","Ytterbium sesquiselenide Yb2Se3","Acta Crystallographica, Section E","2003","59","","i103","i104","10.1107/S1600536803013242","","","","","","","","","","","","","","","","","","","","","has coordinates","291455","2024-05-02","11:21:05",""

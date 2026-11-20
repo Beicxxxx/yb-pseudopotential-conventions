@@ -1,0 +1,9 @@
+{
+ "what": "SevenNet-MF-ompa checkpoint: sevenn 0.13.0 on the Vultr instance downloaded it from the release address instead of using the bundled copy (logs/explore_chain.out lines 5-7). The instance was deleted (2026-11-10T14:26:36Z) before its file could be hashed. The release file was downloaded again and hashed.",
+ "url": "https://github.com/MDIL-SNU/SevenNet/releases/download/v0.11.0.cp/checkpoint_sevennet_mf_ompa.pth",
+ "rechecked_at": "2026-11-11T01:27+11:00",
+ "bytes": 103285162,
+ "sha256": "7b7c97509f063cc49bcd4ce9205524a8ac937cbbbc453026eac14b8f4f1f91c8",
+ "recorded_sha256": "7b7c97509f063cc49bcd4ce9205524a8ac937cbbbc453026eac14b8f4f1f91c8 (envs/sevennet/WEIGHTS.sha256 line 4)",
+ "match": true
+}

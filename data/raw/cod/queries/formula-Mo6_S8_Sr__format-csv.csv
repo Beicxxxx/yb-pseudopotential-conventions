@@ -1,0 +1,13 @@
+# Search results of SQL query from the Crystallography Open Database
+# Date and time performed: 2026-11-11T19:40:56+02:00
+# Query:
+# SELECT data.*
+# FROM
+#  data 
+# WHERE
+#  (status is null or status != 'retracted') and
+#  (formula LIKE '- Mo6 S8 Sr -' AND duplicateof IS NULL AND (status is NULL OR status != 'errors') AND (method is NULL OR method != 'theoretical'))
+# ORDER BY file asc
+file,a,siga,b,sigb,c,sigc,alpha,sigalpha,beta,sigbeta,gamma,siggamma,vol,sigvol,celltemp,sigcelltemp,diffrtemp,sigdiffrtemp,cellpressure,sigcellpressure,diffrpressure,sigdiffrpressure,thermalhist,pressurehist,compoundsource,nel,sg,sgHall,sgNumber,commonname,chemname,mineral,formula,calcformula,cellformula,Z,Zprime,acce_code,authors,title,journal,year,volume,issue,firstpage,lastpage,doi,method,radiation,wavelength,radType,radSymbol,Rall,Robs,Rref,wRall,wRobs,wRref,RFsqd,RI,gofall,gofobs,gofgt,gofref,duplicateof,optimal,status,flags,svnrevision,date,time,onhold
+"1540303","6.563","","6.563","","6.563","","88.998","","88.998","","88.998","","282.56","","","","","","","","","","","","","3","R -3 :R","-P 3*","148","","Sr (Mo6 S8)","","- Mo6 S8 Sr -","- Mo6 S8 Sr -","- Mo6 S8 Sr -","1","0.166667","","Koppelhuber-Bitschnau, B.; Mautner, F.A.; Yvon, K.","Low-temperature structural phase transition in Sr Mo6 S8 studied by x-tay powder diffraction","Monatshefte fuer Chemie und verwandte Teile anderer Wissenschaften (109,1978-)","1990","121","","505","509","","","","","","","","","","","","","","","","","","","","","","has coordinates","176429","2020-10-21","18:00:00",""
+"7222908","9.204","","9.204","","11.539","","90","","90","","120","","846.549","","","","","","","","","","","","","3","R -3 :H","-R 3","148","","Mo6 Sr S8","","- Mo6 S8 Sr -","- Mo6 S8 Sr -","- Mo18 S24 Sr3 -","3","0.166667","","Kalsbach, W.","Strukturelle Phasenuebergaenge und druckinduzierte Supraleitung von Molybdaen-Clusterverbindungen (Chevrel-Phasen)","Berichte der Kernforschungsanlage Juelich","1984","1984","","1","80","","","","","","","","","","","","","","","","","","","","","","has coordinates","176429","2020-10-21","18:00:00",""

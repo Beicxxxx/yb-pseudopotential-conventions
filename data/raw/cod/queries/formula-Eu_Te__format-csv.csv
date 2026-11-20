@@ -1,0 +1,13 @@
+# Search results of SQL query from the Crystallography Open Database
+# Date and time performed: 2026-11-11T19:34:51+02:00
+# Query:
+# SELECT data.*
+# FROM
+#  data 
+# WHERE
+#  (status is null or status != 'retracted') and
+#  (formula LIKE '- Eu Te -' AND duplicateof IS NULL AND (status is NULL OR status != 'errors') AND (method is NULL OR method != 'theoretical'))
+# ORDER BY file asc
+file,a,siga,b,sigb,c,sigc,alpha,sigalpha,beta,sigbeta,gamma,siggamma,vol,sigvol,celltemp,sigcelltemp,diffrtemp,sigdiffrtemp,cellpressure,sigcellpressure,diffrpressure,sigdiffrpressure,thermalhist,pressurehist,compoundsource,nel,sg,sgHall,sgNumber,commonname,chemname,mineral,formula,calcformula,cellformula,Z,Zprime,acce_code,authors,title,journal,year,volume,issue,firstpage,lastpage,doi,method,radiation,wavelength,radType,radSymbol,Rall,Robs,Rref,wRall,wRobs,wRref,RFsqd,RI,gofall,gofobs,gofgt,gofref,duplicateof,optimal,status,flags,svnrevision,date,time,onhold
+"1010578","6.572","0.001","6.572","0.001","6.572","0.001","90","","90","","90","","283.9","","","","","","","","","","","","","2","F m -3 m","-F 4 2 3","225","","Europium(II) telluride","","- Eu Te -","- Eu Te -","- Eu4 Te4 -","4","0.0208333","","Klemm, W; Senff, H","Messungen an zwei- und vierwertigen Verbindungen der Seltenen Erden. VIII. Chalkogenide des zweiwertigen Europiums","Zeitschrift fuer Anorganische und Allgemeine Chemie","1939","241","","259","268","10.1002/zaac.19392410212","","","","","","","","","","","","","","","","","","","","","has coordinates","130149","2020-10-21","18:00:00",""
+"9008635","6.584","","6.584","","6.584","","90","","90","","90","","285.41","","","","","","","","","","","","","2","F m -3 m","-F 4 2 3","225","","","","- Eu Te -","- Eu Te -","- Eu4 Te4 -","4","0.0208333","","Wyckoff, R. W. G.","Second edition. Interscience Publishers, New York, New York rocksalt structure","Crystal Structures","1963","1","","85","237","","","","","","","","","","","","","","","","","","","","","","has coordinates","291735","2024-05-06","07:55:59",""

@@ -1,0 +1,13 @@
+# Search results of SQL query from the Crystallography Open Database
+# Date and time performed: 2026-11-11T19:25:09+02:00
+# Query:
+# SELECT data.*
+# FROM
+#  data 
+# WHERE
+#  (status is null or status != 'retracted') and
+#  (formula LIKE '- Ho N -' AND duplicateof IS NULL AND (status is NULL OR status != 'errors') AND (method is NULL OR method != 'theoretical'))
+# ORDER BY file asc
+file,a,siga,b,sigb,c,sigc,alpha,sigalpha,beta,sigbeta,gamma,siggamma,vol,sigvol,celltemp,sigcelltemp,diffrtemp,sigdiffrtemp,cellpressure,sigcellpressure,diffrpressure,sigdiffrpressure,thermalhist,pressurehist,compoundsource,nel,sg,sgHall,sgNumber,commonname,chemname,mineral,formula,calcformula,cellformula,Z,Zprime,acce_code,authors,title,journal,year,volume,issue,firstpage,lastpage,doi,method,radiation,wavelength,radType,radSymbol,Rall,Robs,Rref,wRall,wRobs,wRref,RFsqd,RI,gofall,gofobs,gofgt,gofref,duplicateof,optimal,status,flags,svnrevision,date,time,onhold
+"1537714","4.87","","4.87","","4.87","","90","","90","","90","","115.501","","","","","","","","","","","","","2","F m -3 m","-F 4 2 3","225","","","","- Ho N -","- Ho N -","- Ho4 N4 -","4","0.0208333","","Child, H.R.; Wilkinson, M.K.; Koehler, W.C.; Cable, J.W.; Wollan, E.O.","Neutron diffraction investigation of the magnetic properties of compounds of rare-earth metals with group V anions","Physical Review (1,1893-132,1963/141,1966-188,1969)","1963","131","","922","931","","","","","","","","","","","","","","","","","","","","","","has coordinates","211196","2020-10-21","18:00:00",""
+"9008644","4.874","","4.874","","4.874","","90","","90","","90","","115.786","","","","","","","","","","","","","2","F m -3 m","-F 4 2 3","225","","","","- Ho N -","- Ho N -","- Ho4 N4 -","4","0.0208333","","Wyckoff, R. W. G.","Second edition. Interscience Publishers, New York, New York rocksalt structure","Crystal Structures","1963","1","","85","237","","","","","","","","","","","","","","","","","","","","","","has coordinates","291735","2024-05-06","07:55:59",""
