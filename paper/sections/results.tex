@@ -47,17 +47,10 @@ shows a mean excess of 8.6~\% (Supplementary Section~\ref{S-si:fingerprint}).
 
 \begin{table}[tbp]
 \centering
-\caption{\textbf{Yb excess in four checkpoint pairs.} $\Delta(\mathrm{Yb})$ is the excess of the model
-difference (MPtrj-trained minus OMat24-trained model) of the mean Yb--O distance over the interpolation
-between clean lanthanide neighbours. Rank: rank of Yb in the ranked set of each family (sizes 8, 5, 8). $p$:
-exact rank test, with the three families taken as independent (Methods), for the primary pair (MACE) only; the
-other pairs are descriptive. The two MACE models differ in parts of the architecture (Methods); the SevenNet models
-differ in size, cutoff and hyperparameters. Gd is the attribution control;
-LnPO$_4$ has no Gd member. Ratio: mean $\Delta(\mathrm{Yb})$ relative to MACE. Margins: mean margin by which
-the model with the closer geometry beats the other on the Yb(III) and on the Yb(II) members of \Spair{}
-(Section~\ref{sec:valence}).}
+\begin{threeparttable}
+\caption{\textbf{Yb excess in four checkpoint pairs.}}
 \label{tab:excess}
-\footnotesize
+\small
 \setlength{\tabcolsep}{3.5pt}
 \begin{tabular}{lccccccc}
 \toprule
@@ -70,6 +63,18 @@ Nequix   & 0.0584 / 0.0944 / 0.0936 & 0.0821 & 1, 1, 1 & --    & $-0.0018$ / $+0
 SevenNet & 0.0535 / 0.0891 / 0.0909 & 0.0778 & 1, 1, 1 & --    & $+0.0003$ / $-0.0010$ & 0.91 & 0.087 / 0.091 \\
 \bottomrule
 \end{tabular}
+\begin{tabnotes}
+$\Delta(\mathrm{Yb})$ is the excess of the model
+difference (MPtrj-trained minus OMat24-trained model) of the mean Yb--O distance over the interpolation
+between clean lanthanide neighbours. Rank: rank of Yb in the ranked set of each family (sizes 8, 5, 8). $p$:
+exact rank test, with the three families taken as independent (Methods), for the primary pair (MACE) only; the
+other pairs are descriptive (--). The two MACE models differ in parts of the architecture (Methods); the SevenNet models
+differ in size, cutoff and hyperparameters. Gd is the attribution control;
+LnPO$_4$ has no Gd member. Ratio: mean $\Delta(\mathrm{Yb})$ relative to MACE. Margins: mean margin by which
+the model with the closer geometry beats the other on the Yb(III) and on the Yb(II) members of \Spair{}
+(Section~\ref{sec:valence}).
+\end{tabnotes}
+\end{threeparttable}
 \end{table}
 
 The excess recurs in every model family tested. Trained on the same two label sources, the eqV2-S, Nequix
@@ -88,16 +93,10 @@ lanthanides (three oxide and six non-oxide series) is 0.078 to 0.087~\AA{} in th
 
 \begin{table}[tbp]
 \centering
-\caption{\textbf{Yb excess in 11 non-oxide lanthanide series (\AA).} $\Delta(\mathrm{Yb})$ is defined as in
-Table~\ref{tab:excess}. Columns: MACE, \MMP{} against \MOMAT; MACE-MPA, \MMPA{} against \MOMAT; the other pairs as
-in Table~\ref{tab:excess}. Yb: valence of the Yb member of the series. Ranked: size of the ranked set including
-Yb; in Ln$_2$S$_3$ and LnF(AuF$_4$)$_2$ Yb is the only ranked lanthanide. The interpolation runs between Tm and
-Lu, except in LnS, where it runs between Er and Lu. The means cover the series with Tm and Lu as neighbours and a
-ranked set of three or more: the six Yb(III) series above together with the three oxide series of
-Table~\ref{tab:excess}, and LnSe and LnTe. YbS, YbSe and YbTe, the Yb members of the three Yb(II) series, are three
-of the seven Yb(II) compounds of Section~\ref{sec:valence}.}
+\begin{threeparttable}
+\caption{\textbf{Yb excess in 11 non-oxide lanthanide series (\AA).}}
 \label{tab:series}
-\footnotesize
+\small
 \setlength{\tabcolsep}{4pt}
 \begin{tabular}{lccccccc}
 \toprule
@@ -120,6 +119,17 @@ Mean, nine Yb(III) series          & III &   & 0.086 & 0.078 & 0.083 & 0.087 & 0
 Mean, LnSe and LnTe                & II  &   & 0.130 & 0.145 & 0.139 & 0.149 & 0.140 \\
 \bottomrule
 \end{tabular}
+\begin{tabnotes}
+$\Delta(\mathrm{Yb})$ is defined as in
+Table~\ref{tab:excess}. Columns: MACE, \MMP{} against \MOMAT; MACE-MPA, \MMPA{} against \MOMAT; the other pairs as
+in Table~\ref{tab:excess}. Yb: valence of the Yb member of the series. Ranked: size of the ranked set including
+Yb; in Ln$_2$S$_3$ and LnF(AuF$_4$)$_2$ Yb is the only ranked lanthanide. The interpolation runs between Tm and
+Lu, except in LnS, where it runs between Er and Lu. The means cover the series with Tm and Lu as neighbours and a
+ranked set of three or more: the six Yb(III) series above together with the three oxide series of
+Table~\ref{tab:excess}, and LnSe and LnTe. YbS, YbSe and YbTe, the Yb members of the three Yb(II) series, are three
+of the seven Yb(II) compounds of Section~\ref{sec:valence}.
+\end{tabnotes}
+\end{threeparttable}
 \end{table}
 
 In the three Yb(II) series the Yb member is Yb(II), and the positive excess arises because the \Ybthree{} model
@@ -164,16 +174,21 @@ cutoff and restarted relaxations change the distances by at most 0.011~\AA{} and
 
 \begin{table}[tbp]
 \centering
+\begin{threeparttable}
 \caption{\textbf{Mean first-shell Yb--anion distance $d$ (\AA) of seven experimental structures relaxed with a
-divalent and a trivalent 4f-in-core Yb potential, and the corresponding model difference.} Quantum ESPRESSO, PBE,
-pslibrary PAW; all settings except the Yb potential are equal. $d_{\mathrm{exp}}$: experiment. Anchor: Materials
-Project \Ybtwo{} relaxation, where one exists in the DFT anchor set (\Sanchor). Difference: $d$ with the divalent minus $d$ with the trivalent core,
-and $d_{\MMP} - d_{\MOMAT}$ of the relaxed models for the same compound. The YbN pair uses Gaussian smearing; all
-other calculations use Marzari--Vanderbilt smearing (Methods).}
+divalent and a trivalent 4f-in-core Yb potential, and the corresponding model difference.}}
 \label{tab:qecore}
 \small
 \setlength{\tabcolsep}{5pt}
 \input{si/tab_qecore_main}
+\begin{tabnotes}
+Quantum ESPRESSO, PBE,
+pslibrary PAW; all settings except the Yb potential are equal. $d_{\mathrm{exp}}$: experiment. Anchor: Materials
+Project \Ybtwo{} relaxation, where one exists in the DFT anchor set (\Sanchor; --: none). Difference: $d$ with the divalent minus $d$ with the trivalent core,
+and $d_{\MMP} - d_{\MOMAT}$ of the relaxed models for the same compound. The YbN pair uses Gaussian smearing; all
+other calculations use Marzari--Vanderbilt smearing (Methods).
+\end{tabnotes}
+\end{threeparttable}
 \end{table}
 
 \subsection{Each convention is closer to experiment for one valence class}\label{sec:valence}
@@ -217,13 +232,9 @@ for Yb$_2$Se$_3$), its errors are consistent with an inherited label convention.
 
 \begin{table}[tbp]
 \centering
+\begin{threeparttable}
 \caption{\textbf{Signed error of the mean Yb--X distance against experiment (\AA, $d - d_{\mathrm{exp}}$) for Yb(II)
-and Yb(III) compounds.} Columns: three MACE models trained on \Ybtwo{} (\MMP), MPtrj and sAlex (\MMPA) and
-\Ybthree{} (\MOMAT) labels; DFT anchors under \Ybtwo{} (Materials Project) and plain \Ybplain{} (Alexandria). Rows: the
-Yb members of the lanthanide series, the six members of \Spair, and the Yb compounds of \SII; the last two rows
-give the mean absolute error of each class over these 13 compounds. A dash indicates that no anchor is
-available. The Materials Project anchor of Yb$_2$S$_3$ could not be mapped onto the experimental structure
-(unmapped CrystalNN distance 2.798~\AA, $+0.108$~\AA{} above experiment).}
+and Yb(III) compounds.}}
 \label{tab:central}
 \small
 \begin{tabular}{llccccc}
@@ -252,6 +263,15 @@ Mean absolute error & II ($n = 7$)  & 0.032 & 0.028 & 0.125 & -- & -- \\
                     & III ($n = 6$) & 0.078 & 0.082 & 0.026 & -- & -- \\
 \bottomrule
 \end{tabular}
+\begin{tabnotes}
+Columns: three MACE models trained on \Ybtwo{} (\MMP), MPtrj and sAlex (\MMPA) and
+\Ybthree{} (\MOMAT) labels; DFT anchors under \Ybtwo{} (Materials Project) and plain \Ybplain{} (Alexandria). Rows: the
+Yb members of the lanthanide series, the six members of \Spair, and the Yb compounds of \SII; the last two rows
+give the mean absolute error of each class over these 13 compounds. A dash indicates that no anchor is
+available; in the last two rows, that no mean is given for the anchors. The Materials Project anchor of Yb$_2$S$_3$ could not be mapped onto the experimental structure
+(unmapped CrystalNN distance 2.798~\AA, $+0.108$~\AA{} above experiment).
+\end{tabnotes}
+\end{threeparttable}
 \end{table}
 
 The larger set \Svalence{} separates in the same way. Of its 52 compounds, 50 have converged relaxations in all
@@ -353,57 +373,108 @@ constant (\EEzero) changes no force, so $\rho[\EEzero] = 0$ by construction.
 
 \begin{table}[tbp]
 \centering
-\caption{\textbf{Removed fraction $\rho$ and force changes of each edit.} Edits train the listed number of entries
-of \MMP{} on \Sedit{}, except the reverse edits (parent \MOMAT{}, trained on MPtrj frames with \Ybtwo{} labels, where
-$\rho$ is the injected fraction of the \MMP{} excess) and the two edits of other parents. The fine-tuning rows state
-their protocol (replay or none, learning rate); the three routes are different experiments, so $\rho$ does not rank
-them. $^\dagger$ Single run: no mean or range. $\rho$: mean over runs
-and range [min, max]; per family: lowest and highest value of the three series over runs. $\Delta F$: change of the
-force RMSE (\mevA, edit minus parent) on the non-Yb atoms of the 649 test frames of \Sedit{} (test) and of the 246
-frames of \Sval{} (val), against OMat24 labels (a negative value is a fall; for the reverse edits a rise is a move
-away from the OMat24 labels), and on the 2,573 Yb-free frames of \Sprobe{} against MPtrj labels (free); masked edits
-leave Yb-free structures unchanged by construction, the Tm frames of \texttt{ctrl\_Tm\_emb} and the other-element
-entries of the random sets do not. Val is given for all 246 frames (246) and for the 124 frames whose parent
-structures are absent from \Sedit{} (124, parent-disjoint; mean over runs; not computed for the reverse edits). In place: number of the 16 Yb(II)
-compounds (seven original, nine further) whose
-mean Yb--X distance moves by less than 0.02~\AA{}; a range is over runs, and the counts of both sets rest on five
-runs of \Eemb{} and \Eelem{} and on three of the others. \Eref{} was not read out per compound.}
+\begin{threeparttable}
+\caption{\textbf{Removed fraction $\rho$ of each edit and Yb(II) compounds kept in place.}}
 \label{tab:rho}
-\scriptsize
-\setlength{\tabcolsep}{3pt}
-\resizebox{\linewidth}{!}{%
-\begin{tabular}{llccccccccc}
+\small
+\setlength{\tabcolsep}{2pt}
+\begin{tabular}{@{}llcccc@{}}
 \toprule
- & Trained entries & Runs & $\rho$ & per family & $\Delta F_{\mathrm{test}}$ & $\Delta F_{\mathrm{val}}^{246}$ & $\Delta F_{\mathrm{val}}^{124}$ & $\Delta F_{\mathrm{free}}$ & In place \\
+Edit & Trained entries & Runs & $\rho$ & Per family & In place \\
 \midrule
-\multicolumn{10}{l}{\textit{Yb-specific weights of \MMP{}}} \\
-\Eemb                        & 128 (Yb embedding row)   & 5 & 0.958 [0.947, 0.966]   & 0.80 to 1.18   & $+9.4$ [$+0.5$, $+13.4$]       & $-180.9$ [$-182.6$, $-179.5$] & $-104.8$ [$-107.3$, $-102.5$] & unchanged & 8 \\
-\Eelem                       & 47,488 (all Yb-indexed)  & 5 & 0.952 [0.934, 0.968]   & 0.74 to 1.52   & $-282.5$ [$-291.5$, $-276.0$]  & $-229.0$ [$-230.6$, $-227.7$] & $-182.7$ [$-185.3$, $-179.9$] & unchanged & 2 \\
-\texttt{site\_int1}          & 16,384                   & 3 & 0.823 [0.787, 0.872]   & 0.43 to 1.60   & $-50.1$                        & $-155.6$                      & $-76.3$                       & unchanged & 1 to 2 \\
-\texttt{site\_int0}          & 16,384                   & 3 & 0.755 [0.752, 0.759]   & 0.59 to 1.20   & $+13.1$ [$+5.0$, $+23.0$]      & $-176.8$                      & $-133.4$                      & unchanged & 1 to 2 \\
-\texttt{site\_prod0}         & 11,008                   & 3 & 0.718 [0.690, 0.747]   & 0.40 to 1.45   & $-223.6$                       & $-219.5$                      & $-192.3$                      & unchanged & 1 \\
-\texttt{site\_prod1}         & 3,584                    & 3 & 0.278 [0.272, 0.287]   & $-0.44$ to 0.71 & $-77.2$ [$-107.9$, $-40.9$]   & $-148.2$                      & $-72.0$                       & unchanged & 0 \\
+\multicolumn{6}{l}{\textit{Yb-specific weights of \MMP{}}} \\
+\Eemb                        & 128 (Yb embedding row)   & 5 & 0.958 [0.947, 0.966]   & 0.80 to 1.18   & 8 \\
+\Eelem                       & 47,488 (all Yb-indexed)  & 5 & 0.952 [0.934, 0.968]   & 0.74 to 1.52   & 2 \\
+\texttt{site\_int1}          & 16,384                   & 3 & 0.823 [0.787, 0.872]   & 0.43 to 1.60   & 1 to 2 \\
+\texttt{site\_int0}          & 16,384                   & 3 & 0.755 [0.752, 0.759]   & 0.59 to 1.20   & 1 to 2 \\
+\texttt{site\_prod0}         & 11,008                   & 3 & 0.718 [0.690, 0.747]   & 0.40 to 1.45   & 1 \\
+\texttt{site\_prod1}         & 3,584                    & 3 & 0.278 [0.272, 0.287]   & $-0.44$ to 0.71 & 0 \\
 \addlinespace
-\multicolumn{10}{l}{\textit{Controls}} \\
-\texttt{ctrl\_Tm\_emb}       & 128 (Tm embedding row)   & 3 & 0.120 [0.108, 0.142]   & $-0.02$ to 0.39 & $+42.9$                       & 0.0                           & 0.0                           & $+3.0$    & 16 \\
-\texttt{ctrl\_rand128}       & 128 (random, not Yb)     & 3 & $-0.001$ [$-0.002$, 0.000] & $-0.01$ to 0.00 & $-1.1$                    & $+0.4$                        & $+0.7$                        & $+0.4$    & 16 \\
-\texttt{ctrl\_rand128\_shared} & 128 (random, shared)   & 3 & $-0.050$ [$-0.135$, $+0.014$] & $-0.38$ to 0.17 & $-91.5$ [$-171.4$, $+1.2$] & $-18.2$                  & $-20.6$                       & $+50.8$   & 14 to 16 \\
+\multicolumn{6}{l}{\textit{Controls}} \\
+\texttt{ctrl\_Tm\_emb}       & 128 (Tm embedding row)   & 3 & 0.120 [0.108, 0.142]   & $-0.02$ to 0.39 & 16 \\
+\texttt{ctrl\_rand128}       & 128 (random, not Yb)     & 3 & $-0.001$ [$-0.002$, 0.000] & $-0.01$ to 0.00 & 16 \\
+\texttt{ctrl\_rand128\_shared} & 128 (random, shared)   & 3 & $-0.050$ [$-0.135$, $+0.014$] & $-0.38$ to 0.17 & 14 to 16 \\
 \addlinespace
-\multicolumn{10}{l}{\textit{Fine-tuning of \MMP{}}} \\
-\texttt{FT\_naive} (no replay, $10^{-3}$) & 4,688,656 (all weights)  & 3 & 0.832 [0.807, 0.869]   & 0.67 to 1.24   & $-1607.9$ [$-1639.4$, $-1563.5$] & $-341.2$ [$-349.6$, $-336.9$] & $-298.8$ [$-309.3$, $-283.9$] & $+343.6$ & 1 to 2 \\
-\texttt{FT\_naive} (no replay, $10^{-4}$)$^\dagger$ & 4,688,656               & 1 & 0.948                  & 0.75 to 1.63   & $-731.8$                       & $-329.7$                      & $-268.6$                      & $+251.9$  & 2 \\
-\Eref{} (multihead, replay, $10^{-4}$)$^\dagger$ & all weights              & 1 & 1.036                  & 0.87 to 1.47   & $-1264.6$                      & $-379.9$                      & $-327.3$                      & $+41.8$   & -- \\
-\texttt{FT\_readout} (no replay) & 2,192 (readout)          & 3 & 0.257 [0.213, 0.317]   & $-0.05$ to 0.42 & $-425.2$ [$-443.8$, $-408.1$] & $-51.6$ [$-53.5$, $-49.1$]    & $+5.1$                        & $+284.5$  & 2 \\
+\multicolumn{6}{l}{\textit{Fine-tuning of \MMP{}}} \\
+\texttt{FT\_naive} ($10^{-3}$) & 4,688,656 (all weights)  & 3 & 0.832 [0.807, 0.869]   & 0.67 to 1.24   & 1 to 2 \\
+\texttt{FT\_naive} ($10^{-4}$)$^\dagger$ & 4,688,656 & 1 & 0.948 & 0.75 to 1.63   & 2 \\
+\Eref{} ($10^{-4}$)$^\dagger$ & all weights & 1 & 1.036 & 0.87 to 1.47   & -- \\
+\texttt{FT\_readout} & 2,192 (readout)          & 3 & 0.257 [0.213, 0.317]   & $-0.05$ to 0.42 & 2 \\
 \addlinespace
-\multicolumn{10}{l}{\textit{Other parents}} \\
-\texttt{E\_emb\_mpa} (\MMPA) & 128 (Yb embedding row)   & 3 & 1.068 [1.066, 1.070]   & 0.77 to 1.55   & $-146.8$ [$-148.6$, $-145.1$]  & $-259.1$ [$-259.2$, $-258.9$] & $-200.1$ [$-200.5$, $-199.7$] & unchanged & 2 \\
-\texttt{N\_emb} (Nequix)     & 345 (two Yb rows)        & 3 & 0.956 [0.950, 0.959]   & 0.90 to 1.01   & $-196.0$                       & $-311.9$                      & $-258.8$ [$-259.7$, $-258.1$] & unchanged & 2 \\
+\multicolumn{6}{l}{\textit{Other parents}} \\
+\texttt{E\_emb\_mpa} (\MMPA) & 128 (Yb embedding row)   & 3 & 1.068 [1.066, 1.070]   & 0.77 to 1.55   & 2 \\
+\texttt{N\_emb} (Nequix)     & 345 (two Yb rows)        & 3 & 0.956 [0.950, 0.959]   & 0.90 to 1.01   & 2 \\
 \addlinespace
-\multicolumn{10}{l}{\textit{Reverse edits of \MOMAT{}}} \\
-\texttt{R\_emb}              & 128 (Yb embedding row)   & 3 & 0.475 [0.473, 0.476]   & $-0.04$ to 0.64 & $+396.4$                      & $+466.7$                      & --                            & unchanged & -- \\
-\texttt{R\_elem}             & 96,640 (all Yb-indexed)  & 3 & 0.640 [0.612, 0.696]   & 0.37 to 0.95   & $+268.4$                       & $+431.7$                      & --                            & unchanged & -- \\
+\multicolumn{6}{l}{\textit{Reverse edits of \MOMAT{}}} \\
+\texttt{R\_emb}              & 128 (Yb embedding row)   & 3 & 0.475 [0.473, 0.476]   & $-0.04$ to 0.64 & -- \\
+\texttt{R\_elem}             & 96,640 (all Yb-indexed)  & 3 & 0.640 [0.612, 0.696]   & 0.37 to 0.95   & -- \\
 \bottomrule
-\end{tabular}}
+\end{tabular}
+\begin{tabnotes}
+Edits train the listed number of entries of \MMP{} on \Sedit{}, except the reverse edits (parent \MOMAT{}, trained
+on MPtrj frames with \Ybtwo{} labels, where $\rho$ is the injected fraction of the \MMP{} excess) and the two edits of
+other parents. Fine-tuning rows give the learning rate; \texttt{FT\_naive} and \texttt{FT\_readout} use no replay, and
+\Eref{} is multihead fine-tuning with replay of Yb-free frames. The three routes are different experiments, so $\rho$
+does not rank them. $\rho$: mean over runs and range [min, max]; $^\dagger$ single
+run, no range. Per family: lowest and highest value of the three series over runs. In place: number of the 16 Yb(II)
+compounds (seven original, nine further) whose mean Yb--X distance moves by less than 0.02~\AA{}; a range is over
+runs, and the counts of both sets rest on five runs of \Eemb{} and \Eelem{} and on three of the others. --: not listed;
+\Eref{} was not read out per compound, and the counts of the reverse edits are in Supplementary
+Tables~\ref{S-si:tab:yb2seven} and~\ref{S-si:tab:yb2nine}.
+\end{tabnotes}
+\end{threeparttable}
+\end{table}
+
+\begin{table}[tbp]
+\centering
+\begin{threeparttable}
+\caption{\textbf{Force changes of each edit on non-Yb atoms and on Yb-free structures (\mevA).}}
+\label{tab:force}
+\small
+\setlength{\tabcolsep}{7pt}
+\begin{tabular}{lcccc}
+\toprule
+Edit & $\Delta F_{\mathrm{test}}$ & $\Delta F_{\mathrm{val}}^{246}$ & $\Delta F_{\mathrm{val}}^{124}$ & $\Delta F_{\mathrm{free}}$ \\
+\midrule
+\multicolumn{5}{l}{\textit{Yb-specific weights of \MMP{}}} \\
+\Eemb                        & \makecell{$+9.4$\\{[}$+0.5$, $+13.4${]}}       & \makecell{$-180.9$\\{[}$-182.6$, $-179.5${]}} & \makecell{$-104.8$\\{[}$-107.3$, $-102.5${]}} & unchanged \\
+\Eelem                       & \makecell{$-282.5$\\{[}$-291.5$, $-276.0${]}}  & \makecell{$-229.0$\\{[}$-230.6$, $-227.7${]}} & \makecell{$-182.7$\\{[}$-185.3$, $-179.9${]}} & unchanged \\
+\texttt{site\_int1}          & $-50.1$                        & $-155.6$                      & $-76.3$                       & unchanged \\
+\texttt{site\_int0}          & \makecell{$+13.1$\\{[}$+5.0$, $+23.0${]}}      & $-176.8$                      & $-133.4$                      & unchanged \\
+\texttt{site\_prod0}         & $-223.6$                       & $-219.5$                      & $-192.3$                      & unchanged \\
+\texttt{site\_prod1}         & \makecell{$-77.2$\\{[}$-107.9$, $-40.9${]}}    & $-148.2$                      & $-72.0$                       & unchanged \\
+\addlinespace
+\multicolumn{5}{l}{\textit{Controls}} \\
+\texttt{ctrl\_Tm\_emb}       & $+42.9$                        & 0.0                           & 0.0                           & $+3.0$ \\
+\texttt{ctrl\_rand128}       & $-1.1$                         & $+0.4$                        & $+0.7$                        & $+0.4$ \\
+\texttt{ctrl\_rand128\_shared} & \makecell{$-91.5$\\{[}$-171.4$, $+1.2${]}}   & $-18.2$                       & $-20.6$                       & $+50.8$ \\
+\addlinespace
+\multicolumn{5}{l}{\textit{Fine-tuning of \MMP{}}} \\
+\texttt{FT\_naive} ($10^{-3}$) & \makecell{$-1607.9$\\{[}$-1639.4$, $-1563.5${]}} & \makecell{$-341.2$\\{[}$-349.6$, $-336.9${]}} & \makecell{$-298.8$\\{[}$-309.3$, $-283.9${]}} & $+343.6$ \\
+\texttt{FT\_naive} ($10^{-4}$)$^\dagger$ & $-731.8$           & $-329.7$                      & $-268.6$                      & $+251.9$ \\
+\Eref{}$^\dagger$            & $-1264.6$                      & $-379.9$                      & $-327.3$                      & $+41.8$ \\
+\texttt{FT\_readout}         & \makecell{$-425.2$\\{[}$-443.8$, $-408.1${]}}  & \makecell{$-51.6$\\{[}$-53.5$, $-49.1${]}}    & $+5.1$                        & $+284.5$ \\
+\addlinespace
+\multicolumn{5}{l}{\textit{Other parents}} \\
+\texttt{E\_emb\_mpa}         & \makecell{$-146.8$\\{[}$-148.6$, $-145.1${]}}  & \makecell{$-259.1$\\{[}$-259.2$, $-258.9${]}} & \makecell{$-200.1$\\{[}$-200.5$, $-199.7${]}} & unchanged \\
+\texttt{N\_emb}              & $-196.0$                       & $-311.9$                      & \makecell{$-258.8$\\{[}$-259.7$, $-258.1${]}} & unchanged \\
+\addlinespace
+\multicolumn{5}{l}{\textit{Reverse edits of \MOMAT{}}} \\
+\texttt{R\_emb}              & $+396.4$                       & $+466.7$                      & --                            & unchanged \\
+\texttt{R\_elem}             & $+268.4$                       & $+431.7$                      & --                            & unchanged \\
+\bottomrule
+\end{tabular}
+\begin{tabnotes}
+Edits as in Table~\ref{tab:rho}. $\Delta F$: change of the force RMSE (edit minus parent) on the non-Yb atoms of the
+649 test frames of \Sedit{} (test) and of the 246 frames of \Sval{} (val), against OMat24 labels (a negative value is
+a fall; for the reverse edits a rise is a move away from the OMat24 labels), and on the 2,573 Yb-free frames of
+\Sprobe{} against MPtrj labels (free). Mean over runs and range [min, max]; a value without a range is the mean over
+runs, $^\dagger$ single run. Val is given for all 246 frames (246) and for the 124 frames whose parent structures are
+absent from \Sedit{} (124, parent-disjoint; mean over runs); --: not computed for the reverse edits. Masked edits
+leave Yb-free structures unchanged by construction, the Tm frames of \texttt{ctrl\_Tm\_emb} and the other-element
+entries of the random sets do not.
+\end{tabnotes}
+\end{threeparttable}
 \end{table}
 
 The correction reaches Yb(III) compounds that are absent from the edit data (Fig.~\ref{fig:transfer}a). The transfer
@@ -522,18 +593,9 @@ towards experiment.
 
 \begin{table}[tbp]
 \centering
+\begin{threeparttable}
 \caption{\textbf{Yb(II) compounds under the edits: compounds in place, error against experiment and the two
-compounds shown by themselves.} In place: number of the seven original and of the nine further Yb(II) compounds with
-$|\mathrm{displacement}| < 0.02$~\AA{} (a range is over runs). Error: mean $|d - d_{\mathrm{exp}}|$ (\AA) of the
-parent and after the edit on the seven and on the nine (five runs of \Eemb{} and \Eelem, three of the others); each entry is the mean over runs of the per-run MAE, and the ranges over runs are in
-Supplementary Tables~\ref{S-si:tab:yb2seven} and~\ref{S-si:tab:yb2nine}. The parent is \MMP{} except for
-\texttt{E\_emb\_mpa} (\MMPA) and the Nequix edits
-(\texttt{nequix-mp-1}). Displacement of YbCl$_2$ and YbH$_2$ in \AA{}. \texttt{E\_emb\_cap10} and
-\texttt{E\_emb\_cap20} train the row on frames whose largest force norm on an atom is at most 10 and 20~\evA, the bootstrap
-variant on resampled training parents, the distillation variant on structures labelled by \MOMAT, and
-\texttt{E\_emb\_n100} on 100 parents. \texttt{N\_emb\_part\_nbr} is the neighbour row of the joint Nequix edit written
-into the parent. Two of the nine compounds, Yb(ZnP)$_2$ and Yb(Mo$_3$S$_4$)$_2$, have frames of the same composition in
-the edit data.}
+compounds shown by themselves.}}
 \label{tab:yb2}
 \small
 \setlength{\tabcolsep}{4pt}
@@ -559,6 +621,20 @@ Edit & seven & nine & seven & nine & YbCl$_2$ & YbH$_2$ \\
 \texttt{N\_emb\_part\_nbr}   & 3       & 6      & 0.033 $\to$ 0.024 & 0.040 $\to$ 0.034 & $+0.019$ & $-0.029$ \\
 \bottomrule
 \end{tabular}
+\begin{tabnotes}
+In place: number of the seven original and of the nine further Yb(II) compounds with
+$|\mathrm{displacement}| < 0.02$~\AA{} (a range is over runs). Error: mean $|d - d_{\mathrm{exp}}|$ (\AA) of the
+parent and after the edit on the seven and on the nine (five runs of \Eemb{} and \Eelem, three of the others); each entry is the mean over runs of the per-run MAE, and the ranges over runs are in
+Supplementary Tables~\ref{S-si:tab:yb2seven} and~\ref{S-si:tab:yb2nine}. The parent is \MMP{} except for
+\texttt{E\_emb\_mpa} (\MMPA) and the Nequix edits
+(\texttt{nequix-mp-1}). Displacement of YbCl$_2$ and YbH$_2$ in \AA{}. \texttt{E\_emb\_cap10} and
+\texttt{E\_emb\_cap20} train the row on frames whose largest force norm on an atom is at most 10 and 20~\evA, the bootstrap
+variant on resampled training parents, the distillation variant on structures labelled by \MOMAT, and
+\texttt{E\_emb\_n100} on 100 parents. \texttt{N\_emb\_part\_nbr} is the neighbour row of the joint Nequix edit written
+into the parent. Two of the nine compounds, Yb(ZnP)$_2$ and Yb(Mo$_3$S$_4$)$_2$, have frames of the same composition in
+the edit data.
+\end{tabnotes}
+\end{threeparttable}
 \end{table}
 
 The row edit of \MMP{} keeps five of the original seven Yb(II) compounds in place (YbBr$_2$, YbS, YbSe, YbTe and
@@ -595,11 +671,11 @@ data are in the Supplementary Information.
 
 A masked edit changes no prediction for a structure without Yb: the largest force change on the Yb-free atoms of
 \Sprobe{} is $4 \times 10^{-14}$~\evA, which is floating-point noise. Fine-tuning of all weights does not have this
-property (Table~\ref{tab:rho}).
+property (Table~\ref{tab:force}).
 
 Under the row edit of \MMP{}, the force error on the other atoms of Yb-containing frames rises slightly on the test
 frames and falls on the validation frames; under the other Yb-specific edits of \MMP{}, \MMPA{} and Nequix it falls on both sets, except for
-\texttt{site\_int0}, which raises it on the test frames (Table~\ref{tab:rho}). The force RMSE of the non-Yb atoms of the 649 test frames of \Sedit{}
+\texttt{site\_int0}, which raises it on the test frames (Table~\ref{tab:force}). The force RMSE of the non-Yb atoms of the 649 test frames of \Sedit{}
 against OMat24 labels rises by 9.4~\mevA{} on average over five runs of the row edit (0.5 to 13.4), at most 0.6~\% of
 the parent value of 2,223~\mevA, and on the 246 frames of \Sval{} it falls by 181~\mevA{} (179 to 183). Only 124 of
 the 246 frames of \Sval{} have parents that are absent from \Sedit; on these parent-disjoint frames the row edit

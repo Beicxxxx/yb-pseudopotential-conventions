@@ -1287,5 +1287,10 @@
    "first_lr": 0.001,
    "gain_last_window_pct": 0.16578817314085167
   }
+ ],
+ "not_training_runs": [
+  "nequix_split/s20261106",
+  "nequix_split/s20261110",
+  "nequix_split/s20261111"
  ]
 }

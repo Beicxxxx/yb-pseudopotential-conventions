@@ -4,10 +4,8 @@
 
 \begin{table}[!ht]
 \centering
-\caption{\textbf{The three MACE models and the Yb convention of their training labels.} All three are the
-``medium'' models. \MMPA{} and \MOMAT{} have the same architecture; \MMP{} differs from them in parts of the
-architecture (see below). For \MMPA, the plain \Ybplain{} pseudopotential is confirmed
-for the current Alexandria PBE release and assumed for the snapshot used by sAlex.}
+\begin{threeparttable}
+\caption{\textbf{The three MACE models and the Yb convention of their training labels.}}
 \label{tab:models}
 \small
 \setlength{\tabcolsep}{4pt}
@@ -20,6 +18,13 @@ Name & Model & Training labels (PBE, PBE$+U$) & Yb pseudopotential \\
 \MOMAT & MACE-OMAT-0 & OMat24 & \Ybthree: 4f$^{13}$ in the core \\
 \bottomrule
 \end{tabular}
+\begin{tabnotes}
+All three are the
+``medium'' models. \MMPA{} and \MOMAT{} have the same architecture; \MMP{} differs from them in parts of the
+architecture (see below). For \MMPA, the plain \Ybplain{} pseudopotential is confirmed
+for the current Alexandria PBE release and assumed for the snapshot used by sAlex.
+\end{tabnotes}
+\end{threeparttable}
 \end{table}
 
 The three MACE models listed in Table~\ref{tab:models} \cite{batatia2023macemp,mace_foundations} follow the MACE
@@ -491,5 +496,5 @@ per-compound displacement to better than $10^{-5}$~\AA.
 
 \subsection{Use of large language models}\label{sec:llm}
 
-AI tools (Claude, Anthropic; Gemini, Google; Kimi, Moonshot AI) were used under the author's direction to write
+Generative AI tools were used under the author's direction to write
 code, run analyses, draft and edit the text, and review the analyses and the text. The author checked the work and is responsible for the content.

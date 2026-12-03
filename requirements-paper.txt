@@ -1,0 +1,8 @@
+# Paper-side Python dependencies (figures and SI tables).
+# Model environments for the computations stay in envs/<model>/requirements.lock.txt (GPU machines).
+# Minimums are the laptop versions on 2026-11-21 (Python 3.14).
+numpy>=2.4
+matplotlib>=3.10
+pytest>=9.1
+# scripts/si_gen reads structures with ASE (not installed on the laptop; needed only to regenerate SI inputs).
+ase
