@@ -1,0 +1,20 @@
+{
+  "title": "Code, data and results for: Ytterbium-specific edits largely remove the Yb(III) bond-length excess that foundation potentials inherit from pseudopotential conventions",
+  "upload_type": "software",
+  "description": "Code, data, result files and paper sources for the paper \"Ytterbium-specific edits largely remove the Yb(III) bond-length excess that foundation potentials inherit from pseudopotential conventions\". Code under the MIT License; data, result files and figures under CC BY 4.0 (see LICENSE and LICENSE-DATA.md). Edited model weights are not included; their SHA-256 values are in results/si/EDITED_WEIGHTS.sha256.",
+  "creators": [
+    {
+      "name": "Li, Beichen",
+      "affiliation": "Faculty of Information Technology, Monash University"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "keywords": [
+    "machine-learning interatomic potentials",
+    "ytterbium",
+    "pseudopotentials",
+    "MACE",
+    "model editing",
+    "lanthanides"
+  ]
+}
