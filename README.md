@@ -130,4 +130,4 @@ work are under CC BY 4.0 (`LICENSE-DATA.md`). Third-party files keep the licence
 
 ## How to cite
 
-Cite the paper (reference to be added on publication) and this repository (`CITATION.cff`).
+Cite the paper (reference to be added on publication) and this repository (`CITATION.cff`; archived at Zenodo, concept DOI [10.5281/zenodo.24785584](https://doi.org/10.5281/zenodo.24785584), which always resolves to the latest version).

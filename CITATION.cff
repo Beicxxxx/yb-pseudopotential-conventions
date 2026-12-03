@@ -8,6 +8,7 @@ authors:
     affiliation: "Faculty of Information Technology, Monash University"
 repository-code: "https://github.com/Beicxxxx/yb-pseudopotential-conventions"
 url: "https://github.com/Beicxxxx/yb-pseudopotential-conventions"
-version: 1.0.0
-date-released: 2026-11-20
+version: 1.0.1
+date-released: 2026-12-03
+doi: 10.5281/zenodo.24785584
 license: MIT
