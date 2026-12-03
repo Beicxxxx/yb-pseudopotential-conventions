@@ -64,6 +64,26 @@ the divalent Sm, Eu and Tm members of three rock-salt series against experiment,
 structures with DFT under a divalent and a trivalent Yb potential with all other settings equal, and by editing the trained
 networks. We
 compare the edits with fine-tuning of all weights and check them compound by compound on 16 Yb(II) compounds.
+Figure~\ref{fig:overview} summarises the label sources, the model pairs, the edits and their read-outs.
 Here we show that, across the tested model pairs, Yb bond lengths follow the pseudopotential convention of the
 training labels rather than the valence of the compound, and that training only ytterbium-specific weights largely
 removes the Yb(III) excess in three models, at a cost to Yb(II) compounds that depends on the edit.
+
+\begin{figure}[tbp]
+\centering
+\includegraphics[width=\linewidth]{figures/fig1_overview.pdf}
+\caption{\textbf{Overview of the label sources, model pairs, edits and read-outs.} Schematic; no data are plotted. (a) MPtrj
+(Materials Project, 2022.9 release) carries \Ybtwo{} labels (4f$^{14}$ in the core, divalent), sAlex (Alexandria PBE)
+plain \Ybplain{} (4f in the valence; assumed for the sAlex snapshot) and OMat24 \Ybthree{} (4f$^{13}$ in the core, trivalent); the Materials Project
+used \Ybtwo{} until 2~May 2023. (b) \MMP{}, \MMPA{} and \MOMAT{} are the three MACE models; eqV2-S, Nequix and
+SevenNet each give one MPtrj-trained and one OMat24-trained model. After relaxation the Yb(III)--X bond is longer
+with \Ybtwo{} labels, read against the clean lanthanide neighbours in each model (Section~\ref{sec:fingerprint}), and
+each convention is closer to experiment for one valence class (Section~\ref{sec:valence}). (c) Edits of \MMP{}
+trained on \Sedit{} (Yb frames of OMat24 with \Ybthree{} labels). Brackets mark what each edit trains and shading the
+Yb-indexed weights (Sections~\ref{sec:sites} and~\ref{sec:ladder}); lines below mark controls, other parents and
+reverse edits of \MOMAT{}. Read-outs (right box): the removed fraction $\rho$ and transfer to held-out Yb(III) compounds
+(Section~\ref{sec:site}), cost to 16 Yb(II) compounds (Section~\ref{sec:transfer}), and the force error on
+the non-Yb atoms of \Sedit{} test frames and \Sval{} and on the Yb-free frames of \Sprobe{}
+(Section~\ref{sec:collateral}).}
+\label{fig:overview}
+\end{figure}

@@ -89,7 +89,8 @@ repository root (or from the folder named by the environment variables `EDITS_IN
    `results/edits/qe_core/`; `scripts/edits/qe_core_readout.py` and `qe_checks_readout.py` read them out.
 7. Supplementary read-outs, tables and figures: `si_extra_readouts.py`, then `si_stat_readouts.py` (it also
    rewrites `results/si/SHA256SUMS`), `si_tables.py`, `si_gen/gen_all.py`, `make_figures.py`,
-   `make_figures_edits.py`.
+   `make_figures_edits.py`; the schematic of Figure 1 (no data): `make_fig_overview.py`. Python packages for
+   the figures and tables: `requirements-paper.txt`.
 8. Paper: in `paper/`, `latexmk -pdf si/si.tex` and `latexmk -pdf main.tex`, twice in this order (the two
    documents cross-reference each other).
 
@@ -106,8 +107,9 @@ needs the external data.
 
 Each `SHA256SUMS` file lists files below its folder. `data/processed/SHA256SUMS` and
 `results/fingerprint/SHA256SUMS` give paths from the repository root (run `sha256sum -c` there); the others give
-paths relative to their own folder. `results/edits/prep/SHA256SUMS` lists the intermediate files of
-`results/edits/prep/` that the read-outs use. Other lists record files that are not in the repository
+paths relative to their own folder. The `SHA256SUMS` files in `results/edits/prep/edit_nequix/parent_relax/`, `.../edit_nequix/parent_sp/`,
+`.../edit_mpa/parent_sp/` and `.../ref_nequix_omat/` list the parent-model inputs that the read-outs use;
+`results/edits/prep/SHA256SUMS` lists those files. Other lists record files that are not in the repository
 (`envs/*/WEIGHTS.sha256`, `results/si/EDITED_WEIGHTS.sha256`, `data/processed/omat24_SHA256SUMS`, and the
 prepared training sets in `results/edits/prep/*/SHA256SUMS`, of which only `edit_mpa/S_val_aligned.extxyz` is
 included). The files are stored byte for byte (`.gitattributes`: no line-ending conversion), so

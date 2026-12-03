@@ -14,12 +14,18 @@
 \usepackage[margin=2.5cm]{geometry}
 \usepackage{amsmath}
 \usepackage{booktabs}
+\usepackage{threeparttable}
+\usepackage{makecell}
+\renewcommand{\cellset}{\renewcommand{\arraystretch}{0.9}}
+\setcellgapes{2pt}\makegapedcells
 \usepackage{graphicx}
 \usepackage{caption}
 % display-item legends: small type, bold label and bold title sentence (Nature Portfolio manuscript style)
 \DeclareCaptionLabelSeparator{bar}{\ \textbar\ }
 \captionsetup{font=small,labelfont=bf,labelsep=bar,justification=justified,singlelinecheck=false}
 \captionsetup[table]{position=top,skip=6pt}
+% tables: body and notes in \small, no scaling; definitions go in the notes below the table
+\newenvironment{tabnotes}{\begin{tablenotes}[flushleft]\small\item[]\hspace*{-\labelsep}}{\end{tablenotes}}
 \captionsetup[figure]{position=bottom,skip=8pt}
 \usepackage[numbers,sort&compress]{natbib}
 \usepackage[colorlinks=true,allcolors=blue]{hyperref}

@@ -1105,7 +1105,7 @@ the update has a norm of 27.14 for \Eemb{} (103~\% of the row norm) and 24.15 fo
 
 Supplementary Table~\ref{si:tab:forcerms} gives the force RMSE against the OMat24 labels on the non-Yb atoms of the
 Yb-containing frames for \MMP{} and for the edits trained with seed 20261106; the changes over the five runs of
-\Eemb{} and \Eelem{} and of the further variants are in Table~\ref{M-tab:rho} of the main text and in Supplementary
+\Eemb{} and \Eelem{} and of the further variants are in Table~\ref{M-tab:force} of the main text and in Supplementary
 Table~\ref{si:tab:runsum}. Only 124 of the 246 frames of \Sval{} have parents that are absent from \Sedit.
 
 \begin{table}[h]
@@ -1914,7 +1914,7 @@ instance (OVH c3-32).
 \item Result files of the training variants and of the evaluation breadth, with the first eight characters of
 their SHA-256: \texttt{results/edits/}\allowbreak\texttt{analysis.json} (\texttt{4ed0cf0f}),
 \texttt{compound\_readout.json} (\texttt{622ac632}), \texttt{confirm\_readout.json} (\texttt{8b35e91e}),
-\texttt{transplant\_readout.json} (\texttt{ee0c4933}), \texttt{convergence\_audit.json} (\texttt{d4d99db3}),
+\texttt{transplant\_readout.json} (\texttt{ee0c4933}), \texttt{convergence\_audit.json} (\texttt{cfbb8d6a}),
 \texttt{sval\_parent\_disjoint.json} (\texttt{cf88e340}), \texttt{divalent\_ln\_readout.json} (\texttt{579aad87}),
 \texttt{coord\_readout.json} (\texttt{d57564df}), \texttt{qe\_core\_readout.json} (\texttt{9783611c}) and
 \texttt{qe\_checks\_readout.json} (\texttt{80d88edd}); the full hashes of the last four and of \texttt{sval\_parent\_disjoint.json} are in \texttt{results/si/}\allowbreak\texttt{SHA256SUMS}; the read-outs of the published models
@@ -1956,7 +1956,7 @@ are written from the result files above, from the read-outs of the published mod
 % =====================================================================
 \section{Use of AI}\label{si:ai}
 
-AI tools (Claude, Anthropic; Gemini, Google; Kimi, Moonshot AI) were used under the author's direction to write
+Generative AI tools were used under the author's direction to write
 code, run analyses, draft and edit the text, and review the analyses and the text. The author checked the work and is
 responsible for the content.
 
@@ -2856,7 +2856,7 @@ Table~\ref{si:tab:chloride}): YbCl$_2$ by $+0.70$ and Yb$_4$Cl$_6$O by $+1.07$~\
 \begin{table}[h]
 \centering
 \caption{\textbf{Force change on non-Yb atoms of Yb-containing frames for the row edit trained on different data.}
-$\Delta F$ as in Table~\ref{M-tab:rho} of the main text, with the mean over runs and the range in brackets; val is
+$\Delta F$ as in Table~\ref{M-tab:force} of the main text, with the mean over runs and the range in brackets; val is
 given for all 246 frames (246) and for the 124 frames whose parents are absent from \Sedit{} (124). The capped
 variants keep the training frames whose largest force norm on an atom is
 at most 10 or 20~\evA{}; the bootstrap variant resamples the training parents; the distillation variant is trained on

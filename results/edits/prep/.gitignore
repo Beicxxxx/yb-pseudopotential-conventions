@@ -3,6 +3,13 @@
 *.npz
 base_energies_train.json
 label_S_*.json
+# Parent-model read-out inputs (small; needed to re-run analyse_variants.py, compound_readout.py and
+# sval_parent_disjoint.py for the Nequix and MACE-MPA-0 edits; the same files tools/pubbuild/build.py EXTRA copies; added 2026-11-26 after the self-audit, hashes in each folder's SHA256SUMS)
+!edit_nequix/parent_relax/nequix_mp_E0/*.extxyz
+!edit_nequix/parent_sp/sp/*/*.npz
+!edit_mpa/parent_sp/sp/*/*.npz
+!ref_nequix_omat/nequix_omat/*.extxyz
+!edit_mpa/S_val_aligned.extxyz
 # Intermediate files that the read-outs need are tracked (SHA-256 in SHA256SUMS of this folder or of edit_mpa/).
 !edit_mpa/S_val_aligned.extxyz
 !edit_mpa/parent_sp/**
