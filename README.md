@@ -130,4 +130,18 @@ work are under CC BY 4.0 (`LICENSE-DATA.md`). Third-party files keep the licence
 
 ## How to cite
 
-Cite the paper (reference to be added on publication) and this repository (`CITATION.cff`; archived at Zenodo, concept DOI [10.5281/zenodo.24785584](https://doi.org/10.5281/zenodo.24785584), which always resolves to the latest version).
+Cite the paper and this repository.
+
+- Paper (preprint): B. Li, "Ytterbium-specific edits largely remove the Yb(III) bond-length excess that foundation potentials inherit from pseudopotential conventions," *ChemRxiv*, 2026. DOI [10.26434/chemrxiv.15013887/v1](https://doi.org/10.26434/chemrxiv.15013887/v1).
+- Code and data: this repository (`CITATION.cff`), archived at Zenodo, concept DOI [10.5281/zenodo.24785584](https://doi.org/10.5281/zenodo.24785584), which always resolves to the latest version.
+
+```bibtex
+@article{li2026ytterbium,
+  author  = {Li, Beichen},
+  title   = {Ytterbium-specific edits largely remove the Yb(III) bond-length excess that foundation potentials inherit from pseudopotential conventions},
+  journal = {ChemRxiv},
+  year    = {2026},
+  doi     = {10.26434/chemrxiv.15013887/v1},
+  note    = {Preprint}
+}
+```

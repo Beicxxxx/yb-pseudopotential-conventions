@@ -16,5 +16,13 @@
     "MACE",
     "model editing",
     "lanthanides"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.26434/chemrxiv.15013887/v1",
+      "relation": "isSupplementTo",
+      "scheme": "doi",
+      "resource_type": "publication-preprint"
+    }
   ]
 }
