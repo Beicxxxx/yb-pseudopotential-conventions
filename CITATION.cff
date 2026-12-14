@@ -8,7 +8,20 @@ authors:
     affiliation: "Faculty of Information Technology, Monash University"
 repository-code: "https://github.com/Beicxxxx/yb-pseudopotential-conventions"
 url: "https://github.com/Beicxxxx/yb-pseudopotential-conventions"
-version: 1.0.1
-date-released: 2026-12-03
+version: 1.0.2
+date-released: 2026-12-15
 doi: 10.5281/zenodo.24785584
 license: MIT
+preferred-citation:
+  type: article
+  status: preprint
+  title: "Ytterbium-specific edits largely remove the Yb(III) bond-length excess that foundation potentials inherit from pseudopotential conventions"
+  authors:
+    - family-names: Li
+      given-names: Beichen
+      affiliation: "Faculty of Information Technology, Monash University"
+  journal: ChemRxiv
+  year: 2026
+  month: 12
+  doi: 10.26434/chemrxiv.15013887/v1
+  url: "https://doi.org/10.26434/chemrxiv.15013887/v1"
