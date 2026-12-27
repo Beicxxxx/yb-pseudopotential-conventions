@@ -38,6 +38,12 @@ SETUPS = {
         "train": tc.PREP / "distill_mp" / "S_distill_train_aligned.extxyz",
         "val": tc.PREP / "distill_mp" / "S_distill_val_aligned.extxyz",
         "prep": "distill_mp", "note": "M_MP + E_E0 on S_rev structures with M_OMAT labels, aligned against M_MP"},
+    "self_mp": {      # block F null control: M_MP on the same S_rev structures with their own MPtrj labels
+        "published": W / "mace-mp-0-medium.model",
+        "start": tc.PREP / "self_mp" / "mace-mp-0-medium-E_E0-self_mp.model",
+        "train": tc.PREP / "self_mp" / "S_self_train_aligned.extxyz",
+        "val": tc.PREP / "self_mp" / "S_self_val_aligned.extxyz",
+        "prep": "self_mp", "note": "M_MP + E_E0 on S_rev structures with their MPtrj (Yb_2) labels, aligned against M_MP"},
 }
 
 # mask: "emb" | "elem" | "all" | "readout" | "group:<name>" | "E0" | "row:<Z>" | "rand:<n>:<pool>"
@@ -101,6 +107,10 @@ VARIANTS = {
                       "like": "emb", "changes": ["trained and validated on S_rev structures (MPtrj Yb frames) "
                                                  "labelled with M_OMAT float64 predictions; no OMat24 frame is "
                                                  "used"]},
+    "E_emb_self": {"block": "F", "setup": "self_mp", "mask": "emb", "train_e0": False, "scope": "yb",
+                   "like": "emb", "changes": ["null control of E_emb_distill: the same S_rev structures with their "
+                                              "MPtrj DFT labels (Yb_2), so the two runs differ only in the label "
+                                              "convention; no OMat24 frame is used"]},
 }
 
 OPTION_CHANGES = {

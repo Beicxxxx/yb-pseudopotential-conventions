@@ -1,0 +1,75 @@
+# SmVO4_mullica1996: typed by hand from the publication (doi:10.1016/0020-1693(95)04971-1); not a file of the publisher or of COD.
+# Method: single-crystal X-ray, Mo K-alpha; temperature: 292 K. Standard uncertainties are not transcribed.
+data_SmVO4_mullica1996
+loop_
+_publ_author_name
+'Mullica, Donald F.'
+'Sappenfield, E. L.'
+'Abraham, M. M.'
+'Chakoumakos, B. C.'
+'Boatner, L. A.'
+_publ_section_title
+;
+ Structural investigations of several LnVO4 compounds
+;
+_journal_name_full 'Inorganica Chimica Acta'
+_journal_volume 248
+_journal_page_first 85
+_journal_page_last 88
+_journal_year 1996
+_journal_paper_doi 10.1016/0020-1693(95)04971-1
+_chemical_formula_sum 'O4 V Sm'
+_space_group_IT_number 141
+_symmetry_space_group_name_H-M 'I 41/a m d :2'
+_cell_length_a 7.2647
+_cell_length_b 7.2647
+_cell_length_c 6.384
+_cell_angle_alpha 90
+_cell_angle_beta 90
+_cell_angle_gamma 90
+_cell_formula_units_Z 4
+_diffrn_ambient_temperature 292
+loop_
+_symmetry_equiv_pos_as_xyz
+'x,y,z'
+'-x+1/2,-y,z+1/2'
+'-y+1/4,x+3/4,z+1/4'
+'y+1/4,-x+1/4,z+3/4'
+'-x+1/2,y,-z+1/2'
+'x,-y,-z'
+'y+1/4,x+3/4,-z+1/4'
+'-y+1/4,-x+1/4,-z+3/4'
+'x+1/2,y+1/2,z+1/2'
+'-x,-y+1/2,z'
+'-y+3/4,x+1/4,z+3/4'
+'y+3/4,-x+3/4,z+1/4'
+'-x,y+1/2,-z'
+'x+1/2,-y+1/2,-z+1/2'
+'y+3/4,x+1/4,-z+3/4'
+'-y+3/4,-x+3/4,-z+1/4'
+'-x,-y,-z'
+'x+1/2,y,-z+1/2'
+'y+1/4,-x+3/4,-z+1/4'
+'-y+1/4,x+1/4,-z+3/4'
+'x+1/2,-y,z+1/2'
+'-x,y,z'
+'-y+1/4,-x+3/4,z+1/4'
+'y+1/4,x+1/4,z+3/4'
+'-x+1/2,-y+1/2,-z+1/2'
+'x,y+1/2,-z'
+'y+3/4,-x+1/4,-z+3/4'
+'-y+3/4,x+3/4,-z+1/4'
+'x,-y+1/2,z'
+'-x+1/2,y+1/2,z+1/2'
+'-y+3/4,-x+1/4,z+3/4'
+'y+3/4,x+3/4,z+1/4'
+loop_
+_atom_site_label
+_atom_site_type_symbol
+_atom_site_fract_x
+_atom_site_fract_y
+_atom_site_fract_z
+_atom_site_occupancy
+Sm1 Sm 0 0.75 0.125 1
+V1 V 0 0.25 0.375 1
+O1 O 0 0.4316 0.2045 1

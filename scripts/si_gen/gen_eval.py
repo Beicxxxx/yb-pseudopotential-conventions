@@ -133,6 +133,12 @@ def compound_rows(pairs):
             for kk, v in r.items():
                 if kk.startswith('d_') and kk not in ('d_exp', 'd_a_minus_d_b'):
                     e[kk[2:]] = v
+    for k, dx in D_EXP_NEW.items():
+        if k in rows:
+            rows[k]['d_exp'] = dx
+            for m in rows[k]:
+                if m in D_NEW[k]:
+                    rows[k][m] = D_NEW[k][m]
     return rows
 
 
@@ -142,7 +148,7 @@ FORMULA_TEX = {'NaYbS2': 'NaYbS$_2$', 'KYbS2': 'KYbS$_2$', 'RbYbS2': 'RbYbS$_2$'
 
 
 def tab_errors(pairs, rows):
-    """Signed errors of the nine published models on the 20 COD compounds (8 Yb(III), 3 + 9 Yb(II))."""
+    """Signed errors of the nine published models on the 19 COD compounds (8 Yb(III), 3 + 8 Yb(II))."""
     iii = ['4030532', '2020016', '4030789', '7221520', '1535239', '2009444', '9008771', '1510409']
     ii3 = ['1538573', '1539487', '1539725']
     out = ['\\begin{tabular}{llc' + 'r' * len(MODELS9) + '}', '\\toprule']
@@ -163,12 +169,12 @@ def tab_errors(pairs, rows):
     for k in ii3:
         out.append(row(k, FORMULA_TEX[rows[k]['formula']]))
     out.append('\\addlinespace')
-    out.append('\\multicolumn{%d}{l}{\\textit{Nine further Yb(II) compounds}} \\\\' % (3 + len(MODELS9)))
-    for k in NINE:
-        out.append(row(k, NINE_NAME[k]))
+    out.append('\\multicolumn{%d}{l}{\\textit{Eight further Yb(II) compounds}} \\\\' % (3 + len(MODELS9)))
+    for k in FURTHER:
+        out.append(row(k, FURTHER_NAME[k]))
     out.append('\\midrule')
     for lab, keys in (('MAE, 8 Yb(III) members', iii), ('MAE, 3 Yb(II) members', ii3),
-                      ('MAE, 9 further Yb(II)', NINE)):
+                      ('MAE, 8 further Yb(II)', FURTHER)):
         cells = []
         for _, m in MODELS9:
             v = mean([abs(rows[k][m] - rows[k]['d_exp']) for k in keys])
@@ -181,7 +187,7 @@ def tab_errors(pairs, rows):
                 ('Nequix', 'nequix_mp', 'nequix_omat'), ('SevenNet', 'sevennet_l3i5', 'sevennet_omat')]
     counts = {}
     for t, a, b in pairs_mm:
-        for lab, keys, want_omat in (('iii', iii, True), ('ii3', ii3, False), ('nine', NINE, False)):
+        for lab, keys, want_omat in (('iii', iii, True), ('ii3', ii3, False), ('further', FURTHER, False)):
             n_omat = sum(abs(rows[k][b] - rows[k]['d_exp']) < abs(rows[k][a] - rows[k]['d_exp']) for k in keys)
             counts[(t, lab)] = (n_omat, len(keys))
     note('Supp. Table errors: all cells', 'results/edits/eval/readout_<pair>.json compounds.rows[].d_<model>, d_exp; signed error = d - d_exp')
@@ -196,8 +202,8 @@ def tab_vs_exp(counts, stats):
     out = ['\\begin{tabular}{llccccc}', '\\toprule',
            ' & & ' + ' & '.join(t for t, _, _ in pair_models) + ' \\\\', '\\midrule']
     groups = [('iii', 'Yb(III) members of the series (8)'), ('ii3', 'Yb(II) members of the series (3)'),
-              ('nine', 'Further Yb(II) compounds (9)')]
-    gl = {'iii': 'MAE, 8 Yb(III) members', 'ii3': 'MAE, 3 Yb(II) members', 'nine': 'MAE, 9 further Yb(II)'}
+              ('further', 'Further Yb(II) compounds (8)')]
+    gl = {'iii': 'MAE, 8 Yb(III) members', 'ii3': 'MAE, 3 Yb(II) members', 'further': 'MAE, 8 further Yb(II)'}
     for g, title in groups:
         out.append(f'\\multicolumn{{7}}{{l}}{{\\textit{{{title}}}}} \\\\')
         out.append(' & MPtrj-trained model & ' + ' & '.join(f"{stats[(gl[g], a)]:.3f}" for _, a, _ in pair_models) + ' \\\\')
@@ -208,7 +214,7 @@ def tab_vs_exp(counts, stats):
         else:
             out.append(' & MPtrj-trained model closer & ' + ' & '.join(
                 f"{counts[(t, g)][1] - counts[(t, g)][0]}/{counts[(t, g)][1]}" for t, _, _ in pair_models) + ' \\\\')
-        if g != 'nine':
+        if g != 'further':
             out.append('\\addlinespace')
     out += ['\\bottomrule', '\\end{tabular}']
     return '\n'.join(out) + '\n'

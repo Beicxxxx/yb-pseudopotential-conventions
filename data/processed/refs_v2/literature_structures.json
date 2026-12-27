@@ -1,0 +1,25 @@
+{
+ "note": "Typed by hand from the publications named in 'sources'. Zircon: I4_1/amd, origin choice 2, Ln 4a (0, 3/4, 1/8), V 4b (0, 1/4, 3/8), O 16h (0, y, z). d_printed: mean first-shell distance printed in the publication (A). The publications are not in the repository.",
+ "sources": {
+  "chakoumakos1994": {"doi": "10.1006/jssc.1994.1091", "table": "1 (cell, positions), 2 (distances)", "method": "neutron powder, Rietveld", "T_K": 295},
+  "mullica1996": {"doi": "10.1016/0020-1693(95)04971-1", "method": "single-crystal X-ray, Mo K-alpha", "T_K": 292},
+  "schellenberg2010": {"doi": "10.1002/zaac.200900413", "method": "single-crystal X-ray", "T_K": "room temperature"}
+ },
+ "zircon": [
+  {"key": "CeVO4_chakoumakos1994", "ln": "Ce", "replaces": "9016426", "a": 7.4004, "c": 6.4972, "y": 0.4279, "z": 0.2067, "d_printed": 2.4837, "source": "chakoumakos1994", "note": "same values as COD 9009763"},
+  {"key": "PrVO4_chakoumakos1994", "ln": "Pr", "replaces": "1527828", "a": 7.3631, "c": 6.4650, "y": 0.4288, "z": 0.2057, "d_printed": 2.4665, "source": "chakoumakos1994"},
+  {"key": "NdVO4_chakoumakos1994", "ln": "Nd", "replaces": "1527827", "a": 7.3308, "c": 6.4356, "y": 0.4295, "z": 0.2050, "d_printed": 2.4520, "source": "chakoumakos1994"},
+  {"key": "SmVO4_mullica1996", "ln": "Sm", "replaces": "1527826", "a": 7.2647, "c": 6.384, "y": 0.4316, "z": 0.2045, "d_printed": 2.426, "source": "mullica1996"},
+  {"key": "EuVO4_mullica1996", "ln": "Eu", "replaces": "1527825", "a": 7.2358, "c": 6.362, "y": 0.4318, "z": 0.2036, "d_printed": 2.412, "source": "mullica1996"},
+  {"key": "GdVO4_mullica1996", "ln": "Gd", "replaces": null, "sensitivity_for": "4341676", "a": 7.2122, "c": 6.346, "y": 0.4323, "z": 0.2028, "d_printed": 2.403, "source": "mullica1996"},
+  {"key": "TbVO4_chakoumakos1994", "ln": "Tb", "replaces": "1526059", "a": 7.1774, "c": 6.3264, "y": 0.4330, "z": 0.2021, "d_printed": 2.3891, "source": "chakoumakos1994"},
+  {"key": "DyVO4_mullica1996", "ln": "Dy", "replaces": "1526060", "a": 7.1429, "c": 6.300, "y": 0.4340, "z": 0.2016, "d_printed": 2.375, "source": "mullica1996"},
+  {"key": "HoVO4_chakoumakos1994", "ln": "Ho", "replaces": "1526061", "a": 7.1227, "c": 6.2891, "y": 0.4341, "z": 0.2010, "d_printed": 2.3670, "source": "chakoumakos1994"},
+  {"key": "ErVO4_chakoumakos1994", "ln": "Er", "replaces": "1527109", "a": 7.0957, "c": 6.2729, "y": 0.4349, "z": 0.2004, "d_printed": 2.3561, "source": "chakoumakos1994"},
+  {"key": "TmVO4_chakoumakos1994", "ln": "Tm", "replaces": "1527819", "a": 7.0682, "c": 6.2593, "y": 0.4355, "z": 0.2001, "d_printed": 2.3466, "source": "chakoumakos1994"},
+  {"key": "YbVO4_chakoumakos1994", "ln": "Yb", "replaces": "1527818", "a": 7.0427, "c": 6.2472, "y": 0.4362, "z": 0.2000, "d_printed": 2.3380, "source": "chakoumakos1994"}
+ ],
+ "caal2si2": [
+  {"key": "YbMn2Sb2_schellenberg2010", "ln": "Yb", "replaces": "1525187", "a": 4.526, "c": 7.445, "z_mn": 0.62347, "z_x": 0.25030, "x": "Sb", "d_printed": 3.210, "source": "schellenberg2010"}
+ ]
+}

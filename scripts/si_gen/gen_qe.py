@@ -9,12 +9,17 @@ from common import *
 ORDER = ['YbN', 'NaYbS2', 'YbPO4', 'YbS', 'YbSe', 'YbTe', 'YbO']
 TEX = {'YbN': 'YbN', 'NaYbS2': 'NaYbS$_2$', 'YbPO4': 'YbPO$_4$', 'YbS': 'YbS', 'YbSe': 'YbSe', 'YbTe': 'YbTe', 'YbO': 'YbO'}
 QE = os.path.join(R28, 'qe_core_readout.json')
+LOW = os.path.join(R28, 'qe_core_readout_lowest.json')  # lowest-energy spin solution (scripts/edits/qe_lowest_spin.py)
 META = os.path.join(R28, 'qe_core', 'meta.json')
-SRC = 'results/edits/qe_core_readout.json'
+SRC = 'results/edits/qe_core_readout.json with the distances of qe_core_readout_lowest.json'
 
 
 def _load():
-    return jload(QE), jload(META)
+    D, L = jload(QE), jload(LOW)
+    for k in D:
+        for f in ('d_yb2', 'd_yb3', 'yb2_minus_yb3', 'last_pressure_kbar_yb2', 'last_pressure_kbar_yb3'):
+            D[k][f] = L[k][f]
+    return D, jload(META)
 
 
 def _d(x, nd=3):
@@ -82,6 +87,24 @@ def tab_qecore_err():
     t += ['\\bottomrule', '\\end{tabular}']
     note('Supp. Table qecore errors: all cells', f'{SRC} <compound>.{{d_exp,d_yb2,d_yb3,d_mp_yb2_anchor,d_mace_mp,d_mace_omat,yb2_minus_yb3,mp_minus_omat}}; '
          'errors computed as d - d_exp', '7 compounds')
+    return '\n'.join(t) + '\n'
+
+
+def tab_qespin():
+    """Unpolarised against lowest-energy solution: distances, energy difference and ratio to the model difference."""
+    L = jload(LOW)
+    t = ['\\begin{tabular}{lccccccc}', '\\toprule',
+         ' & Moment & $E_{\\mathrm{sp}} - E_{\\mathrm{unp}}$ & \\multicolumn{2}{c}{$d_{\\mathrm{div}}$} & $d_{\\mathrm{tri}}$ & '
+         '\\multicolumn{2}{c}{Core / model difference} \\\\', '\\cmidrule(lr){4-5}\\cmidrule(lr){7-8}',
+         'Compound & ($\\mu_{\\mathrm{B}}$) & (meV) & unpolarised & lowest & & unpolarised & lowest \\\\', '\\midrule']
+    for k in ORDER:
+        r = L[k]
+        sp = r['yb2']['lowest'] == 'spin'
+        t.append(f"{TEX[k]} & {abs(r['yb2']['spin']['total_moment']):.2f} & "
+                 f"{P(r['yb2']['spin_minus_unpolarised_meV_per_cell'], 0) if sp else '--'} & {r['d_yb2_unpolarised']:.4f} & "
+                 f"{r['d_yb2']:.4f} & {r['d_yb3']:.4f} & {r['ratio_unpolarised']:.2f} & {r['ratio']:.2f} \\\\")
+    t += ['\\bottomrule', '\\end{tabular}']
+    note('Supp. Table qespin: all cells', 'results/edits/qe_core_readout_lowest.json', '7 compounds')
     return '\n'.join(t) + '\n'
 
 

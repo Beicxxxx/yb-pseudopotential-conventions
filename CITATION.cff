@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this code or data, please cite the paper and this repository."
-title: "Ytterbium-specific edits largely remove the Yb(III) bond-length excess that foundation potentials inherit from pseudopotential conventions"
+title: "Foundation potentials inherit valence-dependent bond-length errors from ytterbium pseudopotential conventions"
 type: software
 authors:
   - family-names: Li
@@ -8,8 +8,8 @@ authors:
     affiliation: "Faculty of Information Technology, Monash University"
 repository-code: "https://github.com/Beicxxxx/yb-pseudopotential-conventions"
 url: "https://github.com/Beicxxxx/yb-pseudopotential-conventions"
-version: 1.0.2
-date-released: 2026-12-15
+version: 1.1.0
+date-released: 2026-12-27
 doi: 10.5281/zenodo.24785584
 license: MIT
 preferred-citation:

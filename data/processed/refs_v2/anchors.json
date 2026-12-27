@@ -1,0 +1,30 @@
+[
+ {
+  "label": "LnVO4_zircon:Tm",
+  "key": "TmVO4_chakoumakos1994",
+  "source": "MP",
+  "status": "ok",
+  "d_dft": 2.35191422094548
+ },
+ {
+  "label": "LnVO4_zircon:Tm",
+  "key": "TmVO4_chakoumakos1994",
+  "source": "Alexandria",
+  "status": "ok",
+  "d_dft": 2.3514657210179672
+ },
+ {
+  "label": "LnVO4_zircon:Yb",
+  "key": "YbVO4_chakoumakos1994",
+  "source": "MP",
+  "status": "ok",
+  "d_dft": 2.4329791927422235
+ },
+ {
+  "label": "LnVO4_zircon:Yb",
+  "key": "YbVO4_chakoumakos1994",
+  "source": "Alexandria",
+  "status": "ok",
+  "d_dft": 2.402445887164773
+ }
+]

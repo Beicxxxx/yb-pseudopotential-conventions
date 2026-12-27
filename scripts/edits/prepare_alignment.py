@@ -12,17 +12,19 @@ Setups (--setup):
   edit_mpa    block E: base M_MPA, labels = OMat24 S_edit (SHA-pinned files of the selection stage)
   rev_omat    block D: base M_OMAT, labels = MPtrj S_rev (scripts/edits/build_rev_set.py)
   distill_mp  block F: base M_MP, structures = S_rev, labels = M_OMAT float64 predictions (energy and forces)
+  self_mp     block F null: base M_MP, structures = S_rev, labels = the MPtrj DFT labels (`Yb_2`) of the input
+              files; the same structures as distill_mp, so E_emb_self and E_emb_distill differ only in the labels
   check_frozen  regression test, no GPU: base M_MP on S_edit with the cached M_MP energies of the initial edit stage; the
                 constants must equal results/edits_initial/alignment.json and the aligned files must equal the files
                 of DATA/edits_initial (after CRLF -> LF: the frozen files have CRLF line ends). Nothing is written
                 outside --out-dir.
 
 Usage (MACE env; GPU float64 inference of the base model on the training split):
-  python -I scripts/edits/prepare_alignment.py --setup edit_mpa|rev_omat|distill_mp|check_frozen
+  python -I scripts/edits/prepare_alignment.py --setup edit_mpa|rev_omat|distill_mp|self_mp|check_frozen
          [--device cuda] [--out-dir DIR] [--limit N]        (--limit: smoke tests only)
 Outputs in --out-dir (default results/edits/prep/<setup>): <stem>_{train,val,test,...}_aligned.extxyz,
 alignment.json, <published>-E_E0-<setup>.model, base/label energy caches (resumable), SHA256SUMS.
-The raw reverse set stays in results/edits/prep/rev (input of rev_omat and distill_mp).
+The raw reverse set stays in results/edits/prep/rev (input of rev_omat, distill_mp and self_mp).
 """
 import argparse
 import json
@@ -46,6 +48,9 @@ SETUPS = {
     "distill_mp": {"base": W / "mace-mp-0-medium.model", "label_model": W / "mace-omat-0-medium.model",
                    "in_dir": tc.PREP / "rev", "in_stem": "S_rev", "splits": ("train", "val", "test"), "extra": {},
                    "out_stem": "S_distill", "folder": "distill_mp", "pinned_sha": False},
+    "self_mp": {"base": W / "mace-mp-0-medium.model", "label_model": None, "in_dir": tc.PREP / "rev",
+                "in_stem": "S_rev", "splits": ("train", "val", "test"), "extra": {},
+                "out_stem": "S_self", "folder": "self_mp", "pinned_sha": False},
     "check_frozen": {"base": W / "mace-mp-0-medium.model", "label_model": None, "in_dir": OMAT_SETS,
                      "in_stem": "S_edit", "splits": ("train", "val", "test"), "extra": {"S_val": OMAT_SETS / "S_val.extxyz"},
                      "out_stem": "S_edit", "folder": "check_frozen", "pinned_sha": True},

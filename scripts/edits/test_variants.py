@@ -48,7 +48,7 @@ import edits_initial_masks as tm  # noqa: E402
 ROOT = tc.ROOT
 BASES = {"mp": tc.WEIGHTS / "mace-mp-0-medium-E_E0.model", "mpa": tc.WEIGHTS / "mace-mpa-0-medium.model",
          "omat": tc.WEIGHTS / "mace-omat-0-medium.model"}
-SETUP_BASE = {"edit_mp": "mp", "edit_mpa": "mpa", "rev_omat": "omat", "distill_mp": "mp"}
+SETUP_BASE = {"edit_mp": "mp", "edit_mpa": "mpa", "rev_omat": "omat", "distill_mp": "mp", "self_mp": "mp"}
 E0 = mk.E0_NAME
 RESULTS = []
 

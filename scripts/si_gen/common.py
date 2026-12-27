@@ -7,6 +7,7 @@ import csv
 import json
 import os
 import statistics as st
+import sys
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..'))
 R28 = os.path.join(ROOT, 'results', 'edits')
@@ -125,7 +126,7 @@ PAIRS = [  # file, column title, label of the MPtrj-trained model, of the OMat24
 
 
 def load_pairs():
-    return {p[1]: jload(os.path.join(R28, 'eval', p[0])) for p in PAIRS}
+    return {p[1]: renew_readout(jload(os.path.join(R28, 'eval', p[0])), (p[2], p[3])) for p in PAIRS}
 
 
 # ---------------------------------------------------------------- variants
@@ -136,10 +137,12 @@ KEY_YB4CL6O = '1530721'
 ORIG7 = ['1534244', '1534245', '1538573', '1538847', '1539487', '1539725', '9008772']
 ORIG7_NAME = {'1534244': r'YbCl$_2$', '1534245': r'YbBr$_2$', '1538573': 'YbS', '1538847': r'YbH$_2$',
               '1539487': 'YbSe', '1539725': 'YbTe', '9008772': 'YbO'}
-NINE = ['1530721', '4347867', '2311005', '7222677', '8103564', '1525186', '1525187', '8103017', '1530563']
-NINE_NAME = {'1530721': r'Yb$_4$Cl$_6$O', '4347867': r'Yb(H$_2$N)$_2$', '2311005': r'YbB$_6$',
-             '7222677': r'Yb(MgSb)$_2$', '8103564': r'Yb(ZnP)$_2$', '1525186': r'Yb(MnAs)$_2$',
-             '1525187': r'Yb(MnSb)$_2$', '8103017': r'Yb$_5$(AlSb$_3$)$_2$', '1530563': r'Yb(Mo$_3$S$_4$)$_2$'}
+# Further Yb(II) compounds. Yb(MnAs)2 (COD 1525186) left the set on 2026-12-26: its coordinates fail
+# Supplementary Information, 'Replaced experimental structures' and no refinement was found (section 5, step 3).
+FURTHER = ['1530721', '4347867', '2311005', '7222677', '8103564', '1525187', '8103017', '1530563']
+FURTHER_NAME = {'1530721': r'Yb$_4$Cl$_6$O', '4347867': r'Yb(H$_2$N)$_2$', '2311005': r'YbB$_6$',
+                '7222677': r'Yb(MgSb)$_2$', '8103564': r'Yb(ZnP)$_2$',
+                '1525187': r'Yb(MnSb)$_2$', '8103017': r'Yb$_5$(AlSb$_3$)$_2$', '1530563': r'Yb(Mo$_3$S$_4$)$_2$'}
 IN_EDIT = {'8103564', '1530563'}  # frames of the same composition in S_edit_train
 
 # (group, variant label as in the result files, display)
@@ -183,3 +186,27 @@ def skip_run(run):
 
 def seednum(s):
     return s[1:] if s.startswith('s') else s
+
+
+# ---------------------------------------------------------------- replaced references (2026-12-26)
+sys.path.insert(0, os.path.join(ROOT, 'scripts', 'refs_v2'))
+from new_readouts import (NEW, VANADATE, YBVO4, eref_efficacy, new_efficacy, new_S, renew_efficacy, renew_further,  # noqa: E402,F401
+                          renew_readout, renew_transplants)
+
+# old COD ID -> {model tag: relaxed distance from the new structure}, and the new experimental distance
+D_NEW, D_EXP_NEW = {}, {}
+for (_m, _k), _r in NEW.items():
+    D_NEW.setdefault(_k, {})[_m] = _r['d_new']
+    D_EXP_NEW[_k] = _r['d_exp_new']
+
+
+def further_summary(run, keys=None):
+    """Counts and errors of one run of confirm_readout.json over the further Yb(II) compounds, from its per-compound
+    records (same fields and criteria as its summary_common)."""
+    c = [run['compounds'][k] for k in (keys or FURTHER)]
+    st_ = [x for x in c if x.get('T') is not None and not x.get('T_unstable')]
+    return {'n': len(c),
+            'n_in_place_by_tol': {s: sum(abs(x['displacement']) < float(s) for x in c) for s in ('0.01', '0.02', '0.03')},
+            'n_transferred_by_T': {s: sum(x['T'] >= float(s) for x in st_) for s in ('0.5', '0.75', '0.9')},
+            'n_T_stable': len(st_), 'n_overshoot': sum(x['T'] > 1.5 for x in st_),
+            'mae_parent': mean([abs(x['err_parent']) for x in c]), 'mae_edit': mean([abs(x['err_edit']) for x in c])}

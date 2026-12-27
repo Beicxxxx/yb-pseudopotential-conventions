@@ -1,4 +1,4 @@
-% Ytterbium-specific edits largely remove the Yb(III) bond-length excess that foundation potentials inherit from pseudopotential conventions
+% Foundation potentials inherit valence-dependent bond-length errors from ytterbium pseudopotential conventions
 % Main file. Sections are in sections/, the supplementary information in si/si.tex.
 \documentclass[11pt,a4paper]{article}
 
@@ -10,6 +10,7 @@
 \fi
 
 \usepackage[T1]{fontenc}
+\usepackage{lmodern}
 \usepackage[utf8]{inputenc}
 \usepackage[margin=2.5cm]{geometry}
 \usepackage{amsmath}
@@ -75,7 +76,7 @@
 \newcommand{\pendingfig}[2][5cm]{\noindent\fbox{\parbox[c][#1][c]{\dimexpr\linewidth-2\fboxsep-2\fboxrule\relax}{%
   \centering\small\textbf{In progress.} #2}}}
 
-\title{Ytterbium-specific edits largely remove the Yb(III) bond-length excess that foundation potentials inherit from pseudopotential conventions}
+\title{Foundation potentials inherit valence-dependent bond-length errors from ytterbium pseudopotential conventions}
 \author{Beichen Li\\[2pt] \small Faculty of Information Technology, Monash University, Clayton, VIC 3800, Australia}
 \date{}
 
@@ -83,23 +84,16 @@
 \maketitle
 
 \begin{abstract}
-DFT databases behind foundation potentials treat ytterbium differently: MPtrj uses the divalent \Ybtwo{}
-pseudopotential and OMat24 the trivalent \Ybthree.
-In five model pairs, \Ybtwo-trained models make Yb(III) bonds about 0.08~\AA{} too long in 11 lanthanide
-series, whereas \Ybthree-trained models make most Yb(II) bonds too short; DFT relaxations with divalent and trivalent Yb
-cores reproduce this difference in six of seven compounds.
-Each convention is closer to experiment for one valence class.
-Training only ytterbium-specific weights on \Ybthree{} labels largely removes the Yb(III) excess in three models
-(128-weight Yb embedding row of MACE-MP-0: 96~\% on average) and leaves Yb-free predictions unchanged; fine-tuning
-fits Yb forces better but alters those predictions.
-The edits also move Yb(II) compounds: the row edit keeps eight of 16 within 0.02~\AA{}; edits of more weights or other
-models that remove most of the excess keep at most three.
-Datasets should record per-element pseudopotential conventions.
+Foundation interatomic potentials inherit computational conventions from their training data, among which the choice of ytterbium pseudopotential affects predicted equilibrium bond lengths.
+Across three same-anion compound pairs differing in ytterbium valence, the Yb(III) bond-length mean absolute error is 0.082~\AA{} smaller for MACE-OMAT-0 (Yb(III) pseudopotential in training data) than for MACE-MP-0 (Yb(II) pseudopotential in training data), whereas the Yb(II) error is 0.096~\AA{} smaller for the latter; five model pairs from four model families all show an anomalous ytterbium bond-length shift relative to neighbouring lanthanides.
+In density functional theory (DFT) comparison calculations with Quantum ESPRESSO and pslibrary on seven compounds chosen after the model results were seen, replacing the divalent core with the trivalent one shortened bond lengths by 0.07 to 0.14~\AA{} in six, similar in direction and magnitude to the between-model difference.
+Updating only Yb-related parameters can reduce the Yb(III) bond-length bias while preserving predictions for Yb-free systems, but also changes the bond lengths of some Yb(II) compounds; based on these results, we recommend that dataset and model publishers list pseudopotentials element by element and report bond-length prediction errors by valence.
 \end{abstract}
 
 \input{sections/introduction}
 \input{sections/results}
 \input{sections/discussion}
+\input{sections/conclusions}
 \input{sections/methods}
 
 \section*{Data availability}
@@ -109,13 +103,15 @@ SHA-256 sums (\texttt{results/\allowbreak si/\allowbreak SHA256SUMS} for the pos
 read-outs of the edits listed in Supplementary Section~\ref{S-si:software}, and the \texttt{SHA256SUMS} files of \texttt{results/\allowbreak fingerprint},
 \texttt{results/\allowbreak edits\_initial} and \texttt{results/\allowbreak explore}; for the other result files of the edits, the
 Supplementary Information gives the first eight characters of their SHA-256 sums;
-\url{https://github.com/Beicxxxx/yb-pseudopotential-conventions}; archived at Zenodo, \url{https://doi.org/10.5281/zenodo.24785584}). The data, the result files and the figures made in this work are under CC~BY~4.0.
+\url{https://github.com/Beicxxxx/yb-pseudopotential-conventions}; archived at Zenodo \cite{li2026zenodo}, \url{https://doi.org/10.5281/zenodo.24785584}). The data, the result files and the figures made in this work are under CC~BY~4.0.
 Third-party files keep the licences of their sources, which \texttt{data/raw/\allowbreak PROVENANCE.md} lists. Third-party
 model weights are not redistributed: MACE-OMAT-0 is under the Academic Software License and the eqV2 checkpoints
 are under the OMat24 License. A download script and checksums are provided, and Supplementary Section~\ref{S-si:software} records
 the licence text found for every checkpoint. The experimental structures of the lanthanide series, the
 anion-matched pairs and the other Yb and Eu compounds come from the Crystallography Open Database
-\cite{grazulis2012cod}, with every COD ID listed in the Supplementary Information. The eight framework
+\cite{grazulis2012cod}, with every COD ID listed in the Supplementary Information, except for the twelve replaced
+structures, which come from the primary literature \cite{chakoumakos1994,mullica1996,schellenberg2010}
+(Supplementary Section~\ref{S-si:refsv2}). The eight framework
 structures of \SMOF{} are those of Guo et al.\ \cite{guo2013}, taken from the same database (COD 7211160 to
 7211167). The DFT frames come from OMat24 \cite{barrosoluque2024omat24} and from MPtrj, release 2022.9
 \cite{deng2023chgnet,mpdocs_mptrj}. The DFT anchor structures come from the Materials Project and from
@@ -126,15 +122,18 @@ same-structure DFT test are in \texttt{results/\allowbreak edits/\allowbreak qe\
 \section*{Code availability}
 
 The repository \texttt{yb-pseudopotential-conventions} holds the scripts and the analysis criteria
-(\url{https://github.com/Beicxxxx/yb-pseudopotential-conventions}; archived at Zenodo, \url{https://doi.org/10.5281/zenodo.24785584}). The code is under the MIT License. The edited weights are not deposited, but the repository holds
-the scripts that make them, the training logs and the SHA-256 of each edited file
-(\texttt{results/si/\allowbreak EDITED\_WEIGHTS.sha256}). The data of Figs.~\ref{fig:fingerprint} and~\ref{fig:crossing} are
-in \texttt{results/fingerprint/\allowbreak analysis.json}. The data of Figs.~\ref{fig:ladder}, \ref{fig:transfer}
-and~\ref{fig:sites} are in \texttt{results/edits/\allowbreak analysis.json}, \texttt{compound\_\allowbreak readout.json},
+(\url{https://github.com/Beicxxxx/yb-pseudopotential-conventions}; archived at Zenodo \cite{li2026zenodo}, \url{https://doi.org/10.5281/zenodo.24785584}). The code is under the MIT License. The trained Yb-indexed weights of the edits of MACE-MP-0, MACE-MPA-0 and nequix-mp-1 are deposited in the same
+repository and Zenodo archive (\texttt{release/\allowbreak trained\_yb\_weights/}), with SHA-256 sums and a script
+that puts them into the published parent model. The weights derived from the two MACE models are under the MIT
+License and those derived from nequix-mp-1 under CC~BY~4.0. The edits of MACE-OMAT-0, the edit trained on labels
+from MACE-OMAT-0, the controls and the fine-tuned models are not deposited; the repository holds the scripts
+that make them, their training logs and the SHA-256 of each file. The data of Figs.~\ref{fig:fingerprint} and~\ref{fig:crossing} are
+in \texttt{results/fingerprint/\allowbreak analysis.json}. The data of Figs.~\ref{fig:ladder} and~\ref{fig:transfer}
+and of Supplementary Figure~\ref{S-si:fig:sites} are in \texttt{results/edits/\allowbreak analysis.json}, \texttt{compound\_\allowbreak readout.json},
 \texttt{confirm\_\allowbreak readout.json} and \texttt{transplant\_\allowbreak readout.json}, and, for three of the five runs of the row edit
 and of the edit of all Yb-indexed weights, in \texttt{results/edits\_initial/\allowbreak seeds/\allowbreak summary.json} and
 \texttt{results/edits\_initial/\allowbreak analysis.json}; \texttt{scripts/\allowbreak make\_\allowbreak figures\_\allowbreak edits.py} draws these
-figures. The read-outs on the non-oxide series are in \texttt{results/edits/\allowbreak eval/\allowbreak readout\_\allowbreak *.json},
+figures. The relaxations on the replaced reference structures are in \texttt{results/\allowbreak refs\_v2/}, with \texttt{SHA256SUMS} files. The read-outs on the non-oxide series are in \texttt{results/edits/\allowbreak eval/\allowbreak readout\_\allowbreak *.json},
 the read-outs of the divalent lanthanides and of the coordination compounds are in
 \texttt{results/\allowbreak edits/\allowbreak divalent\_\allowbreak ln\_\allowbreak readout.json} and
 \texttt{results/\allowbreak edits/\allowbreak coord\_\allowbreak readout.json}, and the parent-disjoint force read-out is in
@@ -142,7 +141,9 @@ the read-outs of the divalent lanthanides and of the coordination compounds are 
 The read-out of the same-structure DFT test is made by \texttt{scripts/\allowbreak edits/\allowbreak qe\_core\_readout.py}
 from the files in \texttt{results/\allowbreak edits/\allowbreak qe\_core/}, which also holds the
 \texttt{pw.x} outputs, the inputs and the generated potentials; its result is in
-\texttt{results/\allowbreak edits/\allowbreak qe\_core\_readout.json}.
+\texttt{results/\allowbreak edits/\allowbreak qe\_core\_readout.json} (without spin polarisation). The lowest-energy solutions
+in Table~\ref{tab:qecore} are selected by \texttt{scripts/\allowbreak edits/\allowbreak qe\_lowest\_spin.py}, with the result in
+\texttt{results/\allowbreak edits/\allowbreak qe\_core\_readout\_lowest.json}.
 The read-out of the checks of this test (spin polarisation, cutoff, restarts and pseudopotential tests) is made by
 \texttt{scripts/\allowbreak edits/\allowbreak qe\_checks\_readout.py} from the files in
 \texttt{results/\allowbreak edits/\allowbreak qe\_core/\allowbreak checks/}; its result is in
@@ -152,18 +153,18 @@ The other read-out files of \texttt{results/edits/} are made by the scripts in
 \texttt{scripts/\allowbreak edits/} (for example \texttt{coord\_\allowbreak readout.py} and
 \texttt{divalent\_\allowbreak ln\_\allowbreak readout.py}). The read-out criteria of the edited models are recorded in
 \texttt{scripts/\allowbreak edits/\allowbreak compound\_\allowbreak readout.py}, and
-\texttt{scripts/\allowbreak edits/\allowbreak confirm\_\allowbreak readout.py} applies them to the nine further Yb(II)
+\texttt{scripts/\allowbreak edits/\allowbreak confirm\_\allowbreak readout.py} applies them to the further Yb(II)
 compounds.
 Supplementary Section~\ref{S-si:software} lists the keys.
 
 \section*{Acknowledgements}
 
+The author thanks the contributors to the Crystallography Open Database, the Materials Project, OMat24 and Alexandria,
+and the developers of the foundation potentials used in this work, for making their data and models public.
+
+\section*{Funding}
+
 The author received no specific funding for this work.
-
-\section*{Author contributions}
-
-B.L. conceived and designed the study, directed the AI-assisted implementation and analysis, checked the results
-and wrote the manuscript.
 
 \section*{Competing interests}
 

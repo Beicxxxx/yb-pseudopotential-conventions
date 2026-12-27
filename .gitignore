@@ -1,4 +1,4 @@
-# model weights and edited weights (never committed; SHA-256 in envs/*/WEIGHTS.sha256 and results/si/)
+# published models and complete edited models (never committed; SHA-256 in envs/*/WEIGHTS.sha256 and results/si/)
 weights/
 *.model
 *.pt

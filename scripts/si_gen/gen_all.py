@@ -64,6 +64,12 @@ def extra_tables(D):
 
     # ---- signed errors of the 13 compounds for the frozen edits (former main-text table) and s/S per compound
     ct = D.A12['central_table_signed_d_minus_exp']
+    for k in ct:  # replaced reference
+        if YBVO4 in k:
+            for m in ct[k]:
+                tag = m if m in D_NEW[YBVO4] else m.replace('mace_', '') + '__s20261106'
+                if tag in D_NEW[YBVO4] and isinstance(ct[k][m], float):  # other keys (DFT) are not printed
+                    ct[k][m] = D_NEW[YBVO4][tag] - D_EXP_NEW[YBVO4]
     cols = [('mace_mp', '\\MMP'), ('mace_omat', '\\MOMAT'), ('mace_E_emb', '\\Eemb'), ('mace_E_elem', '\\Eelem'),
             ('mace_E_ref', '\\Eref')]
     tex = {'Yb2O3': 'Yb$_2$O$_3$', 'YbPO4': 'YbPO$_4$', 'YbVO4': 'YbVO$_4$', 'YbO': 'YbO', 'YbS': 'YbS',
@@ -87,6 +93,8 @@ def extra_tables(D):
     edits = [('E_emb', '\\Eemb'), ('E_elem', '\\Eelem'), ('E_emb_F', '\\EembF'), ('E_ref', '\\Eref')]
     t = ['\\begin{tabular}{lcccc}', '\\toprule', 'Compound & ' + ' & '.join(m for _, m in edits) + ' \\\\', '\\midrule']
     st4 = D.A12['step4']
+    for e, _ in edits:
+        st4[e]['S'] = new_S(e, 's20261106', st4[e]['S'])
     t.append('$S$ & ' + ' & '.join(P(st4[e]['S'], 4) for e, _ in edits) + ' \\\\')
     t.append('\\midrule')
     for k in ('YbO [9008772]', 'YbS [1538573]', 'YbSe [1539487]', 'YbTe [1539725]', 'YbCl2 [1534244]', 'YbBr2 [1534245]',
@@ -212,6 +220,7 @@ def main():
     write('tab_qecore_main.tex', GQ.tab_qecore_main())
     write('tab_qecore_d.tex', GQ.tab_qecore_d())
     write('tab_qecore_err.tex', GQ.tab_qecore_err())
+    write('tab_qespin.tex', GQ.tab_qespin())
     tqk, _qk = GQ.tab_qekconv()
     write('tab_qekconv.tex', tqk)
     tqc, _qc = GQ.tab_qechecks()

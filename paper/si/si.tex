@@ -1,10 +1,11 @@
 % Supplementary information for
-% "Ytterbium-specific edits largely remove the Yb(III) bond-length excess that foundation potentials inherit from pseudopotential conventions"
+% "Foundation potentials inherit valence-dependent bond-length errors from ytterbium pseudopotential conventions"
 % Compile from the directory paper/: first "latexmk -pdf main.tex" (the references to the main text are read
 % from main.aux with xr-hyper), then "latexmk -pdf si/si.tex".
 \documentclass[10pt,a4paper]{article}
 
 \usepackage[T1]{fontenc}
+\usepackage{lmodern}
 \usepackage[utf8]{inputenc}
 \usepackage[margin=2.2cm]{geometry}
 \usepackage{amsmath}
@@ -71,7 +72,7 @@
 \renewcommand{\tablename}{Supplementary Table}
 
 \title{Supplementary Information\\[4pt]
-\large Ytterbium-specific edits largely remove the Yb(III) bond-length excess that foundation potentials inherit from pseudopotential conventions}
+\large Foundation potentials inherit valence-dependent bond-length errors from ytterbium pseudopotential conventions}
 \author{Beichen Li\\[2pt] \small Faculty of Information Technology, Monash University, Clayton, VIC 3800, Australia}
 \date{}
 
@@ -83,7 +84,7 @@
 \noindent Conventions. Distances are in \AA, forces in \mevA, energies in \mevatom. ``Post hoc'' marks
 an analysis that was chosen after the data were seen. \MMPA{} is trained on MPtrj (\Ybtwo) and sAlex (plain \Ybplain, assumed) labels
 throughout. The number of training runs of each edit is given in the text or in the table; \Eemb{} and \Eelem{} have five
-runs, and a table that shows one run names its seed. References to ``Section~2.3'',
+runs, and a table that shows one run names its seed or uses seed 20261106. References to ``Section~2.3'',
 ``Table~3'' and the like point to the main text. Sections, tables and figures of this document are cited as
 Supplementary Section~N, Supplementary Table~N and Supplementary Figure~N.
 
@@ -113,10 +114,10 @@ $\delta(\mathrm{Ln})$ & $d_{\MMP} - d_{\MOMAT}$ for the lanthanide Ln in one ser
 $\Delta(\mathrm{Ln})$ & $\delta(\mathrm{Ln})$ minus its linear interpolation between the clean neighbours (excess) \\
 $a_M(c)$ & absolute error $|d_M(c) - d_{\mathrm{exp}}(c)|$ of model $M$ for compound $c$ \\
 \EEzero, \Eemb, \Eelem, \Eref, \EembF & edits of \MMP: energy constant of Yb; Yb embedding row; all Yb-indexed parameters; fine-tuning of all weights; row edit trained on forces only \\
-$\rho$ & removed fraction of the Yb(III) shift in the series (efficacy) \\
+$\rho$ & removed fraction of the Yb(III) shift in the series \\
 $s(c)$, $S$ & relative shift $(d_{\mathrm{edit}} - d_{\MMP})/d_{\MMP}$ of compound $c$; its mean over the three Yb members of \Sexp \\
 $r_{\mathrm{III}}$, $r_{\mathrm{II}}$ & descriptive class means: mean $s$ over the held-out Yb(III) compounds, respectively the Yb(II) compounds, divided by $S$ (shifts of opposite sign of single compounds cancel) \\
-displacement, gap, $T$ & $d_{\mathrm{edit}} - d_{\mathrm{parent}}$; $d_{\mathrm{ref}} - d_{\mathrm{parent}}$ (reference: the OMat24-trained model); their ratio, stable for $|\mathrm{gap}| \ge 0.02$~\AA \\
+displacement, gap, $T$ & $d_{\mathrm{edit}} - d_{\mathrm{parent}}$; $d_{\mathrm{ref}} - d_{\mathrm{parent}}$ (reference: the OMat24-trained model, for the reverse edits \MMP); their ratio, stable for $|\mathrm{gap}| \ge 0.02$~\AA \\
 in place, transferred & $|\mathrm{displacement}| < 0.02$~\AA; $T \ge 0.75$ \\
 $\rho_P$ & removed fraction of the excess of a property $P$ (volume, $B_0$, $k_{\mathrm{on}}$, \dots) \\
 $\Delta F$ & change of the force RMSE (\mevA, edit minus parent) \\
@@ -129,13 +130,13 @@ $\Delta F$ & change of the force RMSE (\mevA, edit minus parent) \\
 
 This section gives the rules by which structures enter the analysis and the definitions and thresholds of the
 read-outs. No model output was used to choose a structure. The per-compound criteria for the Yb(II) compounds
-(Supplementary Section~\ref{si:yb2read}) were fixed before any edited model was relaxed on the nine further Yb(II)
+(Supplementary Section~\ref{si:yb2read}) were fixed before any edited model was relaxed on the further Yb(II)
 compounds. The read-outs are computed by scripts of the repository; the result files are listed in
 Supplementary Section~\ref{si:software}.
 \begin{itemize}
 \item \texttt{scripts/fingerprint\_analyse.py}: fingerprint, crossing and the MACE-MPA-0 read-out.
 \item \texttt{scripts/edits\_initial\_analyse.py}: the edits of the first three seeds.
-\item \texttt{scripts/edits/analyse\_variants.py}: the efficacy and the force read-outs of all training variants.
+\item \texttt{scripts/edits/analyse\_variants.py}: the removed fraction and the force read-outs of all training variants.
 \item \texttt{scripts/edits/compound\_readout.py} and \texttt{confirm\_readout.py}: the per-compound read-outs.
 \item \texttt{scripts/edits/transplant\_readout.py}: the transplants.
 \item \texttt{scripts/edits/eval\_readout.py}: the 11 series and the published models.
@@ -162,7 +163,7 @@ compounds: the rules of Supplementary Section~\ref{si:addeval}.
 0.01~\evA{} within 2,000 steps. A compound enters a read-out only if every relaxation that the read-out needs has
 converged: all three MACE models for the MACE-MPA-0 read-out, the edited model and its parent for the transfer
 statistics, and a lanthanide whose relaxation does not converge leaves its family in the rank test. No structure is
-excluded by hand. Runs that did not converge are continued for up to 10,000 further steps as a sensitivity check
+excluded by hand. Selected runs that did not converge are continued for up to 10,000 further steps as a sensitivity check
 (Supplementary Section~\ref{si:convergence}); the read-outs of the main text use the 2,000-step values, except the
 bond-length read-out of the coordination compounds, which uses the continued relaxations (Supplementary
 Section~\ref{si:addeval}).
@@ -171,20 +172,20 @@ Section~\ref{si:addeval}).
 \begin{itemize}
 \item Excess and rank: $\Delta(\mathrm{Yb})$ is the excess of the model difference over the linear interpolation between
 the clean neighbours; Yb ranks among the lanthanides that have a clean neighbour on both sides. The exact rank test
-(product of the three ranks) is applied once, to the primary pair MACE-MP-0/MACE-OMAT-0 on \Sexp{}
+(product of the three ranks) has one primary use, the pair MACE-MP-0/MACE-OMAT-0 on \Sexp{}
 (Supplementary Section~\ref{si:fingerprint}); for the other pairs and series the ranks and the sizes are reported without a
-$p$-value.
+$p$-value, and the $p$-values of the edited models in Supplementary Table~\ref{si:tab:rho} are descriptive.
 \item Crossing: the OMat24-trained model is closer to experiment for a Yb(III) compound and the MPtrj-trained model
 for a Yb(II) compound; the margin of a class is the mean difference between the errors of the worse and the better model.
 \item MACE-MPA-0: it tracks the better model of a compound if $a_{\MMPA} \le \min(a_{\MMP}, a_{\MOMAT}) + 0.02$~\AA,
 and it follows one model if it lies within 0.02~\AA{} of it (Supplementary Section~\ref{si:mixed}).
-\item Edits: the efficacy $\rho$ is one minus the ratio of the family means of $\Delta(\mathrm{Yb})$ after and before the
+\item Edits: the removed fraction $\rho$ is one minus the ratio of the family means of $\Delta(\mathrm{Yb})$ after and before the
 edit (Supplementary Section~\ref{si:rho}); a mean over runs is the mean of the per-run values and a range is the minimum
 and maximum over runs. $r_{\mathrm{III}}$ and $r_{\mathrm{II}}$ are descriptive class means and are formed only where the
 mean absolute shift of the three Yb members of \Sexp{} exceeds 0.02~\AA{} (Supplementary Section~\ref{si:step4}).
 \item Yb(II) compounds, one by one: displacement, gap, $T$, in place ($|\mathrm{displacement}| < 0.02$~\AA), transferred
 ($T \ge 0.75$, stable gap $\ge 0.02$~\AA), overshoot ($T > 1.5$) and the sensitivity levels 0.01 and 0.03~\AA{} and
-$T$ of 0.5 and 0.9 (Supplementary Section~\ref{si:yb2read}). No interval is given for a class of 7 or 9 compounds.
+$T$ of 0.5 and 0.9 (Supplementary Section~\ref{si:yb2read}). No bootstrap interval is given for a class of 7 or 8 compounds.
 \end{itemize}
 
 \paragraph{Post hoc analyses.} Analyses that were chosen after the data were seen are marked ``post hoc'' where they
@@ -198,9 +199,9 @@ small-sample checks of the Yb(II) shifts and the ranges of the errors against ex
 Section~\ref{si:step4}), the chance baseline of the audit (Supplementary Section~\ref{si:chance}), the same-structure
 DFT test and its checks (Supplementary Section~\ref{si:qecore}), the read-out of the divalent lanthanides other than Yb
 (Supplementary Section~\ref{si:addseries}) and the bond-length read-out of the coordination compounds (Supplementary
-Section~\ref{si:addeval}). The first group is in
-\texttt{results/si/}\allowbreak\texttt{stat\_readouts.json} and \texttt{extra\_readouts.json}; the last four are in
-\texttt{results/edits/}\allowbreak\texttt{qe\_core\_readout.json}, \texttt{qe\_checks\_readout.json},
+Section~\ref{si:addeval}). The files named here hold the values before the replacement of twelve reference structures; the values with the new structures come from \texttt{results/refs\_v2/} (Supplementary Section~\ref{si:refsv2}). The first group is in
+\texttt{results/si/}\allowbreak\texttt{stat\_readouts.json} and \texttt{extra\_readouts.json}; the others are in
+\texttt{results/edits/}\allowbreak\texttt{qe\_core\_readout.json}, \texttt{qe\_core\_readout\_lowest.json}, \texttt{qe\_checks\_readout.json},
 \texttt{divalent\_ln\_readout.json} and \texttt{coord\_readout.json}.
 
 % =====================================================================
@@ -212,7 +213,7 @@ These choices complete the protocol of the Methods.
 \item \emph{Relaxation.} ASE FIRE with \texttt{FrechetCellFilter} and \texttt{FixSymmetry}
 (symprec 0.01), force threshold 0.01~\evA, at most 2,000 steps.
 \item \emph{Structures.} CIFs are parsed with pymatgen (occupancy tolerance 1.01); one relaxation per
-unique COD entry. The centre is the family lanthanide in \Sexp{} and Yb (or Eu) elsewhere; every site of
+unique COD entry. The centre is the family lanthanide in \Sexp{}, the framework lanthanide in \SMOF{} and Yb (or Eu) elsewhere; every site of
 the centre element enters.
 \item \emph{First shell.} X is a CrystalNN neighbour of the centre whose element is N, O, F, S, Cl, Se,
 Br, Te or I; H counts only in a compound without any of these (YbH$_2$). Where the compound has no N, O, F, S,
@@ -236,7 +237,7 @@ elements, rank 81, condition number 44.5). 5 validation frames and 15 test frame
 frames of \Sval{} contain an element absent from the training split; they cannot be aligned and are
 left out of the energy read-outs only. Force read-outs use all 649 and 246 frames.
 \item \emph{Loss.} Huber loss (delta 0.01) instead of a mean squared error for every trained edit, so
-that the few extreme rattled frames do not dominate the gradient. No frame is dropped.
+that the few extreme rattled frames do not dominate the gradient. No frame is dropped, except in the runs on capped data and on subsets of the parents (Supplementary Section~\ref{si:addvariants}).
 \item \emph{Starting point.} Every trained edit starts from its parent model (\MMP{} unless stated) with the Yb
 constant applied (\EEzero).
 \item \emph{\Eref.} MACE~0.3.17 overrides three settings in its multihead mode, which we kept as the
@@ -274,12 +275,13 @@ Gd & \texttt{Gd 08Apr2002} & as Materials Project & \texttt{Gd 23Dec2003} \\
 Eu & \texttt{Eu 08Apr2002} & \texttt{Eu 08Apr2002} & \texttt{Eu 23Dec2003} \\
 Ce & \texttt{Ce 28Sep2000} & as Materials Project & \texttt{Ce 23Dec2003} \\
 Lu & \texttt{Lu\_3 06Sep2000} & \texttt{Lu\_3 06Sep2000} & as Materials Project \\
-Tm & \texttt{Tm\_3 06Sep2000} & \texttt{Tm\_3 20Jan2003} & as Materials Project \\
+Tm & \texttt{Tm\_3 20Jan2003} & \texttt{Tm\_3 20Jan2003} & as Materials Project \\
 La & \texttt{La 06Sep2000} & \texttt{La 06Sep2000} & as Materials Project \\
 \bottomrule
 \end{tabular}
 \end{table}
 
+The Tm entry of the Materials Project is read from its task documents; the documentation page lists the date 06Sep2000.
 The Materials Project documentation states the change from \Ybtwo{} to \Ybthree{} on 2~May~2023
 \cite{mpdocs_pseudopotentials}. A query of the Materials Project task documents (7~November~2026) found
 33,690 Yb tasks: 26,683 with \Ybtwo{} (completed 2011 to 2023), 6,730 with \Ybthree{} (all completed in
@@ -299,7 +301,8 @@ Supplementary Section~\ref{si:addseries}.
 
 \begin{table}[h]
 \centering
-\caption{\textbf{COD entries of \Sexp{} (lanthanide, COD ID, year of the entry).}}
+\caption{\textbf{COD entries of \Sexp{} (lanthanide, COD ID, year of the entry).} First selection; eleven entries of the LnVO$_4$ series were replaced later (Supplementary
+Table~\ref{si:tab:refssources}).}
 \label{si:tab:sexp}
 \small
 \begin{tabular}{lp{12.5cm}}
@@ -347,6 +350,144 @@ and one Yb--O distance of 1.74~\AA. The compound is not excluded by hand; it lea
 where a relaxation that the analysis needs did not converge (Supplementary Section~\ref{si:rules}). \Scoord{} holds 20 Yb coordination compounds (Yb, C and O,
 at most 5 elements and 300 atoms per cell, fully ordered, room temperature, $R \le 0.07$). \SMOF{} holds
 the eight frameworks of \cite{guo2013} (La to Tb; COD 7211160 to 7211167), cleaned to ordered cells of 116 atoms by the rules of Supplementary Section~\ref{si:rules}.
+\subsection{Replaced experimental structures}\label{si:refsv2}
+
+\posthoc{} A check before submission found experimental entries whose coordinates cannot serve as a reference: the
+positions were not determined for the compound itself, the data belong to another compound, or the measurement was made
+at 4.2~K. The tests and the order of replacement were fixed before any structure was relaxed again; they do not use a
+model or a DFT result. Twelve entries were replaced by refinements from the primary literature
+\cite{chakoumakos1994,mullica1996,schellenberg2010}. Supplementary Table~\ref{si:tab:refssources} lists them,
+Supplementary Table~\ref{si:tab:refserrors} gives the errors of the three MACE models against the old and the new reference,
+Supplementary Table~\ref{si:tab:refsmodels} those of the other published models for the two Yb compounds,
+Supplementary Table~\ref{si:tab:refsexcess} the Yb excess of the LnVO$_4$ series and
+Supplementary Table~\ref{si:tab:refsedits} the errors and the removed fractions of the edited models before and after the
+replacement, and Supplementary Table~\ref{si:tab:refslanthanides} the errors over the other ten lanthanide vanadates. The entry of GdVO$_4$ passes the tests and stays, although its mean Gd--O distance lies about 0.14~\AA{} above the trend of the series.
+
+Every model was relaxed again from the new structures. The replacement changes the reference distance of YbVO$_4$ by
+$-0.076$~\AA{} but the relaxed distances of most models by little: for every published and edited model
+except \texttt{eqV2\_31M\_omat\_mp\_salex}, the relaxed first-shell distance changes by less than 0.004~\AA{} in each of the compounds with a
+relaxation from both structures. The result of \texttt{eqV2\_31M\_omat\_mp\_salex} depends on the starting structure: its relaxed
+distance changes from 2.4416 to 2.4173~\AA{} ($-0.0243$~\AA) for YbVO$_4$ and by $+0.0291$~\AA{} for CeVO$_4$, and by at
+most 0.005~\AA{} for the other compounds. All read-outs of this work use the relaxations from the new structures; where a table lists the COD ID of a replaced
+entry, the ID names the compound and the values refer to the new structure.
+For this model the Yb excess of the LnVO$_4$ series against the OMat24-trained eqV2-S model changes from 0.0976 to
+0.0745~\AA; Yb still ranks first.
+
+The replacement does not lower the errors of the other lanthanides. Over the ten replaced LnVO$_4$ members other than YbVO$_4$, the mean
+absolute error rises in 12 of the 13 published models and falls only in the eqV2-S model trained on OMat24 (Supplementary
+Table~\ref{si:tab:refslanthanides}). Except for \texttt{eqV2\_31M\_omat\_mp\_salex}, this comes from the experimental
+distances, because the relaxed distances change by less than 0.004~\AA. The mean signed error of the 13 models
+is $-0.013$ to $+0.002$~\AA{} against the old and $+0.006$ to $+0.021$~\AA{} against the new references. These members enter the
+work only through $\delta$ and $\Delta$, which use relaxed distances alone; no other result compares them with experiment.
+
+One compound was removed instead of replaced. Yb(MnAs)$_2$ (COD 1525186, 1979) and Yb(MnSb)$_2$ come from one
+publication that gives the same Mn and As or Sb positions for both compounds, so the positions were not determined for
+each compound. A refinement in the primary literature exists for Yb(MnSb)$_2$ and replaces the old entry; two searches
+found none for Yb(MnAs)$_2$, and the rule then takes the compound out of every comparison with experiment. We left it out of the in-place counts
+as well, so that all Yb(II) counts refer to one set. The relaxations of
+Yb(MnAs)$_2$ had been made and read before this decision. All counts and errors of the Yb(II) compounds in this work
+are without it. With it and with the old entry of Yb(MnSb)$_2$, the row edit of \MMP{} kept the same compounds in
+place (8 of 16 in place of 8 of 15), and the mean absolute error on the further compounds changed from 0.040 to
+0.052~\AA{} (nine compounds) in place of 0.031 to 0.040~\AA{} (eight compounds). \MMP{} was closer to experiment than
+\MOMAT{} for Yb(MnAs)$_2$ too (errors of $-0.087$ and $-0.175$~\AA{} against the old entry).
+
+Five entries that fail the first test were not replaced: the C-type Ln$_2$O$_3$ entries of La, Nd, Sm, Tb and Lu (Supplementary
+Table~\ref{si:tab:sexp}) come from one publication of 1939 and share one oxygen position. We have no refinement from the primary
+literature for them. They give only the start geometries of relaxations and the experimental volumes by which volume differences are
+divided, and no bond length of these compounds is compared with experiment.
+
+\begin{table}[h]
+\centering
+\caption{\textbf{Replaced experimental structures.} $d$: mean first-shell Ln--O or Yb--Sb distance (\AA). Shared: the same
+coordinates are given for several compounds of one publication. N: neutron powder diffraction, 295~K; X: single-crystal X-ray
+diffraction at room temperature.}
+\label{si:tab:refssources}
+\small
+\fitwidth{\begin{tabular}{lllllll}
+\toprule
+Compound & Old COD entry (year) & Reason & New source & $d$ old & $d$ new & Change \\
+\midrule
+\input{si/tab_refs_sources.tex}
+\end{tabular}}
+\end{table}
+
+\begin{table}[h]
+\centering
+\caption{\textbf{Model errors against the old and the new reference (\AA).} Error: relaxed minus experimental mean distance.
+Last column: largest change of the relaxed distance itself over the three models.}
+\label{si:tab:refserrors}
+\small
+\fitwidth{\begin{tabular}{lccccccc}
+\toprule
+ & \multicolumn{2}{c}{\MMP} & \multicolumn{2}{c}{\MMPA} & \multicolumn{2}{c}{\MOMAT} & Change of \\
+Compound & Old & New & Old & New & Old & New & relaxed $d$ \\
+\midrule
+\input{si/tab_refs_errors.tex}
+\end{tabular}}
+\end{table}
+
+\begin{table}[h]
+\centering
+\caption{\textbf{Model differences and Yb excess of the LnVO$_4$ series before and after the replacement (\AA).} Each pair is the
+model trained on MPtrj, or \MMPA, minus the model trained on OMat24. The LuVO$_4$ entry is unchanged.}
+\label{si:tab:refsexcess}
+\small
+\begin{tabular}{llcccc}
+\toprule
+Model pair & Reference & $\delta(\mathrm{Tm})$ & $\delta(\mathrm{Yb})$ & $\delta(\mathrm{Lu})$ & $\Delta(\mathrm{Yb})$ \\
+\midrule
+\input{si/tab_refs_excess.tex}
+\end{tabular}
+\end{table}
+
+\begin{table}[h]
+\centering
+\caption{\textbf{Other published models: errors against the old and the new reference (\AA).} Error: relaxed minus
+experimental mean distance. --: not relaxed from the old structure. Last column: largest change of the relaxed distance over the replaced
+structures that were relaxed from both references, with the compound.}
+\label{si:tab:refsmodels}
+\small
+\fitwidth{\begin{tabular}{lccccc}
+\toprule
+ & \multicolumn{2}{c}{YbVO$_4$} & \multicolumn{2}{c}{YbMn$_2$Sb$_2$} & Largest change \\
+Model & Old & New & Old & New & of relaxed $d$ \\
+\midrule
+\input{si/tab_refs_models.tex}
+\end{tabular}}
+\end{table}
+
+\begin{table}[h]
+\centering
+\caption{\textbf{Edited models before and after the replacement: errors (\AA) and removed fraction.} Means over the runs of
+each variant. $\rho$: removed fraction of the shift; for the reverse edits \texttt{R\_emb} and \texttt{R\_elem}, injected fraction. --: not relaxed from the old structure. \texttt{ctrl\_Tm\_emb}
+moves no Yb structure, so its errors are those of \MMP.}
+\label{si:tab:refsedits}
+\small
+\begin{tabular}{lccccccc}
+\toprule
+ & & \multicolumn{2}{c}{YbVO$_4$} & \multicolumn{2}{c}{YbMn$_2$Sb$_2$} & \multicolumn{2}{c}{$\rho$} \\
+Variant & Runs & Old & New & Old & New & Old & New \\
+\midrule
+\input{si/tab_refs_edits.tex}
+\end{tabular}
+\end{table}
+
+\begin{table}[h]
+\centering
+\caption{\textbf{Errors over the other lanthanide vanadates before and after the replacement (\AA).} Mean absolute and mean
+signed error (relaxed minus experimental mean Ln--O distance) over the ten replaced LnVO$_4$ members other than YbVO$_4$ (Ce, Pr,
+Nd, Sm, Eu, Tb, Dy, Ho, Er, Tm); mean over the runs. Lower part: models with changed shared weights.}
+\label{si:tab:refslanthanides}
+\small
+\begin{tabular}{lccccc}
+\toprule
+ & & \multicolumn{2}{c}{Mean absolute error} & \multicolumn{2}{c}{Mean signed error} \\
+Model & Runs & Old & New & Old & New \\
+\midrule
+\input{si/tab_refs_lanthanides.tex}
+\end{tabular}
+\end{table}
+
 \subsection{Edit data}
 
 \begin{table}[h]
@@ -459,18 +600,18 @@ Yb & $+0.1132$ & $+0.1095$ & $+0.0934$ & $+0.0928$ & $+0.0944$ & $+0.0944$ & $+0
 Lu & $+0.0054$ & -- & $+0.0015$ & -- & $+0.0010$ & -- & $+0.0022$ & -- \\
 \addlinespace
 \multicolumn{9}{l}{\textit{zircon LnVO$_4$}} \\
-Ce & $+0.0450$ & -- & $-0.0458$ & -- & $-0.0320$ & -- & $-0.0125$ & -- \\
-Pr & $+0.0038$ & -- & $+0.0026$ & -- & $-0.0011$ & -- & $+0.0009$ & -- \\
-Nd & $+0.0038$ & $-0.0007$ & $+0.0045$ & $+0.0011$ & $+0.0006$ & $+0.0010$ & $+0.0023$ & $+0.0010$ \\
-Sm & $+0.0057$ & $-0.0002$ & $+0.0048$ & $+0.0012$ & $+0.0010$ & $+0.0006$ & $+0.0021$ & $-0.0002$ \\
-Eu & $+0.0140$ & $+0.0072$ & $+0.0589$ & $+0.0550$ & $+0.0156$ & $+0.0149$ & $+0.0161$ & $+0.0139$ \\
-Gd & $+0.0105$ & $+0.0027$ & $+0.0013$ & $-0.0018$ & $+0.0046$ & $+0.0042$ & $+0.0012$ & $-0.0010$ \\
-Tb & $+0.0089$ & $+0.0026$ & $+0.0023$ & $-0.0003$ & $+0.0001$ & $-0.0006$ & $+0.0022$ & $+0.0005$ \\
-Dy & $+0.0065$ & $-0.0004$ & $+0.0019$ & $-0.0004$ & $+0.0005$ & $+0.0006$ & $+0.0016$ & $-0.0003$ \\
-Ho & $+0.0048$ & $-0.0006$ & $+0.0023$ & $-0.0008$ & $-0.0002$ & $-0.0005$ & $+0.0016$ & $-0.0003$ \\
-Er & $+0.0043$ & $+0.0007$ & $+0.0044$ & $+0.0025$ & $+0.0001$ & $+0.0006$ & $+0.0021$ & $+0.0014$ \\
-Tm & $+0.0024$ & $-0.0006$ & $+0.0013$ & $-0.0037$ & $-0.0009$ & $-0.0013$ & $-0.0001$ & $-0.0019$ \\
-Yb & $+0.0918$ & $+0.0904$ & $+0.0904$ & $+0.0866$ & $+0.0937$ & $+0.0936$ & $+0.0913$ & $+0.0909$ \\
+Ce & $+0.0442$ & -- & $-0.0409$ & -- & $-0.0329$ & -- & $-0.0154$ & -- \\
+Pr & $+0.0033$ & -- & $+0.0049$ & -- & $-0.0006$ & -- & $+0.0006$ & -- \\
+Nd & $+0.0043$ & $+0.0004$ & $+0.0054$ & $+0.0006$ & $+0.0007$ & $+0.0009$ & $+0.0026$ & $+0.0016$ \\
+Sm & $+0.0052$ & $-0.0009$ & $+0.0048$ & $+0.0009$ & $+0.0006$ & $-0.0000$ & $+0.0017$ & $-0.0008$ \\
+Eu & $+0.0149$ & $+0.0085$ & $+0.0604$ & $+0.0567$ & $+0.0162$ & $+0.0157$ & $+0.0181$ & $+0.0161$ \\
+Gd & $+0.0105$ & $+0.0030$ & $+0.0013$ & $-0.0013$ & $+0.0046$ & $+0.0041$ & $+0.0012$ & $-0.0010$ \\
+Tb & $+0.0088$ & $+0.0026$ & $+0.0016$ & $-0.0012$ & $+0.0004$ & $-0.0001$ & $+0.0024$ & $+0.0006$ \\
+Dy & $+0.0065$ & $-0.0002$ & $+0.0021$ & $+0.0005$ & $+0.0005$ & $+0.0003$ & $+0.0017$ & $-0.0000$ \\
+Ho & $+0.0046$ & $-0.0008$ & $+0.0017$ & $-0.0005$ & $-0.0001$ & $-0.0005$ & $+0.0011$ & $-0.0007$ \\
+Er & $+0.0043$ & $+0.0005$ & $+0.0022$ & $+0.0008$ & $+0.0003$ & $+0.0007$ & $+0.0018$ & $+0.0017$ \\
+Tm & $+0.0029$ & $-0.0001$ & $+0.0011$ & $-0.0025$ & $-0.0008$ & $-0.0014$ & $-0.0009$ & $-0.0025$ \\
+Yb & $+0.0925$ & $+0.0908$ & $+0.0902$ & $+0.0865$ & $+0.0935$ & $+0.0933$ & $+0.0915$ & $+0.0915$ \\
 Lu & $+0.0005$ & -- & $+0.0063$ & -- & $+0.0012$ & -- & $+0.0010$ & -- \\
 \end{longtable}
 }
@@ -494,21 +635,21 @@ the independence assumption
 \paragraph{Secondary read-outs.} After a regression of $\Delta$ on the logarithm of
 the number of MPtrj frames that contain the lanthanide (fitted on the clean members, Yb not in the fit),
 Yb still ranks first in every family for all four pairs. The volume per atom of the Yb members
-(Supplementary Figure~\ref{si:fig:volume}) shows a mean excess of 8.6~\% for MACE (8.6, 9.7 and 7.5~\% in the three families), 7.4~\% for eqV2-S, 8.3~\% for
+(Supplementary Figure~\ref{si:fig:volume}) shows a mean excess of 8.6~\% for MACE (8.6, 9.7 and 7.5~\% in the three families), 7.4~\% for eqV2-S, 8.2~\% for
 Nequix and 7.5~\% for SevenNet. The
-three-model ordering $d_{\MMP} \ge d_{\MMPA} \ge d_{\MOMAT}$ on Yb holds in LnVO$_4$ (2.4351, 2.4104,
-2.3434~\AA) and fails in Ln$_2$O$_3$ (2.3020, 2.3139, 2.2442~\AA) and LnPO$_4$ (2.4169, 2.4180,
+three-model ordering $d_{\MMP} \ge d_{\MMPA} \ge d_{\MOMAT}$ on Yb holds in LnVO$_4$ (2.4359, 2.4097,
+2.3433~\AA) and fails in Ln$_2$O$_3$ (2.3020, 2.3139, 2.2442~\AA) and LnPO$_4$ (2.4169, 2.4180,
 2.3037~\AA), because \MMPA{} is slightly longer than \MMP{} there. Between \MMP{} and \MMPA, the clean
 lanthanides differ by $-0.010$ to $+0.010$~\AA{} in $d$ (24 members).
 
 \subsection{Ce, Eu and Gd in all pairs}\label{si:ceeugd}
 
 \posthoc{} Supplementary Table~\ref{si:tab:members} also shows the three lanthanides whose pseudopotential version
-changed. Gd is flat in every pair: $|\Delta(\mathrm{Gd})| \le 0.0042$~\AA. Eu is small in Ln$_2$O$_3$
-($\Delta$ between $-0.0034$ and $+0.0091$~\AA) and larger in LnVO$_4$: 0.0072~\AA{} (MACE), 0.0550~\AA{}
-(eqV2-S), 0.0149~\AA{} (Nequix) and 0.0139~\AA{} (SevenNet). The eqV2-S value is 0.63 of that pair's
+changed. Gd is flat in every pair: $|\Delta(\mathrm{Gd})| \le 0.0041$~\AA. Eu is small in Ln$_2$O$_3$
+($\Delta$ between $-0.0034$ and $+0.0091$~\AA) and larger in LnVO$_4$: 0.0085~\AA{} (MACE), 0.0567~\AA{}
+(eqV2-S), 0.0157~\AA{} (Nequix) and 0.0161~\AA{} (SevenNet). The eqV2-S value is 0.66 of that pair's
 $\Delta(\mathrm{Yb})$ in the same family. Ce occurs only in LnVO$_4$, where $\Delta$ is not defined; its
-model difference $\delta$ is $+0.045$~\AA{} for MACE and $-0.046$, $-0.032$ and $-0.013$~\AA{} for the
+model difference $\delta$ is $+0.044$~\AA{} for MACE and $-0.041$, $-0.033$ and $-0.015$~\AA{} for the
 other pairs. The sign of the Ce difference changes between architectures, unlike that of Yb. Ce and Eu
 are valence-flexible; they are reported descriptively.
 
@@ -565,7 +706,7 @@ Source & Ln$_2$O$_3$ & LnPO$_4$ & LnVO$_4$ & mean \\
 \midrule
 Materials Project DFT (\Ybtwo; Tm, Lu trivalent) & 0.056 & 0.087 & 0.091 & 0.078 \\
 Alexandria DFT (plain \Ybplain, PBE)             & 0.042 & 0.093 & 0.060 & 0.065 \\
-\MMP{} (relaxed)                                  & 0.057 & 0.102 & 0.089 & 0.083 \\
+\MMP{} (relaxed)                                  & 0.056 & 0.102 & 0.089 & 0.083 \\
 \MOMAT{} (relaxed)                                & $-0.000$ & $-0.007$ & $-0.001$ & $-0.003$ \\
 \bottomrule
 \end{tabular}
@@ -575,7 +716,9 @@ Alexandria DFT (plain \Ybplain, PBE)             & 0.042 & 0.093 & 0.060 & 0.065
 
 The protocol is that of the Methods (Section~\ref{M-sec:qecore}); the read-out is
 \texttt{scripts/\allowbreak edits/\allowbreak qe\_core\_readout.py} and its result
-\texttt{results/\allowbreak edits/\allowbreak qe\_core\_readout.json}. The test and its checks are post hoc: the seven compounds
+\texttt{results/\allowbreak edits/\allowbreak qe\_core\_readout.json} (without spin polarisation). The lowest-energy solutions that
+the tables use are selected by \texttt{scripts/\allowbreak edits/\allowbreak qe\_lowest\_spin.py}, with the result in
+\texttt{results/\allowbreak edits/\allowbreak qe\_core\_readout\_lowest.json}. The test and its checks are post hoc: the seven compounds
 were chosen after the model read-outs (Methods). Each of the seven experimental structures was
 relaxed with Quantum ESPRESSO 7.6 under a divalent ($d_{\mathrm{div}}$) and a trivalent ($d_{\mathrm{tri}}$) 4f-in-core
 Yb PAW potential from pslibrary; within a pair the inputs differ only in the Yb potential.
@@ -650,35 +793,35 @@ points).} The grid of the main calculation is $13^{3}$ for YbSe and $15^{3}$ for
 \end{tabular}
 \end{table}
 
-\paragraph{Checks.} The main calculations are not spin-polarised and use no Hubbard $U$. Supplementary
-Table~\ref{si:tab:qechecks} gives three checks that use the settings of the main calculations except where stated.
+\paragraph{Spin polarisation and checks.} No calculation uses a Hubbard $U$. Table~\ref{M-tab:qecore} of the main text and Supplementary Tables~\ref{si:tab:qed} and~\ref{si:tab:qee} use the lowest-energy spin solution of each run; Supplementary Table~\ref{si:tab:qespin} compares it with the unpolarised one. Supplementary
+Table~\ref{si:tab:qechecks} gives the spin-polarised runs and two checks against the unpolarised relaxations; they use the settings of the main calculations except where stated.
 The checks of YbN were run with Marzari--Vanderbilt smearing and are compared with the Marzari--Vanderbilt distances
 of the paragraph on YbN (the $d$ column of the table shows 2.4421 and 2.3834~\AA); the
 read-out is \texttt{scripts/\allowbreak edits/\allowbreak qe\_checks\_readout.py} and its result
-\texttt{results/\allowbreak edits/\allowbreak qe\_checks\_readout.json}. \emph{Spin polarisation with Marzari--Vanderbilt smearing}: all 14 relaxations
+\texttt{results/\allowbreak edits/\allowbreak qe\_checks\_readout.json}. \emph{Spin polarisation with Marzari--Vanderbilt smearing}: all 14 runs
 were repeated with two spin channels and a ferromagnetic start. A moment appears only with the divalent core in YbN
 (1.00~$\mu_{\mathrm{B}}$ per cell) and YbPO$_4$ (2.05~$\mu_{\mathrm{B}}$ per cell of two formula units). These
 spin-polarised states are lower in energy than the unpolarised ones by 52 and 117~meV per cell (final total energies
-of the relaxations), and $d$ rises by 0.0103 and 0.0050~\AA. In the other twelve runs the moment is zero and $d$ changes by at most 0.00012~\AA{} (YbTe,
+of the relaxations), and $d$ rises by 0.0103 and 0.0050~\AA. In the other twelve runs the moment is zero and, where the relaxation ended, $d$ changes by at most 0.00012~\AA{} (YbTe,
 divalent core). \emph{Spin polarisation with Gaussian smearing}: the spin-polarised divalent YbN relaxation was
 repeated with Gaussian smearing, which the YbN pair of the main calculation uses (not in the table). It gives 2.4525~\AA{} and
 0.99~$\mu_{\mathrm{B}}$ per cell, 0.0100~\AA{} above the unpolarised Gaussian relaxation (2.4425~\AA), and its final
 energy is lower than that of the unpolarised Gaussian relaxation by 51~meV per cell ($-669.11086866$ against
 $-669.10709260$~Ry). With the spin-polarised
 divalent distances the core difference becomes 0.073~\AA{} for YbN (Gaussian smearing; 1.10 times the \MMP{} minus
-\MOMAT{} difference; main calculation 0.063~\AA, 0.95) and 0.094~\AA{} for YbPO$_4$ (0.83; main
-calculation 0.089~\AA, 0.79). The ratios of the six compounds of Table~\ref{M-tab:qecore} stay within 0.79 to 1.14,
-and YbO is unchanged. \emph{Cutoff}: YbN, YbO and YbTe were relaxed with both cores at \texttt{ecutwfc} 90~Ry and
-\texttt{ecutrho} 720~Ry; $d$ changes by at most 0.0036~\AA{} (YbTe, trivalent core). For YbN with the trivalent core,
+\MOMAT{} difference; unpolarised 0.063~\AA, 0.95) and 0.094~\AA{} for YbPO$_4$ (0.83; unpolarised
+0.089~\AA, 0.79). The ratios of the six compounds are 0.82 to 1.14 with the lowest-energy solutions (lowest: YbTe) and 0.79 to 1.14
+without spin polarisation (lowest: YbPO$_4$); YbO is unchanged. \emph{Cutoff}: YbN, YbO and YbTe were relaxed with both cores at \texttt{ecutwfc} 90~Ry and
+\texttt{ecutrho} 720~Ry; five of the six relaxations converged (not YbN with the trivalent core), and $d$ changes by at most 0.0036~\AA{} (YbTe, trivalent core). For YbN with the trivalent core,
 the seven equation-of-state points repeated at 90/720~Ry with Marzari--Vanderbilt smearing give 2.3834~\AA{} (fit) and
-2.3800~\AA{} (zero stress), as at 60/480~Ry. \emph{Restart}: the five restarted relaxations are listed in the pressure paragraph above. For the trivalent YbN the spin-polarised cell relaxation
+2.3800~\AA{} (zero stress), against 2.3834 and 2.3796~\AA{} at 60/480~Ry. \emph{Restart}: the five restarted relaxations are listed in the pressure paragraph above; they start from the unpolarised cells. The spin-polarised states of divalent YbN and YbPO$_4$ used in the table have final pressures of 0.56 and $-0.60$~kbar and were not restarted. For the trivalent YbN the spin-polarised cell relaxation
 cycled as the unpolarised one did, with zero moment. For the trivalent NaYbS$_2$ the spin-polarised relaxation stopped
-after four steps with zero moment and was replaced by a spin-polarised self-consistent calculation at the geometry of
+after four self-consistent cycles (three BFGS steps) with zero moment and was replaced by a spin-polarised self-consistent calculation at the geometry of
 the main calculation: zero moment and a pressure of $-0.02$~kbar, as in the main calculation.
 
 \begin{table}[h]
 \centering
-\caption{\textbf{Checks of the same-structure DFT test.} $d$: mean first-shell Yb--anion distance of the main
+\caption{\textbf{Checks of the same-structure DFT test.} $d$: mean first-shell Yb--anion distance of the unpolarised
 relaxation (\AA). $\Delta d$: change of $d$ (\AA) under spin polarisation (with the final total moment $m$ per cell),
 at 90/720~Ry (\texttt{ecutwfc}/\texttt{ecutrho}), and after a restart from the final geometry (with its final pressure
 $P$). The YbN rows use Marzari--Vanderbilt smearing and its distances (2.4421 and 2.3834~\AA). ``--'': not run. $^{a}$ Equation-of-state fit at 90/720~Ry (fit value; zero-stress estimate 2.3800~\AA).
@@ -689,6 +832,17 @@ moment.}
 \small
 \setlength{\tabcolsep}{4pt}
 \fitwidth{\input{si/tab_qechecks.tex}}
+\end{table}
+
+\begin{table}[h]
+\centering
+\caption{\textbf{Unpolarised and lowest-energy solutions of the same-structure DFT test.} Moment: total moment per cell of
+the spin-polarised run with the divalent core. $E_{\mathrm{sp}} - E_{\mathrm{unp}}$: energy per cell of the spin-polarised
+minus the unpolarised relaxation, given where a moment remains. Distances in \AA. The trivalent core gives no moment in any compound. Last
+columns: $(d_{\mathrm{div}} - d_{\mathrm{tri}})/(d_{\MMP} - d_{\MOMAT})$.}
+\label{si:tab:qespin}
+\small
+\fitwidth{\input{si/tab_qespin.tex}}
 \end{table}
 
 \paragraph{Potentials.} The potentials were generated from the pslibrary inputs of the pinned commit
@@ -780,7 +934,7 @@ Compound & COD ID & Class & $d_{\mathrm{exp}}$ & \MMP & \MMPA & \MOMAT & $|d_{\M
 \endfoot
 Yb$_{2}$O$_{3}$ & 2300542 & III & 2.2474 & $+0.055$ & $+0.067$ & $-0.003$ & 0.0119 & no \\
 YbPO$_{4}$ & 1529049 & III & 2.2959 & $+0.121$ & $+0.122$ & $+0.008$ & 0.0011 & no \\
-YbVO$_{4}$ & 1527818 & III & 2.4138 & $+0.021$ & $-0.003$ & $-0.070$ & 0.0247 & yes \\
+YbVO$_{4}$$^{d}$ & 1527818 & III & 2.3381 & $+0.098$ & $+0.072$ & $+0.005$ & 0.0261 & no \\
 YbO & 9008772 & II & 2.4300 & $-0.060$ & $-0.082$ & $-0.109$ & 0.0217 & no \\
 YbS & 1538573 & II & 2.8385 & $-0.007$ & $-0.010$ & $-0.124$ & 0.0027 & yes \\
 Yb$_{2}$S$_{3}$ & 2009444 & III & 2.6891 & $+0.089$ & $+0.114$ & $+0.021$ & 0.0254 & no \\
@@ -836,16 +990,17 @@ YbVO$_{3}$ & 7222342 & III & 2.4019 & $+0.063$ & $+0.047$ & $+0.007$ & 0.0158 & 
 \noindent $^{b}$ Not used in the counts below: one of the three relaxations did not converge within 2,000 steps
 (Yb(ReO$_4$)$_3$ under \MMP; BaYb$_2$(MoO$_4$)$_4$ under \MOMAT). The values shown are those of the
 non-converged runs. $^{c}$ Broken coordinates in the CIF (Supplementary Section~\ref{si:data}).
+$^{d}$ The structure of this COD entry was replaced (Supplementary Section~\ref{si:refsv2}); all values refer to the new
+structure.
 
 \paragraph{Counts.} 50 of 52 compounds enter. Better model: \MMP{} for 7 of 7 Yb(II) compounds; \MOMAT{}
-for 41 of 43 Yb(III) compounds (the two exceptions are YbVO$_4$ and NaYbNiWO$_6$). \MMPA{} tracks the
-better model on 6 of 7 Yb(II) compounds (86~\%; not on YbO) and on 4 of 43 Yb(III) compounds (9~\%). \MMPA{}
+for 42 of 43 Yb(III) compounds (the exception is NaYbNiWO$_6$; the margin of YbF$_3$ is 0.001~\AA). \MMPA{} tracks the
+better model on 6 of 7 Yb(II) compounds (86~\%; not on YbO) and on 3 of 43 Yb(III) compounds (7~\%). \MMPA{} is closer in bond length to \MMP{} than to \MOMAT{} for all 43. It
 lies within 0.02~\AA{} of \MMP{} on 40 of 50 compounds (80~\%) and within 0.02~\AA{} of \MOMAT{} on 1 of 50
 (2~\%). COD 2002883
 is one of the two compounds left out.
 
-\paragraph{Intervals (post hoc).} Wilson 95~\% intervals: 67 to 89~\% for 40 of 50; 4 to 22~\% for 4 of
-43; 49 to 97~\% for 6 of 7.
+\paragraph{Intervals (post hoc).} Wilson 95~\% intervals: 67 to 89~\% for 40 of 50; 2 to 19~\% for 3 of 43; 49 to 97~\% for 6 of 7.
 
 \paragraph{Sensitivity.} The two compounds left out lie 0.26 to 0.31~\AA{} from \MMP{}
 after their relaxations were continued. Had they entered with the continued geometries, the fraction
@@ -869,7 +1024,7 @@ Compound & $d$ anchor & $d_{\MMPA}$ & $|$difference$|$ & within 0.02~\AA \\
 \midrule
 Yb$_{2}$O$_{3}$ & 2.2856 & 2.3139 & 0.0283 & no \\
 YbPO$_{4}$ & 2.4064 & 2.4180 & 0.0115 & yes \\
-YbVO$_{4}$ & 2.4024 & 2.4104 & 0.0080 & yes \\
+YbVO$_{4}$ & 2.4024 & 2.4097 & 0.0073 & yes \\
 YbO & 2.4250 & 2.3480 & 0.0770 & no \\
 YbS & 2.8048 & 2.8285 & 0.0238 & no \\
 Yb$_{2}$S$_{3}$ & 2.7376 & 2.8036 & 0.0660 & no \\
@@ -986,8 +1141,8 @@ Control: same perturbation at Tm, Yb-free largest $|\Delta F|$ & 0.60~\evA & 45.
 \end{table}
 
 Forces from automatic differentiation on a CPU are not reproducible to the last bit, so the test
-compares against the measured noise floor. On the trained edits, the largest force change on the Yb-free
-atoms of \Sprobe{} relative to \MMP{} is $4.3 \times 10^{-14}$ (\Eemb), $2.8 \times 10^{-14}$ (\Eelem),
+compares against the measured noise floor. On the trained edits, the largest force change on the
+atoms of the 2,573 Yb-free frames of \Sprobe{} relative to \MMP{} is $4.3 \times 10^{-14}$ (\Eemb), $2.8 \times 10^{-14}$ (\Eelem),
 $2.8 \times 10^{-14}$ (\EembF) and $2.1 \times 10^{-14}$~\evA{} (\EEzero), which is GPU floating-point
 noise. The saved edited models are double-precision copies of \MMP{} with only the Yb entries replaced.
 
@@ -1029,13 +1184,13 @@ and the flat loss of \EembF{} are read from the training logs. The reference ene
 aligned value ($-6.1789$~eV $= -3.5848$~eV $+ c_{\mathrm{Yb}}$, with $c_{\mathrm{Yb}} = -2.5941$~eV).
 
 \paragraph{Alignment.} The RMS per-atom residual of the alignment fit on the training split is
-1.12~eV\,atom$^{-1}$, dominated by a few rattled frames; the median residual is 0.13~eV\,atom$^{-1}$.
+1.12~eV\,atom$^{-1}$, dominated by a few rattled frames; the median absolute residual is 0.13~eV\,atom$^{-1}$.
 $c_{\mathrm{Yb}}$ stays between $-2.587$ and $-2.629$~eV for force cuts at 10, 20 and 50~\evA{} and for
 Huber-type fits. The least-squares fit is kept.
 
 \paragraph{Evaluation.} The relaxations and single points of the edits ran on an RTX 4060 and on T4 GPUs
-(2~$\times$~T4). The relaxations used are those of
-the T4 GPUs for \Eemb, \EembF{} and \Eref{} and those of the RTX 4060 for \Eelem; the two copies of the
+(2~$\times$~T4). The relaxations used ran on
+the RTX 4060 for \Eelem{} and for 51 of the 52 structures of \Eemb, and on the T4 GPUs for the last one and for \EembF{} and \Eref; the two copies of the
 \Eelem{} relaxations agree to $6.7 \times 10^{-6}$~\AA{} in $d$. The single points ran on the T4 GPUs. All
 runs are in double precision, so the GPU model changes rounding only. The masked edits relax the 52
 Yb-containing read-out structures; \Eref{} relaxes 92 structures.
@@ -1047,17 +1202,17 @@ Yb-containing read-out structures; \Eref{} relaxes 92 structures.
 \centering
 \caption{\textbf{$\Delta(\mathrm{Yb})$ after each edit (\AA; \MOMAT{} as the reference model), rank of Yb in the
 ranked sets after the edit, and the $p$-value of the rank test on the edited model.} Edits trained with seed 20261106
-(one of the five runs of \Eemb{} and \Eelem). Before editing: 0.0567, 0.1095 and 0.0904~\AA, ranks 1, 1, 1.}
+(one of the five runs of \Eemb{} and \Eelem). Before editing: 0.0567, 0.1095 and 0.0908~\AA, ranks 1, 1, 1.}
 \label{si:tab:rho}
 \small
 \begin{tabular}{lcccccc}
 \toprule
 Edit & Ln$_2$O$_3$ & LnPO$_4$ & LnVO$_4$ & mean & Ranks & $p$ after the edit \\
 \midrule
-\Eemb & $-0.0104$ & $+0.0220$ & $-0.0025$ & $+0.0030$ & 8, 1, 8 & 0.675 \\
-\Eelem & $-0.0237$ & $+0.0268$ & $+0.0112$ & $+0.0048$ & 8, 1, 1 & 0.109 \\
+\Eemb & $-0.0104$ & $+0.0220$ & $-0.0024$ & $+0.0030$ & 8, 1, 8 & 0.675 \\
+\Eelem & $-0.0237$ & $+0.0268$ & $+0.0102$ & $+0.0044$ & 8, 1, 1 & 0.109 \\
 \EembF & $-0.0083$ & $+0.0203$ & $-0.0024$ & $+0.0032$ & 8, 1, 8 & 0.675 \\
-\Eref & $-0.0268$ & $+0.0056$ & $+0.0120$ & $-0.0030$ & 8, 1, 1 & 0.109 \\
+\Eref & $-0.0268$ & $+0.0056$ & $+0.0120$ & $-0.0031$ & 8, 1, 1 & 0.109 \\
 \bottomrule
 \end{tabular}
 \end{table}
@@ -1065,7 +1220,7 @@ Edit & Ln$_2$O$_3$ & LnPO$_4$ & LnVO$_4$ & mean & Ranks & $p$ after the edit \\
 No structure dropped from any edit. The neighbour-resampling intervals of $\rho$ in the result file
 (\texttt{results/edits\_initial/}\allowbreak\texttt{analysis.json}) have 157 distinct values, and their lower ends equal the lowest
 family value. Supplementary Table~\ref{si:tab:rhofamily} gives $\rho$ and its value in each series for the four edits
-trained with seed 20261106 and for the energy constant \EEzero. The values over five runs of \Eemb{} (0.958; 0.947 to 0.966) and \Eelem{} (0.952; 0.934 to 0.968) and those of all other
+trained with seed 20261106 and for the energy constant \EEzero. The values over five runs of \Eemb{} (0.958; 0.947 to 0.966) and \Eelem{} (0.955; 0.940 to 0.973) and those of all other
 variants are in Table~\ref{M-tab:rho} of the main text and Supplementary Table~\ref{si:tab:runsum}.
 
 \begin{table}[h]
@@ -1085,17 +1240,17 @@ constant and changes no force, so $\rho[\EEzero] = 0$ by construction.}
 Edit & Trained parameters & $\rho$ & Ln$_2$O$_3$ & LnPO$_4$ & LnVO$_4$ \\
 \midrule
 \EEzero & none (closed form)          & 0 & -- & -- & -- \\
-\Eemb   & 128 (Yb embedding row)      & 0.965 & 1.184 & 0.799 & 1.028 \\
-\Eelem  & 47,488 (all Yb-indexed)     & 0.944 & 1.418 & 0.755 & 0.876 \\
-\Eref   & all weights (fine-tuning)   & 1.036 & 1.473 & 0.949 & 0.867 \\
+\Eemb   & 128 (Yb embedding row)      & 0.965 & 1.184 & 0.799 & 1.027 \\
+\Eelem  & 47,488 (all Yb-indexed)     & 0.948 & 1.418 & 0.755 & 0.888 \\
+\Eref   & all weights (fine-tuning)   & 1.036 & 1.473 & 0.949 & 0.868 \\
 \addlinespace
 \EembF  & 128 (forces only)           & 0.963 & 1.146 & 0.815 & 1.027 \\
 \bottomrule
 \end{tabular}
 \end{table}
 
-In the run with seed 20261106 the ratio $\rho[\Eemb]/\rho[\Eelem]$ is 1.022 (0.979 to 1.035 over the five seeds); its
-neighbour-resampling interval is 0.834 to 1.174 with paired draws. \EembF{} agrees with \Eemb{} to within 0.002 in $\rho$;
+In the run with seed 20261106 the ratio $\rho[\Eemb]/\rho[\Eelem]$ is 1.017 (0.974 to 1.028 over the five seeds); its
+neighbour-resampling interval is 0.834 to 1.157 with paired draws. \EembF{} agrees with \Eemb{} to within 0.002 in $\rho$;
 the cosine between the two updates of the Yb row is 0.994. \posthoc{} The norm of the Yb row of \MMP{} is 26.42; in this run
 the update has a norm of 27.14 for \Eemb{} (103~\% of the row norm) and 24.15 for \EembF{} (91~\%); the \Eemb{} run of seed
 20261112 has 21.25 (Supplementary Section~\ref{si:transplant}).
@@ -1139,7 +1294,8 @@ the read-out of the main text; the cut is not part of it.
 
 \begin{table}[h]
 \centering
-\caption{\textbf{Post hoc: per-frame view of the change of the non-Yb force RMSE (\mevA), runs with seed 20261106.}}
+\caption{\textbf{Post hoc: per-frame view of the change of the non-Yb force RMSE (\mevA), runs with seed 20261106.} The median and
+the percentage on \Sval{} rest on 245 frames, because one of its 246 frames holds only Yb.}
 \label{si:tab:perframe}
 \small
 \begin{tabular}{llrrrr}
@@ -1218,8 +1374,9 @@ Set & Class & Frames & Atoms & \MMP & \Eemb & \Eelem & \EembF & \Eref \\
 \end{tabular}
 \end{table}
 
-Under \Eemb{} the non-Yb force RMSE falls in every ionic class and rises in the intermetallic class, on
-both sets. On the test split of \Sedit{} the intermetallic class has the largest baseline error
+Under \Eemb{} the non-Yb force RMSE falls in every ionic class with frames and rises in the intermetallic class, on
+both sets (\Sval{} holds no hydride). The table gives the runs with seed 20261106. The signs are the same in all five runs of \Eemb{}; the intermetallic
+class rises by 56.3 to 71.6~\mevA{} on the test split and by 68.1 to 75.2~\mevA{} on \Sval. On the test split of \Sedit{} the intermetallic class has the largest baseline error
 (3,831.8~\mevA) and 287 of the 649 frames, so it carries the total.
 
 \subsection{Full fine-tuning}
@@ -1292,20 +1449,20 @@ has no interval. $r_{\mathrm{III}}$ and $r_{\mathrm{II}}$ are descriptive class 
 \toprule
  & \Eemb & \Eelem & \EembF & \Eref \\
 \midrule
-Guard (\AA) & 0.0825 & 0.0807 & 0.0824 & 0.0791 \\
-$S$ & $-0.0345$ & $-0.0339$ & $-0.0344$ & $-0.0331$ \\
-\quad leave-one-out range & $-0.0372$ to $-0.0327$ & $-0.0346$ to $-0.0334$ & $-0.0375$ to $-0.0326$ & $-0.0360$ to $-0.0287$ \\
+Guard (\AA) & 0.0826 & 0.0812 & 0.0825 & 0.0794 \\
+$S$ & $-0.0346$ & $-0.0341$ & $-0.0345$ & $-0.0332$ \\
+\quad leave-one-out range & $-0.0373$ to $-0.0327$ & $-0.0346$ to $-0.0337$ & $-0.0376$ to $-0.0326$ & $-0.0360$ to $-0.0288$ \\
 \addlinespace
 Held-out Yb(III): $n$ & 40 & 41 & 41 & 41 \\
 \quad mean $s$ & $-0.0377$ & $-0.0318$ & $-0.0398$ & $-0.0323$ \\
 \quad 95~\% interval & $[-0.0407, -0.0345]$ & $[-0.0360, -0.0280]$ & $[-0.0460, -0.0351]$ & $[-0.0403, -0.0261]$ \\
 \quad sign fraction & 1.00 & 1.00 & 1.00 & 0.98 \\
-\quad $r_{\mathrm{III}}$ & 1.09 & 0.94 & 1.16 & 0.97 \\
+\quad $r_{\mathrm{III}}$ & 1.09 & 0.93 & 1.15 & 0.97 \\
 \addlinespace
 Yb(II): $n$ & 7 & 7 & 7 & 7 \\
 \quad mean $s$ & $-0.0044$ & $-0.0352$ & $-0.0045$ & $+0.0171$ \\
 \quad sign fraction & 0.43 & 0.86 & 0.43 & 0.71 \\
-\quad $r_{\mathrm{II}}$ & 0.13 & 1.04 & 0.13 & $-0.52$ \\
+\quad $r_{\mathrm{II}}$ & 0.13 & 1.03 & 0.13 & $-0.52$ \\
 \addlinespace
 Per-pair ratio O / S / Se & $-0.13$ / 0.22 / $-0.04$ & $-0.11$ / 1.51 / 0.76 & $-0.10$ / 0.19 / $-0.07$ & $-0.77$ / 1.49 / 0.91 \\
 \bottomrule
@@ -1352,9 +1509,9 @@ Table~\ref{M-tab:central} of the main text. One training run per edit.}
 Supplementary Table~\ref{si:tab:mae_range} gives the mean
 and the range of the absolute error $|d - d_{\mathrm{exp}}|$ over the compounds of each class in
 Supplementary Table~\ref{si:tab:mae}. On the 43 Yb(III) compounds of \Svalence{} with converged
-relaxations in all three MACE models, the signed error of \MMP{} has a mean of $+0.082$~\AA, a sample
-standard deviation of 0.040~\AA{} and a range from $-0.040$ (NaYbNiWO$_6$) to $+0.203$~\AA{}
-(KYb(WO$_4$)$_2$) (\texttt{results/si/}\allowbreak\texttt{stat\_readouts.json}).
+relaxations in all three MACE models, the signed error of \MMP{} has a mean of $+0.084$~\AA, a sample
+standard deviation of 0.039~\AA{} and a range from $-0.040$ (NaYbNiWO$_6$) to $+0.203$~\AA{}
+(KYb(WO$_4$)$_2$) (\texttt{results/si/}\allowbreak\texttt{stat\_readouts.json}; YbVO$_4$ from \texttt{results/refs\_v2/}).
 
 \begin{table}[h]
 \centering
@@ -1366,12 +1523,12 @@ seven Yb(II) and the six Yb(III) compounds of Supplementary Table~\ref{si:tab:ma
 \toprule
 Model & Yb(II), $n = 7$ & Yb(III), $n = 6$ \\
 \midrule
-\MMP & 0.032 (0.002 to 0.060) & 0.078 (0.021 to 0.146) \\
-\MMPA & 0.028 (0.004 to 0.082) & 0.082 (0.003 to 0.134) \\
-\MOMAT & 0.125 (0.043 to 0.186) & 0.026 (0.003 to 0.070) \\
-\Eemb & 0.031 (0.008 to 0.090) & 0.033 (0.012 to 0.072) \\
-\Eelem & 0.115 (0.052 to 0.193) & 0.027 (0.009 to 0.058) \\
-\Eref & 0.166 (0.006 to 0.684) & 0.032 (0.010 to 0.083) \\
+\MMP & 0.032 (0.002 to 0.060) & 0.090 (0.035 to 0.146) \\
+\MMPA & 0.028 (0.004 to 0.082) & 0.093 (0.050 to 0.134) \\
+\MOMAT & 0.125 (0.043 to 0.186) & 0.015 (0.003 to 0.034) \\
+\Eemb & 0.031 (0.008 to 0.090) & 0.022 (0.005 to 0.044) \\
+\Eelem & 0.115 (0.052 to 0.193) & 0.021 (0.009 to 0.038) \\
+\Eref & 0.166 (0.006 to 0.684) & 0.029 (0.010 to 0.083) \\
 \bottomrule
 \end{tabular}
 \end{table}
@@ -1394,7 +1551,7 @@ Compound & COD ID & \Eemb & \Eelem & \EembF & \Eref \\
 \endfoot
 Yb$_{2}$O$_{3}$ & 2300542 & $-0.0291$ & $-0.0349$ & $-0.0282$ & $-0.0298$ \\
 YbPO$_{4}$ & 1529049 & $-0.0362$ & $-0.0342$ & $-0.0369$ & $-0.0421$ \\
-YbVO$_{4}$ & 1527818 & $-0.0381$ & $-0.0325$ & $-0.0381$ & $-0.0275$ \\
+YbVO$_{4}$ & 1527818 & $-0.0383$ & $-0.0331$ & $-0.0383$ & $-0.0278$ \\
 \addlinespace
 YbO & 9008772 & $+0.0037$ & $+0.0037$ & $+0.0028$ & $+0.0228$ \\
 YbS & 1538573 & $-0.0055$ & $-0.0432$ & $-0.0046$ & $-0.0425$ \\
@@ -1478,20 +1635,20 @@ Pattern & -- & no crossing & partial & no crossing & partial \\
 \caption{\textbf{\Svalence{} by class: number of compounds, compounds for which the edit or \MMP{} is closer to
 experiment, and mean signed error of the edit and of \MMP{} (\AA).} The Yb(III) class has 43 compounds
 for \Eemb{} and 44 for the other edits; the additional compound is BaYb$_2$(MoO$_4$)$_4$ (broken CIF;
-error of \MMP{} $+0.92$~\AA), which raises the mean signed error of \MMP{} from $+0.082$ to $+0.101$~\AA.
+error of \MMP{} $+0.92$~\AA), which raises the mean signed error of \MMP{} from $+0.084$ to $+0.103$~\AA.
 Means with $n = 43$ and $n = 44$ should not be compared. On the shared 43-compound Yb(III) set against
-the $+0.082$~\AA{} mean of \MMP: \Eelem{} $+0.009$~\AA{} (41 of 43 closer), \EembF{} $-0.007$~\AA{}
-(41 of 43) and \Eref{} $+0.011$~\AA{} (40 of 43).}
+the $+0.084$~\AA{} mean of \MMP: \Eelem{} $+0.011$~\AA{} (42 of 43 closer), \EembF{} $-0.005$~\AA{}
+(42 of 43) and \Eref{} $+0.013$~\AA{} (41 of 43).}
 \label{si:tab:valmajority}
 \small
 \begin{tabular}{llccccc}
 \toprule
 Class & Edit & $n$ & edit closer & \MMP{} closer & mean error, edit & mean error, \MMP \\
 \midrule
-Yb(III) & \Eemb & 43 & 41 & 2 & $-0.007$ & $+0.082$ \\
- & \Eelem & 44 & 42 & 2 & $+0.024$ & $+0.101$ \\
- & \EembF & 44 & 42 & 2 & $+0.006$ & $+0.101$ \\
- & \Eref & 44 & 41 & 3 & $+0.023$ & $+0.101$ \\
+Yb(III) & \Eemb & 43 & 42 & 1 & $-0.006$ & $+0.084$ \\
+ & \Eelem & 44 & 43 & 1 & $+0.026$ & $+0.103$ \\
+ & \EembF & 44 & 43 & 1 & $+0.008$ & $+0.103$ \\
+ & \Eref & 44 & 42 & 2 & $+0.024$ & $+0.103$ \\
 \addlinespace
 Yb(II) & \Eemb & 7 & 4 & 3 & $-0.026$ & $-0.017$ \\
  & \Eelem & 7 & 1 & 6 & $-0.115$ & $-0.017$ \\
@@ -1558,8 +1715,8 @@ at 3~\%, 10~\% and 30~\% of the row norm, and each copy was audited against \MOM
 (chosen with seed 20261106 among the admissible elements) is Er: 51 structures in \Sprobe, row norm 25.16,
 rank 20 without perturbation. Its primary rank is 20, 20 and 17 at the three levels. It never enters the top
 5. The top 5 and the rank of Yb do not change at any level; W
-moves from 15 to 16 at 30~\%. The audit thus does not find a planted change of 30~\% of the row norm, and a
-top-5 rank is not a sensitive detector at that strength. For scale, the update of the embedding row in the run with seed 20261106 has a norm
+moves from 15 to 16 at 30~\%. The audit thus does not find a planted change of 30~\% of the row norm, and in
+this one test a top-5 rank is not a sensitive detector at that strength. For scale, the update of the embedding row in the run with seed 20261106 has a norm
 of 103~\% of the Yb row norm, so the strongest planted level is about one third of it.
 
 \subsection{Chance baseline of the hit rate}\label{si:chance}
@@ -1567,7 +1724,7 @@ of 103~\% of the Yb row norm, so the strongest planted level is about one third 
 \posthoc{} 28 of the 88 ranked elements have a changed pseudopotential. If the top $n$ were drawn at
 random, the expected number of such elements is 1.59 in the top 5 and 4.77 in the top 15. The observed
 numbers are 2 and 5; the hypergeometric probabilities of at least that many are 0.51 and 0.56. The hit
-rate of the audit is therefore at chance. The first three ranks (Kr, Tc, Xe) are elements with few MPtrj
+rate of the audit gives no evidence of a performance above chance. The first three ranks (Kr, Tc, Xe) are elements with few MPtrj
 frames (193, 5,805 and 2,100), which the regression on frame counts favours.
 
 % =====================================================================
@@ -1575,9 +1732,9 @@ frames (193, 5,805 and 2,100), which the regression on frame counts favours.
 
 \Eemb{} and \Eelem{} were trained with five seeds (20261106, 20261110, 20261111, 20261112 and 20261113). The first three
 seeds have the training protocol of Supplementary Section~\ref{si:training}; the seed sets only the order of the training
-data. This section gives their read-outs, including the shifts of the seven original Yb(II) compounds, which the later
+data of these two edits. This section gives their read-outs, including the shifts of the seven original Yb(II) compounds, which the later
 two seeds have as per-compound displacements, as do the first three (Supplementary Section~\ref{si:yb2read}). Supplementary
-Section~\ref{si:addseeds} gives the efficacy over all five seeds.
+Section~\ref{si:addseeds} gives the removed fraction over all five seeds.
 
 \paragraph{Reading.} The contrast between the Yb(II) class means of the two edits (a small $r_{\mathrm{II}}$ for
 \Eemb, a large one for \Eelem) is called reproduced if in every seed $r_{\mathrm{II}}[\Eemb] \le 0.5$,
@@ -1588,13 +1745,13 @@ $r_{\mathrm{II}}[\Eemb] \ge r_{\mathrm{II}}[\Eelem]$, and partly reproduced othe
 \paragraph{Outcome.} \Eelem: best epochs 42 and 44 (59 for the first seed), both
 stopped early. \Eemb: best epochs 150 and 187 (162 for the first seed); seed 20261110 stopped early at
 epoch 170, seed 20261111 reached the limit of 200 epochs with a learning rate of $1.5\times10^{-8}$. The
-contrast is reproduced: in every seed $r_{\mathrm{II}}[\Eemb] = 0.11$--$0.13$ and
-$r_{\mathrm{II}}[\Eelem] = 1.02$--$1.06$, with $r_{\mathrm{III}} = 1.09$ for \Eemb{} and 0.94--0.96 for
-\Eelem; under \Eemb{} the same five of seven Yb(II) compounds move by at most $0.2\,|S|$ in every seed. The
+contrast is reproduced: in each of the first three seeds $r_{\mathrm{II}}[\Eemb] = 0.11$--$0.13$ and
+$r_{\mathrm{II}}[\Eelem] = 1.01$--$1.05$, with $r_{\mathrm{III}} = 1.09$ for \Eemb{} and 0.93--0.95 for
+\Eelem; under \Eemb{} the same five of seven Yb(II) compounds move by at most $0.2\,|S|$ in each of them. The
 \Eemb{} change of the non-Yb force RMSE on the \Sedit{} test split is $+10.71$, $+9.21$ and $+13.05$~\mevA{} in
-the three seeds (the two later seeds give $+0.5$ and $+13.4$~\mevA); this run-to-run spread is the reason
-why the test split does not separate a rise of 10~\mevA{} from a larger one (Section~\ref{M-sec:collateral}
-of the main text). Source: \texttt{results/edits\_initial/seeds/summary.json}.
+the three seeds (the two later seeds give $+0.5$ and $+13.4$~\mevA); with this run-to-run spread
+the test split does not separate a rise of 10~\mevA{} from a larger one (Section~\ref{M-sec:collateral}
+of the main text). Source: \texttt{results/edits\_initial/seeds/summary.json} (first version of the reference structures) and \texttt{results/refs\_v2/}.
 
 \begin{table}[h]
 \centering
@@ -1609,13 +1766,13 @@ main text.}
  & & \multicolumn{3}{c}{Seed} & \\
 Edit & Read-out & 20261106 & 20261110 & 20261111 & min--max \\
 \midrule
-\Eelem & $\rho$ & 0.944 & 0.934 & 0.968 & 0.934--0.968 \\
+\Eelem & $\rho$ & 0.948 & 0.940 & 0.973 & 0.940--0.973 \\
  & $\rho$, Ln$_2$O$_3$ & 1.418 & 1.416 & 1.523 & 1.416--1.523 \\
  & $\rho$, LnPO$_4$ & 0.755 & 0.741 & 0.752 & 0.741--0.755 \\
- & $\rho$, LnVO$_4$ & 0.876 & 0.866 & 0.881 & 0.866--0.881 \\
- & $S$ & $-0.0339$ & $-0.0335$ & $-0.0348$ & $-0.0348$ to $-0.0335$ \\
- & $r_{\mathrm{III}}$ & 0.94 & 0.96 & 0.94 & 0.94--0.96 \\
- & $r_{\mathrm{II}}$ & 1.04 & 1.06 & 1.02 & 1.02--1.06 \\
+ & $\rho$, LnVO$_4$ & 0.888 & 0.882 & 0.896 & 0.882--0.896 \\
+ & $S$ & $-0.0341$ & $-0.0338$ & $-0.0350$ & $-0.0350$ to $-0.0338$ \\
+ & $r_{\mathrm{III}}$ & 0.93 & 0.95 & 0.93 & 0.93--0.95 \\
+ & $r_{\mathrm{II}}$ & 1.03 & 1.05 & 1.01 & 1.01--1.05 \\
  & $s$ YbO & $+0.0037$ & $+0.0025$ & $+0.0047$ & \\
  & $s$ YbS & $-0.0432$ & $-0.0422$ & $-0.0422$ & \\
  & $s$ YbSe & $-0.0330$ & $-0.0330$ & $-0.0334$ & \\
@@ -1624,13 +1781,13 @@ Edit & Read-out & 20261106 & 20261110 & 20261111 & min--max \\
  & $s$ YbBr$_2$ & $-0.0410$ & $-0.0417$ & $-0.0425$ & \\
  & $s$ YbH$_2$ & $-0.0576$ & $-0.0581$ & $-0.0592$ & \\
  & mean error, Yb(II) (\AA) & 0.115 & 0.116 & 0.116 & 0.115--0.116 \\
- & mean error, Yb(III) (\AA) & 0.027 & 0.028 & 0.026 & 0.026--0.028 \\
+ & mean error, Yb(III) (\AA) & 0.021 & 0.022 & 0.019 & 0.019--0.022 \\
 \addlinespace
 \Eemb & $\rho$ & 0.965 & 0.966 & 0.947 & 0.947--0.966 \\
  & $\rho$, Ln$_2$O$_3$ & 1.184 & 1.171 & 1.057 & 1.057--1.184 \\
  & $\rho$, LnPO$_4$ & 0.799 & 0.809 & 0.819 & 0.799--0.819 \\
- & $\rho$, LnVO$_4$ & 1.028 & 1.029 & 1.033 & 1.028--1.033 \\
- & $S$ & $-0.0345$ & $-0.0346$ & $-0.0338$ & $-0.0346$ to $-0.0338$ \\
+ & $\rho$, LnVO$_4$ & 1.027 & 1.029 & 1.032 & 1.027--1.032 \\
+ & $S$ & $-0.0346$ & $-0.0346$ & $-0.0339$ & $-0.0346$ to $-0.0339$ \\
  & $r_{\mathrm{III}}$ & 1.09 & 1.09 & 1.09 & 1.09 \\
  & $r_{\mathrm{II}}$ & 0.13 & 0.13 & 0.11 & 0.11--0.13 \\
  & $s$ YbO & $+0.0037$ & $+0.0032$ & $+0.0038$ & \\
@@ -1642,14 +1799,17 @@ Edit & Read-out & 20261106 & 20261110 & 20261111 & min--max \\
  & $s$ YbH$_2$ & $-0.0605$ & $-0.0607$ & $-0.0592$ & \\
  & Yb(II) with $|s| \le 0.2\,|S|$ & 5 of 7 & 5 of 7 & 5 of 7 & \\
  & mean error, Yb(II) (\AA) & 0.031 & 0.031 & 0.027 & 0.027--0.031 \\
- & mean error, Yb(III) (\AA) & 0.033 & 0.033 & 0.031 & 0.031--0.033 \\
+ & mean error, Yb(III) (\AA) & 0.022 & 0.022 & 0.020 & 0.020--0.022 \\
  & non-Yb force RMSE change, \Sedit{} test (\mevA) & $+10.71$ & $+9.21$ & $+13.05$ & 9.21--13.05 \\
  & non-Yb force RMSE change, \Sval{} (\mevA) & $-182.6$ & $-182.3$ & $-179.5$ & $-182.6$ to $-179.5$ \\
 \addlinespace
-both & ratio $\rho[\Eemb]/\rho[\Eelem]$ & 1.022 & 1.035 & 0.979 & 0.979--1.035 \\
+both & ratio $\rho[\Eemb]/\rho[\Eelem]$ & 1.017 & 1.028 & 0.974 & 0.974--1.028 \\
 \bottomrule
 \end{tabular}
 \end{table}
+
+The fraction of the excess that \Eemb{} removes, computed from absolute values (Methods, Section~\ref{M-sec:readouts}), is 0.865, 0.870, 0.899, 0.895, 0.893
+in the runs with seeds 20261106, 20261110, 20261111, 20261112, 20261113 (mean 0.884).
 
 % =====================================================================
 \section{Further models with MPtrj and sAlex labels}\label{si:explore}
@@ -1658,7 +1818,9 @@ Three models besides \MMPA{} carry MPtrj and sAlex labels. Two were pretrained o
 MPtrj and sAlex (\texttt{eqV2\_31M\_omat\_mp\_salex} \cite{barrosoluque2024omat24} and
 \texttt{nequix-oam-1} \cite{koker2026pft}); they are analogues of \MMPA. The third is SevenNet-MF-ompa, one
 network whose modal input switches between the MPtrj+sAlex task and the OMat24 task (released with the
-SevenNet code \cite{park2024sevennet}; multi-fidelity training as in Ref.~\cite{kim2024sevennetmf}). The roles of the
+SevenNet code \cite{park2024sevennet} and listed with its two modal tasks at
+\url{https://sevennet.readthedocs.io/en/latest/user_guide/pretrained.html}; multi-fidelity training as in
+Ref.~\cite{kim2024sevennetmf}). The roles of the
 models in the read-outs are given below.
 
 \paragraph{Protocol.} The relaxations follow the protocol of Supplementary Section~\ref{si:choices} on the 81 structures of
@@ -1699,19 +1861,19 @@ only.}
  & & Item 1 & Item 2 & Item 3 & MACE \\
 Read-out & & SevenNet-MF & eqV2 & Nequix & (main text) \\
 \midrule
-Fingerprint & mean $\Delta(\mathrm{Yb})$ (\AA) & 0.0924 & 0.0836 & 0.0777 & 0.0855 \\
+Fingerprint & mean $\Delta(\mathrm{Yb})$ (\AA) & 0.0924 & 0.0759 & 0.0772 & 0.0857 \\
  & rank of Yb in each family & 1, 1, 1 & 1, 1, 1 & 1, 1, 1 & 1, 1, 1 ($p = 1/320$) \\
  & $\Delta(\mathrm{Gd})$, Ln$_2$O$_3$ (\AA) & $-0.0032$ & $+0.0011$ & $-0.0010$ & $+0.0017$ \\
- & $\Delta(\mathrm{Gd})$, LnVO$_4$ (\AA) & $-0.0002$ & $-0.0050$ & $+0.0028$ & $+0.0027$ \\
+ & $\Delta(\mathrm{Gd})$, LnVO$_4$ (\AA) & $-0.0006$ & $-0.0053$ & $+0.0033$ & $+0.0030$ \\
 \addlinespace
 Crossing & margin Yb(III) (\AA) & 0.078 & 0.084 & 0.084 & 0.082 \\
  & margin Yb(II) (\AA) & 0.149 & 0.097 & 0.103 & 0.096 \\
 \addlinespace
 MPtrj+sAlex & compounds used & 51 of 52 & 50 of 52 & 50 of 52 & 50 of 52 \\
  & Yb(II): \MMP{} role closer to experiment & 6 of 7 & 7 of 7 & 7 of 7 & 7 of 7 \\
- & Yb(III): \MOMAT{} role closer to experiment & 40 of 44 & 40 of 43 & 40 of 43 & 41 of 43 \\
+ & Yb(III): \MOMAT{} role closer to experiment & 41 of 44 & 41 of 43 & 41 of 43 & 42 of 43 \\
  & tracks the better model, Yb(II) & 7 of 7 & 7 of 7 & 7 of 7 & 6 of 7 \\
- & tracks the better model, Yb(III) & 5 of 44 (11~\%) & 6 of 43 (14~\%) & 4 of 43 (9~\%) & 4 of 43 (9~\%) \\
+ & tracks the better model, Yb(III) & 4 of 44 (9~\%) & 5 of 43 (12~\%) & 3 of 43 (7~\%) & 3 of 43 (7~\%) \\
  & within 0.02~\AA{} of the \MMP{} role & 46 of 51 (90~\%) & 46 of 50 (92~\%) & 48 of 50 (96~\%) & 40 of 50 (80~\%) \\
  & within 0.02~\AA{} of the \MOMAT{} role & 1 of 51 (2~\%) & 1 of 50 (2~\%) & 2 of 50 (4~\%) & 1 of 50 (2~\%) \\
 \bottomrule
@@ -1721,12 +1883,12 @@ MPtrj+sAlex & compounds used & 51 of 52 & 50 of 52 & 50 of 52 & 50 of 52 \\
 \paragraph{Outcome.} Supplementary Table~\ref{si:tab:explore} gives the read-outs. \emph{MPtrj+sAlex read-out.} In every
 item the model in the \MMPA{} role follows the model in the \MMP{} role. It lies within 0.02~\AA{} of that
 model on 46 of 51, 46 of 50 and 48 of 50 compounds (items 1, 2 and 3), against 40 of 50 for \MMPA, and within 0.02~\AA{} of the model in the \MOMAT{} role on 1, 1 and 2 compounds. For Yb(III) the
-model in the \MOMAT{} role is closer to experiment on 40 compounds in every item; the model in the \MMPA{}
-role tracks the better model on 5 of 44, 6 of 43 and 4 of 43 Yb(III) compounds, against 4 of 43 for \MMPA.
+model in the \MOMAT{} role is closer to experiment on 41 compounds in every item; the model in the \MMPA{}
+role tracks the better model on 4 of 44, 5 of 43 and 3 of 43 Yb(III) compounds, against 3 of 43 for \MMPA.
 COD 2002883 is among the compounds left out in all three items. \emph{Fingerprint and crossing.} With the
-fine-tuned model in the role of \MMP, the fingerprint and the crossing hold in every item. Yb ranks first in
-each family. The mean $\Delta(\mathrm{Yb})$ is 0.0924, 0.0836 and 0.0777~\AA; the model pairs
-of Table~\ref{M-tab:excess} give 0.0855 (MACE), 0.0764 (eqV2-S), 0.0821 (Nequix) and 0.0778~\AA{}
+MPtrj-side model of each item in the role of \MMP, the fingerprint and the crossing hold in every item. Yb ranks first in
+each family. The mean $\Delta(\mathrm{Yb})$ is 0.0924, 0.0759 and 0.0772~\AA; the model pairs
+of Table~\ref{M-tab:excess} give 0.0857 (MACE), 0.0764 (eqV2-S), 0.0820 (Nequix) and 0.0780~\AA{}
 (SevenNet). Every crossing margin is above 0.02~\AA. In item 1 the two sides of the comparison are one set of
 weights; only the modal input differs.
 
@@ -1750,7 +1912,7 @@ runs did not converge: one compound in item 1 and two compounds in each of items
 \texttt{envs/*/WEIGHTS.sha256}.
 
 \noindent Source: \texttt{results/explore/analysis.json}, written by
-\texttt{scripts/explore\_analyse.py} from the records in \texttt{results/explore/relax/}. The MACE column is from
+\texttt{scripts/explore\_analyse.py} from the records in \texttt{results/explore/relax/}; the values with the replaced structures come from \texttt{results/refs\_v2/}. The MACE column is from
 \texttt{results/fingerprint/analysis.json}.
 
 % =====================================================================
@@ -1774,20 +1936,20 @@ eqV2-S, Nequix, SevenNet (each model) & 37 & 0 \\
 \Eemb & 52 & 1: BaYb$_2$(MoO$_4$)$_4$ (final largest force 0.0145~\evA) \\
 \Eelem & 52 & 0 \\
 \EembF & 52 & 0 \\
-\Eref & 92 & 7: the frameworks with La, Ce, Pr, Nd, Sm, Gd and Tb (they enter no read-out of the main text; the force-change read-out on \SMOF{} uses single points) \\
+\Eref & 92 & 7: the frameworks with La, Ce, Pr, Nd, Sm, Gd and Tb (they enter no bond-length read-out; the force-change read-out on \SMOF{} uses single points) \\
 \bottomrule
 \end{tabular}
 \end{table}
 
 A calibration of 3 MACE
 models on 8 structures between the two machines used for the published models gave identical $d$ to
-$10^{-6}$~\AA. An independent recomputation of the chemistry results from the raw relaxation records
+$10^{-6}$~\AA. Before the replacement of the reference structures, an independent recomputation of the chemistry results from the raw relaxation records
 (490 comparisons) found no difference above $10^{-4}$~\AA{} and the same results.
 
 \paragraph{Continued relaxations.} 24 non-converged runs were continued for up to 10,000
 further steps; 21 converged. For the 12 runs of \SMOF{} the distance $d$ changed by at most 0.009~\AA,
-except for the La framework under \MOMAT{} ($+0.025$~\AA); the contraction from La to Tb is about
-0.15~\AA. For \Sheld: $+0.011$~\AA{} for Yb(ReO$_4$)$_3$ under \MMP{} and $+0.056$~\AA{} for
+except for the La framework under \MOMAT{} ($+0.025$~\AA); the contraction from La to Tb is
+0.18~\AA{} in experiment. For \Sheld: $+0.011$~\AA{} for Yb(ReO$_4$)$_3$ under \MMP{} and $+0.056$~\AA{} for
 BaYb$_2$(MoO$_4$)$_4$ under \MOMAT. For \Scoord{} (10 of 52 runs continued), three runs moved $d$ by 0.09
 to 0.33~\AA, so the 2,000-step value of a flexible coordination compound is not reliable. The records
 of the continued runs are in \texttt{results/fingerprint/sensitivity/}.
@@ -1795,8 +1957,8 @@ of the continued runs are in \texttt{results/fingerprint/sensitivity/}.
 \paragraph{\Scoord.} Only 8 of the 60 runs on \Scoord{} converged within 2,000 steps.
 Supplementary Table~\ref{si:tab:scoord} lists that subset. The other 52 runs are not listed, because the 2,000-step
 distance of a non-converged run on this set is not reliable (see the continued relaxations above). No
-compound of \Scoord{} converged under all three MACE models, so the table allows no comparison of the
-models on one compound. The errors of the converged runs are positive, with one exception under \MOMAT.
+compound of \Scoord{} converged under all three MACE models; two compounds converged under two of them, so the table allows
+two comparisons of two models and none of three. The errors of the converged runs are positive, with one exception under \MOMAT.
 The subset is selected by convergence and is given as a list. The continuation of the full set, and the
 bond-length read-out that rests on it, are described in Supplementary Section~\ref{si:addeval}.
 
@@ -1807,7 +1969,7 @@ Supplementary Table~\ref{si:tab:smof} lists the mean first-shell distance of the
 models. The frameworks contain no Yb, so the table shows no effect of a Yb convention. It is given as a
 record of the relaxations only. 12 of the runs did not converge within 2,000 steps; the table marks them
 and shows their 2,000-step values. The continued relaxations above changed these values by at most
-0.009~\AA{} in all but one run. The frameworks enter no read-out of the main text. The force-change read-out of \Eref{} on
+0.009~\AA{} in all but one run. The frameworks enter no bond-length read-out. The force-change read-out of \Eref{} on
 \SMOF{} (Supplementary Section~\ref{si:collateral}) uses single points and not these relaxations.
 
 \input{si/tab_smof.tex}
@@ -1830,7 +1992,7 @@ layer 1); the skip tensor product of their first layer has 65,536 Yb-indexed wei
 the radial embedding (\texttt{AgnesiTransform}), both without trainable parameters; \MMP{} has neither. The first
 product block of \MMP{} adds a self-connection (\texttt{use\_sc} true), and that of \MMPA{} and \MOMAT{} does not.
 \item eqV2-S: checkpoints \texttt{eqV2\_31M\_mp.pt} and \texttt{eqV2\_31M\_omat.pt} (identical model
-configuration, 33,863,685 parameters each, every tensor with the same name and shape), run with
+configuration, 31,207,434 parameters each, every tensor with the same name and shape), run with
 \texttt{fairchem-core} 1.10.0 and SciPy 1.14.1.
 \item Nequix: \texttt{nequix-mp-1} and \texttt{nequix-omat-1} (identical architecture configuration; data
 statistics and training schedule differ), Nequix 0.4.5 with the torch backend.
@@ -1840,7 +2002,8 @@ cutoff (5.0 against 6.0~\AA) and other settings, so the SevenNet pair is a descr
 equal architecture.
 \item Same-structure DFT test (Supplementary Section~\ref{si:qecore}): Quantum ESPRESSO 7.6 (conda-forge) with PAW
 potentials generated by \texttt{ld1.x} from pslibrary (commit 835dd6477c90); ASE reads the outputs. The result file
-\texttt{results/edits/}\allowbreak\texttt{qe\_core\_readout.json} has the SHA-256 beginning \texttt{9783611c}; the inputs,
+\texttt{results/edits/}\allowbreak\texttt{qe\_core\_readout.json} has the SHA-256 beginning \texttt{9783611c}, and that of the lowest-energy solutions
+(\texttt{qe\_core\_readout\_lowest.json}) \texttt{a468489a}; the inputs,
 generated potentials and \texttt{ld1.x} outputs are in the archive \texttt{results/edits/qe\_core/qe\_core\_run2.tgz}
 (\texttt{2a8e7776}); the inputs and outputs of the Gaussian-smearing YbN pair (and its equation-of-state points and spin-polarised run) are in the folder
 \texttt{results/edits/qe\_core/}\allowbreak\texttt{ybn\_gauss/}. The checks of the same section (spin polarisation, cutoff, restarts, \texttt{ld1.x} tests) are in
@@ -1849,7 +2012,7 @@ generated potentials and \texttt{ld1.x} outputs are in the archive \texttt{resul
 both are in \texttt{results/si/}\allowbreak\texttt{SHA256SUMS}.
 \item Statistics: the analysis scripts use NumPy (generator \texttt{numpy.random.default\_rng} for the
 bootstraps). The locked MACE environment (\texttt{envs/mace/requirements.lock.txt}) has NumPy 2.5.4.
-\item Weights are not in the repository. Their SHA-256 hashes are in \texttt{envs/*/WEIGHTS.sha256}.
+\item The weights of the published models are not in the repository. Their SHA-256 hashes are in \texttt{envs/*/WEIGHTS.sha256}.
 The lines below record what the named licence files and model cards say.
 \item Code, from the \texttt{LICENSE} file of the version installed in this repository, read on
 11~November~2026.
@@ -1877,7 +2040,7 @@ says ``The model is distributed under ASL license.'' The foundations README tabl
 as ASL. The loader points to \url{https://github.com/gabor1/ASL/blob/main/ASL.md}. That file is titled
 Academic Software Licence. Its preamble says it is not an open-source licence because it does not allow
 commercial use, and clause 13 limits the grant to academic non-commercial use.
-\item eqV2 checkpoints \texttt{eqV2\_31M\_mp.pt} and \texttt{eqV2\_31M\_omat.pt}: the model card
+\item eqV2 checkpoints \texttt{eqV2\_31M\_mp.pt}, \texttt{eqV2\_31M\_omat.pt} and \texttt{eqV2\_31M\_omat\_mp\_salex.pt}: the model card
 \url{https://huggingface.co/facebook/OMAT24} shows the OMat24 License, last updated 23~October~2024,
 and access to the files requires accepting it. The text defines Research Materials to include trained
 model weights. It grants a non-exclusive, worldwide, non-transferable and royalty-free limited licence
@@ -1890,18 +2053,23 @@ of the repository whose \texttt{LICENSE} is the MIT text above. The model card
 \url{https://github.com/janosh/matbench-discovery/blob/main/models/nequix/nequix-mp-1.yml} records
 \texttt{license.checkpoint} as CC-BY-4.0 for \texttt{nequix-mp-1}, with a figshare file URL. For
 \texttt{nequix-omat-1} the repository \texttt{LICENSE} is the file found; no second licence file was
-next to that name.
+next to that name. The same README lists \texttt{nequix-oam-1} and has no separate licence sentence for its weights (read on
+26~December~2026).
 \item SevenNet \texttt{7net-l3i5} and \texttt{7net-omat}: both checkpoint files are inside the installed
 \texttt{sevenn} 0.13.0 tree (\texttt{pretrained\_potentials/}). No \texttt{LICENSE} file sits beside
 them. The page \url{https://sevennet.readthedocs.io/en/latest/user_guide/pretrained.html} describes both
 models and states no licence. \texttt{sevenn/\_const.py} also lists a download URL for \texttt{7net-omat},
 the release asset \texttt{v0.11.0.cp/checkpoint\_sevennet\_omat.pth}. The package \texttt{LICENSE} is the
 MIT text above; the checkpoint files are recorded here on their own.
+\item SevenNet-MF-ompa (\texttt{checkpoint\_sevennet\_mf\_ompa.pth}): the same page links the file at
+\url{https://figshare.com/articles/software/7net_MF_ompa/28590722}. Neither the page nor the figshare record states a licence
+(read on 26~December~2026).
 \end{itemize}
 \item Hardware. Relaxations and single points of the published models ran on an RTX 4060 (8~GB; all eqV2-S
 and Nequix runs and the MACE runs on \Sexp{} and \Spair) and on an A10 (the remaining MACE structures,
 \Scoord{} and SevenNet). The edits were trained on the RTX 4060 and on an A10 (Supplementary Table~\ref{si:tab:training}) and
-evaluated on the RTX 4060 and on T4 GPUs; the seed replicates ran on T4 GPUs; the further models with MPtrj and sAlex labels
+evaluated on the RTX 4060 and on T4 GPUs; the 82 further training runs (Supplementary Section~\ref{si:additional}) ran on A10 (28), A16 (23), T4 (19), L4 (8) and RTX 4060 (4) GPUs;
+the relaxations of the twelve replaced structures ran on a CPU and on the RTX 4060; the further models with MPtrj and sAlex labels
 (Supplementary Section~\ref{si:explore}) ran on a 2~$\times$~A16 machine. The Quantum ESPRESSO relaxations ran on a CPU
 instance (OVH c3-32).
 \item Result files of the analyses of the main text, with the first eight characters of their SHA-256. Chemistry analysis:
@@ -1923,42 +2091,38 @@ their SHA-256: \texttt{results/edits/}\allowbreak\texttt{analysis.json} (\texttt
 \texttt{readout\_nequix\_mp\_nequix\_omat.json} (\texttt{d9a8faad}),
 \texttt{readout\_sevennet\_l3i5\_sevennet\_omat.json} (\texttt{d5644205}) and of the edited models
 \texttt{readout\_edits\_mp\_omat.json} (\texttt{86a70b99}), \texttt{readout\_edits\_mpa\_omat.json} (\texttt{ffa3f2de}) and
-\texttt{readout\_edits\_nequix.json} (\texttt{793b1c74}). The edited weights are not in the repository; the SHA-256 of
-each is in the summary of its run (key \texttt{model\_sha256} of
+\texttt{readout\_edits\_nequix.json} (\texttt{793b1c74}). The trained Yb-indexed weights are in
+\texttt{release/}\allowbreak\texttt{trained\_yb\_weights/}, except for the runs that its \texttt{README.md} names; the SHA-256 of
+each edited model file is in the summary of its run (key \texttt{model\_sha256} of
 \texttt{results/edits/<label>/s<seed>/train/<label>\_summary.json}) and, for the runs of Supplementary Section~\ref{si:training} and
 the first three seeds, in \texttt{results/si/}\allowbreak\texttt{EDITED\_WEIGHTS.sha256}.
 \end{itemize}
 
 \paragraph{Figure sources.}
 The result keys behind each figure are listed in \texttt{paper/FIGURE\_SOURCES.md} of the repository.
+Values that depend on the replaced reference structures (Supplementary Section~\ref{si:refsv2}) are read from
+\texttt{results/refs\_v2} in place of the files named here.
 Figs.~\ref{M-fig:fingerprint} and~\ref{M-fig:crossing} of the main text and Supplementary Figure~\ref{si:fig:volume} are
 generated by \texttt{scripts/make\_figures.py} from \texttt{results/fingerprint/analysis.json}; the crossing figure uses the
 50 of 52 compounds whose relaxations converged under all three models. Figs.~\ref{M-fig:ladder}, \ref{M-fig:transfer}
-and~\ref{M-fig:sites} are generated by \texttt{scripts/make\_figures\_edits.py}:
+of the main text and Supplementary Figures~\ref{si:fig:dose} and~\ref{si:fig:sites} are generated by \texttt{scripts/make\_figures\_edits.py}:
 \begin{itemize}
-\item Fig.~\ref{M-fig:ladder}: \texttt{results/edits/analysis.json} (all training variants),
+\item Fig.~\ref{M-fig:ladder} and Supplementary Figure~\ref{si:fig:dose}: \texttt{results/edits/analysis.json} (all training variants),
 \texttt{results/edits\_initial/seeds/summary.json} and \texttt{results/edits\_initial/analysis.json} (the first three seeds of \Eemb{} and
 \Eelem, and \Eref).
 \item Fig.~\ref{M-fig:transfer}: \texttt{results/edits/compound\_readout.json} (held-out Yb(III) compounds and the
-seven original Yb(II) compounds), \texttt{results/edits/confirm\_readout.json} (the nine further Yb(II) compounds) and
-\texttt{results/edits/analysis.json} (the efficacy of each run).
-\item Fig.~\ref{M-fig:sites}: \texttt{results/edits/analysis.json}, \texttt{results/edits/transplant\_readout.json} and
+seven original Yb(II) compounds), \texttt{results/edits/confirm\_readout.json} (the further Yb(II) compounds) and
+\texttt{results/edits/analysis.json} (the removed fraction of each run).
+\item Supplementary Figure~\ref{si:fig:sites}: \texttt{results/edits/analysis.json}, \texttt{results/edits/transplant\_readout.json} and
 the two read-out files above (Nequix split).
 \end{itemize}
-Runs excluded from every figure and summary: the copy of the \Eemb{} run of seed 20261112 on the second GPU and the
-continuation of the \texttt{E\_emb\_mpa} run. The tables of Supplementary Sections~\ref{si:addeval} to~\ref{si:trainaudit}
+The copy of the \Eemb{} run of seed 20261112 on the second GPU is in no figure and no summary. The
+continuation of the \texttt{E\_emb\_mpa} run is in no figure and no mean; it has its own row in the tables. The tables of Supplementary Sections~\ref{si:addeval} to~\ref{si:trainaudit}
 are written from the result files above, from the read-outs of the published models
 (\texttt{results/edits/eval/readout\_*.json}) and of the edited models on the non-oxide series
 (\texttt{results/edits/eval/readout\_edits\_*.json}) by \texttt{scripts/si\_gen/gen\_all.py}; the structure selections are
 \texttt{data/processed/edits/selections/S28\_series.csv}, \texttt{S28\_series\_survey.csv}, \texttt{S28\_YbII.csv} and
 \texttt{S28\_YbII\_rejected.csv}.
-
-% =====================================================================
-\section{Use of AI}\label{si:ai}
-
-Generative AI tools were used under the author's direction to write
-code, run analyses, draft and edit the text, and review the analyses and the text. The author checked the work and is
-responsible for the content.
 
 % =====================================================================
 \section{Evaluation structures from the Crystallography Open Database}\label{si:addeval}
@@ -1967,13 +2131,13 @@ responsible for the content.
 Crystallography Open Database (COD). A survey of the COD lists 288 entries with Yb and one of F, Cl, Br, I, S, Se,
 Te, N, P, As, Sb, Bi, H or B, without C, with at most five elements and an integer formula, and the formal Yb
 states that charge balance allows. No model output was used to choose a structure. The 112 structures (1,876
-atoms; largest cell 144 atoms) hold 103 entries of 11 series and 9 Yb(II) compounds; five of them are also in the
+atoms; largest cell 144 atoms) hold 103 entries of 11 series and 9 Yb(II) compounds (one of them, Yb(MnAs)$_2$, was removed later); five of them are also in the
 sets of the main text. The entry filter and the one-entry-per-lanthanide rule are those of \Sexp{} (Methods),
 applied with the same functions. A series is one formula type in one space group. Rules added for the new sets:
 a compound of a series has no O, C or H, so that the first shell of the lanthanide holds no oxygen; a usable CIF parses and
 has fully occupied sites; every member matches the Yb member under the structure matcher of pymatgen (length
 tolerance 0.2, site tolerance 0.3, angle tolerance 5$^\circ$); a sound structure has the composition of the COD
-entry and no two non-H atoms closer than 1.2~\AA. Three tiers are never pooled in a read-out. ``Strict'': Yb, Tm
+entry and no two non-H atoms closer than 1.2~\AA. No class mean pools the three tiers; the group of Yb(III) series of the reaction energy holds strict and minimal series. ``Strict'': Yb, Tm
 and Lu and at least five lanthanides. ``Minimal'': Yb, Tm and Lu and fewer than five lanthanides. ``Relaxed'': Yb,
 Lu and a clean lanthanide lighter than Yb, at least five lanthanides, no Tm. The Yb valence of a series follows
 from the charge balance with the fixed charges of the partners and from the COD title where it states the
@@ -2039,15 +2203,16 @@ lanthanide in which an entry was skipped, the entry used (if any) and the skippe
 \paragraph{Yb(II) compounds.} In the three rock-salt chalcogenide series the Yb member is Yb(II) and most other
 members are Ln(III) metals (Sm and Eu, and Tm in TmTe, are also divalent; TmSe is of intermediate valence). Their
 experimental Yb excess is large by itself, so they form a class of their own and are not averaged with the Yb(III)
-series. Nine Yb(II) compounds outside \Svalence{} bring the Yb(II) set to 16 (Supplementary
+series. Eight Yb(II) compounds outside \Svalence{} bring the Yb(II) set to 15 (Supplementary
 Table~\ref{si:tab:yb2}); the read-out keeps the class of each compound. Four candidates were rejected (Supplementary
-Table~\ref{si:tab:yb2rej}). Compounds with separate Yb(II) and Yb(III) sites (Yb$_3$S$_4$, Yb$_3$Se$_4$,
+Table~\ref{si:tab:yb2rej}), and a ninth compound, Yb(MnAs)$_2$, was removed later (Supplementary
+Section~\ref{si:refsv2}). Compounds with separate Yb(II) and Yb(III) sites (Yb$_3$S$_4$, Yb$_3$Se$_4$,
 Yb$_3$F$_4$S$_2$, Yb$_5$Se$_7$, Yb$_5$S(SiO$_4$)$_3$) are not used, because the first-shell definition averages over
 all Yb sites.
 
 \begin{table}[h]
 \centering
-\caption{\textbf{The nine additional Yb(II) compounds.}}
+\caption{\textbf{The eight additional Yb(II) compounds.}}
 \label{si:tab:yb2}
 \small
 \begin{tabular}{llp{9cm}}
@@ -2059,7 +2224,7 @@ COD ID & Compound & Evidence for Yb(II) \\
 2311005 & YbB$_6$ & CaB$_6$ type; Ca, Sr, Eu and Ba analogues \\
 7222677 & Yb(MgSb)$_2$ & CaAl$_2$Si$_2$ type; charge balance; Ca, Sr, Eu and Ba analogues \\
 8103564 & Yb(ZnP)$_2$ & CaAl$_2$Si$_2$ type; charge balance; Ca analogue \\
-1525186 & Yb(MnAs)$_2$ & CaAl$_2$Si$_2$ type; charge balance with Mn(II); Eu analogue \\
+
 1525187 & Yb(MnSb)$_2$ & CaAl$_2$Si$_2$ type; charge balance with Mn(II); Eu analogue \\
 8103017 & Yb$_5$(AlSb$_3$)$_2$ & Zintl phase (COD title of the same compound, COD 4302187); charge balance \\
 1530563 & Yb(Mo$_3$S$_4$)$_2$ & Chevrel phase; Sr, Eu and Ba analogues; radius check \\
@@ -2077,16 +2242,16 @@ COD ID & Compound & Evidence for Yb(II) \\
 \end{table}
 
 \paragraph{Errors of the published models.} Supplementary Table~\ref{si:tab:errors} gives the experimental mean
-first-shell distance and the signed error $d - d_{\mathrm{exp}}$ of each of the nine published models for the 20
+first-shell distance and the signed error $d - d_{\mathrm{exp}}$ of each of the nine published models for the 19
 COD compounds of the evaluation: the eight Yb(III) members of the series, the three Yb(II) members of the
-rock-salt series and the nine further Yb(II) compounds. Supplementary Table~\ref{si:tab:vsexp} summarises the
+rock-salt series and the eight further Yb(II) compounds. Supplementary Table~\ref{si:tab:vsexp} summarises the
 errors by pair: in every pair, the OMat24-trained model is closer to experiment on all eight Yb(III) members, and
-the MPtrj-trained model is closer on all three Yb(II) members of the series and on all nine further Yb(II)
+the MPtrj-trained model is closer on all three Yb(II) members of the series and on all eight further Yb(II)
 compounds. In the pair MACE-MPA the MPtrj-trained model is MACE-MPA-0, trained on MPtrj and sAlex.
 
 \begin{table}[h]
 \centering
-\caption{\textbf{Signed error $d - d_{\mathrm{exp}}$ (\AA) of the nine published models on the 20 COD compounds.}
+\caption{\textbf{Signed error $d - d_{\mathrm{exp}}$ (\AA) of the nine published models on the 19 COD compounds.}
 $d_{\mathrm{exp}}$ in \AA. MP, MPA, l3i5: trained on MPtrj (MPA: and sAlex); OMAT, omat: trained on OMat24. MAE: mean
 absolute error over the compounds of a group. The Yb(II) members of the rock-salt series are the structures of YbS,
 YbSe and YbTe.}
@@ -2129,7 +2294,7 @@ absolute error 0.138 and 0.016~\AA). The difference $d_{\MMP} - d_{\MOMAT}$ is p
 mean $+0.123$), and \MOMAT{} is closer to experiment on all 13. Among the 11 compounds converged in all three models the
 mean errors are $+0.127$ (\MMP), $+0.139$ (\MMPA) and $+0.013$~\AA{} (\MOMAT), and \MOMAT{} is closer on all 11. The set is
 small, the structures are flexible, and a value from a continued relaxation depends on the continuation (the largest change
-by the continuation was $+0.144$~\AA, for a run that did not converge and is not in the table); the read-out is post hoc, descriptive and
+by a continuation was $+0.334$~\AA, for a run that did not converge and is not in the table); the read-out is post hoc, descriptive and
 not tested. The edited models were not relaxed on these compounds.
 
 \begin{table}[h]
@@ -2171,6 +2336,22 @@ of the Yb(II) bond by the \Ybthree{} model.}
 \fitwidth{\input{si/tab_delta.tex}}
 \end{table}
 
+\paragraph{Excess of europium.} Eu is a control and is not ranked, because its pseudopotential version differs between
+the two label sources. Supplementary Table~\ref{si:tab:euexcess} gives $\Delta(\mathrm{Eu})$ for the eight series with a Eu
+member. It reaches 0.04~\AA{} or more in three of the 40 values: 0.057~\AA{} in LnVO$_4$ (eqV2-S), 0.042~\AA{} in LnN
+(MACE-MPA) and 0.042~\AA{} in LnTe (Nequix). In LnN with MACE-MPA it is larger than $\Delta(\mathrm{Yb})$ of the same series
+and pair (0.033~\AA); in the other 39 cases $\Delta(\mathrm{Yb})$ is larger. The origin of these deviations was not tested.
+
+\begin{table}[h]
+\centering
+\caption{\textbf{Excess $\Delta(\mathrm{Eu})$ (\AA) in the eight series with a Eu member and five model pairs.} Definition and
+pairs as in Supplementary Table~\ref{si:tab:delta}; the interpolation runs between the clean neighbours of Eu. Note the
+value of 0.042~\AA{} for LnN with MACE-MPA, which is larger than $\Delta(\mathrm{Yb})$ there (0.033~\AA).}
+\label{si:tab:euexcess}
+\small
+\input{si/tab_eu.tex}
+\end{table}
+
 \paragraph{Equation of state.} From the relaxed structure of a model, 11 volumes from $-6$~\% to $+6$~\% of the
 relaxed volume are generated by isotropic scaling of the cell with fixed fractional coordinates. At each volume
 two energies are recorded: a single point at the scaled structure (unrelaxed), and the energy after relaxation of the
@@ -2195,7 +2376,10 @@ is 7.6~\% larger, $\ln B_0$ is lower by 0.53 and $\ln k_{\mathrm{on}}$ by 0.63; 
 (Supplementary Table~\ref{si:tab:perseries}). Among the 12 series with three or more ranked lanthanides, Yb has the most
 negative excess in $\ln B_0$ in 11 for MP--OMAT and in 12 for MPA--OMAT, and in $\ln k_{\mathrm{on}}$ in 10 for both
 pairs (the exceptions: LnTe for $\ln B_0$ of MP--OMAT; LnS and LnTe for $\ln k_{\mathrm{on}}$ of MP--OMAT, LnSe and LnTe
-for MPA--OMAT). The two series in which Yb is the only ranked lanthanide (Ln$_2$S$_3$ and LnF(AuF$_4$)$_2$) are not counted.
+for MPA--OMAT). The fits use all 11 volumes. One compound has volumes whose relaxation did not converge: YbAu$_2$F$_9$ in the minimal
+series LnF(AuF$_4$)$_2$, with 4 volumes for \MMPA{} and 2 for \Eelem{} (Supplementary Section~\ref{si:nonoxide}). The \MMPA{} fit has a pressure derivative of 40.0 and is not reliable.
+With this compound, the class means of $V_0$, $B_0$ and $\ln B_0$ of the minimal series for MPA--OMAT are $+7.85$~\%, $-30.0$~GPa and $-1.098$; without it, that is for Ln$_2$S$_3$ alone,
+they are $+6.69$~\%, $-29.0$~GPa and $-0.512$. The strict series are not affected. The two series in which Yb is the only ranked lanthanide (Ln$_2$S$_3$ and LnF(AuF$_4$)$_2$) are not counted.
 
 \begin{table}[h]
 \centering
@@ -2203,7 +2387,8 @@ for MPA--OMAT). The two series in which Yb is the only ranked lanthanide (Ln$_2$
 pairs.} $n$: number of series of the class for the volume $V$; where fewer series have a usable fit of another property,
 the smallest number over the properties follows after a semicolon. $V$ and $V_0$ in \% of the experimental volume, $B_0$ in
 GPa, $k_{\mathrm{on}}$ in eV\,\AA$^{-2}$, $\nu_{\min}$ in cm$^{-1}$. Yb(II) series: the excess is a change of the
-Yb(II) member by the \Ybthree{} model.}
+Yb(II) member by the \Ybthree{} model. The $V_0$, $B_0$ and $\ln B_0$ means of the minimal series for MPA--OMAT include a fit with 4 of 11
+non-converged volumes (see text).}
 \label{si:tab:eos}
 \small
 \setlength{\tabcolsep}{3pt}
@@ -2215,7 +2400,7 @@ Yb(II) member by the \Ybthree{} model.}
 \caption{\textbf{Excess of the Yb volume, $\ln B_0$, $\ln k_{\mathrm{on}}$ and $\nu_{\min}$ for \MMP{} against \MOMAT,
 and reaction energy $\Gamma$, per series.} $\Gamma$: structure-dependent difference of the Yb energies of the two
 models per Yb atom (eV), after the constant of each model is removed; a dash: no second series with the same
-neighbours (LnS) or no value (Yb as the only ranked lanthanide for the property).}
+neighbours (LnS), or no usable fit (Ln$_2$S$_3$: the \MMP{} curve of Yb$_2$S$_3$ has no minimum).}
 \label{si:tab:perseries}
 \small
 \setlength{\tabcolsep}{3pt}
@@ -2224,8 +2409,8 @@ neighbours (LnS) or no value (Yb as the only ranked lanthanide for the property)
 
 \paragraph{Reaction energies.} The reaction-energy read-out of Methods covers the five pairs. Supplementary
 Table~\ref{si:tab:reaction} gives the root mean square and the range of $\Gamma$ over the 11 Yb(III) series with Tm
-and Lu as neighbours (three oxide and eight non-oxide series) and over LnSe and LnTe. The rms is 0.86 to 0.89~eV per
-Yb atom in all five pairs. Supplementary Table~\ref{si:tab:perseries} lists $\Gamma$ per series for MACE: it is positive
+and Lu as neighbours (three oxide and eight non-oxide series) and over LnSe and LnTe. The rms over the Yb(III) series is 0.86 to 0.89~eV per
+Yb atom in all five pairs. Supplementary Table~\ref{si:tab:perseries} lists $\Gamma$ per series for MACE. Among the Yb(III) series it is positive
 ($+0.97$ to $+1.07$~eV) for the oxides and LnF(AuF$_4$)$_2$, $+0.10$ for LnN and negative for the sulfides and
 selenides ($-0.30$ to $-1.55$~eV). No DFT reference exists, so the table does not show which convention is right.
 
@@ -2244,13 +2429,14 @@ literature; TmSe has intermediate valence and is left out). The error $d - d_{\m
 published models is read out by \texttt{scripts/edits/divalent\_ln\_readout.py}
 (\texttt{results/edits/divalent\_ln\_readout.json}); all 36 members converged in all nine models. Supplementary
 Table~\ref{si:tab:divalentsum} summarises the values by group and Supplementary Table~\ref{si:tab:divalent} gives
-every value. Sm and Tm carry a trivalent frozen-core potential in MPtrj and in OMat24
+the value of each divalent compound and the means of the trivalent ones. Sm and Tm carry a trivalent frozen-core potential in MPtrj and in OMat24
 (Supplementary Section~\ref{si:data}); SmS, SmSe and SmTe are short by 0.144 to 0.170~\AA{} in all 27 values
 (mean $-0.153$~\AA{} for the five models trained on MPtrj labels, $-0.151$ for the four trained on OMat24 labels) and TmTe
 by 0.109 to 0.130~\AA{} in all nine ($-0.123$ and $-0.127$). EuS, EuSe and EuTe, with 4f in the valence in both databases,
 have 25 negative values of 27, one zero and one positive, between $-0.050$ and $+0.019$~\AA{} (means $-0.025$ and $-0.028$); the zero is EuTe in the MPtrj-trained eqV2-S, a relaxation of zero steps (its error is $-4.4 \times 10^{-16}$~\AA, floating-point noise). YbS, YbSe and YbTe have
 mean errors of $-0.004$ (MPtrj labels, \Ybtwo) and $-0.143$~\AA{} (OMat24 labels, \Ybthree), 24 negative values of 27 (YbTe in the MPtrj-trained eqV2-S is exactly zero, also a relaxation of zero steps; Supplementary Table~\ref{si:tab:divalent}). The 25
-trivalent members of the series have a mean error of $+0.028$~\AA{} (mean absolute error 0.033) in both groups of models. The
+trivalent members of the series have a mean error of $+0.028$~\AA{} in both groups of models (mean absolute error 0.033 for the
+models trained on MPtrj labels and 0.032 for those trained on OMat24 labels). The
 read-out rests on one structure type and has no DFT calculation of our own for Sm and Tm (the test of
 Supplementary Section~\ref{si:qecore} covers Yb); YbS, YbSe and YbTe are three of the seven original
 Yb(II) compounds. It is post hoc, descriptive and not tested.
@@ -2264,7 +2450,7 @@ counted: EuTe and YbTe in the MPtrj-trained eqV2-S and the trivalent LaTe in the
 of zero steps; Section~\ref{M-sec:metrics} of the main text); range: smallest and largest value.
 Means: over the five models trained on MPtrj labels (MACE-MP-0, MACE-MPA-0 and the MPtrj-trained models of eqV2-S,
 Nequix and SevenNet) and over the four trained on OMat24 labels. Trivalent: the 25 trivalent members of the three
-series; TmSe, which has intermediate valence, is left out. Values of every compound and model are in
+series; TmSe, which has intermediate valence, is left out. Values of every divalent compound are in
 Supplementary Table~\ref{si:tab:divalent}.}
 \label{si:tab:divalentsum}
 \footnotesize
@@ -2302,18 +2488,18 @@ of the 25 trivalent members of the same series.}
 The edited models were evaluated on the non-oxide series without training and without any new choice of
 structure, with the protocol of Supplementary Section~\ref{si:addseries}, for one run per edit: the edited
 models are those of the runs with seed 20261106 of \Eemb, \Eelem, \texttt{FT\_naive}, \texttt{E\_emb\_mpa} and
-\texttt{N\_emb}. A masked edit leaves a Yb-free structure bit-identical to its parent, so the edited models of
+\texttt{N\_emb}. A masked edit does not change the predictions for a Yb-free structure, so the edited models of
 \MMP{}, \MMPA{} and Nequix were relaxed on the 11 Yb members and the relaxation of the parent was used for the other members;
 \texttt{FT\_naive} was relaxed on all 103 structures. All relaxations converged. The equation of state and the force
-constants were computed for \Eemb{} and \Eelem{} only. For a property $P$ the efficacy is
+constants were computed for \Eemb{} and \Eelem{} only. For a property $P$ the removed fraction is
 $\rho_P = 1 - \overline{\Delta_P(\mathrm{Yb})}_{\mathrm{edit}} / \overline{\Delta_P(\mathrm{Yb})}_{\mathrm{parent}}$ over the
 series of a group, with the reference model \MOMAT{} (for \MMPA{} and Nequix edits, the \MOMAT{} and
 \texttt{nequix-omat-1} of their parents). For the Yb(II) groups $\rho_P$ is the fraction of the Yb(II) excess that is
 removed, that is, how far the Yb(II) member moves towards the \Ybthree{} model. There is one run per edit, so the
 tables give no spread over runs.
 
-Supplementary Table~\ref{si:tab:nonoxide} gives the efficacy of each edit as a mean over the six strict Yb(III)
-series and over the Yb(II) series, and Supplementary Table~\ref{si:tab:editseries} gives the efficacy for the bond
+Supplementary Table~\ref{si:tab:nonoxide} gives the removed fraction of each edit as a mean over the six strict Yb(III)
+series and over the Yb(II) series, and Supplementary Table~\ref{si:tab:editseries} gives the removed fraction for the bond
 length per series. In the six strict
 Yb(III) series the row edit gives 0.85 on average, with 0.60 to 1.01 over the series (CuLnS$_2$ 0.81 and
 CsCu$_3$Ln$_2$Se$_5$ 0.60, the two series whose Yb members have frames of the same composition in the edit data;
@@ -2355,7 +2541,7 @@ Edit & bond length & volume & $\ln B_0$ & $\ln k_{\mathrm{on}}$ & LnS & LnSe, Ln
 \begin{table}[h]
 \centering
 \caption{\textbf{Fraction of the Yb bond-length excess removed in each series, one run per edit.} The mean rows are
-the efficacy over the series of a class and a tier, as in Supplementary Table~\ref{si:tab:nonoxide}. The Yb member
+the removed fraction over the series of a class and a tier, as in Supplementary Table~\ref{si:tab:nonoxide}. The Yb member
 of CuLnS$_2$ and of CsCu$_3$Ln$_2$Se$_5$ has frames of the same composition in the edit data. YbS, YbSe and YbTe
 (Yb members of LnS, LnSe and LnTe) are three of the seven original Yb(II) compounds.}
 \label{si:tab:editseries}
@@ -2366,10 +2552,11 @@ of CuLnS$_2$ and of CsCu$_3$Ln$_2$Se$_5$ has frames of the same composition in t
 
 \begin{table}[h]
 \centering
-\caption{\textbf{Fraction of the excess removed, by property and class, \MMP{} edits.} The relaxed volume, $V_0$, $B_0$,
+\caption{\textbf{Fraction of the excess removed, by property and class, \MMP{} edits.} $V_0$, $B_0$,
 $\ln B_0$, $k_{\mathrm{on}}$, $\ln k_{\mathrm{on}}$ and $\nu_{\min}$ were computed for \Eemb{} and \Eelem{} only; a dash
 marks a read-out not made. One run per edit. Strict and minimal: tiers of the Yb(III) series; minimal series have
-one or two members for these properties.}
+one or two members for these properties. For \Eelem{}, the minimal values of $V_0$, $B_0$ and $\ln B_0$ rest on one fit (YbAu$_2$F$_9$) with 2 of 11
+non-converged volumes.}
 \label{si:tab:editprops}
 \footnotesize
 \setlength{\tabcolsep}{3pt}
@@ -2400,7 +2587,7 @@ double precision, with the protocol of Methods (FIRE, variable cell, force thres
 steps).
 
 Training in single precision with non-deterministic GPU kernels is not bit-identical between two GPUs. Every
-training run therefore counts as one replicate, the GPU model is recorded, and the seeds of one variant are
+training run therefore counts as one replicate, the GPU model is recorded, and the seeds of most variants are
 spread over GPU types. For a hardware check, one run of \Eemb{} is repeated with the same seed on a second GPU
 model (Supplementary Section~\ref{si:addseeds}).
 
@@ -2460,9 +2647,9 @@ Section & Label & Start and data & Trainable entries & Size \\
 \end{table}
 
 % =====================================================================
-\section{Efficacy and force read-outs of all runs}\label{si:addruns}
+\section{Removed fraction and force read-outs of all runs}\label{si:addruns}
 
-Supplementary Table~\ref{si:tab:runsum} gives, for every variant, the efficacy $\rho$ (mean and range over runs), the
+Supplementary Table~\ref{si:tab:runsum} gives, for every variant, the removed fraction $\rho$ (mean and range over runs), the
 lowest and highest value of the three series over runs (``per family''; Ln$_2$O$_3$, LnPO$_4$, LnVO$_4$),
 the descriptive class means $r_{\mathrm{III}}$ and $r_{\mathrm{II}}$ and the force changes. Supplementary
 Table~\ref{si:tab:runs} gives the same read-outs for every run. The quantities are defined as in the main text:
@@ -2476,16 +2663,16 @@ $r_{\mathrm{III}}$ and $r_{\mathrm{II}}$ are the means of the relative shift $s 
 Yb(III) compounds and over the seven original Yb(II) compounds, each divided by the mean shift $S$ of the three Yb
 members of \Sexp{}; they are descriptive class means, in which shifts of opposite sign of single compounds cancel, and the
 read-out per compound is that of Supplementary Section~\ref{si:yb2read}. They are given only for runs in which the
-mean absolute shift of the three Yb members exceeds 0.02~\AA{} and for the variants that have held-out
+absolute value of the mean shift of the three Yb members exceeds 0.02~\AA{} and for the variants that have held-out
 Yb(III) and Yb(II) read-outs, so a mean for a variant with several runs may rest on fewer runs than the run
-count. For \texttt{site\_prod1} the ratios are taken against a small $S$ ($-0.94$ to $-0.99$~\%). The reverse edits
+count. For \texttt{site\_prod1} the ratios are taken against a small $S$ ($-0.95$ to $-1.01$~\%). The reverse edits
 (\MOMAT{} parent) give the injected fraction of the \MMP{} excess instead of $\rho$, and the force changes are moves
 away from the OMat24 labels.
 
 \begin{landscape}
 \begin{table}[h]
 \centering
-\caption{\textbf{Efficacy and force read-outs by variant.} Runs: number of training runs (seeds); \Eemb{} and
+\caption{\textbf{Removed fraction and force read-outs by variant.} Runs: number of training runs (seeds); \Eemb{} and
 \Eelem{}: the five seeds of Supplementary Section~\ref{si:addseeds}. $\rho$, $r_{\mathrm{III}}$, $r_{\mathrm{II}}$, $\Delta F$:
 mean over runs and [min, max]; per family: lowest and highest value of the three series over runs. $\Delta F$ in
 \mevA. $^{\dagger}$ Reverse edit: injected fraction of the \MMP{} excess; $\Delta F$ against the OMat24 labels is a move
@@ -2502,7 +2689,7 @@ n/a: not available (no single points of the parent on these sets).}
 {\scriptsize
 \setlength{\tabcolsep}{3pt}
 \begin{longtable}{lcrrrrrrrrr}
-\caption{\textbf{Efficacy and force read-outs of every run.} $\rho$: efficacy (the injected fraction for the reverse
+\caption{\textbf{Removed fraction and force read-outs of every run.} $\rho$: removed fraction (the injected fraction for the reverse
 edits $^{\dagger}$); the next three columns: the value of the series Ln$_2$O$_3$, LnPO$_4$ and LnVO$_4$.
 $^{*}$ Seeds 20261110 and 20261111 and $^{\ddagger}$ seed 20261106 of \Eemb{} and \Eelem{} are the first three seeds
 (Supplementary Sections~\ref{si:training} and~\ref{si:seeds}); the other runs are those of Supplementary Table~\ref{si:tab:variants}. The same-seed
@@ -2529,10 +2716,10 @@ Variant & Seed & $\rho$ & Ln$_2$O$_3$ & LnPO$_4$ & LnVO$_4$ & $r_{\mathrm{III}}$
 and 20261113. The variant \texttt{E\_emb\_boot} resamples the training parents with replacement (467 parents,
 the same number of frames per epoch on average), keeps the order seed 20261106 and the validation split, and
 runs with three bootstrap seeds; the bootstrap seed sets which parents are drawn. Over the five seeds, $\rho$ of
-\Eemb{} lies between 0.947 and 0.966 (0.958 on average) and that of \Eelem{} between 0.934 and 0.968 (0.952); the
+\Eemb{} lies between 0.947 and 0.966 (0.958 on average) and that of \Eelem{} between 0.940 and 0.973 (0.955); the
 values of the three series are listed per run in Supplementary Table~\ref{si:tab:runs}. For \Eemb{}, $\rho$ is lowest in
 LnPO$_4$ (0.80 to 0.83) and highest in Ln$_2$O$_3$ (1.06 to 1.18) in every run. The class means $r_{\mathrm{II}}$ of the two edits
-differ in every seed ($0.11$ to $0.13$ for \Eemb{}, 1.02 to 1.07 for \Eelem{}). Over three bootstrap samples of the
+differ in every seed ($0.11$ to $0.13$ for \Eemb{}, 1.01 to 1.07 for \Eelem{}). Over three bootstrap samples of the
 parents, $\rho$ of the row edit lies between 0.946 and 1.050 and the force change on the test frames between
 $+8$ and $+41$~\mevA{} (Supplementary Table~\ref{si:tab:boot}); the spread over seeds at fixed training data is smaller
 than the spread over resampled parents. The bootstrap resamples the parents of the edit data only.
@@ -2549,7 +2736,7 @@ the 467 drawn; frames: training frames of the sample.}
 \paragraph{Same seed on two GPUs.} \Eemb{} with seed 20261112 was trained on an NVIDIA A16 and on an RTX 4060
 laptop GPU. The two model files differ, as expected for non-deterministic kernels, but both runs stopped at epoch 101
 with their best epoch at 81, and the read-outs agree (Supplementary Table~\ref{si:tab:seedpair}): $\rho$ differs by
-$6.4 \times 10^{-7}$ and the largest difference in the displacement of any of the 50 compounds with a read-out is
+$6.5 \times 10^{-7}$ and the largest difference in the displacement of any of the 50 compounds with a read-out is
 $1.9 \times 10^{-6}$~\AA. The second copy is excluded from every summary.
 
 \begin{table}[h]
@@ -2565,24 +2752,24 @@ $1.9 \times 10^{-6}$~\AA. The second copy is excluded from every summary.
 
 \texttt{FT\_naive} trains every parameter of \MMP{} and the reference energy of Yb on \Sedit{} with the loss,
 optimiser and schedule of the masked edits, without replay frames and without the multihead protocol of
-\Eref. \texttt{FT\_readout} trains the readout weights only. A third run of \texttt{FT\_naive} with a learning
+\Eref. \texttt{FT\_readout} trains the readout weights only. An additional run of \texttt{FT\_naive} with a learning
 rate of $10^{-4}$ (one seed) tests the sensitivity of the baseline to the learning rate; the learning rate of the
 masked edits and of \texttt{FT\_naive} is $10^{-3}$. The data-efficiency
 runs train \Eemb{} and \texttt{FT\_naive} on the first 1, 10 and 100 training parents of a seeded permutation
-(nested subsets; the seed of the permutation is the seed of the run); an epoch repeats the training frames until 64
-optimiser updates are done. The points for all parents are the runs of the same seeds in Supplementary
+(nested subsets; the seed of the permutation is the seed of the run); an epoch repeats the training frames until at least 64
+optimiser updates are done (64 to 65 for 1 parent, 68 to 84 for 10 and 110 to 139 for 100, equal for both routes at the same seed). The points for all parents are the runs of the same seeds in Supplementary
 Section~\ref{si:addseeds}. Each run is read with $\rho$, the class means $r_{\mathrm{III}}$ and $r_{\mathrm{II}}$, the force change on non-Yb atoms
 (test split of \Sedit{} and \Sval) and the force change on Yb-free structures (\Sprobe{}); Supplementary
 Table~\ref{si:tab:runsum} sets the row edit against \Eref{}, \texttt{FT\_naive}, \texttt{FT\_readout} and the
 data-efficiency runs.
 
-With all 467 parents, fine-tuning of all weights without replay removes 0.83 of the excess on average (0.807 to 0.869),
+With all 467 parents, fine-tuning of all weights without replay removes 0.83 of the excess on average (0.810 to 0.870),
 raises the force RMSE on the Yb-free frames by 337 to 348~\mevA{} and lowers the force error on the non-Yb atoms of the
 Yb-containing test frames by 1,563 to 1,639~\mevA{}; the row edit removes 0.96 on average, leaves Yb-free frames
-unchanged and raises the force error on the test frames by 0.5 to 13.4~\mevA. Fine-tuning of the readout weights alone removes 0.21 to
-0.32 and raises the Yb-free error by about 285~\mevA. With 100 parents or fewer, both routes vary strongly between
-runs (Supplementary Table~\ref{si:tab:dataeff}, Fig.~\ref{M-fig:ladder}c): at 10 parents the row edit gives 0.36 to 1.16
-and fine-tuning 0.63 to 0.90; at 1 parent the row edit gives 0.04 to 0.99 and fine-tuning $-0.08$ to 0.26. Several
+unchanged and raises the force error on the test frames by 0.5 to 13.4~\mevA. Fine-tuning of the readout weights alone removes 0.22 to
+0.32 and raises the Yb-free error by 284.5~\mevA. With 100 parents or fewer, both routes vary strongly between
+runs (Supplementary Table~\ref{si:tab:dataeff}, Supplementary Figure~\ref{si:fig:dose}b): at 10 parents the row edit gives 0.37 to 1.16
+and fine-tuning 0.63 to 0.90; at 1 parent the row edit gives 0.05 to 0.99 and fine-tuning $-0.07$ to 0.26. Several
 small-data runs reached their lowest validation loss within the first epochs (best epoch 1 in four runs, 3 in three; Supplementary
 Table~\ref{si:tab:dataeff}). The data do not show whether the spread comes from the parent drawn or from the early stop.
 No fine-tuning protocol with replay was run at equal data; \Eref{} is one run with a different protocol.
@@ -2592,7 +2779,7 @@ No fine-tuning protocol with replay was run at equal data; \Eref{} is one run wi
 \begin{longtable}{lrrcrrcrrrr}
 \caption{\textbf{Data efficiency of the row edit and of fine-tuning of all weights.} Parents and training frames of
 the first $N$ parents of a permutation (467 parents: all of \Sedit{}); epochs run and best epoch (the epoch with the
-lowest validation loss; one epoch of an $N$-parent run is 64 updates); stop: early stop (patience 20) or the limit of
+lowest validation loss; one epoch of an $N$-parent run is 64 to 139 updates); stop: early stop (patience 20) or the limit of
 200 epochs. A dash: the run is one of the first three seeds of \Eemb{} (Supplementary Section~\ref{si:seeds}), with no entry in the audit of
 Supplementary Section~\ref{si:trainaudit}. $\Delta F$ in \mevA.}
 \label{si:tab:dataeff}\\
@@ -2634,10 +2821,27 @@ The Yb-indexed parameters of \MMP{} form four groups besides the embedding row (
 skip tensor products of the two interaction layers and the symmetric contractions of the two product blocks.
 Each group is trained alone (\texttt{site\_int0}, \texttt{site\_int1}, \texttt{site\_prod0},
 \texttt{site\_prod1}); with the embedding row and the edit of all Yb-indexed parameters they give the sweep of
-Fig.~\ref{M-fig:sites}a. No other Yb-indexed parameter exists in \MMP, \MMPA{} or \MOMAT. Trained alone, the groups
+Supplementary Figure~\ref{si:fig:sites}a. No other Yb-indexed parameter exists in \MMP, \MMPA{} or \MOMAT. Trained alone, the groups
 remove 0.82 (\texttt{site\_int1}), 0.76 (\texttt{site\_int0}), 0.72 (\texttt{site\_prod0}) and 0.28
 (\texttt{site\_prod1}) of the excess on average, against 0.96 for the row (Supplementary Table~\ref{si:tab:runsum}).
 The row removes the most of any single group.
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=\linewidth]{figures/fig5_sites.pdf}
+\caption{\textbf{Edit sites and transfer between models.} (a) Removed fraction $\rho$ of the Yb-indexed groups of \MMP{}
+trained alone (row: Yb embedding row; int.~0 and int.~1: \texttt{interactions.0.skip\_tp} and
+\texttt{interactions.1.skip\_tp}; prod.~0 and prod.~1: \texttt{products.0} and \texttt{products.1}) and of all
+Yb-indexed weights together; one point per run, lines are means, and the number of trainable entries is under each
+label. (b) Removed fraction of rows and updates written without training into the other MACE parent (symmetric logarithmic
+axis, linear within $\pm 1$; the bar is $\rho$ and the whisker the range of the three per-series values, not a range over runs), next to the native edit of each parent. ``Row''
+is the edited row of the donor, ``update'' the row of the recipient plus the update of the donor. The two row
+transplants are evaluated on the structures that converged (48 of 52 and 42 of 52 relaxations). (c)
+\texttt{nequix-mp-1}: displacement of each compound when only the self-connection row or only the neighbour row of the
+trained joint edit is written into the parent, against the displacement under the joint edit (mean of three runs), for
+the held-out Yb(III) compounds and the 15 Yb(II) compounds.}
+\label{si:fig:sites}
+\end{figure}
 
 Two negative controls test whether the effect needs the Yb row. \texttt{ctrl\_Tm\_emb} trains the embedding row
 of Tm on the 95 frames of \Sedit{} that contain Tm (5 parents; one parent, drawn with the run seed, serves as the
@@ -2646,24 +2850,38 @@ structures, and no Yb structure moves, so its $\rho$ of 0.12 comes from Tm as a 
 force RMSE on the 2,573 Yb-free frames of \Sprobe{} rises by 3.0~\mevA{} (through its Tm-containing frames). \texttt{ctrl\_rand128} trains 128
 entries drawn at random from all parameters that are not Yb-indexed, and \texttt{ctrl\_rand128\_shared} 128 entries
 drawn from the species-independent weights only. Both use the Yb data of \Sedit. The first gives $\rho = -0.001$
-($-0.002$ to 0.000); the second moves every element, gives $\rho$ between $-0.14$ and $+0.01$, raises the force RMSE on the
-Yb-free frames by 51~\mevA{} on average and leaves 14 to 16 of the 16 Yb(II) compounds in place (up to three of its
+($-0.002$ to 0.000); the second moves every element, gives $\rho$ between $-0.13$ and $+0.02$, raises the force RMSE on the
+Yb-free frames by 51~\mevA{} on average and leaves 13 to 15 of the 15 Yb(II) compounds in place (up to three of its
 relaxations per run did not converge).
 
 The dose-response models lie on the straight path from the original to the edited row of the \Eemb{} run with
 seed 20261106: every entry that differs between the two models is set to base $+ t\,($edited $-$ base$)$ for
 $t = 0.25$, 0.5, 0.75 and 1.25; $t = 0$ is the original and $t = 1$ the edited model. The tool stops if an
 entry outside the Yb-indexed parameters differs. No training is involved. The models are relaxed and read out
-like the edits (Fig.~\ref{M-fig:ladder}b; Supplementary Table~\ref{si:tab:dose}). The efficacy is 0.48, 0.83, 1.02, 0.965 (the run of seed 20261106; five-run mean 0.958) and
+like the edits (Supplementary Figure~\ref{si:fig:dose}a; Supplementary Table~\ref{si:tab:dose}). The removed fraction is 0.48, 0.83, 1.02, 0.965 (the run of seed 20261106; five-run mean 0.958) and
 0.79 at $t = 0.25$, 0.5, 0.75, 1 and 1.25; it is not monotone in $t$, only one path was run, and the Yb(II) compounds move from
 $t = 0.25$ on. At $t = 1$ the model is the \Eemb{} model of that seed, and its seven original Yb(II) compounds are
 read out like those of the other rows (displacement below 0.02~\AA{} from the parent; five in place, mean error 0.031~\AA).
 
+\begin{figure}[h]
+\centering
+\includegraphics[width=\linewidth]{figures/figS_dose_data.pdf}
+\caption{\textbf{Dose path and data efficiency.} (a) Dose path
+from the parent row ($t = 0$, open markers: $\rho = 0$ and all 15 compounds in place by construction) through the
+frozen row-edit model (\Eemb; $t = 1$) to $t = 1.25$, from one seed. Two quantities share the horizontal axis: $\rho$ (left
+vertical axis, blue, solid) and the number of the 15 Yb(II) compounds whose mean tracked first-shell Yb--X distance
+moves by less than 0.02~\AA{} (right vertical axis, violet, dashed). At $t = 1$ the model is the row-edit model
+of seed 20261106, relaxed and read out like the other points. (b)
+Removed fraction against the number of training parents for the row edit and for fine-tuning of all weights; every run is a
+point and open markers are means (467 parents: all training frames).}
+\label{si:fig:dose}
+\end{figure}
+
 \begin{table}[h]
 \centering
 \caption{\textbf{Dose path from the parent row to the edited row of \Eemb{} (seed 20261106).} $t = 1$: the
-\Eemb{} run of seed 20261106. In place (7; 9): number of the seven original and of the nine further Yb(II) compounds with
-$|\mathrm{displacement}| < 0.02$~\AA. MAE (7; 9):
+\Eemb{} run of seed 20261106. In place (7; 8): number of the seven original and of the eight further Yb(II) compounds with
+$|\mathrm{displacement}| < 0.02$~\AA. MAE (7; 8):
 mean $|d - d_{\mathrm{exp}}|$ (\AA) of the Yb(II) compounds. Displacement of YbCl$_2$ and YbH$_2$ in \AA. $\Delta F$ in \mevA.
 At $t = 0$ the model is the parent.}
 \label{si:tab:dose}
@@ -2684,16 +2902,16 @@ The labels are the uncorrected DFT energies and the forces of MPtrj. The per-ele
 against \MOMAT{} on the training split, as in Methods. \texttt{R\_emb} trains the Yb embedding row of \MOMAT{} and
 \texttt{R\_elem} all its Yb-indexed parameters (96,640 entries and the reference energy) on $S_{\mathrm{rev}}$, with
 three seeds each. The edited models are read out as in Methods, with the roles of \MMP{} and \MOMAT{} exchanged:
-efficacy is the fraction of the Yb(III) shift that the edit puts into \MOMAT{} (the injected fraction), and the
+removed fraction is the fraction of the Yb(III) shift that the edit puts into \MOMAT{} (the injected fraction), and the
 per-compound reference is \MMP. Two of the three \texttt{R\_emb} runs reached the 200-epoch limit (gain of the
 validation loss over the last 20 epochs at most 0.099~\%).
 
-Supplementary Table~\ref{si:tab:fam_reverse} gives the read-outs. The row edit puts back 0.47 of the \MMP{} excess (0.473 to
-0.476; per family $-0.04$ to 0.64), and the edit of all Yb-indexed parameters 0.64 (0.612 to 0.696; 0.37 to 0.95). The edited model
+Supplementary Table~\ref{si:tab:fam_reverse} gives the read-outs. The row edit puts back 0.48 of the \MMP{} excess (0.475 to
+0.478; per family $-0.04$ to 0.64), and the edit of all Yb-indexed parameters 0.64 (0.610 to 0.692; 0.37 to 0.95). The edited model
 lengthens the bonds of the held-out Yb(III) compounds (mean error against experiment 0.016 to 0.069~\AA{} for the
 row), with $T \ge 0.75$ on 21 to 22 of the 39 compounds with a stable $T$ (40 compounds in the common set), and brings the Yb(II) compounds towards experiment (0.125 to
-0.062~\AA{} on the original seven, 0.130 to 0.080~\AA{} on the nine further compounds; closer than \MOMAT{} for 6 of 7
-and 9 of 9). The force RMSE against the OMat24 labels rises by 396 and 467~\mevA{} (test, \Sval), the expected move away
+0.062~\AA{} on the original seven, 0.120 to 0.071~\AA{} on the eight further compounds; closer than \MOMAT{} for 6 of 7
+and 8 of 8). The force RMSE against the OMat24 labels rises by 396 and 467~\mevA{} (test, \Sval), the expected move away
 from those labels and not a measure of damage. The two edits differ in the data they use: the reverse edit uses MPtrj
 frames, the forward edit OMat24 frames.
 
@@ -2702,7 +2920,7 @@ frames, the forward edit OMat24 frames.
 \caption{\textbf{Reverse edits of \MOMAT{}: injected fraction, held-out Yb(III) and Yb(II) compounds.} $\rho$: injected
 fraction of the \MMP{} excess (mean and [min, max] over three runs). Held-out Yb(III): number of compounds with
 $T \ge 0.75$ over compounds with a stable $T$ (the reference is \MMP). MAE: mean $|d - d_{\mathrm{exp}}|$ (\AA) of the
-parent \MOMAT{} and after the edit. Closer: compounds closer to experiment than the parent (seven original; nine further).}
+parent \MOMAT{} and after the edit. Closer: compounds closer to experiment than the parent (seven original; eight further).}
 \label{si:tab:fam_reverse}
 \footnotesize
 \setlength{\tabcolsep}{3pt}
@@ -2721,15 +2939,15 @@ one-hot vector; \texttt{N\_emb\_skip} and \texttt{N\_emb\_nbr} train one row eac
 the start checkpoint in single precision with only the trained entries written. The loss, optimiser and
 schedule are those of the MACE edits; Nequix's own loss, optimiser and averaging are not used. The mask test of
 the Nequix edit is in \texttt{scripts/edits/test\_nequix\_edit.py}. The energy-aligned Nequix parent and the
-\texttt{nequix-mp-1} records of the published models agree to $1.0 \times 10^{-5}$~\AA{} on eight structures. The read-outs are those of the MACE edits.
+\texttt{nequix-mp-1} records of the published models agree to $1.0 \times 10^{-5}$~\AA{} on seven structures. The read-outs are those of the MACE edits.
 
 All three runs of \texttt{E\_emb\_mpa} stopped at the 200-epoch limit (gain of the validation loss over the last 20
 epochs 0.03 to 0.13~\%). The run of seed 20261106 was continued to a limit of 600 epochs from its checkpoint
-(\texttt{E\_emb\_mpa\_ext}); it stopped at epoch 234 (best epoch 214) with $\rho = 1.065$ against 1.070. The continuation
+(\texttt{E\_emb\_mpa\_ext}); it stopped at epoch 234 (best epoch 214) with $\rho = 1.064$ against 1.069. The continuation
 changes the Yb(II) displacements by at most 0.003~\AA. It is a limited check of the training budget of one run; the
 other two runs were not continued. The change of the force RMSE of \texttt{E\_emb\_mpa} was
-computed from single points of the energy-aligned \MMPA{} start checkpoint on the test and validation frames of
-\Sedit{}: $-148.6$, $-145.1$ and $-146.6$~\mevA{} on the test frames and $-259.2$, $-258.9$ and $-259.2$~\mevA{} on
+computed from single points of the energy-aligned \MMPA{} start checkpoint on the test frames of
+\Sedit{} and on \Sval: $-148.6$, $-145.1$ and $-146.6$~\mevA{} on the test frames and $-259.2$, $-258.9$ and $-259.2$~\mevA{} on
 \Sval{}; the continuation has no single points.
 
 Supplementary Table~\ref{si:tab:fam_parents} gives the read-outs. The row of \MMPA{} removes the Yb(III) excess
@@ -2738,13 +2956,13 @@ compounds, \texttt{E\_emb\_mpa} has $T \ge 0.75$ on 38 of 40 compounds and a mea
 0.022~\AA; for Nequix the transfer $T$ is stable for 39 of the 40 held-out compounds of the common set and $T \ge 0.75$ on 38 of
 these 39, and the mean error against experiment changes from 0.089 to 0.020~\AA{} on the 40 (three runs). In both second parents the Yb(II)
 compounds move as well (Supplementary Section~\ref{si:yb2read}). Trained alone, the skip row of Nequix gives 0.90 and the
-\texttt{linear\_1} row 1.06; the latter moves six of the seven original Yb(II) compounds outward by 0.03 to 0.09~\AA{}
+\texttt{linear\_1} row 1.05; the latter moves six of the seven original Yb(II) compounds outward by 0.03 to 0.09~\AA{}
 (YbH$_2$ inward) with little change of their error (0.033 to 0.036~\AA). The data do not show an architecture effect:
 \texttt{N\_emb} trains 345 weights in two maps, \Eemb{} 128 in one.
 
 \begin{table}[h]
 \centering
-\caption{\textbf{Second parents: efficacy, held-out Yb(III) and Yb(II) compounds.} Columns as in
+\caption{\textbf{Second parents: removed fraction, held-out Yb(III) and Yb(II) compounds.} Columns as in
 Supplementary Table~\ref{si:tab:fam_reverse}; parent \MMPA{} for \texttt{E\_emb\_mpa} and \texttt{nequix-mp-1} for the
 Nequix edits. \texttt{N\_emb\_part\_skip} and \texttt{N\_emb\_part\_nbr}: one row of the trained \texttt{N\_emb} written
 into the start checkpoint (Supplementary Section~\ref{si:transplant}). Nequix: the held-out transfer $T$ is stable for
@@ -2762,18 +2980,18 @@ into the start checkpoint (Supplementary Section~\ref{si:transplant}). Nequix: t
 \MMP{} with seed 20261112 (norm of the update 21.25) and the \texttt{E\_emb\_mpa} run with seed 20261106 (update norm
 35.25). The Yb rows of the two parents are 33.47 apart and have a cosine of 0.197. ``Row'': the recipient receives the
 donor's edited row; ``update'': the recipient row plus the donor's update (its edited row minus the row of its own parent).
-All other entries are bit-identical to the recipient. The models are relaxed on the Yb structures; the efficacy is read on
+All other entries are bit-identical to the recipient. The models are relaxed on the Yb structures; the removed fraction is read on
 the three series of \Sexp{}; the compound counts and errors of the table are on the common set of the four
 transplants. Supplementary Table~\ref{si:tab:transplant} gives
-the read-outs (Fig.~\ref{M-fig:sites}b). The row of the \MMP{} edit written into \MMPA{} gives $\rho = -6.84$, and the row
-of the \MMPA{} edit written into \MMP{} gives $-0.71$; the updates added to the own rows give $-0.62$ and $+0.88$ (per family
+the read-outs (Supplementary Figure~\ref{si:fig:sites}b). The row of the \MMP{} edit written into \MMPA{} gives $\rho = -6.87$, and the row
+of the \MMPA{} edit written into \MMP{} gives $-0.71$; the updates added to the own rows give $-0.63$ and $+0.88$ (per family
 0.43 to 2.14 for the second). A trained row did not carry over between the two MACE models: three of the four transplants raise
 the Yb(III) error. The row models are read on the structures that converged only (48 of 52 and 42 of 52 relaxations; on
 the Yb(III) own sets 37 of 41 and 31 of 41).
 
 \begin{table}[h]
 \centering
-\caption{\textbf{Row and update transplants between MACE-MP-0 and MACE-MPA-0.} $\rho$ and per family: efficacy and the
+\caption{\textbf{Row and update transplants between MACE-MP-0 and MACE-MPA-0.} $\rho$ and per family: removed fraction and the
 lowest and highest value of the three series. Own set converged: structures that converged among the 52 relaxed of the
 recipient. MAE: mean $|d - d_{\mathrm{exp}}|$ (\AA), recipient before $\to$ after, on the compounds that are common to
 the four transplants (three compounds of \Sexp{}; 31 Yb(III) compounds; seven Yb(II) compounds). $T \ge 0.75$: compounds
@@ -2797,16 +3015,16 @@ give 0.89 to 0.90 and 1.05 to 1.07, more than their shares of the joint edit.
 Supplementary Table~\ref{si:tab:nqadd} compares the displacement under the joint edit with the sum of the
 displacements of the two rows. The mean residual is at most 0.03~\AA{} for all four groups of compounds (mean absolute
 residual 0.014 to 0.027~\AA; largest 0.161~\AA, for a held-out Yb(III) compound), against a mean absolute displacement under the joint edit of
-0.08 to 0.12~\AA. The two rows move Yb(III) bonds the same way (9 of 9 pairs of series and seed, and 112 of 120 pairs of held-out
-compound and seed) and most Yb(II) bonds in opposite ways (Supplementary Table~\ref{si:tab:nqdir}): the same direction is
-found in 3 of 21 pairs of original compound and seed (YbH$_2$ in each seed) and 6 of 27 pairs of further compound
-and seed (Yb$_4$Cl$_6$O in all three seeds, YbB$_6$ in all three), that is, 18 of 21 and 21 of 27 pairs have opposite
-directions, and 7 of 9 further compounds. YbCl$_2$ has opposite signs in the two rows ($+0.019$ and $-0.072$~\AA) but its
+0.08 to 0.13~\AA. The two rows move Yb(III) bonds the same way (9 of 9 pairs of series and seed, and 112 of 120 pairs of held-out
+compound and seed) and most Yb(II) bonds in opposite ways (Supplementary Table~\ref{si:tab:nqdir}; Supplementary Figure~\ref{si:fig:sites}c): the same direction is
+found in 3 of 21 pairs of original compound and seed (YbH$_2$ in each seed) and 6 of 24 pairs of further compound
+and seed (Yb$_4$Cl$_6$O in all three seeds, YbB$_6$ in all three), that is, 18 of 21 and 18 of 24 pairs have opposite
+directions, and 6 of 8 further compounds. YbCl$_2$ has opposite signs in the two rows ($+0.019$ and $-0.072$~\AA) but its
 Nequix gap is $-0.013$~\AA{} (the transfer is unstable), and the joint edit moves it by $+0.012$~\AA.
 
 \begin{table}[h]
 \centering
-\caption{\textbf{Efficacy of the rows of the Nequix edit.} Both rows: the trained joint edit. Copied: one row of the joint
+\caption{\textbf{Removed fraction of the rows of the Nequix edit.} Both rows: the trained joint edit. Copied: one row of the joint
 edit of the same seed written into the parent. Alone: the row trained alone. Sum: copied self-connection plus copied
 neighbour row.}
 \label{si:tab:nqsplit}
@@ -2843,13 +3061,13 @@ $S_{\mathrm{rev}}$ (4,422 frames of 1,602 parents, 556 validation frames) with t
 double precision, aligned against \MMP{}; it uses no DFT label. Both are read out like \Eemb, with the force change on
 non-Yb atoms and on Yb-free structures; three seeds each.
 
-Supplementary Table~\ref{si:tab:runsum} gives the efficacy and the force changes, and Supplementary
+Supplementary Table~\ref{si:tab:runsum} gives the removed fraction and the force changes, and Supplementary
 Table~\ref{si:tab:collateral} the force changes of the row edit trained on the different edit data. Dropping the high-force frames lowers $\rho$ to 0.83 to 0.84
 and gives $\Delta F_{\mathrm{test}}$ of $-8$ to $+7$~\mevA, against $+0.5$ to $+13.4$ for the five \Eemb{} runs; the ranges
 overlap, and the rise of the row edit varies by as much between seeds ($+8$ to $+41$~\mevA{} under the bootstrap over
 parents). The data therefore do not show that the rise on the test frames comes from the rattled frames. The
-distillation labels give $\rho = 0.94$ and a rise of 213 to 226~\mevA{} against the OMat24 DFT labels, a move away from
-labels of the other convention than the training labels, and they move the chlorides strongly (Supplementary
+distillation labels give $\rho = 0.94$ and a rise of 213 to 226~\mevA{} against the OMat24 DFT labels, which follow the
+same \Ybthree{} convention as the \MOMAT{} predictions used for training, and they move the chlorides strongly (Supplementary
 Table~\ref{si:tab:chloride}): YbCl$_2$ by $+0.70$ and Yb$_4$Cl$_6$O by $+1.07$~\AA. Held-out Yb(III) compounds: $T \ge 0.75$ on 35 to
 36 of 37 and a mean error of 0.019 (cap 10) and 0.020~\AA{} (distillation); Supplementary Table~\ref{si:tab:fam_editdata}.
 
@@ -2870,10 +3088,10 @@ the forces that \MOMAT{} predicts on MPtrj structures.}
 Row edit trained on & Runs & $\rho$ & $\Delta F_{\mathrm{test}}$ & $\Delta F_{\mathrm{val}}^{246}$ & $\Delta F_{\mathrm{val}}^{124}$ \\
 \midrule
 all frames (\Eemb) & 5 & 0.958 [0.947, 0.966] & $+9.4$ [$+0.5$, $+13.4$]   & $-180.9$ [$-182.6$, $-179.5$] & $-104.8$ [$-107.3$, $-102.5$] \\
-\texttt{E\_emb\_cap20} & 3 & 0.833 [0.827, 0.843] & $+1.7$ [$-7.7$, $+7.3$]  & $-191.2$ & $-119.3$ [$-119.6$, $-119.1$] \\
-\texttt{E\_emb\_cap10} & 3 & 0.839 [0.833, 0.844] & $+1.0$ [$-1.4$, $+3.7$]  & $-178.1$ & $-97.4$ [$-98.4$, $-96.0$] \\
+\texttt{E\_emb\_cap20} & 3 & 0.834 [0.827, 0.845] & $+1.7$ [$-7.7$, $+7.3$]  & $-191.2$ [$-191.4$, $-191.1$] & $-119.3$ [$-119.6$, $-119.1$] \\
+\texttt{E\_emb\_cap10} & 3 & 0.842 [0.835, 0.846] & $+1.0$ [$-1.4$, $+3.7$]  & $-178.1$ [$-178.6$, $-177.3$] & $-97.4$ [$-98.4$, $-96.0$] \\
 \texttt{E\_emb\_boot} & 3 & 0.989 [0.946, 1.050] & $+24.6$ [$+8.3$, $+41.0$]  & $-180.0$ [$-181.7$, $-178.7$] & $-103.6$ [$-105.3$, $-100.6$] \\
-\texttt{E\_emb\_distill} & 3 & 0.941 [0.938, 0.944] & $+218.4$ [$+212.6$, $+226.2$] & $-117.7$ [$-120.2$, $-113.0$] & $-13.6$ [$-16.5$, $-8.9$] \\
+\texttt{E\_emb\_distill} & 3 & 0.941 [0.939, 0.946] & $+218.4$ [$+212.6$, $+226.2$] & $-117.7$ [$-120.2$, $-113.0$] & $-13.6$ [$-16.5$, $-8.9$] \\
 \bottomrule
 \end{tabular}}
 \end{table}
@@ -2908,25 +3126,25 @@ only where $|\mathrm{gap}| \ge 0.02$~\AA. A compound is \emph{in place} if $|\ma
 \emph{transferred} if $T \ge 0.75$, counted among the compounds with a stable $T$; $T > 1.5$ is an overshoot. The
 sensitivity counts use 0.01 and 0.03~\AA{} and $T$ of 0.5 and 0.9. The error is $|d - d_{\mathrm{exp}}|$; a compound is
 ``closer'' if the edit has the smaller error than the parent; the MAE is the mean error over the common compound set of
-the parent. The criteria were fixed before any edited model was relaxed on the nine further Yb(II)
+the parent. The criteria were fixed before any edited model was relaxed on the further Yb(II)
 compounds; the read-outs are computed by \texttt{scripts/edits/}\allowbreak\texttt{compound\_readout.py} (the original
-seven) and \texttt{confirm\_readout.py} (the nine further compounds). The statement about the Yb(II) class is the per-compound read-out; $r_{\mathrm{II}}$ is a
-descriptive class mean. The counts of both sets rest on five runs of \Eemb{} and \Eelem{} and on three runs of the other variants. For the
+seven) and \texttt{confirm\_readout.py} (the further compounds). The statement about the Yb(II) class is the per-compound read-out; $r_{\mathrm{II}}$ is a
+descriptive class mean. The counts of both sets rest on five runs of \Eemb{} and \Eelem{}, on one run of \texttt{FT\_naive\_lr1e-04}, the continued \texttt{E\_emb\_mpa} run and each point of the dose path, and on three runs of the other variants. For the
 first three seeds of \Eemb{} and \Eelem{}, Supplementary Section~\ref{si:seeds} also gives the relative shifts of the original
 seven (five of seven for \Eemb{} and one of seven for \Eelem{} move by at most 0.2\,$|S|$ in each seed). The seven original compounds are YbCl$_2$, YbBr$_2$, YbS, YbH$_2$, YbSe, YbTe and
 YbO; the denominator of $T$ is 6 for \MMP{}, \MOMAT{} and Nequix (the gap of YbBr$_2$ is $-0.018$~\AA{} for MACE, that of
-YbCl$_2$ $-0.013$~\AA{} for Nequix) and 7 for \MMPA, and 9 of the nine further compounds for every parent.
+YbCl$_2$ $-0.013$~\AA{} for Nequix) and 7 for \MMPA, and 8 of the eight further compounds for every parent.
 
 The gaps $d_{\mathrm{ref}} - d_{\mathrm{parent}}$ of \MMP{} (\AA) are, for the original seven, YbCl$_2$
 $+0.245$, YbBr$_2$ $-0.018$, YbS $-0.117$, YbH$_2$ $-0.153$, YbSe $-0.123$, YbTe $-0.166$ and YbO $-0.049$, and for
-the nine further compounds Yb$_4$Cl$_6$O $+0.247$, Yb(H$_2$N)$_2$ $-0.086$, YbB$_6$ $-0.054$, Yb(MgSb)$_2$ $-0.102$,
-Yb(ZnP)$_2$ $-0.077$, Yb(MnAs)$_2$ $-0.089$, Yb(MnSb)$_2$ $-0.160$, Yb$_5$(AlSb$_3$)$_2$ $-0.135$ and
+the eight further compounds Yb$_4$Cl$_6$O $+0.247$, Yb(H$_2$N)$_2$ $-0.086$, YbB$_6$ $-0.054$, Yb(MgSb)$_2$ $-0.102$,
+Yb(ZnP)$_2$ $-0.077$,  Yb(MnSb)$_2$ $-0.161$, Yb$_5$(AlSb$_3$)$_2$ $-0.135$ and
 Yb(Mo$_3$S$_4$)$_2$ $-0.099$. YbCl$_2$ and Yb$_4$Cl$_6$O are the only compounds for which the \MOMAT{} bond is longer.
 
 \begin{landscape}
 \begin{table}[h]
 \centering
-\caption{\textbf{The seven original Yb(II) compounds under every variant.} Runs: runs with a per-compound read-out.
+\caption{\textbf{The seven original Yb(II) compounds under the variants.} Runs: runs with a per-compound read-out.
 In place and Transferred: counts over the seven compounds (over compounds with a stable $T$, column $T$ stable); a
 range is over runs. Over-shoot: $T > 1.5$. MAE: mean error against experiment (\AA), parent $\to$ edit; Closer:
 compounds closer to experiment than the parent; MAE without YbCl$_2$ as the MAE with that compound left out.
@@ -2941,10 +3159,10 @@ Displacement of YbCl$_2$ and of YbH$_2$ in \AA{} with $T$ in brackets (unst.: un
 
 \begin{table}[h]
 \centering
-\caption{\textbf{The nine further Yb(II) compounds under every variant.} Columns as in Supplementary
-Table~\ref{si:tab:yb2seven}; the denominator of $T$ is 9; ``without Yb$_4$Cl$_6$O'' leaves that compound out.
-Parents: \MMP{} (MAE 0.040; without Yb$_4$Cl$_6$O 0.038), \MMPA{} (0.035), Nequix (0.040) and \MOMAT{} for the
-reverse edits $^{\dagger}$ (0.130). The dose rows have one run each; the \texttt{E\_emb\_mpa\_ext}
+\caption{\textbf{The eight further Yb(II) compounds under the variants.} Columns as in Supplementary
+Table~\ref{si:tab:yb2seven}; the denominator of $T$ is 8; ``without Yb$_4$Cl$_6$O'' leaves that compound out.
+Parents: \MMP{} (MAE 0.031; without Yb$_4$Cl$_6$O 0.028), \MMPA{} (0.023), Nequix (0.029) and \MOMAT{} for the
+reverse edits $^{\dagger}$ (0.120). The dose rows have one run each; the \texttt{E\_emb\_mpa\_ext}
 continuation was not relaxed on these compounds.}
 \label{si:tab:yb2nine}
 \scriptsize
@@ -2953,19 +3171,19 @@ continuation was not relaxed on these compounds.}
 \end{table}
 \end{landscape}
 
-\paragraph{Subsets.} Two of the nine compounds, Yb(ZnP)$_2$ and Yb(Mo$_3$S$_4$)$_2$, have frames of the same composition
-in the edit data, and Yb$_4$Cl$_6$O is the only compound of the nine whose \MOMAT{} bond is longer than that of \MMP{}. Supplementary
+\paragraph{Subsets.} Two of the eight compounds, Yb(ZnP)$_2$ and Yb(Mo$_3$S$_4$)$_2$, have frames of the same composition
+in the edit data, and Yb$_4$Cl$_6$O is the only compound of the eight whose \MOMAT{} bond is longer than that of \MMP{}. Supplementary
 Table~\ref{si:tab:yb2subsets} gives the counts and the errors without the two compounds that are in the edit data
-(seven compounds), without Yb$_4$Cl$_6$O (eight) and without all three (six). For the row edit of \MMP{}, three of the
-seven compounds not in the edit data, three of the eight without Yb$_4$Cl$_6$O and three of the six without all three are
-in place, with the error changing from 0.047 to 0.053, from 0.038 to 0.055 and from 0.046 to 0.058~\AA. The row of
+(six compounds), without Yb$_4$Cl$_6$O (seven) and without all three (five). For the row edit of \MMP{}, three of the
+six compounds not in the edit data, three of the seven without Yb$_4$Cl$_6$O and three of the five without all three are
+in place, with the error changing from 0.037 to 0.038, from 0.028 to 0.042 and from 0.032 to 0.040~\AA. The row of
 \MMPA{} and the joint Nequix edit leave 0 to 1 of the compounds of every subset in place. The non-oxide series members
 CuYbS$_2$ and CsCu$_3$Yb$_2$Se$_5$, whose compositions occur in the edit data, are given with the series in
 Supplementary Section~\ref{si:nonoxide}.
 
 \begin{table}[h]
 \centering
-\caption{\textbf{Subsets of the nine further Yb(II) compounds.} In place ($< 0.02$~\AA) and transferred ($T \ge 0.75$) counts
+\caption{\textbf{Subsets of the eight further Yb(II) compounds.} In place ($< 0.02$~\AA) and transferred ($T \ge 0.75$) counts
 and MAE (\AA, parent $\to$ edit) over the compounds of the subset; a range is over runs.}
 \label{si:tab:yb2subsets}
 \scriptsize
@@ -2975,10 +3193,10 @@ and MAE (\AA, parent $\to$ edit) over the compounds of the subset; a range is ov
 
 \paragraph{Displacement per compound.} Supplementary Tables~\ref{si:tab:disp7} and~\ref{si:tab:disp9} give the
 mean displacement over runs of every compound for every variant. The controls move every compound by less than
-0.014~\AA{} on average, except YbSe under \texttt{ctrl\_rand128\_shared} ($+0.022$~\AA). For the row edit of \MMP{}, the shorter bonds of four pnictides and the Chevrel phase among
-the nine (0.04 to 0.06~\AA, $T$ of 0.47 to 0.82) and the 0.08~\AA{} longer bond of Yb$_4$Cl$_6$O contrast with
+0.014~\AA{} on average, except YbSe under \texttt{ctrl\_rand128\_shared} ($+0.022$~\AA). For the row edit of \MMP{}, the shorter bonds of three pnictides and the Chevrel phase among
+the eight (0.05 to 0.06~\AA, $T$ of 0.47 to 0.82) and the 0.08~\AA{} longer bond of Yb$_4$Cl$_6$O contrast with
 the small displacement of Yb(H$_2$N)$_2$, YbB$_6$ and Yb(MnSb)$_2$ (in place). The data do not show whether the different
-behaviour of the frameworks reflects anion, coordination or metallic character: there are nine compounds in about
+behaviour of the frameworks reflects anion, coordination or metallic character: there are eight compounds in about
 four chemical groups.
 
 \begin{table}[h]
@@ -2993,7 +3211,7 @@ Supplementary Table~\ref{si:tab:yb2seven}.}
 
 \begin{table}[h]
 \centering
-\caption{\textbf{Displacement (\AA) of the nine further Yb(II) compounds, mean over runs.} $^{*}$ Frames of the same
+\caption{\textbf{Displacement (\AA) of the eight further Yb(II) compounds, mean over runs.} $^{*}$ Frames of the same
 composition in the edit data. Variants and runs as in Supplementary Table~\ref{si:tab:yb2nine}.}
 \label{si:tab:disp9}
 \scriptsize
@@ -3011,7 +3229,7 @@ fine-tuning of all weights and for \texttt{site\_int1}, 28 for \texttt{site\_pro
 
 \begin{table}[h]
 \centering
-\caption{\textbf{Held-out Yb(III) compounds under every variant.} $T$ stable: number of compounds with a stable $T$;
+\caption{\textbf{Held-out Yb(III) compounds under the variants.} $T$ stable: number of compounds with a stable $T$;
 $T \ge 0.75$: transferred compounds; MAE: mean error against experiment (\AA, parent $\to$ edit); a range is over runs.
 Nequix: 39 of 40 compounds have a stable $T$ (the reference is \texttt{nequix-omat-1}).
 $^{\dagger}$ Reverse edit (parent \MOMAT).}
@@ -3029,9 +3247,9 @@ repeat on the second GPU excluded; the runs of Supplementary Section~\ref{si:tra
 splits, which are no training runs, are not in it). Of the 81 runs, 67 stopped early (patience 20) and 14 reached the limit
 of 200 epochs: \Eemb{} (seed 20261113), \texttt{E\_emb\_boot} (20261111), \texttt{E\_emb\_distill} (20261110),
 \texttt{E\_emb\_mpa} (three of three), \texttt{E\_emb\_n10} (20261111), \texttt{E\_emb\_n100} (20261106 and 20261110),
-\texttt{R\_emb} (20261106 and 20261110) and \texttt{site\_int1} (three of three). The gain is the relative decrease of
-the validation loss between the last two windows of 20 epochs; at the limit it is at most 0.127~\% (\texttt{E\_emb\_mpa},
-seed 20261106), whose continuation stopped early at epoch 234 with $\rho$ of 1.065 against 1.070. Runs on 1 to 10 parents that
+\texttt{R\_emb} (20261106 and 20261110) and \texttt{site\_int1} (three of three). The gain is the decrease of
+the validation loss between the last two windows of 20 epochs, in per cent of the value of the last window; at the limit it is at most 0.127~\% (\texttt{E\_emb\_mpa},
+seed 20261106), whose continuation stopped early at epoch 234 with $\rho$ of 1.064 against 1.069. Runs on 1 to 10 parents that
 reached their lowest validation loss within the first three epochs are visible in the column of the best epoch.
 
 {\scriptsize
@@ -3039,8 +3257,8 @@ reached their lowest validation loss within the first three epochs are visible i
 \begin{longtable}{lcccrrrr}
 \caption{\textbf{Training runs: stop reason, epochs and validation loss.} Epochs run: total epochs; best epoch: epoch of the
 lowest validation loss (the evaluated checkpoint); start and best: validation loss (Huber, weights 1 and 100) at the start
-and at the best epoch; gain: relative decrease of the validation loss over the last 20 epochs (\%), where stored. One epoch of a run on
-$N$ parents is 64 updates.}
+and at the best epoch; gain: decrease of the validation loss between the last two windows of 20 epochs in \% of the value of the last window, where stored. One epoch of a run on
+$N$ parents is 64 to 139 updates. For \texttt{E\_emb\_boot} the seed is the bootstrap seed; its three runs have the order seed 20261106.}
 \label{si:tab:trainaudit}\\
 \toprule
 Variant & Seed & Stop & Epochs run & Best epoch & Start & Best & Gain (\%) \\

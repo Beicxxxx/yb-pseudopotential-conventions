@@ -1,4 +1,4 @@
-# Paper-side Python dependencies (figures and SI tables).
+# Paper-side Python dependencies (figures, SI tables, Chinese assembly, paper-pass tests).
 # Model environments for the computations stay in envs/<model>/requirements.lock.txt (GPU machines).
 # Minimums are the laptop versions on 2026-11-21 (Python 3.14).
 numpy>=2.4
