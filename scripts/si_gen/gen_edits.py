@@ -9,7 +9,7 @@ class Data:
         self.A = jload(os.path.join(R28, 'analysis.json'))
         self.CR = jload(os.path.join(R28, 'compound_readout.json'))
         self.CF = jload(os.path.join(R28, 'confirm_readout.json'))
-        self.TR = jload(os.path.join(R28, 'transplant_readout.json'))
+        self.TR = renew_transplants(jload(os.path.join(R28, 'transplant_readout.json')))
         self.CA = jload(os.path.join(R28, 'convergence_audit.json'))
         self.S12 = jload(os.path.join(R12, 'seeds', 'summary.json'))
         self.A12 = jload(os.path.join(R12, 'analysis.json'))
@@ -17,6 +17,7 @@ class Data:
         self.cr = collections.defaultdict(list)
         self.cf = collections.defaultdict(list)
         for r in self.A['runs']:
+            renew_efficacy(r)       # also the same-seed copy, which only the seed-pair table shows
             if not skip_run(r):
                 self.ana[skey(r)].append(r)
         for r in self.CR['runs']:
@@ -24,6 +25,7 @@ class Data:
                 self.cr[skey(r)].append(r)
         for r in self.CF['runs']:
             if not skip_run(r):
+                renew_further(r)
                 self.cf[skey(r)].append(r)
         # The dose path at t = 1 is the frozen E_emb model of seed 20261106 (same weights); its per-compound
         # read-out of the original seven compounds is the E_emb run of that seed in compound_readout.json.
@@ -40,9 +42,12 @@ class Data:
             ana = self.A12 if sd is None else jload(os.path.join(R12, 'seeds', sd, 'analysis.json'))
             for e in ('E_emb', 'E_elem'):
                 d = ps[e]
+                seed = 's' + k.split(' ')[0]
+                q, pf = new_efficacy(e, seed, d['rho_per_family'])
+                f_S = d['S'] / new_S(e, seed, d['S'])
                 out[e].append({
-                    'seed': k.split(' ')[0], 'rho': d['rho'], 'per_family': [d['rho_per_family'][f] for f in FAMS],
-                    'r_III': d['r_III'], 'r_II': d['r_II'],
+                    'seed': k.split(' ')[0], 'rho': q, 'per_family': [pf[f] for f in FAMS],
+                    'r_III': d['r_III'] * f_S, 'r_II': d['r_II'] * f_S,
                     'dF_test': ana['collateral']['S_edit_test'][e]['rise_nonYb_meV_A'],
                     'dF_val': ana['collateral']['S_val'][e]['rise_nonYb_meV_A'], 'dF_free': None})
         return out
@@ -109,10 +114,10 @@ def tab_variant_summary(D):
             mmm(ft, 1, True) if ft else 'n/a', mmm(fv, 1, True) if fv else 'n/a',
             mmm(ff, 1, True) if ff else ('unchanged' if masked else 'n/a')]) + ' \\\\')
     # E_ref, one run of the initial edit stage
-    e = D.A12['rho']['E_ref']
-    pf = [e['per_family'][f]['rho'] for f in FAMS]
+    rho_ref, per_ref = eref_efficacy()
+    pf = [per_ref[f] for f in FAMS]
     out.append('\\addlinespace')
-    out.append(' & '.join([r'\Eref{} (replay)', '1', F(e['rho'], 3), f'{F(min(pf), 2)} to {F(max(pf), 2)}', '--', '--',
+    out.append(' & '.join([r'\Eref{} (replay)', '1', F(rho_ref, 3), f'{F(min(pf), 2)} to {F(max(pf), 2)}', '--', '--',
                            P(D.A12['collateral']['S_edit_test']['E_ref']['rise_nonYb_meV_A'], 1),
                            P(D.A12['collateral']['S_val']['E_ref']['rise_nonYb_meV_A'], 1),
                            P(D.A12['S_probe']['E_ref']['rise_Ybfree_meV_A'], 1)]) + ' \\\\')
@@ -246,8 +251,8 @@ def tab_yb2_nine(D):
             if not runs:
                 out.append(f'{vdisp(v)} & 0 & \\multicolumn{{9}}{{l}}{{not relaxed}} \\\\')
                 continue
-            keys = NINE
-            st_ = yb2_stats(runs, keys, lambda r: r['compounds'], lambda r: r['summary_common'])
+            keys = FURTHER
+            st_ = yb2_stats(runs, keys, lambda r: r['compounds'], further_summary)
             wo_p, wo_e = [], []
             for r in runs:
                 ok = [k for k in keys if k != KEY_YB4CL6O]
@@ -268,16 +273,17 @@ def tab_yb2_nine(D):
         if gi < len(VARIANT_GROUPS) - 1:
             out.append('\\addlinespace')
     out += ['\\bottomrule', '\\end{tabular}']
-    note('Supp. Table Yb(II) nine: all cells', 'results/edits/confirm_readout.json runs[].summary_common.{n_in_place_by_tol,n_transferred_by_T,n_overshoot,mae_parent,mae_edit}, runs[].compounds.<key>.{displacement,T,T_unstable,err_parent,err_edit}')
+    note('Supp. Table Yb(II) nine: all cells', 'results/edits/confirm_readout.json runs[].compounds.<key>.{displacement,T,T_unstable,err_parent,err_edit} over FURTHER; Yb(MnSb)2 from results/refs_v2/20261226_v1 and 20261226_v2_models compare.json')
     return '\n'.join(out) + '\n'
 
 
 def tab_yb2_subsets(D):
-    subs = [('not_in_edit_data', 'not in the edit data (7)'), ('without_Yb4Cl6O', 'without Yb$_4$Cl$_6$O (8)'),
-            ('neither', 'neither (6)')]
+    subs = [[k for k in FURTHER if k not in IN_EDIT], [k for k in FURTHER if k != KEY_YB4CL6O],
+            [k for k in FURTHER if k not in IN_EDIT and k != KEY_YB4CL6O]]
+    assert [len(s) for s in subs] == [6, 7, 5]
     out = ['\\begin{tabular}{lcccccccccc}', '\\toprule',
-           'Variant & \\multicolumn{3}{c}{Not in the edit data (7)} & \\multicolumn{3}{c}{Without Yb$_4$Cl$_6$O (8)} & '
-           '\\multicolumn{3}{c}{Neither (6)} \\\\',
+           'Variant & \\multicolumn{3}{c}{Not in the edit data (6)} & \\multicolumn{3}{c}{Without Yb$_4$Cl$_6$O (7)} & '
+           '\\multicolumn{3}{c}{Neither (5)} \\\\',
            '\\cmidrule(lr){2-4}\\cmidrule(lr){5-7}\\cmidrule(lr){8-10}',
            ' & in place & $T \\ge 0.75$ & MAE & in place & $T \\ge 0.75$ & MAE & in place & $T \\ge 0.75$ & MAE \\\\',
            '\\midrule']
@@ -289,23 +295,24 @@ def tab_yb2_subsets(D):
             if not runs:
                 continue
             cells = [vdisp(v) + ('$^{\\dagger}$' if v.startswith('R_') else '')]
-            for sk, _ in subs:
-                ip = [r['summary_subsets'][sk]['n_in_place_by_tol']['0.02'] for r in runs]
-                tr = [r['summary_subsets'][sk]['n_transferred_by_T']['0.75'] for r in runs]
-                me = [r['summary_subsets'][sk]['mae_edit'] for r in runs]
-                mp = [r['summary_subsets'][sk]['mae_parent'] for r in runs]
+            for ks in subs:
+                sm = [further_summary(r, ks) for r in runs]
+                ip = [s['n_in_place_by_tol']['0.02'] for s in sm]
+                tr = [s['n_transferred_by_T']['0.75'] for s in sm]
+                me = [s['mae_edit'] for s in sm]
+                mp = [s['mae_parent'] for s in sm]
                 cells += [rng_i(ip), rng_i(tr), f'{F(mean(mp))} $\\to$ {F(mean(me))}']
             out.append(' & '.join(cells) + ' \\\\')
         if gi < len(VARIANT_GROUPS) - 1:
             out.append('\\addlinespace')
     out += ['\\bottomrule', '\\end{tabular}']
-    note('Supp. Table Yb(II) subsets: all cells', 'results/edits/confirm_readout.json runs[].summary_subsets.{not_in_edit_data,without_Yb4Cl6O,neither}.{n_in_place_by_tol,n_transferred_by_T,mae_parent,mae_edit}')
+    note('Supp. Table Yb(II) subsets: all cells', 'results/edits/confirm_readout.json runs[].compounds, subsets of FURTHER')
     return '\n'.join(out) + '\n'
 
 
 def tab_disp(D, which):
-    keys = ORIG7 if which == 7 else NINE
-    names = ORIG7_NAME if which == 7 else NINE_NAME
+    keys = ORIG7 if which == 7 else FURTHER
+    names = ORIG7_NAME if which == 7 else FURTHER_NAME
     src = D.cr if which == 7 else D.cf
     out = ['\\begin{tabular}{l' + 'r' * len(keys) + '}', '\\toprule',
            'Variant & ' + ' & '.join(names[k] + ('$^{*}$' if k in IN_EDIT else '') for k in keys) + ' \\\\', '\\midrule']
@@ -387,7 +394,7 @@ def rows_dataeff(D):
 
 def tab_dose(D):
     out = ['\\begin{tabular}{lcccccccc}', '\\toprule',
-           '$t$ & $\\rho$ & per family & $\\Delta F_{\\mathrm{test}}$ & $\\Delta F_{\\mathrm{val}}$ & In place (7; 9) & MAE (7; 9) & '
+           '$t$ & $\\rho$ & per family & $\\Delta F_{\\mathrm{test}}$ & $\\Delta F_{\\mathrm{val}}$ & In place (7; 8) & MAE (7; 8) & '
            'YbCl$_2$ & YbH$_2$ \\\\', '\\midrule']
     for t in ('0.25', '0.50', '0.75', '1.00', '1.25'):
         v = 'dose_t' + t
@@ -398,10 +405,10 @@ def tab_dose(D):
             cr = D.cr[v][0]
             cf = D.cf[v][0]
             ip7 = cr['summary_common']['II']['n_in_place_by_tol']['0.02']
-            ip9 = cf['summary_common']['n_in_place_by_tol']['0.02']
+            ip9 = further_summary(cf)['n_in_place_by_tol']['0.02']
             cells = [t, F(rl[0]['rho'], 3), f"{F(min(rl[0]['per_family']), 2)} to {F(max(rl[0]['per_family']), 2)}",
                      dfmt(rl[0]['dF_test']), dfmt(rl[0]['dF_val']), f'{ip7}; {ip9}',
-                     f"{F(cr['summary_common']['II']['mae_edit'])}; {F(cf['summary_common']['mae_edit'])}",
+                     f"{F(cr['summary_common']['II']['mae_edit'])}; {F(further_summary(cf)['mae_edit'])}",
                      P(cr['compounds']['II'][KEY_YBCL2]['displacement']), P(cr['compounds']['II'][KEY_YBH2]['displacement'])]
             out.append(' & '.join(cells) + ' \\\\')
             continue
@@ -410,10 +417,10 @@ def tab_dose(D):
         cr = D.cr[v][0]
         cf = D.cf[v][0]
         ip7 = cr['summary_common']['II']['n_in_place_by_tol']['0.02']
-        ip9 = cf['summary_common']['n_in_place_by_tol']['0.02']
+        ip9 = further_summary(cf)['n_in_place_by_tol']['0.02']
         cells = [t, F(x['rho'], 3), f"{F(min(x['per_family']), 2)} to {F(max(x['per_family']), 2)}",
                  dfmt(x['dF_test']), dfmt(x['dF_val']), f'{ip7}; {ip9}',
-                 f"{F(cr['summary_common']['II']['mae_edit'])}; {F(cf['summary_common']['mae_edit'])}",
+                 f"{F(cr['summary_common']['II']['mae_edit'])}; {F(further_summary(cf)['mae_edit'])}",
                  P(cr['compounds']['II'][KEY_YBCL2]['displacement']), P(cr['compounds']['II'][KEY_YBH2]['displacement'])]
         out.append(' & '.join(cells) + ' \\\\')
     out += ['\\bottomrule', '\\end{tabular}']
@@ -485,7 +492,7 @@ def nequix_split(D):
     sets = [('S$_{\\mathrm{exp}}$ Yb members (3 compounds)', cr, 'S_exp', list(D.CR['common_sets']['nequix_mp']['S_exp'])),
             ('Held-out Yb(III) (40 compounds)', cr, 'III', list(D.CR['common_sets']['nequix_mp']['III'])),
             ('Original Yb(II) (7)', cr, 'II', list(D.CR['common_sets']['nequix_mp']['II'])),
-            ('Further Yb(II) (9)', cf, None, NINE)]
+            ('Further Yb(II) (8)', cf, None, FURTHER)]
     res = []
     for lab, src, cls, keys in sets:
         resid, absfull, same, n = [], [], 0, 0
@@ -528,7 +535,7 @@ def tab_families(D, which):
     groups = [groups[which]]
     out = ['\\begin{tabular}{lcccccc}', '\\toprule',
            'Variant & $\\rho$ & Held-out Yb(III), $T \\ge 0.75$ & MAE Yb(III), parent $\\to$ edit & '
-           'MAE Yb(II), 7 & MAE Yb(II), 9 & Closer than parent (7; 9) \\\\', '\\midrule']
+           'MAE Yb(II), 7 & MAE Yb(II), 8 & Closer than parent (7; 8) \\\\', '\\midrule']
     for gi, (gname, g) in enumerate(groups):
         for v in g:
             rl = run_list(D, v)
@@ -537,9 +544,9 @@ def tab_families(D, which):
             cf = D.cf[v]
             sm = [r['summary_common']['III'] for r in cr]
             s7 = [r['summary_common']['II'] for r in cr]
-            s9 = [r['summary_common'] for r in cf]
+            s9 = [further_summary(r) for r in cf]
             cl7 = [sum(abs(r['compounds']['II'][k]['err_edit']) < abs(r['compounds']['II'][k]['err_parent']) for k in ORIG7) for r in cr]
-            cl9 = [sum(abs(r['compounds'][k]['err_edit']) < abs(r['compounds'][k]['err_parent']) for k in NINE) for r in cf]
+            cl9 = [sum(abs(r['compounds'][k]['err_edit']) < abs(r['compounds'][k]['err_parent']) for k in FURTHER) for r in cf]
             out.append(' & '.join([
                 vdisp(v) + ('$^{\\dagger}$' if v.startswith('R_') else ''), mmm(rho, 3),
                 f"{rng_i([s['n_transferred_by_T']['0.75'] for s in sm])}/{rng_i([s['n_T_stable'] for s in sm])}",
@@ -560,15 +567,22 @@ def rows_audit(D):
     cur = None
     n = 0
     for r in D.CA['runs']:
-        lab = r['label']
+        # Variant and seed come from the run folder (<variant>/s<seed>), as in the other tables of the edits.
+        # The fields `label` and `order_seed` of the audit file differ from it in three rows: the continuation
+        # run E_emb_mpa_ext carries the label E_emb_mpa, and the three E_emb_boot runs (bootstrap seeds
+        # 20261106, 20261110, 20261111) share the data-order seed 20261106.
+        lab, sdir = r['run'].split('/')
+        if not (sdir.startswith('s') and sdir[1:].isdigit()):
+            raise SystemExit(f'convergence_audit.json: unexpected run folder {r["run"]!r}')
+        seed = sdir[1:]
         if cur is not None and lab != cur:
             out.append('\\addlinespace')
         cur = lab
         n += 1
         gain = r.get('gain_last_window_pct')
         out.append(' & '.join([
-            vdisp(lab), str(r['order_seed']), 'limit' if r['stop_reason'] == 'max_epochs' else 'early stop',
+            vdisp(lab), seed, 'limit' if r['stop_reason'] == 'max_epochs' else 'early stop',
             str(r['epochs_run']), str(r['best_epoch']), f"{r['start_val_loss']:.4f}", f"{r['best_val_loss']:.4f}",
             (f'{gain:.3f}' if gain is not None else '--')]) + ' \\\\')
-    note('Supp. Table training audit: all cells', 'results/edits/convergence_audit.json runs[].{label,order_seed,stop_reason,epochs_run,best_epoch,start_val_loss,best_val_loss,gain_last_window_pct}', n)
+    note('Supp. Table training audit: all cells', 'results/edits/convergence_audit.json runs[].{run (variant and seed),stop_reason,epochs_run,best_epoch,start_val_loss,best_val_loss,gain_last_window_pct}', n)
     return '\n'.join(out) + '\n', n

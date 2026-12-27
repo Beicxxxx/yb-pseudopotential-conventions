@@ -1,0 +1,1730 @@
+[
+ {
+  "kind": "eos",
+  "part": "control",
+  "model": "mace_mp",
+  "key": "4341676",
+  "old_key": "4341676",
+  "old": {
+   "V0": 14.271587587481589,
+   "B0_GPa": 120.2853273634104,
+   "fit_ok": true,
+   "all_points_converged": true
+  },
+  "new": {
+   "V0": 14.271587602570536,
+   "B0_GPa": 120.2853284710375,
+   "fit_ok": true,
+   "all_points_converged": true
+  }
+ },
+ {
+  "kind": "eos",
+  "part": "control",
+  "model": "mace_mp",
+  "key": "1527819",
+  "old_key": "1527819",
+  "old": {
+   "V0": 13.370190883978832,
+   "B0_GPa": 132.36189741376032,
+   "fit_ok": true,
+   "all_points_converged": true
+  },
+  "new": {
+   "V0": 13.370190900890634,
+   "B0_GPa": 132.36189695354292,
+   "fit_ok": true,
+   "all_points_converged": true
+  }
+ },
+ {
+  "kind": "eos",
+  "part": "control",
+  "model": "mace_mp",
+  "key": "1527818",
+  "old_key": "1527818",
+  "old": {
+   "V0": 14.19465217977762,
+   "B0_GPa": 75.5038997438824,
+   "fit_ok": true,
+   "all_points_converged": true
+  },
+  "new": {
+   "V0": 14.194652087316827,
+   "B0_GPa": 75.50389756926961,
+   "fit_ok": true,
+   "all_points_converged": true
+  }
+ },
+ {
+  "kind": "eos",
+  "part": "control",
+  "model": "mace_mp",
+  "key": "9013518",
+  "old_key": "9013518",
+  "old": {
+   "V0": 13.113985731783718,
+   "B0_GPa": 138.28362086096655,
+   "fit_ok": true,
+   "all_points_converged": true
+  },
+  "new": {
+   "V0": 13.11398573471357,
+   "B0_GPa": 138.28362142725936,
+   "fit_ok": true,
+   "all_points_converged": true
+  }
+ },
+ {
+  "kind": "eos",
+  "part": "new",
+  "model": "mace_mp",
+  "key": "CeVO4_chakoumakos1994",
+  "old_key": "9016426",
+  "old": {
+   "V0": 14.871425526310299,
+   "B0_GPa": 86.86781531878972,
+   "fit_ok": true,
+   "all_points_converged": true
+  },
+  "new": {
+   "V0": 14.871475086294147,
+   "B0_GPa": 86.85169857090982,
+   "fit_ok": true,
+   "all_points_converged": true
+  }
+ },
+ {
+  "kind": "eos",
+  "part": "new",
+  "model": "mace_mp",
+  "key": "PrVO4_chakoumakos1994",
+  "old_key": "1527828",
+  "old": {
+   "V0": 15.247775272490173,
+   "B0_GPa": 111.61699809137059,
+   "fit_ok": true,
+   "all_points_converged": true
+  },
+  "new": {
+   "V0": 15.24783276490211,
+   "B0_GPa": 111.62508797755002,
+   "fit_ok": true,
+   "all_points_converged": true
+  }
+ },
+ {
+  "kind": "eos",
+  "part": "new",
+  "model": "mace_mp",
+  "key": "NdVO4_chakoumakos1994",
+  "old_key": "1527827",
+  "old": {
+   "V0": 14.978280464553173,
+   "B0_GPa": 111.22038553628998,
+   "fit_ok": true,
+   "all_points_converged": true
+  },
+  "new": {
+   "V0": 14.97830107684864,
+   "B0_GPa": 111.21158084444824,
+   "fit_ok": true,
+   "all_points_converged": true
+  }
+ },
+ {
+  "kind": "eos",
+  "part": "new",
+  "model": "mace_mp",
+  "key": "SmVO4_mullica1996",
+  "old_key": "1527826",
+  "old": {
+   "V0": 14.560929695790579,
+   "B0_GPa": 117.34886572725163,
+   "fit_ok": true,
+   "all_points_converged": true
+  },
+  "new": {
+   "V0": 14.560972665737218,
+   "B0_GPa": 117.34872035393863,
+   "fit_ok": true,
+   "all_points_converged": true
+  }
+ },
+ {
+  "kind": "eos",
+  "part": "new",
+  "model": "mace_mp",
+  "key": "EuVO4_mullica1996",
+  "old_key": "1527825",
+  "old": {
+   "V0": 14.783665483470193,
+   "B0_GPa": 82.50495277165376,
+   "fit_ok": true,
+   "all_points_converged": true
+  },
+  "new": {
+   "V0": 14.783541981785323,
+   "B0_GPa": 82.48992385382365,
+   "fit_ok": true,
+   "all_points_converged": true
+  }
+ },
+ {
+  "kind": "eos",
+  "part": "new",
+  "model": "mace_mp",
+  "key": "GdVO4_mullica1996",
+  "old_key": "4341676",
+  "old": {
+   "V0": 14.271587587481589,
+   "B0_GPa": 120.2853273634104,
+   "fit_ok": true,
+   "all_points_converged": true
+  },
+  "new": {
+   "V0": 14.27146813624541,
+   "B0_GPa": 120.27583824480246,
+   "fit_ok": true,
+   "all_points_converged": true
+  }
+ },
+ {
+  "kind": "eos",
+  "part": "new",
+  "model": "mace_mp",
+  "key": "TbVO4_chakoumakos1994",
+  "old_key": "1526059",
+  "old": {
+   "V0": 13.99314512511108,
+   "B0_GPa": 128.52564403792485,
+   "fit_ok": true,
+   "all_points_converged": true
+  },
+  "new": {
+   "V0": 13.993126780393636,
+   "B0_GPa": 128.53365092383672,
+   "fit_ok": true,
+   "all_points_converged": true
+  }
+ },
+ {
+  "kind": "eos",
+  "part": "new",
+  "model": "mace_mp",
+  "key": "DyVO4_mullica1996",
+  "old_key": "1526060",
+  "old": {
+   "V0": 13.795339606917723,
+   "B0_GPa": 129.60396957730453,
+   "fit_ok": true,
+   "all_points_converged": true
+  },
+  "new": {
+   "V0": 13.795231969635926,
+   "B0_GPa": 129.60602223837188,
+   "fit_ok": true,
+   "all_points_converged": true
+  }
+ },
+ {
+  "kind": "eos",
+  "part": "new",
+  "model": "mace_mp",
+  "key": "HoVO4_chakoumakos1994",
+  "old_key": "1526061",
+  "old": {
+   "V0": 13.665767644914363,
+   "B0_GPa": 129.00241710266178,
+   "fit_ok": true,
+   "all_points_converged": true
+  },
+  "new": {
+   "V0": 13.665712085735814,
+   "B0_GPa": 129.01971304249727,
+   "fit_ok": true,
+   "all_points_converged": true
+  }
+ },
+ {
+  "kind": "eos",
+  "part": "new",
+  "model": "mace_mp",
+  "key": "ErVO4_chakoumakos1994",
+  "old_key": "1527109",
+  "old": {
+   "V0": 13.515166407584836,
+   "B0_GPa": 129.7028093523655,
+   "fit_ok": true,
+   "all_points_converged": true
+  },
+  "new": {
+   "V0": 13.515140373464659,
+   "B0_GPa": 129.69986984798584,
+   "fit_ok": true,
+   "all_points_converged": true
+  }
+ },
+ {
+  "kind": "eos",
+  "part": "new",
+  "model": "mace_mp",
+  "key": "TmVO4_chakoumakos1994",
+  "old_key": "1527819",
+  "old": {
+   "V0": 13.370190883978832,
+   "B0_GPa": 132.36189741376032,
+   "fit_ok": true,
+   "all_points_converged": true
+  },
+  "new": {
+   "V0": 13.370075132674154,
+   "B0_GPa": 132.37797348305747,
+   "fit_ok": true,
+   "all_points_converged": true
+  }
+ },
+ {
+  "kind": "eos",
+  "part": "new",
+  "model": "mace_mp",
+  "key": "YbVO4_chakoumakos1994",
+  "old_key": "1527818",
+  "old": {
+   "V0": 14.19465217977762,
+   "B0_GPa": 75.5038997438824,
+   "fit_ok": true,
+   "all_points_converged": true
+  },
+  "new": {
+   "V0": 14.194554999395146,
+   "B0_GPa": 75.43488488862279,
+   "fit_ok": true,
+   "all_points_converged": true
+  }
+ },
+ {
+  "kind": "eos",
+  "part": "control",
+  "model": "mace_mpa",
+  "key": "4341676",
+  "old_key": "4341676",
+  "old": {
+   "V0": 14.318265694904015,
+   "B0_GPa": 118.6400390498566,
+   "fit_ok": true,
+   "all_points_converged": true
+  },
+  "new": {
+   "V0": 14.318265694811608,
+   "B0_GPa": 118.6400390130413,
+   "fit_ok": true,
+   "all_points_converged": true
+  }
+ },
+ {
+  "kind": "eos",
+  "part": "control",
+  "model": "mace_mpa",
+  "key": "1527819",
+  "old_key": "1527819",
+  "old": {
+   "V0": 13.437206296085051,
+   "B0_GPa": 138.4432305481402,
+   "fit_ok": true,
+   "all_points_converged": true
+  },
+  "new": {
+   "V0": 13.437206347034248,
+   "B0_GPa": 138.44323257239833,
+   "fit_ok": true,
+   "all_points_converged": true
+  }
+ },
+ {
+  "kind": "eos",
+  "part": "control",
+  "model": "mace_mpa",
+  "key": "1527818",
+  "old_key": "1527818",
+  "old": {
+   "V0": 13.83586397219577,
+   "B0_GPa": 91.06777680276191,
+   "fit_ok": true,
+   "all_points_converged": true
+  },
+  "new": {
+   "V0": 13.835863917679388,
+   "B0_GPa": 91.06777641512296,
+   "fit_ok": true,
+   "all_points_converged": true
+  }
+ },
+ {
+  "kind": "eos",
+  "part": "control",
+  "model": "mace_mpa",
+  "key": "9013518",
+  "old_key": "9013518",
+  "old": {
+   "V0": 13.228797136474777,
+   "B0_GPa": 138.12887474674636,
+   "fit_ok": true,
+   "all_points_converged": true
+  },
+  "new": {
+   "V0": 13.228797139768197,
+   "B0_GPa": 138.12887486958164,
+   "fit_ok": true,
+   "all_points_converged": true
+  }
+ },
+ {
+  "kind": "eos",
+  "part": "new",
+  "model": "mace_mpa",
+  "key": "CeVO4_chakoumakos1994",
+  "old_key": "9016426",
+  "old": {
+   "V0": 15.017298106429196,
+   "B0_GPa": 74.5812057725089,
+   "fit_ok": true,
+   "all_points_converged": true
+  },
+  "new": {
+   "V0": 15.01802792064136,
+   "B0_GPa": 74.51292822148157,
+   "fit_ok": true,
+   "all_points_converged": true
+  }
+ },
+ {
+  "kind": "eos",
+  "part": "new",
+  "model": "mace_mpa",
+  "key": "PrVO4_chakoumakos1994",
+  "old_key": "1527828",
+  "old": {
+   "V0": 15.29266944876171,
+   "B0_GPa": 109.45196984485415,
+   "fit_ok": true,
+   "all_points_converged": true
+  },
+  "new": {
+   "V0": 15.292740195744107,
+   "B0_GPa": 109.45958747816684,
+   "fit_ok": true,
+   "all_points_converged": true
+  }
+ },
+ {
+  "kind": "eos",
+  "part": "new",
+  "model": "mace_mpa",
+  "key": "NdVO4_chakoumakos1994",
+  "old_key": "1527827",
+  "old": {
+   "V0": 14.97987436353926,
+   "B0_GPa": 117.80493616673773,
+   "fit_ok": true,
+   "all_points_converged": true
+  },
+  "new": {
+   "V0": 14.979828967057978,
+   "B0_GPa": 117.81401635901301,
+   "fit_ok": true,
+   "all_points_converged": true
+  }
+ },
+ {
+  "kind": "eos",
+  "part": "new",
+  "model": "mace_mpa",
+  "key": "SmVO4_mullica1996",
+  "old_key": "1527826",
+  "old": {
+   "V0": 14.562107255301749,
+   "B0_GPa": 123.78873791067672,
+   "fit_ok": true,
+   "all_points_converged": true
+  },
+  "new": {
+   "V0": 14.562097968251495,
+   "B0_GPa": 123.77610297843056,
+   "fit_ok": true,
+   "all_points_converged": true
+  }
+ },
+ {
+  "kind": "eos",
+  "part": "new",
+  "model": "mace_mpa",
+  "key": "EuVO4_mullica1996",
+  "old_key": "1527825",
+  "old": {
+   "V0": 14.841641231099254,
+   "B0_GPa": 78.56351360848983,
+   "fit_ok": true,
+   "all_points_converged": true
+  },
+  "new": {
+   "V0": 14.841634595272698,
+   "B0_GPa": 78.56304936433021,
+   "fit_ok": true,
+   "all_points_converged": true
+  }
+ },
+ {
+  "kind": "eos",
+  "part": "new",
+  "model": "mace_mpa",
+  "key": "GdVO4_mullica1996",
+  "old_key": "4341676",
+  "old": {
+   "V0": 14.318265694904015,
+   "B0_GPa": 118.6400390498566,
+   "fit_ok": true,
+   "all_points_converged": true
+  },
+  "new": {
+   "V0": 14.31826818008899,
+   "B0_GPa": 118.6448649760052,
+   "fit_ok": true,
+   "all_points_converged": true
+  }
+ },
+ {
+  "kind": "eos",
+  "part": "new",
+  "model": "mace_mpa",
+  "key": "TbVO4_chakoumakos1994",
+  "old_key": "1526059",
+  "old": {
+   "V0": 14.008890648574042,
+   "B0_GPa": 128.6887836503341,
+   "fit_ok": true,
+   "all_points_converged": true
+  },
+  "new": {
+   "V0": 14.0088737145659,
+   "B0_GPa": 128.6870121872806,
+   "fit_ok": true,
+   "all_points_converged": true
+  }
+ },
+ {
+  "kind": "eos",
+  "part": "new",
+  "model": "mace_mpa",
+  "key": "DyVO4_mullica1996",
+  "old_key": "1526060",
+  "old": {
+   "V0": 13.898544247945336,
+   "B0_GPa": 131.40685943495913,
+   "fit_ok": true,
+   "all_points_converged": true
+  },
+  "new": {
+   "V0": 13.8985530811522,
+   "B0_GPa": 131.4049667455947,
+   "fit_ok": true,
+   "all_points_converged": true
+  }
+ },
+ {
+  "kind": "eos",
+  "part": "new",
+  "model": "mace_mpa",
+  "key": "HoVO4_chakoumakos1994",
+  "old_key": "1526061",
+  "old": {
+   "V0": 13.71544951267849,
+   "B0_GPa": 133.4050715489238,
+   "fit_ok": true,
+   "all_points_converged": true
+  },
+  "new": {
+   "V0": 13.71532523595363,
+   "B0_GPa": 133.38446749767493,
+   "fit_ok": true,
+   "all_points_converged": true
+  }
+ },
+ {
+  "kind": "eos",
+  "part": "new",
+  "model": "mace_mpa",
+  "key": "ErVO4_chakoumakos1994",
+  "old_key": "1527109",
+  "old": {
+   "V0": 13.642107860134674,
+   "B0_GPa": 132.6978255354756,
+   "fit_ok": true,
+   "all_points_converged": true
+  },
+  "new": {
+   "V0": 13.64208906039319,
+   "B0_GPa": 132.7059748025267,
+   "fit_ok": true,
+   "all_points_converged": true
+  }
+ },
+ {
+  "kind": "eos",
+  "part": "new",
+  "model": "mace_mpa",
+  "key": "TmVO4_chakoumakos1994",
+  "old_key": "1527819",
+  "old": {
+   "V0": 13.437206296085051,
+   "B0_GPa": 138.4432305481402,
+   "fit_ok": true,
+   "all_points_converged": true
+  },
+  "new": {
+   "V0": 13.43710203490886,
+   "B0_GPa": 138.4201253509415,
+   "fit_ok": true,
+   "all_points_converged": true
+  }
+ },
+ {
+  "kind": "eos",
+  "part": "new",
+  "model": "mace_mpa",
+  "key": "YbVO4_chakoumakos1994",
+  "old_key": "1527818",
+  "old": {
+   "V0": 13.83586397219577,
+   "B0_GPa": 91.06777680276191,
+   "fit_ok": true,
+   "all_points_converged": true
+  },
+  "new": {
+   "V0": 13.835780024198847,
+   "B0_GPa": 91.01812103800155,
+   "fit_ok": true,
+   "all_points_converged": true
+  }
+ },
+ {
+  "kind": "eos",
+  "part": "control",
+  "model": "mace_omat",
+  "key": "4341676",
+  "old_key": "4341676",
+  "old": {
+   "V0": 14.126240584501392,
+   "B0_GPa": 124.39489569608314,
+   "fit_ok": true,
+   "all_points_converged": true
+  },
+  "new": {
+   "V0": 14.12624058570696,
+   "B0_GPa": 124.3948970367437,
+   "fit_ok": true,
+   "all_points_converged": true
+  }
+ },
+ {
+  "kind": "eos",
+  "part": "control",
+  "model": "mace_omat",
+  "key": "1527819",
+  "old_key": "1527819",
+  "old": {
+   "V0": 13.31796203207112,
+   "B0_GPa": 135.34689400468002,
+   "fit_ok": true,
+   "all_points_converged": true
+  },
+  "new": {
+   "V0": 13.317962124197573,
+   "B0_GPa": 135.34687742405222,
+   "fit_ok": true,
+   "all_points_converged": true
+  }
+ },
+ {
+  "kind": "eos",
+  "part": "control",
+  "model": "mace_omat",
+  "key": "1527818",
+  "old_key": "1527818",
+  "old": {
+   "V0": 13.164641135440814,
+   "B0_GPa": 142.17712655111805,
+   "fit_ok": true,
+   "all_points_converged": true
+  },
+  "new": {
+   "V0": 13.164641131174974,
+   "B0_GPa": 142.17712488881776,
+   "fit_ok": true,
+   "all_points_converged": true
+  }
+ },
+ {
+  "kind": "eos",
+  "part": "control",
+  "model": "mace_omat",
+  "key": "9013518",
+  "old_key": "9013518",
+  "old": {
+   "V0": 13.067472842106127,
+   "B0_GPa": 143.03340803034448,
+   "fit_ok": true,
+   "all_points_converged": true
+  },
+  "new": {
+   "V0": 13.06747274965874,
+   "B0_GPa": 143.03340656936237,
+   "fit_ok": true,
+   "all_points_converged": true
+  }
+ },
+ {
+  "kind": "eos",
+  "part": "new",
+  "model": "mace_omat",
+  "key": "CeVO4_chakoumakos1994",
+  "old_key": "9016426",
+  "old": {
+   "V0": 14.390401858352654,
+   "B0_GPa": 115.2320261429008,
+   "fit_ok": true,
+   "all_points_converged": true
+  },
+  "new": {
+   "V0": 14.390398834542184,
+   "B0_GPa": 115.22801055194769,
+   "fit_ok": true,
+   "all_points_converged": true
+  }
+ },
+ {
+  "kind": "eos",
+  "part": "new",
+  "model": "mace_omat",
+  "key": "PrVO4_chakoumakos1994",
+  "old_key": "1527828",
+  "old": {
+   "V0": 15.216598992600574,
+   "B0_GPa": 110.78431090311322,
+   "fit_ok": true,
+   "all_points_converged": true
+  },
+  "new": {
+   "V0": 15.216643915358219,
+   "B0_GPa": 110.78598530875496,
+   "fit_ok": true,
+   "all_points_converged": true
+  }
+ },
+ {
+  "kind": "eos",
+  "part": "new",
+  "model": "mace_omat",
+  "key": "NdVO4_chakoumakos1994",
+  "old_key": "1527827",
+  "old": {
+   "V0": 14.942087599786065,
+   "B0_GPa": 113.31093495581194,
+   "fit_ok": true,
+   "all_points_converged": true
+  },
+  "new": {
+   "V0": 14.942198017559772,
+   "B0_GPa": 113.31201978186616,
+   "fit_ok": true,
+   "all_points_converged": true
+  }
+ },
+ {
+  "kind": "eos",
+  "part": "new",
+  "model": "mace_omat",
+  "key": "SmVO4_mullica1996",
+  "old_key": "1527826",
+  "old": {
+   "V0": 14.485017795721026,
+   "B0_GPa": 119.66792357525101,
+   "fit_ok": true,
+   "all_points_converged": true
+  },
+  "new": {
+   "V0": 14.485052516723659,
+   "B0_GPa": 119.65628289659873,
+   "fit_ok": true,
+   "all_points_converged": true
+  }
+ },
+ {
+  "kind": "eos",
+  "part": "new",
+  "model": "mace_omat",
+  "key": "EuVO4_mullica1996",
+  "old_key": "1527825",
+  "old": {
+   "V0": 14.582335759952695,
+   "B0_GPa": 97.33629345861942,
+   "fit_ok": true,
+   "all_points_converged": true
+  },
+  "new": {
+   "V0": 14.582553990716935,
+   "B0_GPa": 97.33400375793974,
+   "fit_ok": true,
+   "all_points_converged": true
+  }
+ },
+ {
+  "kind": "eos",
+  "part": "new",
+  "model": "mace_omat",
+  "key": "GdVO4_mullica1996",
+  "old_key": "4341676",
+  "old": {
+   "V0": 14.126240584501392,
+   "B0_GPa": 124.39489569608314,
+   "fit_ok": true,
+   "all_points_converged": true
+  },
+  "new": {
+   "V0": 14.126220079183623,
+   "B0_GPa": 124.39557585202203,
+   "fit_ok": true,
+   "all_points_converged": true
+  }
+ },
+ {
+  "kind": "eos",
+  "part": "new",
+  "model": "mace_omat",
+  "key": "TbVO4_chakoumakos1994",
+  "old_key": "1526059",
+  "old": {
+   "V0": 13.878554260755187,
+   "B0_GPa": 124.93907193544327,
+   "fit_ok": true,
+   "all_points_converged": true
+  },
+  "new": {
+   "V0": 13.878555069427605,
+   "B0_GPa": 124.93757300072082,
+   "fit_ok": true,
+   "all_points_converged": true
+  }
+ },
+ {
+  "kind": "eos",
+  "part": "new",
+  "model": "mace_omat",
+  "key": "DyVO4_mullica1996",
+  "old_key": "1526060",
+  "old": {
+   "V0": 13.726190200914969,
+   "B0_GPa": 126.09088912261255,
+   "fit_ok": true,
+   "all_points_converged": true
+  },
+  "new": {
+   "V0": 13.726185908035653,
+   "B0_GPa": 126.08836027849003,
+   "fit_ok": true,
+   "all_points_converged": true
+  }
+ },
+ {
+  "kind": "eos",
+  "part": "new",
+  "model": "mace_omat",
+  "key": "HoVO4_chakoumakos1994",
+  "old_key": "1526061",
+  "old": {
+   "V0": 13.611785058089955,
+   "B0_GPa": 128.890959862577,
+   "fit_ok": true,
+   "all_points_converged": true
+  },
+  "new": {
+   "V0": 13.611779845034915,
+   "B0_GPa": 128.8911901940419,
+   "fit_ok": true,
+   "all_points_converged": true
+  }
+ },
+ {
+  "kind": "eos",
+  "part": "new",
+  "model": "mace_omat",
+  "key": "ErVO4_chakoumakos1994",
+  "old_key": "1527109",
+  "old": {
+   "V0": 13.452892675091237,
+   "B0_GPa": 131.61172832627403,
+   "fit_ok": true,
+   "all_points_converged": true
+  },
+  "new": {
+   "V0": 13.452891606050864,
+   "B0_GPa": 131.60016482321262,
+   "fit_ok": true,
+   "all_points_converged": true
+  }
+ },
+ {
+  "kind": "eos",
+  "part": "new",
+  "model": "mace_omat",
+  "key": "TmVO4_chakoumakos1994",
+  "old_key": "1527819",
+  "old": {
+   "V0": 13.31796203207112,
+   "B0_GPa": 135.34689400468002,
+   "fit_ok": true,
+   "all_points_converged": true
+  },
+  "new": {
+   "V0": 13.31796872469602,
+   "B0_GPa": 135.35933695916665,
+   "fit_ok": true,
+   "all_points_converged": true
+  }
+ },
+ {
+  "kind": "eos",
+  "part": "new",
+  "model": "mace_omat",
+  "key": "YbVO4_chakoumakos1994",
+  "old_key": "1527818",
+  "old": {
+   "V0": 13.164641135440814,
+   "B0_GPa": 142.17712655111805,
+   "fit_ok": true,
+   "all_points_converged": true
+  },
+  "new": {
+   "V0": 13.164651272824134,
+   "B0_GPa": 142.17422269907038,
+   "fit_ok": true,
+   "all_points_converged": true
+  }
+ },
+ {
+  "kind": "fc",
+  "part": "control",
+  "model": "mace_mp",
+  "key": "4341676",
+  "old_key": "4341676",
+  "old": {
+   "k_on": 9.135825041683079,
+   "nu_min": 43.62420359344921,
+   "n_imaginary": 0
+  },
+  "new": {
+   "k_on": 9.135825041682951,
+   "nu_min": 43.62420359345017,
+   "n_imaginary": 0
+  }
+ },
+ {
+  "kind": "fc",
+  "part": "control",
+  "model": "mace_mp",
+  "key": "1527819",
+  "old_key": "1527819",
+  "old": {
+   "k_on": 9.09926601938423,
+   "nu_min": 49.61137072261363,
+   "n_imaginary": 0
+  },
+  "new": {
+   "k_on": 9.099266019384215,
+   "nu_min": 49.61137072261475,
+   "n_imaginary": 0
+  }
+ },
+ {
+  "kind": "fc",
+  "part": "control",
+  "model": "mace_mp",
+  "key": "1527818",
+  "old_key": "1527818",
+  "old": {
+   "k_on": 4.1181925534178205,
+   "nu_min": 30.242045616960933,
+   "n_imaginary": 0
+  },
+  "new": {
+   "k_on": 4.1181925534178525,
+   "nu_min": 30.24204561696037,
+   "n_imaginary": 0
+  }
+ },
+ {
+  "kind": "fc",
+  "part": "control",
+  "model": "mace_mp",
+  "key": "9013518",
+  "old_key": "9013518",
+  "old": {
+   "k_on": 9.201997460540959,
+   "nu_min": 51.88216531360353,
+   "n_imaginary": 0
+  },
+  "new": {
+   "k_on": 9.201997460540873,
+   "nu_min": 51.88216531360259,
+   "n_imaginary": 0
+  }
+ },
+ {
+  "kind": "fc",
+  "part": "new",
+  "model": "mace_mp",
+  "key": "CeVO4_chakoumakos1994",
+  "old_key": "9016426",
+  "old": {
+   "k_on": 6.224545100226156,
+   "nu_min": 47.19913678542508,
+   "n_imaginary": 0
+  },
+  "new": {
+   "k_on": 6.235607217716892,
+   "nu_min": 47.17034410809207,
+   "n_imaginary": 0
+  }
+ },
+ {
+  "kind": "fc",
+  "part": "new",
+  "model": "mace_mp",
+  "key": "PrVO4_chakoumakos1994",
+  "old_key": "1527828",
+  "old": {
+   "k_on": 9.343148723670112,
+   "nu_min": 33.232558519295296,
+   "n_imaginary": 0
+  },
+  "new": {
+   "k_on": 9.37772353661781,
+   "nu_min": 32.958430543528756,
+   "n_imaginary": 0
+  }
+ },
+ {
+  "kind": "fc",
+  "part": "new",
+  "model": "mace_mp",
+  "key": "NdVO4_chakoumakos1994",
+  "old_key": "1527827",
+  "old": {
+   "k_on": 9.193859350034398,
+   "nu_min": 36.41356655753641,
+   "n_imaginary": 0
+  },
+  "new": {
+   "k_on": 9.188692325008551,
+   "nu_min": 36.45258209981319,
+   "n_imaginary": 0
+  }
+ },
+ {
+  "kind": "fc",
+  "part": "new",
+  "model": "mace_mp",
+  "key": "SmVO4_mullica1996",
+  "old_key": "1527826",
+  "old": {
+   "k_on": 9.324775450599079,
+   "nu_min": 40.632362064673906,
+   "n_imaginary": 0
+  },
+  "new": {
+   "k_on": 9.333137941152907,
+   "nu_min": 40.62388228512205,
+   "n_imaginary": 0
+  }
+ },
+ {
+  "kind": "fc",
+  "part": "new",
+  "model": "mace_mp",
+  "key": "EuVO4_mullica1996",
+  "old_key": "1527825",
+  "old": {
+   "k_on": 6.148693693710331,
+   "nu_min": 46.725392906812516,
+   "n_imaginary": 0
+  },
+  "new": {
+   "k_on": 6.151030368937285,
+   "nu_min": 46.737860965014676,
+   "n_imaginary": 0
+  }
+ },
+ {
+  "kind": "fc",
+  "part": "new",
+  "model": "mace_mp",
+  "key": "GdVO4_mullica1996",
+  "old_key": "4341676",
+  "old": {
+   "k_on": 9.135825041683079,
+   "nu_min": 43.62420359344921,
+   "n_imaginary": 0
+  },
+  "new": {
+   "k_on": 9.081178331169625,
+   "nu_min": 43.86460110354342,
+   "n_imaginary": 0
+  }
+ },
+ {
+  "kind": "fc",
+  "part": "new",
+  "model": "mace_mp",
+  "key": "TbVO4_chakoumakos1994",
+  "old_key": "1526059",
+  "old": {
+   "k_on": 9.417231735873395,
+   "nu_min": 44.58107002250302,
+   "n_imaginary": 0
+  },
+  "new": {
+   "k_on": 9.415502874431189,
+   "nu_min": 44.59667540358495,
+   "n_imaginary": 0
+  }
+ },
+ {
+  "kind": "fc",
+  "part": "new",
+  "model": "mace_mp",
+  "key": "DyVO4_mullica1996",
+  "old_key": "1526060",
+  "old": {
+   "k_on": 9.431860512362817,
+   "nu_min": 46.827362773665904,
+   "n_imaginary": 0
+  },
+  "new": {
+   "k_on": 9.415313533579864,
+   "nu_min": 46.92036745654163,
+   "n_imaginary": 0
+  }
+ },
+ {
+  "kind": "fc",
+  "part": "new",
+  "model": "mace_mp",
+  "key": "HoVO4_chakoumakos1994",
+  "old_key": "1526061",
+  "old": {
+   "k_on": 8.98859197036319,
+   "nu_min": 47.3808744851878,
+   "n_imaginary": 0
+  },
+  "new": {
+   "k_on": 8.982775643727537,
+   "nu_min": 47.43459428355671,
+   "n_imaginary": 0
+  }
+ },
+ {
+  "kind": "fc",
+  "part": "new",
+  "model": "mace_mp",
+  "key": "ErVO4_chakoumakos1994",
+  "old_key": "1527109",
+  "old": {
+   "k_on": 9.050877728095195,
+   "nu_min": 48.26485634343004,
+   "n_imaginary": 0
+  },
+  "new": {
+   "k_on": 9.038796741516693,
+   "nu_min": 48.32205204964029,
+   "n_imaginary": 0
+  }
+ },
+ {
+  "kind": "fc",
+  "part": "new",
+  "model": "mace_mp",
+  "key": "TmVO4_chakoumakos1994",
+  "old_key": "1527819",
+  "old": {
+   "k_on": 9.09926601938423,
+   "nu_min": 49.61137072261363,
+   "n_imaginary": 0
+  },
+  "new": {
+   "k_on": 9.071092250425954,
+   "nu_min": 49.728614248250246,
+   "n_imaginary": 0
+  }
+ },
+ {
+  "kind": "fc",
+  "part": "new",
+  "model": "mace_mp",
+  "key": "YbVO4_chakoumakos1994",
+  "old_key": "1527818",
+  "old": {
+   "k_on": 4.1181925534178205,
+   "nu_min": 30.242045616960933,
+   "n_imaginary": 0
+  },
+  "new": {
+   "k_on": 4.0960904794724184,
+   "nu_min": 30.32485268284605,
+   "n_imaginary": 0
+  }
+ },
+ {
+  "kind": "fc",
+  "part": "control",
+  "model": "mace_mpa",
+  "key": "4341676",
+  "old_key": "4341676",
+  "old": {
+   "k_on": 10.058228350856453,
+   "nu_min": 47.31434962495462,
+   "n_imaginary": 0
+  },
+  "new": {
+   "k_on": 10.058228350856412,
+   "nu_min": 47.314349624958425,
+   "n_imaginary": 0
+  }
+ },
+ {
+  "kind": "fc",
+  "part": "control",
+  "model": "mace_mpa",
+  "key": "1527819",
+  "old_key": "1527819",
+  "old": {
+   "k_on": 10.374783840825222,
+   "nu_min": 61.31502260560237,
+   "n_imaginary": 0
+  },
+  "new": {
+   "k_on": 10.374783840825378,
+   "nu_min": 61.31502260560364,
+   "n_imaginary": 0
+  }
+ },
+ {
+  "kind": "fc",
+  "part": "control",
+  "model": "mace_mpa",
+  "key": "1527818",
+  "old_key": "1527818",
+  "old": {
+   "k_on": 6.515700310131687,
+   "nu_min": 11.441851291278828,
+   "n_imaginary": 0
+  },
+  "new": {
+   "k_on": 6.51570031013172,
+   "nu_min": 11.441851291298326,
+   "n_imaginary": 0
+  }
+ },
+ {
+  "kind": "fc",
+  "part": "control",
+  "model": "mace_mpa",
+  "key": "9013518",
+  "old_key": "9013518",
+  "old": {
+   "k_on": 10.007483340727342,
+   "nu_min": 58.80149373004677,
+   "n_imaginary": 0
+  },
+  "new": {
+   "k_on": 10.007483340726575,
+   "nu_min": 58.801493730038345,
+   "n_imaginary": 0
+  }
+ },
+ {
+  "kind": "fc",
+  "part": "new",
+  "model": "mace_mpa",
+  "key": "CeVO4_chakoumakos1994",
+  "old_key": "9016426",
+  "old": {
+   "k_on": 7.815335394693766,
+   "nu_min": -159.7939013365291,
+   "n_imaginary": 1
+  },
+  "new": {
+   "k_on": 7.828580758707758,
+   "nu_min": -127.80442308885304,
+   "n_imaginary": 1
+  }
+ },
+ {
+  "kind": "fc",
+  "part": "new",
+  "model": "mace_mpa",
+  "key": "PrVO4_chakoumakos1994",
+  "old_key": "1527828",
+  "old": {
+   "k_on": 10.806758182524453,
+   "nu_min": 39.165557488136294,
+   "n_imaginary": 0
+  },
+  "new": {
+   "k_on": 10.768605086955203,
+   "nu_min": 39.239720180796446,
+   "n_imaginary": 0
+  }
+ },
+ {
+  "kind": "fc",
+  "part": "new",
+  "model": "mace_mpa",
+  "key": "NdVO4_chakoumakos1994",
+  "old_key": "1527827",
+  "old": {
+   "k_on": 10.684094182984486,
+   "nu_min": 40.47017660441402,
+   "n_imaginary": 0
+  },
+  "new": {
+   "k_on": 10.69248533551246,
+   "nu_min": 40.413776960567596,
+   "n_imaginary": 0
+  }
+ },
+ {
+  "kind": "fc",
+  "part": "new",
+  "model": "mace_mpa",
+  "key": "SmVO4_mullica1996",
+  "old_key": "1527826",
+  "old": {
+   "k_on": 10.913388607384027,
+   "nu_min": 46.21831770649216,
+   "n_imaginary": 0
+  },
+  "new": {
+   "k_on": 10.920761412067842,
+   "nu_min": 46.19991438324033,
+   "n_imaginary": 0
+  }
+ },
+ {
+  "kind": "fc",
+  "part": "new",
+  "model": "mace_mpa",
+  "key": "EuVO4_mullica1996",
+  "old_key": "1527825",
+  "old": {
+   "k_on": 6.72068803945319,
+   "nu_min": 47.05569970592075,
+   "n_imaginary": 0
+  },
+  "new": {
+   "k_on": 6.728150856517549,
+   "nu_min": 47.01779992948672,
+   "n_imaginary": 0
+  }
+ },
+ {
+  "kind": "fc",
+  "part": "new",
+  "model": "mace_mpa",
+  "key": "GdVO4_mullica1996",
+  "old_key": "4341676",
+  "old": {
+   "k_on": 10.058228350856453,
+   "nu_min": 47.31434962495462,
+   "n_imaginary": 0
+  },
+  "new": {
+   "k_on": 10.05487351472719,
+   "nu_min": 47.35207536766118,
+   "n_imaginary": 0
+  }
+ },
+ {
+  "kind": "fc",
+  "part": "new",
+  "model": "mace_mpa",
+  "key": "TbVO4_chakoumakos1994",
+  "old_key": "1526059",
+  "old": {
+   "k_on": 10.588101631474348,
+   "nu_min": 53.23493615218927,
+   "n_imaginary": 0
+  },
+  "new": {
+   "k_on": 10.574972108006934,
+   "nu_min": 53.26392200289626,
+   "n_imaginary": 0
+  }
+ },
+ {
+  "kind": "fc",
+  "part": "new",
+  "model": "mace_mpa",
+  "key": "DyVO4_mullica1996",
+  "old_key": "1526060",
+  "old": {
+   "k_on": 10.339549956124849,
+   "nu_min": 58.6550044684338,
+   "n_imaginary": 0
+  },
+  "new": {
+   "k_on": 10.345180350687722,
+   "nu_min": 58.636235796860056,
+   "n_imaginary": 0
+  }
+ },
+ {
+  "kind": "fc",
+  "part": "new",
+  "model": "mace_mpa",
+  "key": "HoVO4_chakoumakos1994",
+  "old_key": "1526061",
+  "old": {
+   "k_on": 10.290243435048462,
+   "nu_min": 57.743519987195974,
+   "n_imaginary": 0
+  },
+  "new": {
+   "k_on": 10.255742117732943,
+   "nu_min": 57.96959956082101,
+   "n_imaginary": 0
+  }
+ },
+ {
+  "kind": "fc",
+  "part": "new",
+  "model": "mace_mpa",
+  "key": "ErVO4_chakoumakos1994",
+  "old_key": "1527109",
+  "old": {
+   "k_on": 10.220041227269194,
+   "nu_min": 58.43038367822903,
+   "n_imaginary": 0
+  },
+  "new": {
+   "k_on": 10.239160927692607,
+   "nu_min": 58.31330971181787,
+   "n_imaginary": 0
+  }
+ },
+ {
+  "kind": "fc",
+  "part": "new",
+  "model": "mace_mpa",
+  "key": "TmVO4_chakoumakos1994",
+  "old_key": "1527819",
+  "old": {
+   "k_on": 10.374783840825222,
+   "nu_min": 61.31502260560237,
+   "n_imaginary": 0
+  },
+  "new": {
+   "k_on": 10.359705096301264,
+   "nu_min": 61.39043649747256,
+   "n_imaginary": 0
+  }
+ },
+ {
+  "kind": "fc",
+  "part": "new",
+  "model": "mace_mpa",
+  "key": "YbVO4_chakoumakos1994",
+  "old_key": "1527818",
+  "old": {
+   "k_on": 6.515700310131687,
+   "nu_min": 11.441851291278828,
+   "n_imaginary": 0
+  },
+  "new": {
+   "k_on": 6.529691687742148,
+   "nu_min": 11.439283909789316,
+   "n_imaginary": 0
+  }
+ },
+ {
+  "kind": "fc",
+  "part": "control",
+  "model": "mace_omat",
+  "key": "4341676",
+  "old_key": "4341676",
+  "old": {
+   "k_on": 11.827933947028777,
+   "nu_min": 47.34783033908788,
+   "n_imaginary": 0
+  },
+  "new": {
+   "k_on": 11.827933947028734,
+   "nu_min": 47.34783033909259,
+   "n_imaginary": 0
+  }
+ },
+ {
+  "kind": "fc",
+  "part": "control",
+  "model": "mace_omat",
+  "key": "1527819",
+  "old_key": "1527819",
+  "old": {
+   "k_on": 11.862322263694752,
+   "nu_min": 56.26430421591435,
+   "n_imaginary": 0
+  },
+  "new": {
+   "k_on": 11.86232226369502,
+   "nu_min": 56.264304215913626,
+   "n_imaginary": 0
+  }
+ },
+ {
+  "kind": "fc",
+  "part": "control",
+  "model": "mace_omat",
+  "key": "1527818",
+  "old_key": "1527818",
+  "old": {
+   "k_on": 11.734730897457196,
+   "nu_min": 56.9145266004325,
+   "n_imaginary": 0
+  },
+  "new": {
+   "k_on": 11.734730897457505,
+   "nu_min": 56.914526600441704,
+   "n_imaginary": 0
+  }
+ },
+ {
+  "kind": "fc",
+  "part": "control",
+  "model": "mace_omat",
+  "key": "9013518",
+  "old_key": "9013518",
+  "old": {
+   "k_on": 11.5983855866564,
+   "nu_min": 60.89762592962077,
+   "n_imaginary": 0
+  },
+  "new": {
+   "k_on": 11.598385586656507,
+   "nu_min": 60.89762592963785,
+   "n_imaginary": 0
+  }
+ },
+ {
+  "kind": "fc",
+  "part": "new",
+  "model": "mace_omat",
+  "key": "CeVO4_chakoumakos1994",
+  "old_key": "9016426",
+  "old": {
+   "k_on": 11.011557581431404,
+   "nu_min": 59.55709355769805,
+   "n_imaginary": 0
+  },
+  "new": {
+   "k_on": 11.026388600358496,
+   "nu_min": 59.565858327701726,
+   "n_imaginary": 0
+  }
+ },
+ {
+  "kind": "fc",
+  "part": "new",
+  "model": "mace_omat",
+  "key": "PrVO4_chakoumakos1994",
+  "old_key": "1527828",
+  "old": {
+   "k_on": 12.095080685558523,
+   "nu_min": 40.4348154802685,
+   "n_imaginary": 0
+  },
+  "new": {
+   "k_on": 12.101636387649641,
+   "nu_min": 40.30967283184601,
+   "n_imaginary": 0
+  }
+ },
+ {
+  "kind": "fc",
+  "part": "new",
+  "model": "mace_omat",
+  "key": "NdVO4_chakoumakos1994",
+  "old_key": "1527827",
+  "old": {
+   "k_on": 11.994175734055224,
+   "nu_min": 40.77348167629199,
+   "n_imaginary": 0
+  },
+  "new": {
+   "k_on": 12.01782080517082,
+   "nu_min": 40.75242734022013,
+   "n_imaginary": 0
+  }
+ },
+ {
+  "kind": "fc",
+  "part": "new",
+  "model": "mace_omat",
+  "key": "SmVO4_mullica1996",
+  "old_key": "1527826",
+  "old": {
+   "k_on": 12.070991282969977,
+   "nu_min": 43.57516159985352,
+   "n_imaginary": 0
+  },
+  "new": {
+   "k_on": 12.060034703350118,
+   "nu_min": 43.5760314015023,
+   "n_imaginary": 0
+  }
+ },
+ {
+  "kind": "fc",
+  "part": "new",
+  "model": "mace_omat",
+  "key": "EuVO4_mullica1996",
+  "old_key": "1527825",
+  "old": {
+   "k_on": 9.63809675862088,
+   "nu_min": 49.10829989119366,
+   "n_imaginary": 0
+  },
+  "new": {
+   "k_on": 9.685517022820937,
+   "nu_min": 48.990676272236705,
+   "n_imaginary": 0
+  }
+ },
+ {
+  "kind": "fc",
+  "part": "new",
+  "model": "mace_omat",
+  "key": "GdVO4_mullica1996",
+  "old_key": "4341676",
+  "old": {
+   "k_on": 11.827933947028777,
+   "nu_min": 47.34783033908788,
+   "n_imaginary": 0
+  },
+  "new": {
+   "k_on": 11.806647393164667,
+   "nu_min": 47.49775381760628,
+   "n_imaginary": 0
+  }
+ },
+ {
+  "kind": "fc",
+  "part": "new",
+  "model": "mace_omat",
+  "key": "TbVO4_chakoumakos1994",
+  "old_key": "1526059",
+  "old": {
+   "k_on": 12.071240505100079,
+   "nu_min": 48.25438488416413,
+   "n_imaginary": 0
+  },
+  "new": {
+   "k_on": 12.062992527835995,
+   "nu_min": 48.2781347125942,
+   "n_imaginary": 0
+  }
+ },
+ {
+  "kind": "fc",
+  "part": "new",
+  "model": "mace_omat",
+  "key": "DyVO4_mullica1996",
+  "old_key": "1526060",
+  "old": {
+   "k_on": 11.848534069393127,
+   "nu_min": 49.10887095869463,
+   "n_imaginary": 0
+  },
+  "new": {
+   "k_on": 11.839001911575965,
+   "nu_min": 49.12283676227791,
+   "n_imaginary": 0
+  }
+ },
+ {
+  "kind": "fc",
+  "part": "new",
+  "model": "mace_omat",
+  "key": "HoVO4_chakoumakos1994",
+  "old_key": "1526061",
+  "old": {
+   "k_on": 11.755259940370792,
+   "nu_min": 51.04292491731287,
+   "n_imaginary": 0
+  },
+  "new": {
+   "k_on": 11.748759226250376,
+   "nu_min": 51.06152532000859,
+   "n_imaginary": 0
+  }
+ },
+ {
+  "kind": "fc",
+  "part": "new",
+  "model": "mace_omat",
+  "key": "ErVO4_chakoumakos1994",
+  "old_key": "1527109",
+  "old": {
+   "k_on": 11.749658876935085,
+   "nu_min": 52.90637404814971,
+   "n_imaginary": 0
+  },
+  "new": {
+   "k_on": 11.744166726759872,
+   "nu_min": 52.88606221522556,
+   "n_imaginary": 0
+  }
+ },
+ {
+  "kind": "fc",
+  "part": "new",
+  "model": "mace_omat",
+  "key": "TmVO4_chakoumakos1994",
+  "old_key": "1527819",
+  "old": {
+   "k_on": 11.862322263694752,
+   "nu_min": 56.26430421591435,
+   "n_imaginary": 0
+  },
+  "new": {
+   "k_on": 11.856745341581465,
+   "nu_min": 56.26102266249034,
+   "n_imaginary": 0
+  }
+ },
+ {
+  "kind": "fc",
+  "part": "new",
+  "model": "mace_omat",
+  "key": "YbVO4_chakoumakos1994",
+  "old_key": "1527818",
+  "old": {
+   "k_on": 11.734730897457196,
+   "nu_min": 56.9145266004325,
+   "n_imaginary": 0
+  },
+  "new": {
+   "k_on": 11.736693734775097,
+   "nu_min": 56.914887857648885,
+   "n_imaginary": 0
+  }
+ }
+]

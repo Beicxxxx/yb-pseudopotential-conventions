@@ -16,6 +16,7 @@ print).
 import json
 import pathlib
 import re
+import sys
 
 import matplotlib
 
@@ -33,6 +34,9 @@ ROOT = pathlib.Path(__file__).resolve().parents[1]
 OUT = ROOT / "paper" / "figures"
 T10 = json.loads((ROOT / "results/fingerprint/analysis.json").read_text(encoding="utf-8"))
 T12 = json.loads((ROOT / "results/edits_initial/analysis.json").read_text(encoding="utf-8"))
+sys.path.insert(0, str(ROOT / "scripts" / "refs_v2"))
+from new_readouts import renew_task10  # noqa: E402
+renew_task10(T10)      # bond lengths and volumes from the replaced reference structures
 SHELLS = json.loads((ROOT / "results/fingerprint/inputs/shells.json").read_text(encoding="utf-8"))
 
 P = {"blue_main": "#0F4D92", "blue_secondary": "#3775BA", "green_2": "#AADCA9", "green_3": "#8BCF8B",
@@ -52,7 +56,7 @@ SUB = 12.5  # smallest size for text with a mathtext subscript (see the docstrin
 
 
 def style():
-    plt.rcParams.update({"font.family": ["Arial", "Helvetica", "DejaVu Sans", "sans-serif"], "font.size": 13,
+    plt.rcParams.update({"font.family": ["Arial", "Helvetica", "Liberation Sans", "DejaVu Sans", "sans-serif"], "font.size": 13,
                          "axes.spines.right": False, "axes.spines.top": False, "axes.linewidth": 1.5,
                          "xtick.major.width": 1.5, "ytick.major.width": 1.5, "legend.frameon": False,
                          "svg.fonttype": "none", "pdf.fonttype": 42, "mathtext.default": "regular"})

@@ -1,0 +1,436 @@
+{
+ "YbN": {
+  "key": "9008771",
+  "valence": "III",
+  "d_exp": 2.3926,
+  "d_mace_mp": 2.4601199732943666,
+  "d_mace_omat": 2.3935898928166552,
+  "d_mp_yb2_anchor": null,
+  "mp_minus_omat": 0.06653008047771136,
+  "yb2": {
+   "unpolarised": {
+    "file": "results/edits/qe_core/ybn_gauss/gauss_YbN_yb2.out",
+    "ended": true,
+    "energy_ry": -669.1070926,
+    "last_pressure_kbar": 0.53,
+    "total_moment": null,
+    "absolute_moment": null,
+    "d": 2.442451386
+   },
+   "spin": {
+    "file": "results/edits/qe_core/ybn_gauss/gauss_spin_YbN_yb2.out",
+    "ended": true,
+    "energy_ry": -669.11086866,
+    "last_pressure_kbar": 0.56,
+    "total_moment": 0.99,
+    "absolute_moment": 1.0,
+    "d": 2.4524642149999996
+   },
+   "spin_minus_unpolarised_meV_per_cell": -51.375913574880876,
+   "lowest": "spin"
+  },
+  "d_yb2_unpolarised": 2.442451386,
+  "d_yb2": 2.4524642149999996,
+  "last_pressure_kbar_yb2": 0.56,
+  "yb3": {
+   "unpolarised": {
+    "file": "results/edits/qe_core/ybn_gauss/gauss_YbN_yb3.out",
+    "ended": true,
+    "energy_ry": -679.38623743,
+    "last_pressure_kbar": -0.06,
+    "total_moment": null,
+    "absolute_moment": null,
+    "d": 2.379356728
+   },
+   "spin": {
+    "file": "results/edits/qe_core/checks/spin_YbN_yb3.out",
+    "ended": false,
+    "energy_ry": -679.385683,
+    "last_pressure_kbar": -2.88,
+    "total_moment": -0.0,
+    "absolute_moment": 0.0,
+    "d": 2.380864225
+   },
+   "spin_minus_unpolarised_meV_per_cell": null,
+   "lowest": "unpolarised"
+  },
+  "d_yb3_unpolarised": 2.379356728,
+  "d_yb3": 2.379356728,
+  "last_pressure_kbar_yb3": -0.06,
+  "yb2_minus_yb3": 0.0731074869999997,
+  "ratio": 1.0988636489699102,
+  "ratio_unpolarised": 0.9483628690504585
+ },
+ "NaYbS2": {
+  "key": "4030532",
+  "valence": "III",
+  "d_exp": 2.7072219233288726,
+  "d_mace_mp": 2.7890389822431647,
+  "d_mace_omat": 2.7081370293620126,
+  "d_mp_yb2_anchor": null,
+  "mp_minus_omat": 0.0809019528811521,
+  "yb2": {
+   "unpolarised": {
+    "file": "results/edits/qe_core/outputs/NaYbS2_yb2.out",
+    "ended": true,
+    "energy_ry": -883.0355212,
+    "last_pressure_kbar": 0.25,
+    "total_moment": null,
+    "absolute_moment": null,
+    "d": 2.7817488771895094
+   },
+   "spin": {
+    "file": "results/edits/qe_core/checks/spin_NaYbS2_yb2.out",
+    "ended": true,
+    "energy_ry": -883.03548199,
+    "last_pressure_kbar": 0.25,
+    "total_moment": -0.0,
+    "absolute_moment": 0.0,
+    "d": 2.781749236461968
+   },
+   "spin_minus_unpolarised_meV_per_cell": 0.5334792267326797,
+   "lowest": "unpolarised"
+  },
+  "d_yb2_unpolarised": 2.7817488771895094,
+  "d_yb2": 2.7817488771895094,
+  "last_pressure_kbar_yb2": 0.25,
+  "yb3": {
+   "unpolarised": {
+    "file": "results/edits/qe_core/outputs/NaYbS2_yb3.out",
+    "ended": true,
+    "energy_ry": -893.27613316,
+    "last_pressure_kbar": -0.02,
+    "total_moment": null,
+    "absolute_moment": null,
+    "d": 2.6978021504353893
+   },
+   "spin": {
+    "file": "results/edits/qe_core/checks/spinscf_NaYbS2_yb3.out",
+    "ended": false,
+    "energy_ry": -893.27609401,
+    "last_pressure_kbar": -0.02,
+    "total_moment": 0.0,
+    "absolute_moment": 0.0,
+    "d": 2.6978016343765625
+   },
+   "spin_minus_unpolarised_meV_per_cell": 0.5326628860444982,
+   "lowest": "unpolarised"
+  },
+  "d_yb3_unpolarised": 2.6978021504353893,
+  "d_yb3": 2.6978021504353893,
+  "last_pressure_kbar_yb3": -0.02,
+  "yb2_minus_yb3": 0.08394672675412007,
+  "ratio": 1.037635356929404,
+  "ratio_unpolarised": 1.037635356929404
+ },
+ "YbS": {
+  "key": "1538573",
+  "valence": "II",
+  "d_exp": 2.8385,
+  "d_mace_mp": 2.8312833022504713,
+  "d_mace_omat": 2.7145739468293137,
+  "d_mp_yb2_anchor": 2.832126311445561,
+  "mp_minus_omat": 0.11670935542115757,
+  "yb2": {
+   "unpolarised": {
+    "file": "results/edits/qe_core/outputs/YbS_yb2.out",
+    "ended": true,
+    "energy_ry": -707.44006332,
+    "last_pressure_kbar": -0.02,
+    "total_moment": null,
+    "absolute_moment": null,
+    "d": 2.825212254
+   },
+   "spin": {
+    "file": "results/edits/qe_core/checks/spin_YbS_yb2.out",
+    "ended": true,
+    "energy_ry": -707.44003151,
+    "last_pressure_kbar": -0.02,
+    "total_moment": -0.0,
+    "absolute_moment": 0.0,
+    "d": 2.825209464
+   },
+   "spin_minus_unpolarised_meV_per_cell": 0.43279709818607964,
+   "lowest": "unpolarised"
+  },
+  "d_yb2_unpolarised": 2.825212254,
+  "d_yb2": 2.825212254,
+  "last_pressure_kbar_yb2": -0.02,
+  "yb3": {
+   "unpolarised": {
+    "file": "results/edits/qe_core/outputs/YbS_yb3.out",
+    "ended": true,
+    "energy_ry": -717.46264448,
+    "last_pressure_kbar": 0.06,
+    "total_moment": null,
+    "absolute_moment": null,
+    "d": 2.6919989579999997
+   },
+   "spin": {
+    "file": "results/edits/qe_core/checks/spin_YbS_yb3.out",
+    "ended": true,
+    "energy_ry": -717.46261277,
+    "last_pressure_kbar": 0.06,
+    "total_moment": -0.0,
+    "absolute_moment": 0.0,
+    "d": 2.691998921
+   },
+   "spin_minus_unpolarised_meV_per_cell": 0.4314365293412518,
+   "lowest": "unpolarised"
+  },
+  "d_yb3_unpolarised": 2.6919989579999997,
+  "d_yb3": 2.6919989579999997,
+  "last_pressure_kbar_yb3": 0.06,
+  "yb2_minus_yb3": 0.13321329600000054,
+  "ratio": 1.141410605167742,
+  "ratio_unpolarised": 1.141410605167742
+ },
+ "YbSe": {
+  "key": "1539487",
+  "valence": "II",
+  "d_exp": 2.9659999999999997,
+  "d_mace_mp": 2.9491371855815287,
+  "d_mace_omat": 2.825739648037993,
+  "d_mp_yb2_anchor": 2.9584051810247267,
+  "mp_minus_omat": 0.12339753754353566,
+  "yb2": {
+   "unpolarised": {
+    "file": "results/edits/qe_core/outputs/YbSe_yb2.out",
+    "ended": true,
+    "energy_ry": -830.44682907,
+    "last_pressure_kbar": -0.04,
+    "total_moment": null,
+    "absolute_moment": null,
+    "d": 2.952524381
+   },
+   "spin": {
+    "file": "results/edits/qe_core/checks/spin_YbSe_yb2.out",
+    "ended": true,
+    "energy_ry": -830.44679007,
+    "last_pressure_kbar": -0.03,
+    "total_moment": -0.0,
+    "absolute_moment": 0.0,
+    "d": 2.952524226
+   },
+   "spin_minus_unpolarised_meV_per_cell": 0.5306220320038624,
+   "lowest": "unpolarised"
+  },
+  "d_yb2_unpolarised": 2.952524381,
+  "d_yb2": 2.952524381,
+  "last_pressure_kbar_yb2": -0.04,
+  "yb3": {
+   "unpolarised": {
+    "file": "results/edits/qe_core/outputs/YbSe_yb3.out",
+    "ended": true,
+    "energy_ry": -840.44985309,
+    "last_pressure_kbar": 0.01,
+    "total_moment": null,
+    "absolute_moment": null,
+    "d": 2.8189224109999995
+   },
+   "spin": {
+    "file": "results/edits/qe_core/checks/spin_YbSe_yb3.out",
+    "ended": true,
+    "energy_ry": -840.44981418,
+    "last_pressure_kbar": 0.01,
+    "total_moment": -0.0,
+    "absolute_moment": 0.0,
+    "d": 2.8189222189999996
+   },
+   "spin_minus_unpolarised_meV_per_cell": 0.5293975201981962,
+   "lowest": "unpolarised"
+  },
+  "d_yb3_unpolarised": 2.8189224109999995,
+  "d_yb3": 2.8189224109999995,
+  "last_pressure_kbar_yb3": 0.01,
+  "yb2_minus_yb3": 0.1336019700000004,
+  "ratio": 1.0826955923076222,
+  "ratio_unpolarised": 1.0826955923076222
+ },
+ "YbTe": {
+  "key": "1539725",
+  "valence": "II",
+  "d_exp": 3.1805,
+  "d_mace_mp": 3.1789027628647575,
+  "d_mace_omat": 3.013023649159767,
+  "d_mp_yb2_anchor": null,
+  "mp_minus_omat": 0.16587911370499064,
+  "yb2": {
+   "unpolarised": {
+    "file": "results/edits/qe_core/outputs/YbTe_yb2.out",
+    "ended": true,
+    "energy_ry": -1153.27214934,
+    "last_pressure_kbar": 0.0,
+    "total_moment": null,
+    "absolute_moment": null,
+    "d": 3.155591783
+   },
+   "spin": {
+    "file": "results/edits/qe_core/checks/spin_YbTe_yb2.out",
+    "ended": true,
+    "energy_ry": -1153.2721016,
+    "last_pressure_kbar": 0.01,
+    "total_moment": 0.0,
+    "absolute_moment": 0.0,
+    "d": 3.155473703
+   },
+   "spin_minus_unpolarised_meV_per_cell": 0.6495357883302352,
+   "lowest": "unpolarised"
+  },
+  "d_yb2_unpolarised": 3.155591783,
+  "d_yb2": 3.155591783,
+  "last_pressure_kbar_yb2": 0.0,
+  "yb3": {
+   "unpolarised": {
+    "file": "results/edits/qe_core/outputs/YbTe_yb3.out",
+    "ended": true,
+    "energy_ry": -1163.25953973,
+    "last_pressure_kbar": -2.02,
+    "total_moment": null,
+    "absolute_moment": null,
+    "d": 3.02032417
+   },
+   "spin": {
+    "file": "results/edits/qe_core/checks/spin_YbTe_yb3.out",
+    "ended": true,
+    "energy_ry": -1163.25949313,
+    "last_pressure_kbar": -2.04,
+    "total_moment": -0.0,
+    "absolute_moment": 0.0,
+    "d": 3.020358221
+   },
+   "spin_minus_unpolarised_meV_per_cell": 0.634025298240118,
+   "lowest": "unpolarised"
+  },
+  "d_yb3_unpolarised": 3.02032417,
+  "d_yb3": 3.02032417,
+  "last_pressure_kbar_yb3": -2.02,
+  "yb2_minus_yb3": 0.13526761300000034,
+  "ratio": 0.8154589808127886,
+  "ratio_unpolarised": 0.8154589808127886
+ },
+ "YbO": {
+  "key": "9008772",
+  "valence": "II",
+  "d_exp": 2.43,
+  "d_mace_mp": 2.3696553958263853,
+  "d_mace_omat": 2.3206649984532093,
+  "d_mp_yb2_anchor": 2.3733418695036654,
+  "mp_minus_omat": 0.04899039737317601,
+  "yb2": {
+   "unpolarised": {
+    "file": "results/edits/qe_core/outputs/YbO_yb2.out",
+    "ended": true,
+    "energy_ry": -682.81980674,
+    "last_pressure_kbar": -0.19,
+    "total_moment": null,
+    "absolute_moment": null,
+    "d": 2.3576184999999996
+   },
+   "spin": {
+    "file": "results/edits/qe_core/checks/spin_YbO_yb2.out",
+    "ended": true,
+    "energy_ry": -682.81977764,
+    "last_pressure_kbar": -0.2,
+    "total_moment": 0.0,
+    "absolute_moment": 0.0,
+    "d": 2.357618275
+   },
+   "spin_minus_unpolarised_meV_per_cell": 0.3959256699622609,
+   "lowest": "unpolarised"
+  },
+  "d_yb2_unpolarised": 2.3576184999999996,
+  "d_yb2": 2.3576184999999996,
+  "last_pressure_kbar_yb2": -0.19,
+  "yb3": {
+   "unpolarised": {
+    "file": "results/edits/qe_core/outputs/YbO_yb3.out",
+    "ended": true,
+    "energy_ry": -692.82105439,
+    "last_pressure_kbar": 0.24,
+    "total_moment": null,
+    "absolute_moment": null,
+    "d": 2.338517136
+   },
+   "spin": {
+    "file": "results/edits/qe_core/checks/spin_YbO_yb3.out",
+    "ended": true,
+    "energy_ry": -692.82102534,
+    "last_pressure_kbar": 0.24,
+    "total_moment": -0.0,
+    "absolute_moment": 0.0,
+    "d": 2.338516704
+   },
+   "spin_minus_unpolarised_meV_per_cell": 0.39524538476645293,
+   "lowest": "unpolarised"
+  },
+  "d_yb3_unpolarised": 2.338517136,
+  "d_yb3": 2.338517136,
+  "last_pressure_kbar_yb3": 0.24,
+  "yb2_minus_yb3": 0.01910136399999951,
+  "ratio": 0.38990016460773164,
+  "ratio_unpolarised": 0.38990016460773164
+ },
+ "YbPO4": {
+  "key": "1529049",
+  "valence": "III",
+  "d_exp": 2.2959212776767126,
+  "d_mace_mp": 2.4168617640587273,
+  "d_mace_omat": 2.3036923267507134,
+  "d_mp_yb2_anchor": 2.39991912562821,
+  "mp_minus_omat": 0.11316943730801388,
+  "yb2": {
+   "unpolarised": {
+    "file": "results/edits/qe_core/outputs/YbPO4_yb2.out",
+    "ended": true,
+    "energy_ry": -1727.08968658,
+    "last_pressure_kbar": -0.57,
+    "total_moment": null,
+    "absolute_moment": null,
+    "d": 2.3880937175058126
+   },
+   "spin": {
+    "file": "results/edits/qe_core/checks/spin_YbPO4_yb2.out",
+    "ended": true,
+    "energy_ry": -1727.09825548,
+    "last_pressure_kbar": -0.6,
+    "total_moment": 2.05,
+    "absolute_moment": 2.22,
+    "d": 2.3930484080116328
+   },
+   "spin_minus_unpolarised_meV_per_cell": -116.58582380162618,
+   "lowest": "spin"
+  },
+  "d_yb2_unpolarised": 2.3880937175058126,
+  "d_yb2": 2.3930484080116328,
+  "last_pressure_kbar_yb2": -0.6,
+  "yb3": {
+   "unpolarised": {
+    "file": "results/edits/qe_core/outputs/YbPO4_yb3.out",
+    "ended": true,
+    "energy_ry": -1747.73978452,
+    "last_pressure_kbar": 0.02,
+    "total_moment": null,
+    "absolute_moment": null,
+    "d": 2.298609707025562
+   },
+   "spin": {
+    "file": "results/edits/qe_core/checks/spin_YbPO4_yb3.out",
+    "ended": true,
+    "energy_ry": -1747.73970742,
+    "last_pressure_kbar": 0.02,
+    "total_moment": -0.0,
+    "absolute_moment": 0.0,
+    "d": 2.2986097000037864
+   },
+   "spin_minus_unpolarised_meV_per_cell": 1.0489989397639097,
+   "lowest": "unpolarised"
+  },
+  "d_yb3_unpolarised": 2.298609707025562,
+  "d_yb3": 2.298609707025562,
+  "last_pressure_kbar_yb3": 0.02,
+  "yb2_minus_yb3": 0.09443870098607077,
+  "ratio": 0.8344894454943382,
+  "ratio_unpolarised": 0.7907082743258804
+ }
+}

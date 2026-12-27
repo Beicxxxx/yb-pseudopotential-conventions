@@ -1,0 +1,22 @@
+entries in use: 212; files in data/raw/cod: 269
+fail a validity test (rule section 3): 15
+   1010545  I2 Yb          1939  S_II:I2 Yb                                   b_nocoords
+   1525186  As2 Mn2 Yb     1979  S28_YbII:As2 Mn2 Yb                          a_shared(1525187)
+   1525187  Mn2 Sb2 Yb     1979  S28_YbII:Mn2 Sb2 Yb                          a_shared(1525186)
+   1527818  O4 V Yb        1952  S_exp:LnVO4_zircon:Yb                        a_shared(1527819,1527825,1527826,1527827,1527828)
+   1527819  O4 Tm V        1952  S_exp:LnVO4_zircon:Tm                        a_shared(1527818,1527825,1527826,1527827,1527828)
+   1527825  Eu O4 V        1952  S_exp:LnVO4_zircon:Eu                        a_shared(1527818,1527819,1527826,1527827,1527828)
+   1527826  O4 Sm V        1952  S_exp:LnVO4_zircon:Sm                        a_shared(1527818,1527819,1527825,1527827,1527828)
+   1527827  Nd O4 V        1952  S_exp:LnVO4_zircon:Nd                        a_shared(1527818,1527819,1527825,1527826,1527828)
+   1527828  O4 Pr V        1952  S_exp:LnVO4_zircon:Pr                        a_shared(1527818,1527819,1527825,1527826,1527827)
+   1537836  O3 Sm2         1939  S_exp:Ln2O3_C-type:Sm                        a_shared(1537837,1537842,1537844,1537846)
+   1537837  O3 Tb2         1939  S_exp:Ln2O3_C-type:Tb                        a_shared(1537836,1537842,1537844,1537846)
+   1537842  La2 O3         1939  S_exp:Ln2O3_C-type:La                        a_shared(1537836,1537837,1537844,1537846)
+   1537844  Lu2 O3         1939  S_exp:Ln2O3_C-type:Lu                        a_shared(1537836,1537837,1537842,1537846)
+   1537846  Nd2 O3         1939  S_exp:Ln2O3_C-type:Nd                        a_shared(1537836,1537837,1537842,1537844)
+   9016426  Ce O4 V        1994  S_exp:LnVO4_zircon:Ce                        c_identity(Wakefieldite-(Nd))
+review flags only (rule section 4): 4
+   1537314  Lu2 S3         1964  S28_series:Ln2S3_corundum:Lu                 two_decimals old_noR
+   2002289  La O3 Yb       1968  S_held_used:LaYbO3                           old_noR
+   2311005  B6 Yb          1954  S28_YbII:B6 Yb                               old_noR
+   4341676  Gd O4 V        2014  S_exp:LnVO4_zircon:Gd                        trend  dev +0.1554

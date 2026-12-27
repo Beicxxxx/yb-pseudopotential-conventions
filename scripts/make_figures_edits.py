@@ -1,8 +1,8 @@
 """Figures 3 to 5 of the paper (edits), read only from the frozen result files.
 
-Usage: python -I scripts/make_figures_edits.py  ->  paper/figures/fig3_edits, fig4_transfer, fig5_sites (.pdf and .png)
+Usage: python -I scripts/make_figures_edits.py  ->  paper/figures/fig3_edits, figS_dose_data, fig4_transfer, fig5_sites (.pdf and .png)
 
-Inputs (nothing else is read): results/edits/{analysis,compound_readout,confirm_readout,transplant_readout}.json,
+Inputs, with results/refs_v2/*/compare.json for the replaced reference structures (nothing else is read): results/edits/{analysis,compound_readout,confirm_readout,transplant_readout}.json,
 results/edits_initial/seeds/summary.json, results/edits_initial/analysis.json. The JSON keys used by each panel are listed in
 paper/FIGURE_SOURCES.md, heading "v3 figures".
 
@@ -18,6 +18,7 @@ the shortest-shell bond length; "in place" = |displacement| < 0.02 Angstrom (cri
 import json
 import pathlib
 import re
+import sys
 
 import matplotlib
 
@@ -38,9 +39,35 @@ def load(rel):
 A = load("results/edits/analysis.json")
 CR = load("results/edits/compound_readout.json")
 CF = load("results/edits/confirm_readout.json")
+# Yb(MnAs)2 left the Yb(II) set on 2026-12-26 (Supplementary Information, 'Replaced experimental structures')
+for _rec in CF["runs"] + list(CF["by_variant"].values()):
+    _rec["compounds"].pop("1525186", None)
 TR = load("results/edits/transplant_readout.json")
 SD = load("results/edits_initial/seeds/summary.json")
 T12 = load("results/edits_initial/analysis.json")
+# Relaxations from the replaced reference structures (Supplementary Information, 'Replaced experimental structures'): Yb(MnSb)2 and LnVO4
+sys.path.insert(0, str(ROOT / "scripts" / "refs_v2"))
+from new_readouts import YBMNSB, eref_efficacy, new_efficacy, renew_efficacy, renew_further, renew_transplants  # noqa: E402
+renew_transplants(TR)
+for _rec in A["runs"]:
+    renew_efficacy(_rec)
+for _s, _rec in SD["per_seed"].items():
+    for _v in ("E_emb", "E_elem"):
+        _rec[_v]["rho"], _rec[_v]["rho_per_family"] = new_efficacy(
+            _v, "s" + _s.split(" ")[0], _rec[_v]["rho_per_family"])
+_d = {}
+for _rec in CF["runs"]:
+    _old = _rec["compounds"][YBMNSB]["displacement"]
+    renew_further(_rec)
+    if _rec["seed"].endswith("_hw2"):      # the copy of a run on the second GPU is in no summary
+        continue
+    _v = _rec["variant"] + ("/" + _rec["tag"].split("__")[-1] if _rec["variant"] == "dose_E_emb" else "")
+    _d.setdefault(_v, []).append((_old, _rec["compounds"][YBMNSB]["displacement"]))
+for _v, _rec in CF["by_variant"].items():     # mean, min and max over the runs; the first-version mean must match
+    if _v in _d:
+        _x, _new = _rec["compounds"][YBMNSB]["displacement"], [n for _, n in _d[_v]]
+        assert abs(_x["mean"] - sum(o for o, _ in _d[_v]) / len(_d[_v])) < 1e-9, _v
+        _x.update(mean=sum(_new) / len(_new), min=min(_new), max=max(_new))
 
 P = {"blue_main": "#0F4D92", "blue_secondary": "#3775BA", "green_3": "#8BCF8B", "red_strong": "#B64342",
      "neutral": "#CFCECE", "grey": "#767676", "dark": "#4D4D4D", "teal": "#42949E", "violet": "#9A4D8E",
@@ -76,7 +103,7 @@ FS, TS, SS = 8, 7.5, 7
 
 
 def style():
-    plt.rcParams.update({"font.family": ["Arial", "DejaVu Sans", "sans-serif"], "font.size": FS,
+    plt.rcParams.update({"font.family": ["Arial", "Liberation Sans", "DejaVu Sans", "sans-serif"], "font.size": FS,
                          "axes.labelsize": FS, "xtick.labelsize": TS, "ytick.labelsize": TS,
                          "legend.fontsize": TS, "axes.spines.right": False, "axes.spines.top": False,
                          "axes.linewidth": 0.9, "xtick.major.width": 0.9, "ytick.major.width": 0.9,
@@ -157,7 +184,8 @@ def eref_run():
     r = T12["rho"]["E_ref"]
     pf = [1 - r["per_family"][f]["Delta_Yb_edit"] / r["per_family"][f]["Delta_Yb_MP"] for f in FAMILIES]
     assert abs(min(pf) - r["per_family_rho_range"][0]) < 1e-9 and abs(max(pf) - r["per_family_rho_range"][1]) < 1e-9
-    return {"seed": "edits_initial", "rho": r["rho"], "pf": pf}
+    rho, per = eref_efficacy()      # replaced LnVO4 members
+    return {"seed": "edits_initial", "rho": rho, "pf": [per[f] for f in FAMILIES]}
 
 
 def in_place_orig7_initial(sname, edit):
@@ -196,14 +224,14 @@ def cf_run(variant, seed, tag=None):
     return None
 
 
-def n16(variant, seed, name=None, tag=None, rec=None):
-    """Number of the 16 Yb(II) compounds within TOL of the parent for one run, or None if the original seven are
+def n_yb2(variant, seed, name=None, tag=None, rec=None):
+    """Number of the 15 Yb(II) compounds within TOL of the parent for one run, or None if the original seven are
     not available. Original seven: compound_readout.json (runs of results/edits) or, for the three initial-edit seeds,
-    s * d_parent; further nine: confirm_readout.json."""
-    nine = cf_run(variant, seed, tag)
-    if nine is None:
+    s * d_parent; further eight: confirm_readout.json."""
+    further = cf_run(variant, seed, tag)
+    if further is None:
         return None
-    n9 = n_inplace({k: c["displacement"] for k, c in nine["compounds"].items()})
+    n8 = n_inplace({k: c["displacement"] for k, c in further["compounds"].items()})
     r7 = cr_run(variant, seed, name)
     if r7 is not None:
         n7 = n_inplace({k: c["displacement"] for k, c in r7["compounds"]["II"].items()})
@@ -211,11 +239,11 @@ def n16(variant, seed, name=None, tag=None, rec=None):
         n7 = n_inplace(in_place_orig7_initial(seed, variant))
     else:
         return None
-    return n7 + n9
+    return n7 + n8
 
 
 def dose_points():
-    """t -> {rho, n16}. t = 0 is the parent (rho 0 by construction, T12 rho.E_E0; the seven original compounds are
+    """t -> {rho, n_yb2}. t = 0 is the parent (rho 0 by construction, T12 rho.E_E0; the seven original compounds are
     the parent's own, so they count as in place); t = 1 is the frozen E_emb seed 20261106."""
     pts = {}
     for r in A["runs"]:
@@ -223,21 +251,21 @@ def dose_points():
             continue
         t = int(r["name"].split("_t")[1]) / 100
         tag = f"dose_E_emb__s20261106__dose_t{t:.2f}".replace(".", "_")
-        pts[t] = {"rho": r["efficacy"]["rho"], "n16": n16("dose_E_emb", r["seed"], name=r["name"], tag=tag)}
+        pts[t] = {"rho": r["efficacy"]["rho"], "n_yb2": n_yb2("dose_E_emb", r["seed"], name=r["name"], tag=tag)}
     frozen = SD["per_seed"]["20261106 (frozen)"]["E_emb"]
     tag1 = "dose_E_emb__s20261106__dose_t1_00"
-    n9 = n_inplace({k: c["displacement"] for k, c in cf_run("dose_E_emb", "s20261106", tag1)["compounds"].items()})
-    pts[1.0] = {"rho": frozen["rho"], "n16": n9 + n_inplace(in_place_orig7_initial("s20261106", "E_emb"))}
+    n8 = n_inplace({k: c["displacement"] for k, c in cf_run("dose_E_emb", "s20261106", tag1)["compounds"].items()})
+    pts[1.0] = {"rho": frozen["rho"], "n_yb2": n8 + n_inplace(in_place_orig7_initial("s20261106", "E_emb"))}
     tag0 = "dose_E_emb__s20261106__dose_t0_00"
-    n9_0 = n_inplace({k: c["displacement"] for k, c in cf_run("dose_E_emb", "s20261106", tag0)["compounds"].items()})
+    n8_0 = n_inplace({k: c["displacement"] for k, c in cf_run("dose_E_emb", "s20261106", tag0)["compounds"].items()})
     n7_0 = len(next(r for r in CR["runs"] if r["variant"] == "E_emb")["compounds"]["II"])
-    pts[0.0] = {"rho": T12["rho"]["E_E0"]["rho"], "n16": n9_0 + n7_0}
+    pts[0.0] = {"rho": T12["rho"]["E_E0"]["rho"], "n_yb2": n8_0 + n7_0}
     return dict(sorted(pts.items()))
 
 
 def class_displacements(variant, which):
     """Mean displacement per compound over the runs of a variant.
-    which = 'III' (common set of the parent), 'II7' (original seven), 'II9' (further nine)."""
+    which = 'III' (common set of the parent), 'II7' (original seven), 'II8' (further eight)."""
     if which == "III":
         parent = CR["by_variant"][variant]["parent"]
         keys = CR["common_sets"][parent]["III"]
@@ -264,12 +292,8 @@ def fig3_edits():
             ("hdr", "controls, MACE-MP-0", None),
             ("ctrl_rand128", "128 random weights", "ctrl"), ("ctrl_rand128_shared", "128 random shared", "ctrl"),
             ("ctrl_Tm_emb", r"Tm row", "ctrl")]
-    fig = plt.figure(figsize=(W, 6.0))
-    gs = fig.add_gridspec(2, 2, width_ratios=[1.12, 1.0], height_ratios=[1, 1], hspace=0.42, wspace=0.50,
-                          left=0.215, right=0.915, top=0.955, bottom=0.125)
-    ax = fig.add_subplot(gs[:, 0])
-    bx = fig.add_subplot(gs[0, 1])
-    cx = fig.add_subplot(gs[1, 1])
+    fig = plt.figure(figsize=(W, 5.6))
+    ax = fig.add_axes([0.27, 0.135, 0.60, 0.845])
     n = len(rows)
     ticks, labels = [], []
     ax.axvline(1, color=P["grey"], lw=0.9, ls="--", zorder=0)
@@ -295,7 +319,7 @@ def fig3_edits():
     ax.set_yticklabels(labels)
     ax.set_ylim(-0.7, n - 0.3)
     ax.set_xlim(-0.55, 1.75)
-    ax.set_xlabel(r"efficacy $\rho$ (reverse edits: injected fraction)")
+    ax.set_xlabel(r"removed fraction $\rho$ (reverse edits: injected fraction)")
     ax.spines["left"].set_visible(False)
     ax.tick_params(axis="y", length=0)
     h = [Line2D([], [], ls="none", marker=FAM_PT[f], mfc="none", mec=P["dark"], ms=4.5, mew=0.9,
@@ -304,16 +328,26 @@ def fig3_edits():
                     label=r"mean and range of $\rho$ over runs"))
     ax.legend(handles=h, loc="upper center", bbox_to_anchor=(0.42, -0.075), ncol=2, fontsize=SS, handletextpad=0.4,
               columnspacing=1.0)
-    # (b) dose path
+    save(fig, "fig3_edits")
+
+
+def figs_dose_data():
+    """SI figure: (a) dose path from the parent row to the edited row, (b) efficacy against the number of parents."""
+    runs = efficacy_runs()
+    fig = plt.figure(figsize=(W, 2.9))
+    gs = fig.add_gridspec(1, 2, wspace=0.55, left=0.075, right=0.985, top=0.91, bottom=0.17)
+    bx = fig.add_subplot(gs[0, 0])
+    cx = fig.add_subplot(gs[0, 1])
+    # (a) dose path
     dp = dose_points()
     t = np.array(list(dp))
     rho_t = np.array([dp[k]["rho"] for k in dp])
-    cnt = np.array([dp[k]["n16"] for k in dp])
+    cnt = np.array([dp[k]["n_yb2"] for k in dp])
     bx.axhline(1, color=P["grey"], lw=0.9, ls="--", zorder=0)
     bx.plot(t, rho_t, color=P["blue_main"], marker="o", ms=4.5, lw=1.2, zorder=3)
     bx.scatter([0], [rho_t[0]], s=22, marker="o", facecolor="white", edgecolor=P["blue_main"], zorder=4)
     bx.set_xlabel(r"dose $t$ along the path to the frozen $E_{emb}$ ($t = 1$)")
-    bx.set_ylabel(r"efficacy $\rho$", color=P["blue_main"])
+    bx.set_ylabel(r"removed fraction $\rho$", color=P["blue_main"])
     bx.tick_params(axis="y", colors=P["blue_main"])
     bx.set_xticks(t)
     bx.set_xticklabels([f"{k:g}" for k in t])
@@ -324,13 +358,13 @@ def fig3_edits():
     bx2.spines["right"].set_color(P["violet"])
     bx2.plot(t, cnt, color=P["violet"], marker="s", ms=4.5, ls="--", lw=1.2, zorder=3)
     bx2.scatter([0], [cnt[0]], s=22, marker="s", facecolor="white", edgecolor=P["violet"], zorder=4)
-    bx2.set_ylim(0, 17.5)
-    bx2.set_yticks([0, 4, 8, 12, 16])
-    bx2.set_ylabel(f"Yb(II) within {TOL:g} Å (of 16)", color=P["violet"])
+    bx2.set_ylim(0, 16.5)
+    bx2.set_yticks([0, 3, 6, 9, 12, 15])
+    bx2.set_ylabel(f"Yb(II) within {TOL:g} Å (of 15)", color=P["violet"])
     bx2.tick_params(axis="y", colors=P["violet"])
     bx.text(0.98, 0.04, r"$t = 0$: parent (open markers)", transform=bx.transAxes, fontsize=SS, color=P["grey"],
             va="bottom", ha="right")
-    # (c) data efficiency
+    # (b) data efficiency
     npar_full = 467  # parents of the full edit set (block B of scripts/edits/TRAINING.md; E_emb and FT_naive use all of them)
     series = {"row": ("E_emb", {1: "E_emb_n1", 10: "E_emb_n10", 100: "E_emb_n100"}, 0.84, "row edit", "o"),
               "ft": ("FT_naive", {1: "FT_naive_n1", 10: "FT_naive_n10", 100: "FT_naive_n100"}, 1.19,
@@ -359,13 +393,13 @@ def fig3_edits():
     cx.set_xlim(0.55, 800)
     cx.set_ylim(-0.25, 1.3)
     cx.set_xlabel("training parents")
-    cx.set_ylabel(r"efficacy $\rho$")
+    cx.set_ylabel(r"removed fraction $\rho$")
     h, l = cx.get_legend_handles_labels()
     h.append(Line2D([], [], ls="none", marker="o", mfc="white", mec=P["dark"], ms=5, mew=1.1))
     l.append("mean of runs")
     cx.legend(h, l, loc="lower right", fontsize=SS, handletextpad=0.3, borderaxespad=0.2)
-    panel_labels([ax, bx, cx])
-    save(fig, "fig3_edits")
+    panel_labels([bx, cx], letters="ab")
+    save(fig, "figS_dose_data")
 
 
 # ----------------------------------------------------------------------------------------------------- Figure 4
@@ -404,12 +438,12 @@ def fig4_transfer():
             transform=ax.transAxes, fontsize=SS, va="top", ha="left")
     ax.text(0.97, 0.03, f"solid: y = x\ndashed: y = {T_TRANSFER:g} x", transform=ax.transAxes, fontsize=SS,
             color=P["dark"], ha="right", va="bottom")
-    # (b) 16 Yb(II) compounds, five models
+    # (b) 15 Yb(II) compounds, five models
     comps = []
     for k, c in class_displacements("E_emb", "II7").items():
         comps.append((k, c["formula"], "II7"))
-    for k, c in class_displacements("E_emb", "II9").items():
-        comps.append((k, c["formula"], "II9"))
+    for k, c in class_displacements("E_emb", "II8").items():
+        comps.append((k, c["formula"], "II8"))
     n7 = sum(1 for c in comps if c[2] == "II7")
     nrow = len(comps)
     XMAX, CLIP = 0.46, 0.30
@@ -448,26 +482,26 @@ def fig4_transfer():
     bx.set_xlabel(r"displacement $d_{edit} - d_{parent}$ (Å)")
     bx.text(1.03, 1 - (n7 / 2) / nrow, "original 7", transform=bx.transAxes, rotation=270, fontsize=SS,
             va="center", ha="left", color=P["dark"])
-    bx.text(1.03, (nrow - n7) / 2 / nrow, "further 9", transform=bx.transAxes, rotation=270, fontsize=SS,
+    bx.text(1.03, (nrow - n7) / 2 / nrow, "further 8", transform=bx.transAxes, rotation=270, fontsize=SS,
             va="center", ha="left", color=P["dark"])
     bx.text(-TOL, nrow - 0.45, f"±{TOL:g} Å", fontsize=SS, color=P["dark"], ha="center", va="bottom")
     h = [Line2D([], [], ls="none", marker=mk, color=col, ms=4.5, label=lab) for v, lab, col, mk in MODELS4]
     bx.legend(handles=h, loc="lower right", bbox_to_anchor=(0.97, 0.03), fontsize=SS, handletextpad=0.2,
               labelspacing=0.3)
-    # (c) rho against the number of the 16 Yb(II) compounds in place, every run
+    # (c) rho against the number of the 15 Yb(II) compounds in place, every run
     runs = efficacy_runs()
-    pts = []  # (rho, n16, family key)
+    pts = []  # (rho, n_yb2, family key)
     for v, rr in runs.items():
         if v not in VARIANT_FAMILY:
             continue
         for r in rr:
-            k = n16(v, r["seed"])
+            k = n_yb2(v, r["seed"])
             if k is not None:
                 pts.append((r["rho"], k, VARIANT_FAMILY[v]))
     for t, rec in dose_points().items():
         if t in (0.0, 1.0):
             continue
-        pts.append((rec["rho"], rec["n16"], "dose"))
+        pts.append((rec["rho"], rec["n_yb2"], "dose"))
     cells = {}
     for i, (x, y, f) in enumerate(pts):
         cells.setdefault((round(x / 0.06), y), []).append(i)
@@ -485,10 +519,10 @@ def fig4_transfer():
                    marker=FAM_MARK[fam], color=col, edgecolor="white", linewidth=0.3, alpha=0.85, zorder=3,
                    label=FAM_LABEL[fam])
     cx.set_xlim(-0.3, 1.5)
-    cx.set_ylim(-0.8, 17.3)
-    cx.set_yticks([0, 4, 8, 12, 16])
-    cx.set_xlabel(r"efficacy $\rho$")
-    cx.set_ylabel(f"Yb(II) within {TOL:g} Å (of 16)")
+    cx.set_ylim(-0.8, 16.3)
+    cx.set_yticks([0, 3, 6, 9, 12, 15])
+    cx.set_xlabel(r"removed fraction $\rho$")
+    cx.set_ylabel(f"Yb(II) within {TOL:g} Å (of 15)")
     cx.legend(loc="upper right", bbox_to_anchor=(1.0, 1.0), fontsize=SS, handletextpad=0.2, labelspacing=0.25,
               markerscale=0.9)
     panel_labels([ax, bx, cx])
@@ -522,7 +556,7 @@ def fig5_sites():
     ax.set_xticklabels([f"{lab}\n{ne:,}" for _, lab, ne in GROUPS], fontsize=SS - 0.5)
     ax.set_xlim(-0.6, len(GROUPS) - 0.4)
     ax.set_ylim(-0.05, 1.2)
-    ax.set_ylabel(r"efficacy $\rho$")
+    ax.set_ylabel(r"removed fraction $\rho$")
     ax.set_xlabel("Yb-indexed group of MACE-MP-0\n(trainable entries)", labelpad=2)
     # (b) row transplant between the two MACE parents
     eff = {m: TR["models"][m]["efficacy"] for m in TR["models"]}
@@ -558,13 +592,13 @@ def fig5_sites():
     bx.set_xticks(xs)
     bx.set_xticklabels([c[4] for c in cats], fontsize=SS - 0.5)
     bx.set_xlim(-0.6, xs[-1] + 0.6)
-    bx.set_ylabel(r"efficacy $\rho$ (symlog)")
+    bx.set_ylabel(r"removed fraction $\rho$ (symlog)")
     bx.text(1.0, -0.19, "recipient\nMACE-MPA-0", transform=bx.get_xaxis_transform(), fontsize=SS, ha="center",
             va="top")
     bx.text(4.6, -0.19, "recipient\nMACE-MP-0", transform=bx.get_xaxis_transform(), fontsize=SS, ha="center",
             va="top")
     # (c) Nequix split
-    sets = [("III", "Yb(III)", P["teal"]), ("II7", "Yb(II)", P["violet"]), ("II9", "Yb(II)", P["violet"])]
+    sets = [("III", "Yb(III)", P["teal"]), ("II7", "Yb(II)", P["violet"]), ("II8", "Yb(II)", P["violet"])]
     allv = []
     for grp, lab, col in sets:
         joint = class_displacements("N_emb", grp)
@@ -589,7 +623,7 @@ def fig5_sites():
     cx.set_ylabel("one row copied: displacement (Å)")
     h = [Line2D([], [], ls="none", marker="o", color=P["dark"], ms=4.5, label="self-connection row"),
          Line2D([], [], ls="none", marker="^", color=P["dark"], ms=4.5, label="neighbour row"),
-         Patch(color=P["teal"], label="held-out Yb(III)"), Patch(color=P["violet"], label="16 Yb(II)")]
+         Patch(color=P["teal"], label="held-out Yb(III)"), Patch(color=P["violet"], label="15 Yb(II)")]
     cx.legend(handles=h, loc="upper left", fontsize=SS, handletextpad=0.3, labelspacing=0.25, borderaxespad=0.1)
     panel_labels([ax, bx, cx])
     save(fig, "fig5_sites")
@@ -598,6 +632,7 @@ def fig5_sites():
 def main():
     style()
     fig3_edits()
+    figs_dose_data()
     pts = fig4_transfer()
     fig5_sites()
     print("fig4c points:", len(pts))

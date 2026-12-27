@@ -186,7 +186,7 @@ def panel_c(ax):
     t(ax, rx + 2, 56, "Read-outs of the edits", size=SS, fontweight="bold")
     items = [("Yb(III) excess removed, $\\rho$", "Yb members of the three\nlanthanide oxide series"),
              ("Transfer to unseen Yb(III)", "held-out Yb(III) compounds"),
-             ("Cost to Yb(II)", "16 Yb(II) compounds: bond\nmoves by less than 0.02 Å?"),
+             ("Cost to Yb(II)", "15 Yb(II) compounds: bond\nmoves by less than 0.02 Å?"),
              ("Non-Yb forces, Yb frames", "$S_{\\mathrm{edit}}$ test frames; $S_{\\mathrm{val}}$\n"
                                          "(OMat24 validation split)"),
              ("Yb-free structures", "Yb-free frames of $S_{\\mathrm{probe}}$ (MPtrj)")]
