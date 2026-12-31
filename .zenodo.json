@@ -1,7 +1,7 @@
 {
   "title": "Code, data and results for: Foundation potentials inherit valence-dependent bond-length errors from ytterbium pseudopotential conventions",
   "upload_type": "software",
-  "description": "Code, data, result files and paper sources for the paper \"Foundation potentials inherit valence-dependent bond-length errors from ytterbium pseudopotential conventions\" (first preprint version, under an earlier title: ChemRxiv, doi:10.26434/chemrxiv.15013887/v1). Code under the MIT License; data, result files and figures under CC BY 4.0 (see LICENSE and LICENSE-DATA.md). The trained Yb-indexed weights of 52 runs are in release/trained_yb_weights/: those derived from MACE-MP-0 and MACE-MPA-0 under the MIT License, those derived from nequix-mp-1 under CC BY 4.0. No published model is included.",
+  "description": "Code, data, result files and paper sources for the paper \"Foundation potentials inherit valence-dependent bond-length errors from ytterbium pseudopotential conventions\" (preprint: ChemRxiv, doi:10.26434/chemrxiv.15013887/v2). Code under the MIT License; data, result files and figures under CC BY 4.0 (see LICENSE and LICENSE-DATA.md). The trained Yb-indexed weights of 52 runs are in release/trained_yb_weights/: those derived from MACE-MP-0 and MACE-MPA-0 under the MIT License, those derived from nequix-mp-1 under CC BY 4.0. No published model is included.",
   "creators": [
     {
       "name": "Li, Beichen",
@@ -19,7 +19,7 @@
   ],
   "related_identifiers": [
     {
-      "identifier": "10.26434/chemrxiv.15013887/v1",
+      "identifier": "10.26434/chemrxiv.15013887/v2",
       "relation": "isSupplementTo",
       "resource_type": "publication-preprint",
       "scheme": "doi"
