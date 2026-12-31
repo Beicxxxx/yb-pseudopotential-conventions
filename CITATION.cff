@@ -15,7 +15,7 @@ license: MIT
 preferred-citation:
   type: article
   status: preprint
-  title: "Ytterbium-specific edits largely remove the Yb(III) bond-length excess that foundation potentials inherit from pseudopotential conventions"
+  title: "Foundation potentials inherit valence-dependent bond-length errors from ytterbium pseudopotential conventions"
   authors:
     - family-names: Li
       given-names: Beichen
@@ -23,5 +23,5 @@ preferred-citation:
   journal: ChemRxiv
   year: 2026
   month: 12
-  doi: 10.26434/chemrxiv.15013887/v1
-  url: "https://doi.org/10.26434/chemrxiv.15013887/v1"
+  doi: 10.26434/chemrxiv.15013887/v2
+  url: "https://doi.org/10.26434/chemrxiv.15013887/v2"

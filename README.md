@@ -199,6 +199,6 @@ and those derived from nequix-mp-1 under CC BY 4.0 (`release/trained_yb_weights/
 
 ## How to cite
 
-Cite the paper and this repository. The paper is a preprint; its first version has an earlier title: B. Li, "Ytterbium-specific edits largely remove the Yb(III)
-bond-length excess that foundation potentials inherit from pseudopotential conventions", ChemRxiv (2026),
-[doi:10.26434/chemrxiv.15013887/v1](https://doi.org/10.26434/chemrxiv.15013887/v1). Cite the repository (`CITATION.cff`; archived at Zenodo, concept DOI [10.5281/zenodo.24785584](https://doi.org/10.5281/zenodo.24785584), which always resolves to the latest version).
+Cite the paper and this repository. The paper is a preprint: B. Li, "Foundation potentials inherit valence-dependent bond-length errors from ytterbium pseudopotential conventions",
+ChemRxiv, version 2 (2026), [doi:10.26434/chemrxiv.15013887/v2](https://doi.org/10.26434/chemrxiv.15013887/v2)
+(version 1 has an earlier title). Cite the repository (`CITATION.cff`; archived at Zenodo, concept DOI [10.5281/zenodo.24785584](https://doi.org/10.5281/zenodo.24785584), which always resolves to the latest version).
